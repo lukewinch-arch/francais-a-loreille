@@ -17,7 +17,7 @@
 <!-- HOME -->
 <section class="view" id="home">
   <header class="plaque head">
-    <div class="eyebrow" id="headEyebrow">Ligne A2 · audio course</div>
+    <div class="eyebrow" id="headEyebrow">Audio course · CEFR A1 to B1</div>
     <h1>Français<br>à l'oreille</h1>
     <p>French by ear. You hear the English, say the French out loud before the speaker does, then hear it said properly.</p>
   </header>
@@ -45,6 +45,11 @@
     <button class="btn" id="reviewBtn" type="button" disabled>Review</button>
   </div>
 
+  <div class="card">
+    <div class="grow"><div class="t">Voice Coach</div><div class="s" id="coachS">Finish a lesson to unlock Voice Coach</div></div>
+    <button class="btn" id="coachBtn" type="button" disabled>Practise</button>
+  </div>
+
   <div id="lines"></div>
 
   <details class="settings" id="settings">
@@ -60,6 +65,7 @@
         </select>
       </div>
       <label class="check" for="sShow"><input type="checkbox" id="sShow"> Show French text as it's spoken</label>
+      <label class="check" for="sRecord"><input type="checkbox" id="sRecord"> Voice Coach: record my answers so I can play them back</label>
       <div class="field">
         <span class="lbl">Offline audio</span>
         <div class="row"><span id="offlineS" class="note">Checking…</span><button class="btn small" id="offlineBtn" type="button" hidden>Download</button></div>
@@ -128,8 +134,45 @@
     <span><span class="k">Back to the line</span><span class="s">See your lessons</span></span>
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
   </button>
+  <button class="btn" id="dCoach" type="button" hidden>Practise these phrases in Voice Coach</button>
   <h2 id="dListH">Phrases</h2>
   <ul class="phr plaque" id="dList"></ul>
+</section>
+
+<!-- VOICE COACH -->
+<section class="view" id="coach" hidden>
+  <div class="p-top">
+    <button class="iconbtn" id="kExit" type="button" aria-label="Exit Voice Coach">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="p-title"><span class="p-name" id="kTitle">Voice Coach</span></div>
+    <span class="p-time" id="kCount"></span>
+  </div>
+  <div class="bar" aria-hidden="true"><div id="kFill"></div></div>
+  <div class="plaque k-prompt">
+    <div class="eyebrow">Say it in French</div>
+    <p class="k-en" id="kEn"></p>
+    <p class="note" id="kAsk"></p>
+  </div>
+  <button class="signal mic prompt" id="kMic" type="button" aria-label="Tap and say it in French">
+    <svg class="mic-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
+    <span class="sig-fr" id="kMicFr">Écoutez</span>
+    <span class="sig-en" id="kMicEn"></span>
+  </button>
+  <p class="k-live" id="kLive" aria-live="polite"></p>
+  <div class="plaque k-result" id="kResult" hidden>
+    <div class="k-score"><span class="k-num" id="kNum"></span><span class="k-band"><b id="kBand"></b><span id="kBandEn"></span></span></div>
+    <p class="k-fr" id="kFr"></p>
+    <p class="note">Heard: <span id="kHeard"></span></p>
+  </div>
+  <div class="row center">
+    <button class="btn small" id="kAgain" type="button" hidden>Try again</button>
+    <button class="btn small" id="kModel" type="button" hidden>Hear Pierre</button>
+    <button class="btn small" id="kMine" type="button" hidden>Hear yourself</button>
+    <button class="btn small solid" id="kNext" type="button">Skip</button>
+  </div>
+  <p class="note center" id="kNote"></p>
+  <p class="note center">The score shows whether a French speech recogniser understood the right words. It can't grade single sounds, so compare your recording with Pierre's by ear.</p>
 </section>
 
 <!-- SELF-CHECK -->
@@ -151,6 +194,12 @@
     <p class="note">Tap play, lock the phone for about 20 seconds, try pause, back and skip on the lock screen, then unlock.</p>
     <button class="btn" id="cLock" type="button">Play 35-second test</button>
     <p id="cLockS" class="note"></p>
+  </div>
+  <div class="plaque locktest">
+    <h2>Voice test</h2>
+    <p class="note">Tap the button and say « Bonjour, ça va ? ». This checks the microphone, the French recogniser and recording together.</p>
+    <button class="btn" id="cVoice" type="button">Start voice test</button>
+    <p id="cVoiceS" class="note"></p>
   </div>
   <textarea id="cReport" class="report" readonly aria-label="Self-check report" rows="8"></textarea>
 </section>

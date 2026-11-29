@@ -9,15 +9,731 @@
  "pronounce": {
   "fr": {
    "steak-frites": "steak frites",
-   "trail": "trèle"
+   "trail": "trèle",
+   "wifi": "ouifi"
   },
   "en": {
    "CO₂": "C O two",
    "A2": "A two",
-   "B1": "B one"
+   "B1": "B one",
+   "A1": "A one"
   }
  },
  "levels": [
+  {
+   "id": "A1",
+   "line": "Ligne A1",
+   "title": "Foundations",
+   "descriptor": "Use familiar everyday expressions and very basic phrases, introduce yourself, and ask and answer simple questions.",
+   "units": [
+    {
+     "id": "A1.1",
+     "fr": "Les bases",
+     "en": "The basics",
+     "canDo": [
+      "Count to ten and understand prices",
+      "Ask and tell the time and the day",
+      "Say what you are and what you have",
+      "Ask what there is and where things are"
+     ],
+     "grammar": "Être and avoir, le / la / les / un / une, il y a, numbers and time",
+     "lessons": [
+      {
+       "id": "f1",
+       "fr": "Les nombres et les prix",
+       "en": "Numbers and prices",
+       "place": "Lille",
+       "scene": "You're in a bakery in Lille on a Saturday morning.",
+       "dialogue": [
+        [
+         "them",
+         "Bonjour monsieur, vous désirez ?",
+         "Hello, sir. What would you like?"
+        ],
+        [
+         "you",
+         "Bonjour madame. Deux croissants, s'il vous plaît.",
+         "Hello. Two croissants, please."
+        ],
+        [
+         "them",
+         "Et avec ceci ?",
+         "Anything else?"
+        ],
+        [
+         "you",
+         "Une baguette. C'est combien ?",
+         "A baguette. How much is it?"
+        ],
+        [
+         "them",
+         "Ça fait trois euros cinquante.",
+         "That's three euros fifty."
+        ],
+        [
+         "you",
+         "Vous acceptez la carte ?",
+         "Do you take card?"
+        ],
+        [
+         "them",
+         "Oui, bien sûr.",
+         "Yes, of course."
+        ],
+        [
+         "you",
+         "Merci, bonne journée !",
+         "Thanks, have a good day!"
+        ]
+       ],
+       "items": [
+        {
+         "id": "f1a",
+         "fr": "Bonjour madame.",
+         "en": "Hello.",
+         "note": [
+          "To a woman, add",
+          {
+           "fr": "madame"
+          },
+          "to a man,",
+          {
+           "fr": "monsieur"
+          }
+         ]
+        },
+        {
+         "id": "f1b",
+         "fr": "Deux croissants, s'il vous plaît.",
+         "en": "Two croissants, please.",
+         "ask": "Ask for two croissants.",
+         "build": [
+          "s'il vous plaît",
+          "croissants, s'il vous plaît"
+         ]
+        },
+        {
+         "id": "f1c",
+         "fr": "C'est combien ?",
+         "en": "How much is it?",
+         "ask": "Ask how much it is."
+        },
+        {
+         "id": "f1d",
+         "fr": "Ça fait trois euros.",
+         "en": "That's three euros.",
+         "note": [
+          "Shops give the total with",
+          {
+           "fr": "ça fait"
+          }
+         ]
+        },
+        {
+         "id": "f1e",
+         "fr": "un, deux, trois, quatre, cinq",
+         "en": "One, two, three, four, five."
+        },
+        {
+         "id": "f1f",
+         "fr": "six, sept, huit, neuf, dix",
+         "en": "Six, seven, eight, nine, ten."
+        },
+        {
+         "id": "f1g",
+         "fr": "Trois euros cinquante.",
+         "en": "Three euros fifty.",
+         "build": [
+          "euros cinquante"
+         ],
+         "note": [
+          "In a price, the word euros goes between the two numbers."
+         ]
+        },
+        {
+         "id": "f1h",
+         "fr": "Je voudrais un café.",
+         "en": "I'd like a coffee.",
+         "build": [
+          "un café"
+         ],
+         "note": [
+          {
+           "fr": "Je voudrais"
+          },
+          "is the polite way to ask for something."
+         ]
+        },
+        {
+         "id": "f1i",
+         "fr": "Vous acceptez la carte ?",
+         "en": "Do you take card?",
+         "ask": "Ask if she takes card.",
+         "build": [
+          "la carte ?"
+         ]
+        },
+        {
+         "id": "f1j",
+         "fr": "Merci, bonne journée !",
+         "en": "Thanks, have a good day!",
+         "build": [
+          "bonne journée !"
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 3,
+         "cue": "Bonjour monsieur, vous désirez ?",
+         "setup": "The baker asks what you'd like.",
+         "prompt": "Say hello, and ask for two croissants.",
+         "fr": "Bonjour madame. Deux croissants, s'il vous plaît."
+        },
+        {
+         "after": 4,
+         "prompt": "Ask for two croissants, and ask how much it is.",
+         "fr": "Deux croissants, s'il vous plaît. C'est combien ?"
+        },
+        {
+         "after": 6,
+         "prompt": "Count from one to ten.",
+         "fr": "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix"
+        },
+        {
+         "after": 9,
+         "cue": "Ça fait trois euros cinquante.",
+         "setup": "She tells you the total.",
+         "prompt": "Ask if she takes card.",
+         "fr": "Vous acceptez la carte ?"
+        },
+        {
+         "after": 10,
+         "prompt": "Say you'd like a coffee, and ask how much it is.",
+         "fr": "Je voudrais un café. C'est combien ?"
+        }
+       ]
+      },
+      {
+       "id": "f2",
+       "fr": "L'heure et les jours",
+       "en": "Time and days",
+       "place": "Annecy",
+       "scene": "You're on holiday in Annecy, and a woman from the local running club invites you along.",
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! Vous venez courir avec nous ?",
+         "Hello! Are you coming running with us?"
+        ],
+        [
+         "you",
+         "Oui ! C'est quel jour ?",
+         "Yes! What day is it?"
+        ],
+        [
+         "them",
+         "Le mardi et le jeudi.",
+         "On Tuesdays and Thursdays."
+        ],
+        [
+         "you",
+         "À quelle heure ?",
+         "What time?"
+        ],
+        [
+         "them",
+         "À sept heures du matin.",
+         "At seven in the morning."
+        ],
+        [
+         "you",
+         "D'accord. Quelle heure est-il maintenant ?",
+         "OK. What time is it now?"
+        ],
+        [
+         "them",
+         "Il est six heures et demie.",
+         "It's half past six."
+        ],
+        [
+         "you",
+         "Parfait. À demain !",
+         "Perfect. See you tomorrow!"
+        ]
+       ],
+       "items": [
+        {
+         "id": "f2a",
+         "fr": "Quelle heure est-il ?",
+         "en": "What time is it?",
+         "ask": "Ask what time it is.",
+         "build": [
+          "est-il ?",
+          "heure est-il ?"
+         ]
+        },
+        {
+         "id": "f2b",
+         "fr": "Il est sept heures.",
+         "en": "It's seven o'clock."
+        },
+        {
+         "id": "f2c",
+         "fr": "Il est six heures et demie.",
+         "en": "It's half past six.",
+         "build": [
+          "et demie",
+          "six heures et demie"
+         ]
+        },
+        {
+         "id": "f2d",
+         "fr": "À quelle heure ?",
+         "en": "At what time?",
+         "ask": "Ask her what time."
+        },
+        {
+         "id": "f2e",
+         "fr": "À huit heures du matin.",
+         "en": "At eight in the morning.",
+         "build": [
+          "du matin",
+          "huit heures du matin"
+         ]
+        },
+        {
+         "id": "f2f",
+         "fr": "C'est quel jour ?",
+         "en": "What day is it?",
+         "ask": "Ask what day it is."
+        },
+        {
+         "id": "f2g",
+         "fr": "lundi, mardi, mercredi, jeudi, vendredi",
+         "en": "Monday, Tuesday, Wednesday, Thursday, Friday.",
+         "note": [
+          "Days of the week don't take a capital letter in French."
+         ]
+        },
+        {
+         "id": "f2h",
+         "fr": "samedi et dimanche",
+         "en": "Saturday and Sunday."
+        },
+        {
+         "id": "f2i",
+         "fr": "Aujourd'hui, c'est lundi.",
+         "en": "Today is Monday.",
+         "build": [
+          "c'est lundi"
+         ]
+        },
+        {
+         "id": "f2j",
+         "fr": "À demain !",
+         "en": "See you tomorrow!"
+        }
+       ],
+       "combos": [
+        {
+         "after": 2,
+         "cue": "Quelle heure est-il ?",
+         "setup": "Someone asks you the time.",
+         "prompt": "Say it's seven o'clock.",
+         "fr": "Il est sept heures."
+        },
+        {
+         "after": 3,
+         "prompt": "Ask what time it is, then say it's half past six.",
+         "fr": "Quelle heure est-il ? Il est six heures et demie."
+        },
+        {
+         "after": 6,
+         "prompt": "Ask what day it is, and at what time.",
+         "fr": "C'est quel jour ? Et à quelle heure ?"
+        },
+        {
+         "after": 9,
+         "cue": "C'est quel jour aujourd'hui ?",
+         "setup": "She asks what day it is today.",
+         "prompt": "Say today is Monday.",
+         "fr": "Aujourd'hui, c'est lundi."
+        },
+        {
+         "after": 10,
+         "prompt": "Say see you tomorrow, at eight in the morning.",
+         "fr": "À demain, à huit heures du matin !"
+        }
+       ]
+      },
+      {
+       "id": "f3",
+       "fr": "Être et avoir",
+       "en": "Being and having",
+       "place": "Sarlat",
+       "scene": "You've rented a house near Sarlat for a week. Your neighbour comes over to say hello.",
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! Vous êtes en vacances ?",
+         "Hello! Are you on holiday?"
+        ],
+        [
+         "you",
+         "Oui, je suis en vacances pour une semaine.",
+         "Yes, I'm on holiday for a week."
+        ],
+        [
+         "them",
+         "Vous êtes seul ?",
+         "Are you on your own?"
+        ],
+        [
+         "you",
+         "Non, je suis avec ma famille.",
+         "No, I'm with my family."
+        ],
+        [
+         "them",
+         "Vous avez une voiture ?",
+         "Do you have a car?"
+        ],
+        [
+         "you",
+         "Oui, j'ai une voiture. Nous avons aussi des vélos.",
+         "Yes, I have a car. We also have bikes."
+        ],
+        [
+         "them",
+         "Super. Vous avez faim ? J'ai une tarte aux pommes !",
+         "Great. Are you hungry? I have an apple tart!"
+        ],
+        [
+         "you",
+         "Oui, j'ai faim ! C'est très gentil.",
+         "Yes, I'm hungry! That's very kind."
+        ]
+       ],
+       "items": [
+        {
+         "id": "f3a",
+         "fr": "Je suis en vacances.",
+         "en": "I'm on holiday.",
+         "build": [
+          "en vacances"
+         ],
+         "note": [
+          "The verb to be:",
+          {
+           "fr": "je suis"
+          },
+          "I am."
+         ]
+        },
+        {
+         "id": "f3b",
+         "fr": "Vous êtes en vacances ?",
+         "en": "Are you on holiday?",
+         "ask": "Ask her if she's on holiday.",
+         "note": [
+          {
+           "fr": "Vous êtes"
+          },
+          "you are."
+         ]
+        },
+        {
+         "id": "f3c",
+         "fr": "Je suis avec ma famille.",
+         "en": "I'm with my family.",
+         "build": [
+          "ma famille",
+          "avec ma famille"
+         ]
+        },
+        {
+         "id": "f3d",
+         "fr": "Nous sommes anglais.",
+         "en": "We're English.",
+         "note": [
+          {
+           "fr": "Nous sommes"
+          },
+          "we are."
+         ]
+        },
+        {
+         "id": "f3e",
+         "fr": "J'ai une voiture.",
+         "en": "I have a car.",
+         "note": [
+          "The verb to have:",
+          {
+           "fr": "j'ai"
+          },
+          "I have."
+         ]
+        },
+        {
+         "id": "f3f",
+         "fr": "Vous avez une voiture ?",
+         "en": "Do you have a car?",
+         "ask": "Ask her if she has a car.",
+         "build": [
+          "une voiture ?"
+         ]
+        },
+        {
+         "id": "f3g",
+         "fr": "Nous avons des vélos.",
+         "en": "We have bikes.",
+         "build": [
+          "des vélos"
+         ]
+        },
+        {
+         "id": "f3h",
+         "fr": "J'ai faim.",
+         "en": "I'm hungry.",
+         "note": [
+          "In French you have hunger:",
+          {
+           "fr": "j'ai faim"
+          }
+         ]
+        },
+        {
+         "id": "f3i",
+         "fr": "J'ai soif.",
+         "en": "I'm thirsty."
+        },
+        {
+         "id": "f3j",
+         "fr": "C'est très gentil.",
+         "en": "That's very kind.",
+         "build": [
+          "très gentil"
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 2,
+         "cue": "Vous êtes en vacances ?",
+         "setup": "Your neighbour asks if you're on holiday.",
+         "prompt": "Say yes, you're on holiday.",
+         "fr": "Oui, je suis en vacances."
+        },
+        {
+         "after": 4,
+         "prompt": "Say you're on holiday with your family. We're English.",
+         "fr": "Je suis en vacances avec ma famille. Nous sommes anglais."
+        },
+        {
+         "after": 7,
+         "cue": "Vous avez une voiture ?",
+         "setup": "She asks if you have a car.",
+         "prompt": "Say yes, you have a car, and we have bikes.",
+         "fr": "Oui, j'ai une voiture, et nous avons des vélos."
+        },
+        {
+         "after": 9,
+         "prompt": "Say you're hungry and thirsty.",
+         "fr": "J'ai faim et j'ai soif."
+        },
+        {
+         "after": 10,
+         "cue": "Vous avez faim ? J'ai une tarte aux pommes !",
+         "setup": "She offers you some apple tart.",
+         "prompt": "Say yes, you're hungry. That's very kind.",
+         "fr": "Oui, j'ai faim ! C'est très gentil."
+        }
+       ]
+      },
+      {
+       "id": "f4",
+       "fr": "Les choses autour de vous",
+       "en": "Things around you",
+       "place": "Nantes",
+       "scene": "You've just arrived at a holiday flat in Nantes. The owner shows you round.",
+       "dialogue": [
+        [
+         "them",
+         "Voilà l'appartement. Ici, c'est la cuisine.",
+         "Here's the flat. This is the kitchen."
+        ],
+        [
+         "you",
+         "Il y a un four ?",
+         "Is there an oven?"
+        ],
+        [
+         "them",
+         "Oui, et il y a une machine à café.",
+         "Yes, and there's a coffee machine."
+        ],
+        [
+         "you",
+         "Super ! Où est la salle de bain ?",
+         "Great! Where's the bathroom?"
+        ],
+        [
+         "them",
+         "La salle de bain est à gauche. Et voici les clés.",
+         "The bathroom is on the left. And here are the keys."
+        ],
+        [
+         "you",
+         "Merci. Il y a le wifi ?",
+         "Thanks. Is there wifi?"
+        ],
+        [
+         "them",
+         "Oui, le code est sur la table.",
+         "Yes, the code is on the table."
+        ]
+       ],
+       "items": [
+        {
+         "id": "f4a",
+         "fr": "C'est la cuisine.",
+         "en": "This is the kitchen.",
+         "note": [
+          "Every noun is masculine or feminine: the is",
+          {
+           "fr": "le"
+          },
+          "or",
+          {
+           "fr": "la"
+          }
+         ]
+        },
+        {
+         "id": "f4b",
+         "fr": "Il y a un four ?",
+         "en": "Is there an oven?",
+         "ask": "Ask if there's an oven.",
+         "note": [
+          {
+           "fr": "Il y a"
+          },
+          "means there is, or there are."
+         ]
+        },
+        {
+         "id": "f4c",
+         "fr": "Il y a une machine à café.",
+         "en": "There's a coffee machine.",
+         "build": [
+          "à café",
+          "une machine à café"
+         ]
+        },
+        {
+         "id": "f4d",
+         "fr": "Où est la salle de bain ?",
+         "en": "Where's the bathroom?",
+         "ask": "Ask where the bathroom is.",
+         "build": [
+          "de bain",
+          "la salle de bain ?"
+         ]
+        },
+        {
+         "id": "f4e",
+         "fr": "La salle de bain est à gauche.",
+         "en": "The bathroom is on the left.",
+         "build": [
+          "est à gauche"
+         ]
+        },
+        {
+         "id": "f4f",
+         "fr": "Voici les clés.",
+         "en": "Here are the keys.",
+         "note": [
+          "With more than one thing, the is",
+          {
+           "fr": "les"
+          }
+         ]
+        },
+        {
+         "id": "f4g",
+         "fr": "Il y a le wifi ?",
+         "en": "Is there wifi?",
+         "ask": "Ask if there's wifi."
+        },
+        {
+         "id": "f4h",
+         "fr": "Le code est sur la table.",
+         "en": "The code is on the table.",
+         "build": [
+          "sur la table"
+         ]
+        },
+        {
+         "id": "f4i",
+         "fr": "Je cherche mon téléphone.",
+         "en": "I'm looking for my phone.",
+         "build": [
+          "mon téléphone"
+         ]
+        },
+        {
+         "id": "f4j",
+         "fr": "Il est sous le lit.",
+         "en": "It's under the bed.",
+         "note": [
+          {
+           "fr": "Sur"
+          },
+          "is on, and",
+          {
+           "fr": "sous"
+          },
+          "is under."
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 3,
+         "prompt": "Ask if there's an oven and a coffee machine.",
+         "fr": "Il y a un four et une machine à café ?"
+        },
+        {
+         "after": 5,
+         "cue": "Où est la salle de bain ?",
+         "setup": "Your friend asks where the bathroom is.",
+         "prompt": "Say the bathroom is on the left.",
+         "fr": "La salle de bain est à gauche."
+        },
+        {
+         "after": 8,
+         "prompt": "Ask if there's wifi, and if the code is on the table.",
+         "fr": "Il y a le wifi ? Le code est sur la table ?"
+        },
+        {
+         "after": 9,
+         "prompt": "Say you're looking for your phone and the keys.",
+         "fr": "Je cherche mon téléphone et les clés."
+        },
+        {
+         "after": 10,
+         "cue": "Je cherche mon téléphone !",
+         "setup": "Your friend is looking for her phone.",
+         "prompt": "Tell her it's under the bed.",
+         "fr": "Il est sous le lit."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "A2",
    "line": "Ligne A2",

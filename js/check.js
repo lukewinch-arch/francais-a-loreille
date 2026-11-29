@@ -3,6 +3,8 @@
 import { SR, allLines, buildLesson, buildReview } from "./engine.js";
 import * as audio from "./audio.js";
 import * as store from "./store.js";
+import * as voice from "./voice.js";
+import { scoreAttempt } from "./score.js";
 
 const $ = s => document.querySelector(s);
 let env = null, results = [], lock = { hiddenAt: null, played: 0, events: 0 };
@@ -65,6 +67,14 @@ const CHECKS = [
     env.player.bindSession();
     return [ok.includes("previoustrack") && ok.includes("nexttrack") ? "pass" : "warn", "Supported: " + ok.join(", ")];
   }],
+  ["Speech recogniser", async () => {
+    if (!voice.recogniserAvailable()) return ["fail", "No speech recogniser in this browser, so Voice Coach can't work. Use Chrome."];
+    return [navigator.onLine ? "pass" : "warn", `Chrome's recogniser is available${navigator.onLine ? "" : ", but you're offline: it needs a connection"}. Replay of answers is ${voice.recordingWanted() ? "on" : "off"}.`];
+  }],
+  ["Microphone permission", async () => {
+    const p = await voice.micPermission();
+    return [p === "granted" ? "pass" : p === "denied" ? "fail" : "warn", p === "granted" ? "Allowed" : p === "denied" ? "Blocked. In Chrome: icon left of the address › Permissions › Microphone › Allow" : "Not asked yet: run the voice test below"];
+  }],
   ["Progress storage", async () => {
     try { localStorage.setItem("fo-test", "1"); localStorage.removeItem("fo-test"); } catch (e) { return ["fail", "This browser won't store progress (private mode?)"]; }
     const s = store.state;
@@ -87,7 +97,7 @@ function render() {
 function report() {
   const lines = [`Français à l'oreille self-check, ${new Date().toISOString().slice(0, 16)}`, navigator.userAgent, ""];
   CHECKS.forEach(([name], i) => { const r = results[i]; lines.push(`${r ? r[0].toUpperCase() : "NOT RUN"}  ${name}: ${r ? r[1] : ""}`); });
-  lines.push(`LOCK TEST: ${$("#cLockS").textContent || "not run"}`, "", "Recent events:");
+  lines.push(`LOCK TEST: ${$("#cLockS").textContent || "not run"}`, `VOICE TEST: ${$("#cVoiceS").textContent || "not run"}`, "", "Recent events:");
   audio.readLog().slice(-25).forEach(e => { const { at, ev, hidden, ...rest } = e; lines.push(`${at} ${ev}${hidden ? " (screen off)" : ""} ${Object.keys(rest).length ? JSON.stringify(rest) : ""}`); });
   return lines.join("\n");
 }
@@ -123,9 +133,36 @@ function lockResult(ended) {
   $("#cReport").value = report();
 }
 
+async function voiceTest() {
+  const s = $("#cVoiceS"), b = $("#cVoice");
+  if (b.dataset.on) { voiceHandle && voiceHandle.stop(); return; }
+  b.dataset.on = "1"; b.textContent = "Tap when you've finished";
+  s.textContent = "Starting the microphone…";
+  const wanted = voice.recordingWanted();
+  voiceHandle = voice.listen({ onStart: () => { s.textContent = "Listening: say « Bonjour, ça va ? »"; }, onPartial: t => { s.textContent = "Hearing: " + t; } });
+  const r = await voiceHandle.done;
+  delete b.dataset.on; b.textContent = "Start voice test";
+  const parts = [];
+  if (r.error) parts.push(`FAIL: ${voice.errorText(r.error)} (${r.error})`);
+  else {
+    const sc = scoreAttempt("Bonjour, ça va ?", r.alts);
+    parts.push(`${sc.score >= 85 ? "PASS" : "CHECK"}: heard “${sc.heard}”, score ${sc.score}`);
+    parts.push(`${r.alts.length} alternative${r.alts.length === 1 ? "" : "s"}, confidence ${r.alts[0] && r.alts[0].confidence ? (+r.alts[0].confidence).toFixed(2) : "not given"}`);
+  }
+  if (!wanted) parts.push("recording off");
+  else if (r.recording) parts.push(`recording OK (${Math.round(r.recording.size / 1024)} KB)`);
+  else parts.push(`no recording${r.recordingError ? " (" + r.recordingError + ")" : ""}`);
+  if (r.error === "audio-capture" && wanted) parts.push("Try again with recording off (Settings) to see if recording is the cause.");
+  s.textContent = parts.join(". ") + ".";
+  if (r.recording) { const a = new Audio(URL.createObjectURL(r.recording)); a.play().catch(() => {}); }
+  $("#cReport").value = report();
+}
+let voiceHandle = null;
+
 export function initCheck(e) {
   env = e;
   render();
+  $("#cVoice").onclick = voiceTest;
   $("#cRun").onclick = run;
   $("#cLock").onclick = lockTest;
   $("#cCopy").onclick = async () => {

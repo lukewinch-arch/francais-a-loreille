@@ -1,6 +1,7 @@
 // Checks the lesson engine against the rendered audio. Usage: node tools/test.mjs
 import { readFileSync } from "node:fs";
-import { SR, INTERVALS, indexCourse, allLines, buildLesson, buildReview, layout } from "../js/engine.js";
+import { SR, INTERVALS, indexCourse, allLines, buildLesson, buildReview, layout, clipKey, prompts } from "../js/engine.js";
+import { scoreAttempt } from "../js/score.js";
 const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url)));
 const ctx = indexCourse(read("../course.json")), man = read("../audio/manifest.json");
 const dur = k => (man.clips[k] ? man.clips[k][3] : 0);
@@ -34,5 +35,25 @@ for (const L of ctx.lessons) {
 const rev = buildReview(ctx, allIds.slice(0, 14), ctx.lessons.map(L => L.id), { dur, variant: 3 });
 ok(rev.flatMap(s => s.atoms).every(a => !a.key || man.clips[a.key]), "quick review has audio for every line");
 console.log(`quick review: ${rev.length} steps, ${(layout(rev, { dur }).total / SR / 60).toFixed(1)} min`);
+// Voice Coach: every phrase has its prompt and model clip, and the scorer bands typical answers correctly
+for (const id of allIds) {
+  const it = ctx.item[id];
+  ok(man.clips[clipKey("en", ctx.say("en", prompts.recall(it, 2)))], `coach prompt clip for ${id}`);
+  ok(man.clips[clipKey("a", ctx.say("a", it.fr))], `coach model clip for ${id}`);
+  ok(scoreAttempt(it.fr, [{ transcript: it.fr.toLowerCase(), confidence: 0 }]).band === "right", `own text scores right: ${id}`);
+}
+const band = (e, h) => scoreAttempt(e, [{ transcript: h, confidence: 0 }]).band;
+for (const [e, h, want] of [
+  ["Je suis ingénieur.", "je suis anglais", "wrong"],
+  ["Vous habitez où ?", "where do you live", "wrong"],
+  ["Vous habitez où ?", "vous habite ou", "right"],
+  ["Trois euros cinquante.", "3,50 €", "right"],
+  ["Il est six heures et demie.", "il est 6h30", "right"],
+  ["Le béton produit beaucoup de CO₂.", "le béton produit beaucoup de CO2", "right"],
+  ["Il y a le wifi ?", "il y a le wi-fi", "right"],
+  ["Je m'appelle Luke.", "je m'appelle Luc", "right"],
+  ["Qu'est-ce que vous faites dans la vie ?", "qu'est-ce que vous faites", "close"],
+  ["J'ai faim.", "j'ai froid", "wrong"]]) ok(band(e, h) === want, `score band for "${h}" should be ${want}, got ${band(e, h)}`);
+console.log(`voice coach: ${allIds.length} phrases checked`);
 console.log(fails ? `${fails} FAILED` : "ALL PASSED");
 process.exit(fails ? 1 : 0);

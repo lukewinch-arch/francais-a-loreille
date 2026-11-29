@@ -136,6 +136,15 @@ export function assemble(steps, opts) {
   return { blob: new Blob(parts, { type: "audio/wav" }), lay };
 }
 
+// A short WAV of a few clips with gaps between them, for Voice Coach prompts and model answers.
+export async function clipsUrl(keys, gapSecs = 0.4) {
+  await decodeClips(keys);
+  const parts = [], gap = Math.round(gapSecs * SR);
+  let total = 0;
+  keys.forEach((k, i) => { const c = decoded.get(k); parts.push(c); total += c.length; if (i < keys.length - 1) { silence(parts, gap); total += gap; } });
+  return URL.createObjectURL(new Blob([wavHeader(total), ...parts], { type: "audio/wav" }));
+}
+
 /* ---------- player ---------- */
 export class Player {
   constructor(el) {

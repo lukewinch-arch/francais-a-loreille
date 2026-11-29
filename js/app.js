@@ -4,8 +4,10 @@ import { SR, indexCourse, buildLesson, buildReview, layout } from "./engine.js";
 import * as store from "./store.js";
 import * as audio from "./audio.js";
 import { initCheck } from "./check.js";
+import { initCoach, startCoach } from "./coach.js";
+import * as voice from "./voice.js";
 
-export const APP_VERSION = "2.0.1";
+export const APP_VERSION = "2.1.0";
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -18,7 +20,7 @@ let offline = { saved: 0, total: 0, busy: false, error: "" };
 /* ---------- views ---------- */
 function show(v) {
   view = v;
-  ["home", "player", "done", "check"].forEach(id => { $("#" + id).hidden = id !== v; });
+  ["home", "player", "done", "check", "coach"].forEach(id => { $("#" + id).hidden = id !== v; });
   window.scrollTo(0, 0);
   if (v === "home") renderHome();
 }
@@ -34,7 +36,13 @@ function lessonMins(id) {
 }
 const timing = () => ({ pause: store.state.settings.pause, dur: audio.dur });
 const label = L => `${L.unit} · ${L.no}`;
-const nextLesson = () => ctx.lessons.find(L => !store.state.done[L.id]) || null;
+// The next lesson after the one finished most recently; if that line is done, the first lesson not yet done.
+function nextLesson() {
+  const done = store.state.done, L = ctx.lessons;
+  let last = -1;
+  L.forEach((x, i) => { if (done[x.id] && (last < 0 || done[x.id] >= done[L[last].id])) last = i; });
+  return L.slice(last + 1).find(x => !done[x.id]) || L.find(x => !done[x.id]) || null;
+}
 
 function renderHome() {
   if (!ctx) return;
@@ -61,15 +69,20 @@ function renderHome() {
     const n = Math.min(14, Math.max(due, Math.min(8, learned)));
     $("#reviewS").textContent = due ? `${due} phrase${due === 1 ? "" : "s"} due · about ${Math.max(2, Math.round(n * 13 / 60))} min` : "Nothing due today · practise anyway";
   }
+  // voice coach
+  $("#coachBtn").disabled = !learned;
+  $("#coachS").textContent = !learned ? "Finish a lesson to unlock Voice Coach"
+    : !voice.recogniserAvailable() ? "Needs Chrome's speech recogniser: open the app in Chrome"
+    : "Say it in French and get a score · 12 phrases · about 5 min";
   // lines
   const root = $("#lines"); root.innerHTML = "";
-  for (const level of ctx.course.levels) {
+  ctx.course.levels.forEach((level, li) => {
     if (!level.units.some(u => u.lessons.some(L => !L.planned))) {      // nothing recorded yet: show it folded
       const d = el("details", "later"), ol = el("ol");
-      d.append(el("summary", null, `${level.line} · ${level.title}`), el("div", null, `Opens after ${ctx.course.levels[0].id}. ${level.descriptor}`));
+      d.append(el("summary", null, `${level.line} · ${level.title}`), el("div", null, `Opens after ${ctx.course.levels[li - 1] ? ctx.course.levels[li - 1].id : "the level before"}. ${level.descriptor}`));
       level.units.forEach(u => ol.append(el("li", null, `${u.en}: ${u.grammar}`)));
       d.append(ol); root.append(d);
-      continue;
+      return;
     }
     const head = el("div", "level-head");
     head.append(el("h2", null, level.line), el("span", "sub", level.title));
@@ -103,7 +116,7 @@ function renderHome() {
       ol.append(li);
     });
     root.append(ol);
-  }
+  });
   renderOffline();
 }
 
@@ -188,9 +201,12 @@ function finishSession() {
       : `${L.items.length} new phrases, and that's every lesson available so far. Use quick review to keep them fresh.`;
     $("#dListH").textContent = "Today's phrases";
     renderPhrases(L.items);
+    $("#dCoach").hidden = !voice.recogniserAvailable();
+    $("#dCoach").onclick = () => startCoach(store.pickCoach(ctx, L.id), L.fr);
   } else {
     $("#dEyebrow").textContent = "Révision rapide";
     $("#dText").textContent = `${cfg.reviewIds.length} phrases reviewed.`;
+    $("#dCoach").hidden = true;
     $("#dListH").textContent = "Phrases reviewed";
     renderPhrases(cfg.reviewIds.map(id => ctx.item[id]).filter(Boolean));
   }
@@ -270,6 +286,7 @@ player.onend = () => finishSession();
 /* ---------- controls ---------- */
 $("#resumeBtn").onclick = () => { if (store.state.current) startSession(store.state.current); };
 $("#reviewBtn").onclick = startReview;
+$("#coachBtn").onclick = () => startCoach(store.pickCoach(ctx));
 $("#bPlay").onclick = () => { if (!player.ready) return; if (player.playing) player.pause(); else player.play().catch(() => {}); };
 $("#bBack").onclick = () => player.ready && player.jump(-1);
 $("#bSkip").onclick = () => player.ready && player.jump(1);
@@ -294,9 +311,11 @@ window.addEventListener("pagehide", () => { if (session && player.ready) { store
 function applySettings() {
   $("#sPause").value = String(store.state.settings.pause); if (!$("#sPause").value) $("#sPause").value = "1";
   $("#sShow").checked = !!store.state.settings.showFr;
+  $("#sRecord").checked = voice.recordingWanted();
 }
 $("#sPause").onchange = e => { store.state.settings.pause = +e.target.value; store.save(); renderHome(); };
 $("#sShow").onchange = e => { store.state.settings.showFr = e.target.checked; store.save(); };
+$("#sRecord").onchange = e => voice.setRecording(e.target.checked);
 $("#offlineBtn").onclick = saveOffline;
 $("#exportBtn").onclick = () => {
   const a = el("a"); a.href = URL.createObjectURL(new Blob([store.exportJSON()], { type: "application/json" }));
@@ -334,6 +353,7 @@ async function boot() {
     return;
   }
   initCheck({ ctx, player, version: APP_VERSION, busy: () => !!session });
+  initCoach({ ctx, show });
   renderHome();
   await refreshOffline();
   if (navigator.onLine && offline.saved < offline.total) saveOffline();   // about 8 MB, once

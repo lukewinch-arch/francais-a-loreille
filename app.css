@@ -168,3 +168,31 @@ select{font:inherit;font-size:16px;background:var(--night);color:var(--chalk);bo
 .checks .dt{grid-column:2;color:var(--mist);font-size:14px;overflow-wrap:anywhere}
 .locktest{padding:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .report{width:100%;background:var(--night);color:var(--mist);border:1px solid var(--line);border-radius:8px;padding:10px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace}
+
+/* Voice Coach */
+.k-prompt{padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.k-en{margin:0;font-family:var(--display);font-weight:600;font-size:30px;line-height:1.1;text-wrap:balance}
+.signal.mic{width:min(46vw,170px)}
+.signal.mic .mic-ico{position:relative;inset:auto;width:34px;height:34px;transform:none;margin-bottom:4px}
+.signal.mic .sig-fr{font-size:34px}
+.signal.mic.listening{background:var(--frame);animation:breathe 1.6s ease-in-out infinite}
+.signal.mic.ready{background:var(--signal);color:var(--night)}
+.signal.mic.thinking,.signal.mic.prompt{background:var(--enamel);color:var(--chalk)}
+.k-live{min-height:1.5em;margin:0;text-align:center;color:var(--mist);font-style:italic}
+.k-result{padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.k-score{display:flex;align-items:center;gap:14px}
+.k-num{font-family:var(--display);font-weight:700;font-size:56px;line-height:1;font-variant-numeric:tabular-nums}
+.k-band{display:flex;flex-direction:column;font-size:15px;color:var(--mist)}
+.k-band b{font-family:var(--display);font-size:24px;text-transform:uppercase;letter-spacing:.03em;color:var(--chalk)}
+.k-result.right .k-num{color:#7fe0ad}.k-result.close .k-num{color:var(--signal)}.k-result.wrong .k-num{color:var(--bad)}
+.k-fr{margin:0;font-size:22px;font-weight:700;line-height:1.35}
+.w-near{color:var(--signal);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+.w-miss{color:var(--bad);text-decoration:underline wavy;text-underline-offset:4px}
+.row.center{justify-content:center}
+.btn.solid{background:var(--chalk);color:var(--night)}
+.phr li.scored{gap:2px}
+.row-between{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pill{font-family:var(--display);font-weight:700;font-size:16px;border-radius:999px;padding:1px 10px;font-variant-numeric:tabular-nums}
+.pill.right{background:var(--frame)}.pill.close{background:var(--signal);color:var(--night)}.pill.wrong{background:var(--bad);color:var(--night)}
+#dCoach{align-self:flex-start}
+details.later{margin-top:6px}

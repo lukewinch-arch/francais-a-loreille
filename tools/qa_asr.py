@@ -19,13 +19,15 @@ sys.path.insert(0, str(Path(__file__).parent))
 from render import ROOT, CACHE, clip_id, SR
 
 W = Path(os.environ.get("WHISPER", ROOT / "tools" / "models" / "sherpa-onnx-whisper-small"))
-NUM = {"0": "zero", "1": "un", "2": "deux", "3": "trois", "6": "six", "10": "dix"}
+NUM = dict(enumerate("zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()))
+NUM = {str(k): v for k, v in NUM.items()} | {"20": "vingt", "30": "trente", "50": "cinquante"}
 NUM_EN = {"1": "one", "2": "two", "3": "three", "5": "five", "6": "six"}
 
 def norm(s, lang):
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     s = s.replace("₂", "2")
+    s = re.sub(r"(\d+),(\d+)\s*(€|euros?)", r"\1 euros \2", s)
     s = re.sub(r"(\d+)\s*h\b", r"\1 heures", s)
     s = re.sub(r"\d+", lambda m: (NUM if lang == "fr" else NUM_EN).get(m.group(), m.group()), s)
     return re.sub(r"[^a-z0-9]+", " ", s.replace("œ", "oe")).strip()

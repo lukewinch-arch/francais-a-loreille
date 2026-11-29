@@ -5,8 +5,14 @@ French out loud in the pause, then hear the model answer. Lessons play with the 
 
 **App:** https://lukewinch-arch.github.io/francais-a-loreille/
 
-The course follows the CEFR. Each level is a line (Ligne A2, Ligne B1), each unit a station.
-Six A2 lessons are available so far.
+The course follows the CEFR. Each level is a line (Ligne A1, Ligne A2, Ligne B1), each unit a
+station. Available so far: the A1 unit (4 lessons) and six A2 lessons. B1 is outlined; B2 comes later.
+
+**Voice Coach** (screen on, at home): you see an English phrase, say the French, and get a score
+out of 100 with the words to fix marked, then hear your attempt next to Pierre's. It uses Chrome's
+French speech recogniser, which needs a connection. The score shows whether the right words were
+understood; it can't grade single sounds. Results feed spaced review: right moves a phrase on,
+wrong brings it back today.
 
 ## Using it on the phone
 
@@ -20,7 +26,8 @@ If a lesson ever stops by itself with the screen off, stop Samsung putting Chrom
 Settings › Battery › Background usage limits › Never sleeping apps › add Chrome.
 
 **Self-check.** Settings › Run self-check tests each part (offline storage, audio decoding,
-lesson build time, lock-screen controls) and has a 35-second lock test. Copy report gives a
+lesson build time, lock-screen controls, speech recogniser, microphone) and has a 35-second
+lock test and a voice test. Copy report gives a
 text summary to paste to Claude if something is wrong.
 
 Progress is stored on the phone only. Settings › Export backup saves it as a file.
@@ -36,6 +43,7 @@ No build step and no server: plain files served by GitHub Pages.
 | `js/audio.js` | Downloads clip packs, joins clips and pauses into one WAV track, plays it, lock-screen controls |
 | `js/store.js` | Progress, settings and spaced review, in one localStorage document |
 | `js/app.js`, `index.html`, `app.css` | Screens |
+| `js/coach.js`, `js/voice.js`, `js/score.js` | Voice Coach: screen, listening and recording, scoring |
 | `js/check.js` | Self-check |
 | `sw.js`, `manifest.webmanifest` | Offline use and home-screen install |
 | `audio/*.pack`, `audio/manifest.json` | Every spoken line, pre-recorded: one pack per lesson |
