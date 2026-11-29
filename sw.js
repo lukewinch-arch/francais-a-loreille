@@ -1,6 +1,6 @@
 // Service worker: keeps the app itself available offline.
 // Lesson audio packs are saved separately by the page (js/audio.js), so they are not handled here.
-const VERSION = "2.0.0";
+const VERSION = "2.0.1";
 const SHELL = "fo-shell-" + VERSION;
 const FILES = ["./", "index.html", "app.css", "js/app.js", "js/engine.js", "js/audio.js", "js/store.js", "js/check.js",
   "course.json", "audio/manifest.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",

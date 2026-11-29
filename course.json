@@ -8,8 +8,8 @@
  },
  "pronounce": {
   "fr": {
-   "trail": "trèle",
-   "steak": "stèque"
+   "steak-frites": "steak frites",
+   "trail": "trèle"
   },
   "en": {
    "CO₂": "C O two",
@@ -336,18 +336,11 @@
          "fr": "À point, s'il vous plaît.",
          "en": "Medium, please.",
          "note": [
+          "There are three ways to have meat cooked:",
           {
-           "fr": "Saignant"
+           "fr": "Saignant, à point, bien cuit."
           },
-          "is rare,",
-          {
-           "fr": "à point"
-          },
-          "is medium, and",
-          {
-           "fr": "bien cuit"
-          },
-          "is well done."
+          "That's rare, medium, and well done."
          ]
         },
         {
@@ -1069,8 +1062,8 @@
         ],
         [
          "them",
-         "L'empreinte carbone ? Pourquoi ?",
-         "The carbon footprint? Why?"
+         "L'empreinte carbone ? Mais pourquoi ?",
+         "The carbon footprint? But why?"
         ],
         [
          "you",

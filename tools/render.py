@@ -125,7 +125,7 @@ def main():
             cid = clip_id(voice, say)
             samples[cid] = n
             enc = CACHE / "enc" / f"{cid}.ogg"
-            if not enc.exists():
+            if not enc.exists() and not (CACHE / "raw" / f"{cid}.wav").exists():   # a raw take with no encoding is waiting to be encoded
                 if pack not in blobs:
                     blobs[pack] = (AUDIO / old["packs"][pack]["file"]).read_bytes()
                 enc.write_bytes(blobs[pack][off:off + length])

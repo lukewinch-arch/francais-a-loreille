@@ -5,7 +5,7 @@ import * as store from "./store.js";
 import * as audio from "./audio.js";
 import { initCheck } from "./check.js";
 
-export const APP_VERSION = "2.0.0";
+export const APP_VERSION = "2.0.1";
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
