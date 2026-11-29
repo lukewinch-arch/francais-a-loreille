@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Français à l'oreille</title>
+<meta name="description" content="A personal French audio course: answer out loud, hands-free.">
+<meta name="theme-color" content="#0c1638">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="app">
+
+<!-- HOME -->
+<section class="view" id="home">
+  <header class="plaque head">
+    <div class="eyebrow" id="headEyebrow">Ligne A2 · audio course</div>
+    <h1>Français<br>à l'oreille</h1>
+    <p>French by ear. You hear the English, say the French out loud before the speaker does, then hear it said properly.</p>
+  </header>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <ul class="cues" aria-label="How a lesson works">
+    <li><b><span class="dot listen"></span>Écoutez</b>Listen to the speaker</li>
+    <li><b><span class="dot answer"></span>À vous</b>Say it before you hear it</li>
+    <li><b><span class="dot repeat"></span>Répétez</b>Repeat after the speaker</li>
+  </ul>
+
+  <div class="card" id="resumeCard" hidden>
+    <div class="grow"><div class="t">Reprendre</div><div class="s" id="resumeS"></div></div>
+    <button class="btn" id="resumeBtn" type="button">Resume</button>
+  </div>
+
+  <button class="cta" id="primary" type="button">
+    <span><span class="k" id="primaryK">Loading…</span><span class="s" id="primaryS">&nbsp;</span></span>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+
+  <div class="card">
+    <div class="grow"><div class="t">Révision rapide</div><div class="s" id="reviewS">Finish a lesson to unlock quick review</div></div>
+    <button class="btn" id="reviewBtn" type="button" disabled>Review</button>
+  </div>
+
+  <div id="lines"></div>
+
+  <details class="settings" id="settings">
+    <summary>Settings</summary>
+    <div class="grid">
+      <div class="field">
+        <label for="sPause">Time to answer</label>
+        <select id="sPause">
+          <option value="0.8">Shorter</option>
+          <option value="1">Normal</option>
+          <option value="1.35">Longer</option>
+          <option value="1.7">Much longer</option>
+        </select>
+      </div>
+      <label class="check" for="sShow"><input type="checkbox" id="sShow"> Show French text as it's spoken</label>
+      <div class="field">
+        <span class="lbl">Offline audio</span>
+        <div class="row"><span id="offlineS" class="note">Checking…</span><button class="btn small" id="offlineBtn" type="button" hidden>Download</button></div>
+      </div>
+      <div class="field">
+        <span class="lbl">Progress backup (progress is stored on this phone only)</span>
+        <div class="row">
+          <button class="btn small" id="exportBtn" type="button">Export backup</button>
+          <label class="btn small" for="importFile">Import backup</label>
+          <input type="file" id="importFile" accept="application/json,.json" hidden>
+        </div>
+        <span class="note" id="backupS"></span>
+      </div>
+      <div class="row">
+        <button class="btn small" id="checkBtn" type="button">Run self-check</button>
+        <button class="linkbtn" id="resetBtn" type="button">Reset progress</button>
+      </div>
+      <p class="note" id="versionS"></p>
+    </div>
+  </details>
+  <p class="foot">Voices: Emma (narrator), Pierre (your answers), Jessica (the other person).</p>
+</section>
+
+<!-- PLAYER -->
+<section class="view" id="player" hidden>
+  <div class="p-top">
+    <button class="iconbtn" id="pExit" type="button" aria-label="Exit lesson">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="p-title"><span class="roundel" id="pNum">1</span><span class="p-name" id="pName"></span></div>
+    <span class="p-time" id="pTime"></span>
+  </div>
+  <div class="bar" aria-hidden="true"><div id="pFill"></div></div>
+  <div class="kind" id="pKind"></div>
+  <button class="signal paused" id="signal" type="button" aria-label="Paused. Tap to play.">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-bg" cx="100" cy="100" r="94"/><circle class="ring" id="ring" cx="100" cy="100" r="94"/></svg>
+    <span class="sig-fr" id="sigFr">Prêt ?</span>
+    <span class="sig-en" id="sigEn">Tap to play</span>
+  </button>
+  <div class="plaque tx" id="tx" aria-live="polite"></div>
+  <div class="controls">
+    <button class="ctl" id="bBack" type="button">
+      <span class="c"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span>Back
+    </button>
+    <button class="ctl main" id="bPlay" type="button">
+      <span class="c" id="bPlayIcon"></span><span id="bPlayLbl">Play</span>
+    </button>
+    <button class="ctl" id="bSkip" type="button">
+      <span class="c"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l9 7-9 7z"/><path d="M19 5v14"/></svg></span>Skip
+    </button>
+  </div>
+  <div class="p-foot">
+    <button class="chip" id="bMore" type="button" aria-pressed="false">More time to answer</button>
+  </div>
+  <p class="note center" id="pNote">You can lock the phone now. Use the lock screen or your earbuds to pause, go back a prompt, or skip one.</p>
+</section>
+
+<!-- DONE -->
+<section class="view" id="done" hidden>
+  <header class="plaque done-head">
+    <div class="eyebrow" id="dEyebrow"></div>
+    <h1>Terminée</h1>
+    <p id="dText"></p>
+  </header>
+  <button class="cta" id="dHome" type="button">
+    <span><span class="k">Back to the line</span><span class="s">See your lessons</span></span>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <h2 id="dListH">Phrases</h2>
+  <ul class="phr plaque" id="dList"></ul>
+</section>
+
+<!-- SELF-CHECK -->
+<section class="view" id="check" hidden>
+  <div class="p-top">
+    <button class="iconbtn" id="cExit" type="button" aria-label="Back to lessons">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="p-title"><span class="p-name">Self-check</span></div>
+  </div>
+  <p class="note">These checks show which part is at fault if something doesn't work on this phone. Run them, do the lock test, then use Copy report to send the result to Claude.</p>
+  <div class="row">
+    <button class="btn" id="cRun" type="button">Run checks</button>
+    <button class="btn" id="cCopy" type="button">Copy report</button>
+  </div>
+  <ul class="checks plaque" id="cList"></ul>
+  <div class="plaque locktest">
+    <h2>Lock test</h2>
+    <p class="note">Tap play, lock the phone for about 20 seconds, try pause, back and skip on the lock screen, then unlock.</p>
+    <button class="btn" id="cLock" type="button">Play 35-second test</button>
+    <p id="cLockS" class="note"></p>
+  </div>
+  <textarea id="cReport" class="report" readonly aria-label="Self-check report" rows="8"></textarea>
+</section>
+
+<audio id="audio" preload="auto"></audio>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

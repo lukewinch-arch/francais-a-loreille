@@ -1,0 +1,1309 @@
+{
+ "version": 1,
+ "title": "Français à l'oreille",
+ "voices": {
+  "en": "Emma",
+  "a": "Pierre",
+  "b": "Jessica"
+ },
+ "pronounce": {
+  "fr": {
+   "trail": "trèle",
+   "steak": "stèque"
+  },
+  "en": {
+   "CO₂": "C O two",
+   "A2": "A two",
+   "B1": "B one"
+  }
+ },
+ "levels": [
+  {
+   "id": "A2",
+   "line": "Ligne A2",
+   "title": "Everyday French",
+   "descriptor": "Handle simple, routine exchanges on familiar matters, and describe your background and surroundings in simple terms.",
+   "units": [
+    {
+     "id": "A2.1",
+     "fr": "Faire connaissance",
+     "en": "Meeting people",
+     "canDo": [
+      "Introduce yourself",
+      "Ask and answer about home, work, family and likes",
+      "Accept or turn down an invitation"
+     ],
+     "grammar": "Present tense, questions, aimer + infinitive",
+     "lessons": [
+      {
+       "id": "l1",
+       "fr": "Se présenter",
+       "en": "Meeting someone",
+       "place": "Toulouse",
+       "scene": "You're in a bar in Toulouse before a rugby match, and a local starts chatting to you.",
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! Vous êtes là pour le match ?",
+         "Hello! Are you here for the match?"
+        ],
+        [
+         "you",
+         "Oui ! Bonjour, ça va ?",
+         "Yes! Hello, how are you?"
+        ],
+        [
+         "them",
+         "Ça va bien, merci. Et vous ?",
+         "I'm fine, thanks. And you?"
+        ],
+        [
+         "you",
+         "Ça va bien. Je m'appelle Luke. Je suis anglais.",
+         "I'm fine. My name's Luke. I'm English."
+        ],
+        [
+         "them",
+         "Enchantée. Moi, c'est Marie. Vous habitez où ?",
+         "Pleased to meet you. I'm Marie. Where do you live?"
+        ],
+        [
+         "you",
+         "J'habite à Nottingham. Et vous ?",
+         "I live in Nottingham. And you?"
+        ],
+        [
+         "them",
+         "Ici, à Toulouse. Qu'est-ce que vous faites dans la vie ?",
+         "Here, in Toulouse. What do you do for a living?"
+        ],
+        [
+         "you",
+         "Je suis ingénieur. Je construis des routes.",
+         "I'm an engineer. I build roads."
+        ]
+       ],
+       "items": [
+        {
+         "id": "l1a",
+         "fr": "Bonjour, ça va ?",
+         "en": "Hello, how are you?",
+         "ask": "Say hello and ask how she is."
+        },
+        {
+         "id": "l1b",
+         "fr": "Ça va bien, merci. Et vous ?",
+         "en": "I'm fine, thanks. And you?",
+         "build": [
+          "Et vous ?",
+          "merci. Et vous ?"
+         ]
+        },
+        {
+         "id": "l1c",
+         "fr": "Je m'appelle Luke.",
+         "en": "My name is Luke.",
+         "ask": "Tell her your name.",
+         "build": [
+          "Luke",
+          "m'appelle Luke"
+         ]
+        },
+        {
+         "id": "l1d",
+         "fr": "Enchanté.",
+         "en": "Pleased to meet you.",
+         "note": [
+          "A woman says it the same way, but writes it with an extra e."
+         ]
+        },
+        {
+         "id": "l1e",
+         "fr": "Je suis anglais.",
+         "en": "I'm English."
+        },
+        {
+         "id": "l1f",
+         "fr": "J'habite à Nottingham.",
+         "en": "I live in Nottingham.",
+         "build": [
+          "à Nottingham"
+         ]
+        },
+        {
+         "id": "l1g",
+         "fr": "Vous habitez où ?",
+         "en": "Where do you live?",
+         "ask": "Ask her where she lives.",
+         "build": [
+          "où ?",
+          "habitez où ?"
+         ],
+         "note": [
+          "Listen to the z sound linking the two words:",
+          {
+           "fr": "vous habitez"
+          }
+         ]
+        },
+        {
+         "id": "l1h",
+         "fr": "Je suis ingénieur.",
+         "en": "I'm an engineer.",
+         "note": [
+          "There's no word for “an” before a job."
+         ]
+        },
+        {
+         "id": "l1i",
+         "fr": "Je construis des routes.",
+         "en": "I build roads.",
+         "build": [
+          "des routes",
+          "construis des routes"
+         ]
+        },
+        {
+         "id": "l1j",
+         "fr": "Qu'est-ce que vous faites dans la vie ?",
+         "en": "What do you do for a living?",
+         "ask": "Ask her what she does for a living.",
+         "build": [
+          "dans la vie ?",
+          "vous faites dans la vie ?"
+         ],
+         "note": [
+          "Literally: what do you do in life?"
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 6,
+         "cue": "Vous êtes d'où ?",
+         "setup": "She asks where you're from.",
+         "prompt": "Say you're English, and you live in Nottingham.",
+         "fr": "Je suis anglais, et j'habite à Nottingham."
+        },
+        {
+         "after": 8,
+         "prompt": "Tell her your name's Luke, and you're an engineer.",
+         "fr": "Je m'appelle Luke, et je suis ingénieur."
+        },
+        {
+         "after": 9,
+         "cue": "Et vous, vous faites quoi dans la vie ?",
+         "setup": "She asks what you do.",
+         "prompt": "Say you're an engineer. You build roads.",
+         "fr": "Je suis ingénieur. Je construis des routes."
+        },
+        {
+         "after": 10,
+         "cue": "Moi, c'est Marie.",
+         "setup": "She tells you her name.",
+         "prompt": "Say pleased to meet you, and ask her where she lives.",
+         "fr": "Enchanté. Vous habitez où ?"
+        },
+        {
+         "after": 10,
+         "cue": "Ça va ?",
+         "setup": "She asks how you are.",
+         "prompt": "Say you're fine, thanks, and ask what she does for a living.",
+         "fr": "Ça va bien, merci. Qu'est-ce que vous faites dans la vie ?"
+        }
+       ]
+      },
+      {
+       "en": "Family and home",
+       "planned": true
+      },
+      {
+       "en": "Likes and sport",
+       "planned": true
+      },
+      {
+       "en": "Invitations",
+       "planned": true
+      },
+      {
+       "en": "Numbers, dates and the phone",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A2.2",
+     "fr": "Manger, acheter",
+     "en": "Food, shops and services",
+     "canDo": [
+      "Order food and drink",
+      "Buy things, asking about price, size and quantity",
+      "Check into a hotel"
+     ],
+     "grammar": "Je voudrais, du / de la / des, quantities, numbers to 1,000",
+     "lessons": [
+      {
+       "id": "l2",
+       "fr": "Au restaurant",
+       "en": "Ordering a meal",
+       "place": "Lyon",
+       "scene": "It's lunchtime at a busy brasserie in Lyon.",
+       "dialogue": [
+        [
+         "them",
+         "Bonjour monsieur. Vous êtes combien ?",
+         "Hello, sir. How many of you are there?"
+        ],
+        [
+         "you",
+         "Une table pour deux, s'il vous plaît.",
+         "A table for two, please."
+        ],
+        [
+         "them",
+         "Voilà. Vous avez choisi ?",
+         "Here you are. Have you chosen?"
+        ],
+        [
+         "you",
+         "Qu'est-ce que vous me conseillez ?",
+         "What do you recommend?"
+        ],
+        [
+         "them",
+         "Le plat du jour, c'est un steak-frites.",
+         "The dish of the day is steak and chips."
+        ],
+        [
+         "you",
+         "Parfait. Je vais prendre le steak-frites, à point.",
+         "Perfect. I'll have the steak and chips, medium."
+        ],
+        [
+         "them",
+         "Et comme boisson ?",
+         "And to drink?"
+        ],
+        [
+         "you",
+         "Un verre de vin rouge et une carafe d'eau, s'il vous plaît.",
+         "A glass of red wine and a jug of water, please."
+        ]
+       ],
+       "items": [
+        {
+         "id": "l2a",
+         "fr": "Une table pour deux, s'il vous plaît.",
+         "en": "A table for two, please.",
+         "ask": "Ask for a table for two.",
+         "build": [
+          "s'il vous plaît",
+          "pour deux, s'il vous plaît"
+         ]
+        },
+        {
+         "id": "l2b",
+         "fr": "Qu'est-ce que vous me conseillez ?",
+         "en": "What do you recommend?",
+         "ask": "Ask the waitress what she recommends.",
+         "build": [
+          "me conseillez ?",
+          "vous me conseillez ?"
+         ]
+        },
+        {
+         "id": "l2c",
+         "fr": "Je vais prendre le plat du jour.",
+         "en": "I'll have the dish of the day.",
+         "build": [
+          "du jour",
+          "le plat du jour"
+         ],
+         "note": [
+          "The natural way to order is “I'm going to take”:",
+          {
+           "fr": "je vais prendre"
+          }
+         ]
+        },
+        {
+         "id": "l2d",
+         "fr": "Je vais prendre le steak-frites.",
+         "en": "I'll have the steak and chips."
+        },
+        {
+         "id": "l2e",
+         "fr": "À point, s'il vous plaît.",
+         "en": "Medium, please.",
+         "note": [
+          {
+           "fr": "Saignant"
+          },
+          "is rare,",
+          {
+           "fr": "à point"
+          },
+          "is medium, and",
+          {
+           "fr": "bien cuit"
+          },
+          "is well done."
+         ]
+        },
+        {
+         "id": "l2f",
+         "fr": "Une carafe d'eau, s'il vous plaît.",
+         "en": "A jug of tap water, please.",
+         "note": [
+          "Ask for this and you'll get free tap water."
+         ]
+        },
+        {
+         "id": "l2g",
+         "fr": "Un verre de vin rouge.",
+         "en": "A glass of red wine.",
+         "build": [
+          "vin rouge",
+          "de vin rouge"
+         ]
+        },
+        {
+         "id": "l2h",
+         "fr": "C'était délicieux.",
+         "en": "It was delicious."
+        },
+        {
+         "id": "l2i",
+         "fr": "L'addition, s'il vous plaît.",
+         "en": "The bill, please.",
+         "ask": "Ask for the bill."
+        },
+        {
+         "id": "l2j",
+         "fr": "Je peux payer par carte ?",
+         "en": "Can I pay by card?",
+         "ask": "Ask if you can pay by card.",
+         "build": [
+          "par carte ?",
+          "payer par carte ?"
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 4,
+         "cue": "Vous avez choisi ?",
+         "setup": "The waitress asks if you've chosen.",
+         "prompt": "Say you'll have the steak and chips.",
+         "fr": "Je vais prendre le steak-frites."
+        },
+        {
+         "after": 5,
+         "cue": "Quelle cuisson pour la viande ?",
+         "setup": "She asks how you'd like the meat cooked.",
+         "prompt": "Say medium, please.",
+         "fr": "À point, s'il vous plaît."
+        },
+        {
+         "after": 7,
+         "cue": "Et comme boisson ?",
+         "setup": "She asks what you'd like to drink.",
+         "prompt": "Order a glass of red wine and a jug of water.",
+         "fr": "Un verre de vin rouge et une carafe d'eau, s'il vous plaît."
+        },
+        {
+         "after": 9,
+         "prompt": "Tell the waitress it was delicious, and ask for the bill.",
+         "fr": "C'était délicieux. L'addition, s'il vous plaît."
+        },
+        {
+         "after": 10,
+         "prompt": "Ask for the bill, and ask if you can pay by card.",
+         "fr": "L'addition, s'il vous plaît. Je peux payer par carte ?"
+        }
+       ]
+      },
+      {
+       "en": "Café and bakery",
+       "planned": true
+      },
+      {
+       "en": "Market",
+       "planned": true
+      },
+      {
+       "en": "Clothes and sizes",
+       "planned": true
+      },
+      {
+       "en": "Hotel",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A2.3",
+     "fr": "Se déplacer",
+     "en": "Getting around",
+     "canDo": [
+      "Ask for and follow directions",
+      "Buy tickets and use transport",
+      "Say you don't understand and ask for a repeat"
+     ],
+     "grammar": "Imperative, prepositions of place, je dois / on peut",
+     "lessons": [
+      {
+       "id": "l4",
+       "fr": "En ville",
+       "en": "Finding your way",
+       "place": "Bordeaux",
+       "scene": "You've just arrived in Bordeaux and you need the railway station.",
+       "dialogue": [
+        [
+         "you",
+         "Excusez-moi, madame. Je cherche la gare.",
+         "Excuse me, madam. I'm looking for the station."
+        ],
+        [
+         "them",
+         "La gare ? Allez tout droit, puis au feu rouge, tournez à gauche.",
+         "The station? Go straight on, then at the traffic lights, turn left."
+        ],
+        [
+         "you",
+         "C'est loin d'ici ?",
+         "Is it far from here?"
+        ],
+        [
+         "them",
+         "Non, c'est à dix minutes à pied. C'est juste après le pont.",
+         "No, it's ten minutes on foot. It's just after the bridge."
+        ],
+        [
+         "you",
+         "Pardon, je ne comprends pas. Vous pouvez répéter plus lentement, s'il vous plaît ?",
+         "Sorry, I don't understand. Can you repeat that more slowly, please?"
+        ],
+        [
+         "them",
+         "Tout droit. Au feu rouge, à gauche. Et après le pont, c'est la gare.",
+         "Straight on. At the lights, left. And after the bridge, it's the station."
+        ],
+        [
+         "you",
+         "Merci beaucoup !",
+         "Thank you very much!"
+        ]
+       ],
+       "items": [
+        {
+         "id": "l4a",
+         "fr": "Excusez-moi, je cherche la gare.",
+         "en": "Excuse me, I'm looking for the station.",
+         "build": [
+          "la gare",
+          "je cherche la gare"
+         ]
+        },
+        {
+         "id": "l4b",
+         "fr": "C'est loin d'ici ?",
+         "en": "Is it far from here?",
+         "ask": "Ask if it's far from here."
+        },
+        {
+         "id": "l4c",
+         "fr": "C'est à combien de minutes à pied ?",
+         "en": "How many minutes is it on foot?",
+         "ask": "Ask how many minutes it is on foot.",
+         "build": [
+          "à pied ?",
+          "de minutes à pied ?"
+         ]
+        },
+        {
+         "id": "l4d",
+         "fr": "Allez tout droit.",
+         "en": "Go straight on.",
+         "note": [
+          "Careful:",
+          {
+           "fr": "tout droit"
+          },
+          "is straight on, and",
+          {
+           "fr": "à droite"
+          },
+          "is on the right."
+         ]
+        },
+        {
+         "id": "l4e",
+         "fr": "Tournez à gauche.",
+         "en": "Turn left."
+        },
+        {
+         "id": "l4f",
+         "fr": "Tournez à droite.",
+         "en": "Turn right."
+        },
+        {
+         "id": "l4g",
+         "fr": "Au feu rouge, tournez à gauche.",
+         "en": "At the traffic lights, turn left.",
+         "build": [
+          "tournez à gauche"
+         ]
+        },
+        {
+         "id": "l4h",
+         "fr": "C'est juste après le pont.",
+         "en": "It's just after the bridge.",
+         "build": [
+          "après le pont"
+         ]
+        },
+        {
+         "id": "l4i",
+         "fr": "Je ne comprends pas.",
+         "en": "I don't understand."
+        },
+        {
+         "id": "l4j",
+         "fr": "Vous pouvez répéter plus lentement, s'il vous plaît ?",
+         "en": "Can you repeat that more slowly, please?",
+         "ask": "Ask her to repeat it more slowly.",
+         "build": [
+          "plus lentement",
+          "répéter plus lentement",
+          "Vous pouvez répéter plus lentement"
+         ]
+        },
+        {
+         "id": "l4k",
+         "fr": "Où est l'arrêt de bus ?",
+         "en": "Where's the bus stop?",
+         "ask": "Ask where the bus stop is."
+        }
+       ],
+       "combos": [
+        {
+         "after": 3,
+         "prompt": "Ask if it's far, and how many minutes it is on foot.",
+         "fr": "C'est loin d'ici ? C'est à combien de minutes à pied ?"
+        },
+        {
+         "after": 7,
+         "cue": "Allez tout droit, puis au feu rouge, tournez à droite.",
+         "setup": "A woman gives you directions.",
+         "prompt": "Check them back: straight on, then right at the lights?",
+         "fr": "Tout droit, puis à droite au feu rouge ?"
+        },
+        {
+         "after": 8,
+         "prompt": "Tell someone to go straight on, then turn right after the bridge.",
+         "fr": "Allez tout droit, puis tournez à droite après le pont."
+        },
+        {
+         "after": 10,
+         "cue": "C'est à dix minutes, après le pont, à gauche, puis tout droit.",
+         "setup": "Someone answers very fast.",
+         "prompt": "Say you don't understand, and ask her to repeat more slowly.",
+         "fr": "Je ne comprends pas. Vous pouvez répéter plus lentement, s'il vous plaît ?"
+        },
+        {
+         "after": 11,
+         "prompt": "Excuse yourself, and ask where the bus stop is.",
+         "fr": "Excusez-moi, où est l'arrêt de bus ?"
+        }
+       ]
+      },
+      {
+       "en": "Train tickets",
+       "planned": true
+      },
+      {
+       "en": "Bus and taxi",
+       "planned": true
+      },
+      {
+       "en": "Car hire and fuel",
+       "planned": true
+      },
+      {
+       "en": "Travel problems",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A2.4",
+     "fr": "Hier et demain",
+     "en": "Then and next",
+     "canDo": [
+      "Say what you did and when",
+      "Describe a past trip",
+      "Make plans and arrangements"
+     ],
+     "grammar": "Passé composé with avoir and être, futur proche, si + present, time words",
+     "lessons": [
+      {
+       "id": "l3",
+       "fr": "Le week-end dernier",
+       "en": "What you did",
+       "place": "the office",
+       "scene": "It's Monday morning. Claire, a French colleague, asks about your weekend.",
+       "dialogue": [
+        [
+         "them",
+         "Bonjour Luke ! Vous avez passé un bon week-end ?",
+         "Morning, Luke! Did you have a good weekend?"
+        ],
+        [
+         "you",
+         "Oui, j'ai passé un très bon week-end. Samedi, je suis allé courir.",
+         "Yes, I had a really good weekend. On Saturday, I went running."
+        ],
+        [
+         "them",
+         "Et vous avez regardé le match ?",
+         "And did you watch the match?"
+        ],
+        [
+         "you",
+         "Oui, j'ai regardé le match. On a perdu de deux points !",
+         "Yes, I watched the match. We lost by two points!"
+        ],
+        [
+         "them",
+         "Oh non ! Et dimanche ?",
+         "Oh no! And on Sunday?"
+        ],
+        [
+         "you",
+         "Dimanche, je suis resté à la maison. Et vous, qu'est-ce que vous avez fait ?",
+         "On Sunday, I stayed at home. And you, what did you do?"
+        ],
+        [
+         "them",
+         "Moi, je suis allée à Paris. J'ai mangé dans un bon restaurant.",
+         "I went to Paris. I ate in a good restaurant."
+        ],
+        [
+         "you",
+         "Super !",
+         "Great!"
+        ]
+       ],
+       "items": [
+        {
+         "id": "l3a",
+         "fr": "Vous avez passé un bon week-end ?",
+         "en": "Did you have a good weekend?",
+         "ask": "Ask her if she had a good weekend.",
+         "build": [
+          "un bon week-end ?",
+          "passé un bon week-end ?"
+         ]
+        },
+        {
+         "id": "l3b",
+         "fr": "J'ai passé un très bon week-end.",
+         "en": "I had a really good weekend.",
+         "note": [
+          "For most past actions, use",
+          {
+           "fr": "j'ai"
+          },
+          "plus the past form of the verb."
+         ]
+        },
+        {
+         "id": "l3c",
+         "fr": "J'ai regardé le match.",
+         "en": "I watched the match."
+        },
+        {
+         "id": "l3d",
+         "fr": "On a gagné !",
+         "en": "We won!",
+         "note": [
+          {
+           "fr": "On"
+          },
+          "is the everyday way to say “we”."
+         ]
+        },
+        {
+         "id": "l3e",
+         "fr": "On a perdu de deux points.",
+         "en": "We lost by two points.",
+         "build": [
+          "de deux points",
+          "perdu de deux points"
+         ]
+        },
+        {
+         "id": "l3f",
+         "fr": "Samedi, je suis allé courir.",
+         "en": "On Saturday, I went running.",
+         "build": [
+          "allé courir",
+          "je suis allé courir"
+         ],
+         "note": [
+          "Going somewhere takes",
+          {
+           "fr": "je suis"
+          },
+          "rather than",
+          {
+           "fr": "j'ai"
+          }
+         ]
+        },
+        {
+         "id": "l3g",
+         "fr": "J'ai mangé dans un bon restaurant.",
+         "en": "I ate in a good restaurant.",
+         "build": [
+          "un bon restaurant",
+          "dans un bon restaurant"
+         ]
+        },
+        {
+         "id": "l3h",
+         "fr": "Dimanche, je suis resté à la maison.",
+         "en": "On Sunday, I stayed at home.",
+         "build": [
+          "à la maison",
+          "je suis resté à la maison"
+         ],
+         "note": [
+          "Staying works the same way:",
+          {
+           "fr": "je suis resté"
+          }
+         ]
+        },
+        {
+         "id": "l3i",
+         "fr": "Et vous, qu'est-ce que vous avez fait ?",
+         "en": "And you, what did you do?",
+         "ask": "Ask her what she did.",
+         "build": [
+          "vous avez fait ?",
+          "qu'est-ce que vous avez fait ?"
+         ]
+        },
+        {
+         "id": "l3j",
+         "fr": "C'était super.",
+         "en": "It was great."
+        }
+       ],
+       "combos": [
+        {
+         "after": 2,
+         "cue": "Vous avez passé un bon week-end ?",
+         "setup": "Claire asks about your weekend.",
+         "prompt": "Say yes, you had a really good weekend.",
+         "fr": "Oui, j'ai passé un très bon week-end."
+        },
+        {
+         "after": 5,
+         "prompt": "Say you watched the match, and we lost by two points.",
+         "fr": "J'ai regardé le match, et on a perdu de deux points."
+        },
+        {
+         "after": 8,
+         "prompt": "Say on Saturday you went running, and on Sunday you stayed at home.",
+         "fr": "Samedi, je suis allé courir, et dimanche, je suis resté à la maison."
+        },
+        {
+         "after": 9,
+         "cue": "Moi, je suis allée à Paris.",
+         "setup": "Claire tells you where she went.",
+         "prompt": "Ask her what she did in Paris.",
+         "fr": "Qu'est-ce que vous avez fait à Paris ?"
+        },
+        {
+         "after": 10,
+         "prompt": "Say you ate in a good restaurant. It was great.",
+         "fr": "J'ai mangé dans un bon restaurant. C'était super."
+        }
+       ]
+      },
+      {
+       "id": "l5",
+       "fr": "Ce week-end",
+       "en": "Making plans",
+       "place": "Nottingham",
+       "scene": "It's Friday evening. Julie, who moved over from Lyon, asks about your plans.",
+       "dialogue": [
+        [
+         "them",
+         "Bonsoir Luke ! Qu'est-ce que vous allez faire ce week-end ?",
+         "Evening, Luke! What are you going to do this weekend?"
+        ],
+        [
+         "you",
+         "Ça dépend de la météo. S'il fait beau, je vais faire du trail.",
+         "It depends on the weather. If it's nice, I'm going to go trail running."
+        ],
+        [
+         "them",
+         "Et s'il pleut ?",
+         "And if it rains?"
+        ],
+        [
+         "you",
+         "S'il pleut, je vais rester à la maison. On va regarder le rugby.",
+         "If it rains, I'm going to stay at home. We're going to watch the rugby."
+        ],
+        [
+         "them",
+         "Ah, le rugby ! Moi aussi, j'adore ça.",
+         "Ah, rugby! I love it too."
+        ],
+        [
+         "you",
+         "Vous voulez venir avec nous ?",
+         "Do you want to come with us?"
+        ],
+        [
+         "them",
+         "Avec plaisir ! On se retrouve à quelle heure ?",
+         "I'd love to! What time shall we meet?"
+        ],
+        [
+         "you",
+         "À trois heures, devant le pub.",
+         "At three, outside the pub."
+        ]
+       ],
+       "items": [
+        {
+         "id": "l5a",
+         "fr": "Qu'est-ce que vous allez faire ce week-end ?",
+         "en": "What are you going to do this weekend?",
+         "ask": "Ask her what she's going to do this weekend.",
+         "build": [
+          "ce week-end ?",
+          "vous allez faire ce week-end ?"
+         ],
+         "note": [
+          "Just like English “going to”, use",
+          {
+           "fr": "aller"
+          },
+          "plus a verb."
+         ]
+        },
+        {
+         "id": "l5b",
+         "fr": "Je vais faire du trail.",
+         "en": "I'm going to go trail running.",
+         "note": [
+          "Trail running is simply",
+          {
+           "fr": "le trail"
+          }
+         ]
+        },
+        {
+         "id": "l5c",
+         "fr": "Je vais aller dans le Peak District.",
+         "en": "I'm going to go to the Peak District.",
+         "build": [
+          "dans le Peak District",
+          "aller dans le Peak District"
+         ]
+        },
+        {
+         "id": "l5d",
+         "fr": "Ça dépend de la météo.",
+         "en": "It depends on the weather.",
+         "build": [
+          "de la météo"
+         ]
+        },
+        {
+         "id": "l5e",
+         "fr": "S'il fait beau, je vais courir.",
+         "en": "If the weather's nice, I'm going to go running.",
+         "build": [
+          "je vais courir"
+         ]
+        },
+        {
+         "id": "l5f",
+         "fr": "S'il pleut, je vais rester à la maison.",
+         "en": "If it rains, I'm going to stay at home.",
+         "build": [
+          "rester à la maison",
+          "je vais rester à la maison"
+         ]
+        },
+        {
+         "id": "l5g",
+         "fr": "On va regarder le rugby.",
+         "en": "We're going to watch the rugby."
+        },
+        {
+         "id": "l5h",
+         "fr": "Vous voulez venir avec nous ?",
+         "en": "Do you want to come with us?",
+         "ask": "Ask her if she wants to come with you.",
+         "build": [
+          "avec nous ?",
+          "venir avec nous ?"
+         ]
+        },
+        {
+         "id": "l5i",
+         "fr": "Avec plaisir !",
+         "en": "I'd love to!"
+        },
+        {
+         "id": "l5j",
+         "fr": "On se retrouve à quelle heure ?",
+         "en": "What time shall we meet?",
+         "ask": "Ask what time you're meeting.",
+         "build": [
+          "à quelle heure ?",
+          "se retrouve à quelle heure ?"
+         ]
+        },
+        {
+         "id": "l5k",
+         "fr": "À dix heures, devant la gare.",
+         "en": "At ten o'clock, in front of the station.",
+         "build": [
+          "devant la gare"
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 4,
+         "cue": "Qu'est-ce que vous allez faire ce week-end ?",
+         "setup": "Julie asks about your plans.",
+         "prompt": "Say it depends on the weather.",
+         "fr": "Ça dépend de la météo."
+        },
+        {
+         "after": 6,
+         "prompt": "Say if the weather's nice, you're going to go trail running.",
+         "fr": "S'il fait beau, je vais faire du trail."
+        },
+        {
+         "after": 7,
+         "prompt": "Say if it rains, we're going to watch the rugby.",
+         "fr": "S'il pleut, on va regarder le rugby."
+        },
+        {
+         "after": 10,
+         "cue": "Vous voulez venir avec nous ?",
+         "setup": "Julie invites you along.",
+         "prompt": "Say you'd love to, and ask what time you're meeting.",
+         "fr": "Avec plaisir ! On se retrouve à quelle heure ?"
+        },
+        {
+         "after": 11,
+         "prompt": "Say if it's nice, you're going to go to the Peak District. Ask if she wants to come with you.",
+         "fr": "S'il fait beau, je vais aller dans le Peak District. Vous voulez venir avec nous ?"
+        }
+       ]
+      },
+      {
+       "en": "Last holiday",
+       "planned": true
+      },
+      {
+       "en": "Weather and plans",
+       "planned": true
+      },
+      {
+       "en": "Arranging to meet",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A2.5",
+     "fr": "Travail et loisirs",
+     "en": "Work and interests",
+     "canDo": [
+      "Describe your job and how long you've done it",
+      "Talk about rugby, running and food"
+     ],
+     "grammar": "Depuis + present, il faut, ça me plaît, comparatives",
+     "lessons": [
+      {
+       "id": "l6",
+       "fr": "Mon travail",
+       "en": "Talking about work",
+       "place": "a dinner",
+       "scene": "At a dinner party, the woman next to you asks about your job.",
+       "dialogue": [
+        [
+         "them",
+         "Et vous, Luke, vous travaillez dans quel domaine ?",
+         "And you, Luke, what field do you work in?"
+        ],
+        [
+         "you",
+         "Je travaille pour une entreprise de construction. On construit des routes et des ponts.",
+         "I work for a construction company. We build roads and bridges."
+        ],
+        [
+         "them",
+         "Ah, c'est intéressant ! Et en ce moment ?",
+         "Oh, that's interesting! And at the moment?"
+        ],
+        [
+         "you",
+         "En ce moment, je travaille sur une autoroute. Je m'occupe de l'empreinte carbone.",
+         "At the moment, I'm working on a motorway. I look after the carbon footprint."
+        ],
+        [
+         "them",
+         "L'empreinte carbone ? Pourquoi ?",
+         "The carbon footprint? Why?"
+        ],
+        [
+         "you",
+         "Le béton produit beaucoup de CO₂. Il faut réduire les émissions.",
+         "Concrete produces a lot of CO₂. We need to reduce emissions."
+        ],
+        [
+         "them",
+         "Depuis combien de temps vous faites ça ?",
+         "How long have you been doing that?"
+        ],
+        [
+         "you",
+         "Je fais ça depuis six ans. Ça me plaît beaucoup.",
+         "I've been doing this for six years. I really like it."
+        ]
+       ],
+       "items": [
+        {
+         "id": "l6a",
+         "fr": "Je travaille pour une entreprise de construction.",
+         "en": "I work for a construction company.",
+         "build": [
+          "de construction",
+          "une entreprise de construction"
+         ],
+         "note": [
+          "In France, the construction sector is known as",
+          {
+           "fr": "le BTP"
+          }
+         ]
+        },
+        {
+         "id": "l6b",
+         "fr": "On construit des routes et des ponts.",
+         "en": "We build roads and bridges.",
+         "build": [
+          "et des ponts",
+          "des routes et des ponts"
+         ]
+        },
+        {
+         "id": "l6c",
+         "fr": "En ce moment, je travaille sur une autoroute.",
+         "en": "At the moment, I'm working on a motorway.",
+         "build": [
+          "sur une autoroute",
+          "je travaille sur une autoroute"
+         ],
+         "note": [
+          "French has no separate “-ing” form.",
+          {
+           "fr": "Je travaille"
+          },
+          "means both I work and I'm working."
+         ]
+        },
+        {
+         "id": "l6d",
+         "fr": "Je m'occupe de l'empreinte carbone.",
+         "en": "I look after the carbon footprint.",
+         "build": [
+          "l'empreinte carbone",
+          "de l'empreinte carbone"
+         ],
+         "note": [
+          {
+           "fr": "Je m'occupe de"
+          },
+          "means I take care of, or I'm in charge of."
+         ]
+        },
+        {
+         "id": "l6e",
+         "fr": "Le béton produit beaucoup de CO₂.",
+         "en": "Concrete produces a lot of CO₂.",
+         "build": [
+          "beaucoup de CO₂",
+          "produit beaucoup de CO₂"
+         ]
+        },
+        {
+         "id": "l6f",
+         "fr": "Il faut réduire les émissions.",
+         "en": "We need to reduce emissions.",
+         "build": [
+          "les émissions",
+          "réduire les émissions"
+         ],
+         "note": [
+          {
+           "fr": "Il faut"
+          },
+          "plus a verb means we have to, or we need to."
+         ]
+        },
+        {
+         "id": "l6g",
+         "fr": "C'est un travail intéressant.",
+         "en": "It's interesting work."
+        },
+        {
+         "id": "l6h",
+         "fr": "Ça me plaît beaucoup.",
+         "en": "I really like it.",
+         "note": [
+          "Literally: it pleases me a lot."
+         ]
+        },
+        {
+         "id": "l6i",
+         "fr": "Depuis combien de temps vous faites ça ?",
+         "en": "How long have you been doing that?",
+         "ask": "Ask her how long she's been doing that.",
+         "build": [
+          "vous faites ça ?",
+          "combien de temps vous faites ça ?"
+         ],
+         "note": [
+          "French uses",
+          {
+           "fr": "depuis"
+          },
+          "with the present tense, where English says “have been doing”."
+         ]
+        },
+        {
+         "id": "l6j",
+         "fr": "Je fais ça depuis six ans.",
+         "en": "I've been doing this for six years.",
+         "build": [
+          "depuis six ans"
+         ]
+        }
+       ],
+       "combos": [
+        {
+         "after": 2,
+         "cue": "Vous travaillez dans quel domaine ?",
+         "setup": "She asks what field you work in.",
+         "prompt": "Say you work for a construction company. We build roads and bridges.",
+         "fr": "Je travaille pour une entreprise de construction. On construit des routes et des ponts."
+        },
+        {
+         "after": 4,
+         "prompt": "Say at the moment you're working on a motorway, and you look after the carbon footprint.",
+         "fr": "En ce moment, je travaille sur une autoroute, et je m'occupe de l'empreinte carbone."
+        },
+        {
+         "after": 6,
+         "cue": "Pourquoi le carbone ?",
+         "setup": "She asks why carbon matters.",
+         "prompt": "Say concrete produces a lot of CO₂. We need to reduce emissions.",
+         "fr": "Le béton produit beaucoup de CO₂. Il faut réduire les émissions."
+        },
+        {
+         "after": 8,
+         "prompt": "Say it's interesting work, and you really like it.",
+         "fr": "C'est un travail intéressant, et ça me plaît beaucoup."
+        },
+        {
+         "after": 10,
+         "cue": "Depuis combien de temps vous faites ça ?",
+         "setup": "She asks how long you've been doing it.",
+         "prompt": "Say you've been doing this for six years, and you really like it.",
+         "fr": "Je fais ça depuis six ans. Ça me plaît beaucoup."
+        }
+       ]
+      },
+      {
+       "en": "Rugby",
+       "planned": true
+      },
+      {
+       "en": "Running and the outdoors",
+       "planned": true
+      },
+      {
+       "en": "Food and cooking",
+       "planned": true
+      },
+      {
+       "en": "A day on site",
+       "planned": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "line": "Ligne B1",
+   "title": "Independent user",
+   "descriptor": "Follow the main points on familiar topics, cope with most situations while travelling, describe experiences and plans, and give reasons for opinions.",
+   "units": [
+    {
+     "id": "B1.1",
+     "en": "Telling stories",
+     "grammar": "Passé composé vs imparfait",
+     "lessons": []
+    },
+    {
+     "id": "B1.2",
+     "en": "Opinions",
+     "grammar": "Je pense que, à mon avis, il faut que + subjunctive",
+     "lessons": []
+    },
+    {
+     "id": "B1.3",
+     "en": "Problems and complaints",
+     "grammar": "Conditional for polite requests, y and en",
+     "lessons": []
+    },
+    {
+     "id": "B1.4",
+     "en": "Work in depth",
+     "grammar": "Relative pronouns, the passive",
+     "lessons": []
+    },
+    {
+     "id": "B1.5",
+     "en": "Hopes and what-ifs",
+     "grammar": "Futur simple, si + imparfait with the conditional",
+     "lessons": []
+    },
+    {
+     "id": "B1.6",
+     "en": "Sport and news",
+     "grammar": "Reported speech, comparatives and superlatives",
+     "lessons": []
+    }
+   ]
+  }
+ ]
+}

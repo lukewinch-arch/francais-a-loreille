@@ -1,1 +1,70 @@
-# francais-a-loreille
+# Français à l'oreille
+
+A personal French audio course that works like Pimsleur: you hear an English prompt, say the
+French out loud in the pause, then hear the model answer. Lessons play with the phone locked.
+
+**App:** https://lukewinch-arch.github.io/francais-a-loreille/
+
+The course follows the CEFR. Each level is a line (Ligne A2, Ligne B1), each unit a station.
+Six A2 lessons are available so far.
+
+## Using it on the phone
+
+1. Open the app address in Chrome on the phone.
+2. Chrome menu › **Add to Home screen** › **Install**. The app then opens full screen.
+3. The lesson audio (about 5 MB) downloads on first visit. After that, lessons work with no signal.
+4. Start a lesson, then lock the phone. The lock screen and earbuds can pause, go back one
+   prompt, or skip one.
+
+If a lesson ever stops by itself with the screen off, stop Samsung putting Chrome to sleep:
+Settings › Battery › Background usage limits › Never sleeping apps › add Chrome.
+
+**Self-check.** Settings › Run self-check tests each part (offline storage, audio decoding,
+lesson build time, lock-screen controls) and has a 35-second lock test. Copy report gives a
+text summary to paste to Claude if something is wrong.
+
+Progress is stored on the phone only. Settings › Export backup saves it as a file.
+
+## How it is built
+
+No build step and no server: plain files served by GitHub Pages.
+
+| File | What it does |
+| --- | --- |
+| `course.json` | All content: levels, units, lessons, phrases, prompts, pronunciation overrides |
+| `js/engine.js` | Turns a lesson into a timed list of steps (graduated-interval recall) |
+| `js/audio.js` | Downloads clip packs, joins clips and pauses into one WAV track, plays it, lock-screen controls |
+| `js/store.js` | Progress, settings and spaced review, in one localStorage document |
+| `js/app.js`, `index.html`, `app.css` | Screens |
+| `js/check.js` | Self-check |
+| `sw.js`, `manifest.webmanifest` | Offline use and home-screen install |
+| `audio/*.pack`, `audio/manifest.json` | Every spoken line, pre-recorded: one pack per lesson |
+| `tools/` | Scripts that make the audio and test the engine (not used by the app) |
+
+Fonts (Barlow Condensed, Atkinson Hyperlegible) are served from `fonts/` under the SIL Open
+Font License.
+
+Voices are synthetic: Emma (Kokoro, English narrator), Pierre and Jessica (Piper
+`fr_FR-upmc-medium`, French).
+
+## Changing content
+
+1. Edit `course.json`. To add a lesson, replace a `"planned": true` entry with a full lesson
+   (copy the shape of an existing one).
+2. Render the audio for any new or changed lines:
+
+       bash tools/get_models.sh     # once per machine
+       python3 tools/render.py      # only changed lines are rendered
+
+3. Check and publish:
+
+       node tools/test.mjs          # engine and audio agree
+       git add -A && git commit -m "Add lesson" && git push
+
+4. Bump `VERSION` in `sw.js` and `APP_VERSION` in `js/app.js` when app files change.
+
+`tools/qa_asr.py` runs a speech recogniser over every clip and lists the ones it mishears,
+as a stand-in for listening to them all.
+
+If a French word is mispronounced, add it to `pronounce.fr` in `course.json` with a phonetic
+spelling (for example `"trail": "trèle"`), then render again.
