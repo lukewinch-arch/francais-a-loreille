@@ -65,7 +65,7 @@
         </select>
       </div>
       <label class="check" for="sShow"><input type="checkbox" id="sShow"> Show French text as it's spoken</label>
-      <label class="check" for="sRecord"><input type="checkbox" id="sRecord"> Voice Coach: record my answers so I can play them back</label>
+      <label class="check" for="sRecord"><input type="checkbox" id="sRecord"> Voice Coach: record my answers for replay (not all phones can)</label>
       <div class="field">
         <span class="lbl">Offline audio</span>
         <div class="row"><span id="offlineS" class="note">Checking…</span><button class="btn small" id="offlineBtn" type="button" hidden>Download</button></div>
@@ -172,7 +172,7 @@
     <button class="btn small solid" id="kNext" type="button">Skip</button>
   </div>
   <p class="note center" id="kNote"></p>
-  <p class="note center">The score shows whether a French speech recogniser understood the right words. It can't grade single sounds, so compare your recording with Pierre's by ear.</p>
+  <p class="note center">The score shows whether a French speech recogniser understood the right words. It can't grade single sounds, so listen to Pierre and repeat him as well.</p>
 </section>
 
 <!-- SELF-CHECK -->
@@ -197,7 +197,7 @@
   </div>
   <div class="plaque locktest">
     <h2>Voice test</h2>
-    <p class="note">Tap the button and say « Bonjour, ça va ? ». This checks the microphone, the French recogniser and recording together.</p>
+    <p class="note">Tap the button and say « Bonjour, ça va ? ». This checks the microphone and the French recogniser, then optionally whether the phone can record you at the same time.</p>
     <button class="btn" id="cVoice" type="button">Start voice test</button>
     <p id="cVoiceS" class="note"></p>
   </div>

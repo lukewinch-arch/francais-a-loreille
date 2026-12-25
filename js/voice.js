@@ -5,9 +5,11 @@ import { log } from "./audio.js";
 
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 export const recogniserAvailable = () => !!SR;
-const REC_KEY = "fo-record";          // "off" once this phone has shown it can't record and recognise together
+// Replay is opt-in. On many Android phones a recording started next to the recogniser takes the
+// microphone from it: the recording works, but the recogniser ends with no result and no error.
+const REC_KEY = "fo-replay";
 
-export const recordingWanted = () => { try { return localStorage.getItem(REC_KEY) !== "off"; } catch (e) { return true; } };
+export const recordingWanted = () => { try { return localStorage.getItem(REC_KEY) === "on"; } catch (e) { return false; } };
 export const setRecording = on => { try { localStorage.setItem(REC_KEY, on ? "on" : "off"); } catch (e) { /* ignore */ } };
 
 export async function micPermission() {
@@ -21,20 +23,26 @@ const MESSAGES = {
   "no-speech": "Didn't hear anything. Tap the mic and speak a little louder, closer to the phone.",
   "audio-capture": "No microphone could be used. Close other apps that might be using it and try again.",
   "language-not-supported": "This phone's recogniser doesn't support French.",
+  "no-match": "Heard you, but couldn't make out any French. Try again a little slower.",
+  "empty": "The recogniser stopped without hearing anything. Tap the mic and try again.",
   "timeout": "Didn't get a result in time. Try again."
 };
 export const errorText = code => MESSAGES[code] || `The recogniser stopped (${code}). Try again.`;
 
 // Starts listening. Call from a tap. Resolves when listening ends with
-// { alts: [{transcript, confidence}], recording: Blob|null, error: code|null, recordingError: string|null }.
+// { alts: [{transcript, confidence}], recording: Blob|null, error: code|null, recordingError: string|null,
+//   clash: true if recording seems to have starved the recogniser, trace: the recogniser's own events }.
 // handle.stop() ends listening early; onPartial(text) gets the live guess.
 export function listen({ onPartial, onStart, maxMs = 8000, record = recordingWanted() } = {}) {
   let stopFn = () => {};
   const done = new Promise(resolve => {
-    if (!SR) return resolve({ alts: [], recording: null, error: "service-not-allowed", recordingError: null });
+    if (!SR) return resolve({ alts: [], recording: null, error: "service-not-allowed", recordingError: null, clash: false, trace: "" });
     const rec = new SR();
     rec.lang = "fr-FR"; rec.interimResults = true; rec.maxAlternatives = 5; rec.continuous = false;
-    let alts = [], finals = [], error = null, ended = false, timer = null;
+    let alts = [], finals = [], error = null, ended = false, timer = null, partial = "";
+    const t0 = performance.now(), trace = [];
+    const mark = name => trace.push(`${name}@${((performance.now() - t0) / 1000).toFixed(1)}`);
+    for (const ev of ["audiostart", "soundstart", "speechstart", "speechend", "audioend"]) rec["on" + ev] = () => mark(ev);
     let stream = null, recorder = null, chunks = [], recordingError = null;
     let stopRecorder;
     const recStopped = new Promise(r => { stopRecorder = r; });
@@ -54,11 +62,14 @@ export function listen({ onPartial, onStart, maxMs = 8000, record = recordingWan
       if (ended) return; ended = true; clearTimeout(timer);
       if (recorder && recorder.state !== "inactive") recorder.stop(); else if (!recorder) stopRecorder(null);
       const recording = await Promise.race([recStopped, new Promise(r => setTimeout(() => r(null), 1500))]);
-      if (!alts.length && finals.length) alts = [{ transcript: finals.join(" "), confidence: 0 }];
-      log("listen", { heard: (alts[0] || {}).transcript || "", conf: alts[0] ? +(+alts[0].confidence).toFixed(2) : null, n: alts.length, err: error, rec: recording ? recording.size : 0, recErr: recordingError });
-      resolve({ alts, recording, error: alts.length ? null : error || "no-speech", recordingError });
+      // Some phones end without marking a result final: use the last live guess instead.
+      if (!alts.length && (finals.length || partial)) alts = [{ transcript: finals.join(" ") || partial, confidence: 0 }];
+      const failed = !alts.length;
+      const clash = failed && !!recording && (!error || error === "no-speech" || error === "audio-capture" || error === "aborted" || error === "timeout");
+      log("listen", { heard: (alts[0] || {}).transcript || "", conf: alts[0] ? +(+alts[0].confidence).toFixed(2) : null, n: alts.length, err: error, rec: recording ? recording.size : 0, recErr: recordingError, clash, trace: trace.join(" ") });
+      resolve({ alts, recording, error: failed ? error || "empty" : null, recordingError, clash, trace: trace.join(" ") });
     };
-    rec.onstart = () => { if (onStart) onStart(); startRecorder(); timer = setTimeout(() => { error = error || "timeout"; try { rec.stop(); } catch (e) { finish(); } }, maxMs); };
+    rec.onstart = () => { mark("start"); if (onStart) onStart(); startRecorder(); timer = setTimeout(() => { error = error || "timeout"; try { rec.stop(); } catch (e) { finish(); } }, maxMs); };
     rec.onresult = e => {
       const parts = [];
       for (let i = 0; i < e.results.length; i++) {
@@ -71,10 +82,12 @@ export function listen({ onPartial, onStart, maxMs = 8000, record = recordingWan
         }
         parts.push(r[0].transcript);
       }
-      if (onPartial) onPartial(parts.join(" "));
+      partial = parts.join(" ").trim();
+      if (onPartial) onPartial(partial);
     };
-    rec.onerror = e => { if (e.error !== "aborted") error = e.error; };
-    rec.onend = finish;
+    rec.onnomatch = () => { mark("nomatch"); error = error || "no-match"; };
+    rec.onerror = e => { mark("error:" + e.error); if (e.error !== "aborted") error = e.error; };
+    rec.onend = () => { mark("end"); finish(); };
     stopFn = () => { try { rec.stop(); } catch (e) { finish(); } };
     try { rec.start(); } catch (e) { error = "service-not-allowed"; finish(); }
   });

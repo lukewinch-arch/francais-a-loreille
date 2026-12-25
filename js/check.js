@@ -133,28 +133,32 @@ function lockResult(ended) {
   $("#cReport").value = report();
 }
 
+// Two stages: the recogniser alone, then (if that passes) the recogniser with recording running beside it.
+let voiceStage = 1, stageOne = "";
 async function voiceTest() {
   const s = $("#cVoiceS"), b = $("#cVoice");
-  if (b.dataset.on) { voiceHandle && voiceHandle.stop(); return; }
+  if (b.dataset.on) { if (voiceHandle) voiceHandle.stop(); return; }
+  const stage = voiceStage, record = stage === 2;
   b.dataset.on = "1"; b.textContent = "Tap when you've finished";
   s.textContent = "Starting the microphone…";
-  const wanted = voice.recordingWanted();
-  voiceHandle = voice.listen({ onStart: () => { s.textContent = "Listening: say « Bonjour, ça va ? »"; }, onPartial: t => { s.textContent = "Hearing: " + t; } });
+  voiceHandle = voice.listen({ record, onStart: () => { s.textContent = "Listening: say « Bonjour, ça va ? »"; }, onPartial: t => { s.textContent = "Hearing: " + t; } });
   const r = await voiceHandle.done;
-  delete b.dataset.on; b.textContent = "Start voice test";
-  const parts = [];
-  if (r.error) parts.push(`FAIL: ${voice.errorText(r.error)} (${r.error})`);
-  else {
-    const sc = scoreAttempt("Bonjour, ça va ?", r.alts);
-    parts.push(`${sc.score >= 85 ? "PASS" : "CHECK"}: heard “${sc.heard}”, score ${sc.score}`);
-    parts.push(`${r.alts.length} alternative${r.alts.length === 1 ? "" : "s"}, confidence ${r.alts[0] && r.alts[0].confidence ? (+r.alts[0].confidence).toFixed(2) : "not given"}`);
+  delete b.dataset.on;
+  const sc = r.error ? null : scoreAttempt("Bonjour, ça va ?", r.alts);
+  const line = sc ? `${sc.score >= 85 ? "PASS" : "CHECK"}: heard “${sc.heard}”, score ${sc.score}` : `FAIL: ${voice.errorText(r.error)} (${r.error})`;
+  if (stage === 1) {
+    stageOne = `Speech check ${line} [${r.trace}].`;
+    voiceStage = sc ? 2 : 1;
+    b.textContent = sc ? "Now test with replay on" : "Start voice test";
+    s.textContent = stageOne + (sc ? " Voice Coach will work. The next test is optional: it shows whether this phone can also record you for replay." : " Copy the report and send it to Claude.");
+  } else {
+    const both = sc && r.recording;
+    if (!both) { voice.setRecording(false); $("#sRecord").checked = false; }
+    s.textContent = `${stageOne} With replay ${line} [${r.trace}], ${r.recording ? `recorded ${Math.round(r.recording.size / 1024)} KB` : "no recording" + (r.recordingError ? ` (${r.recordingError})` : "")}. ` +
+      (both ? "This phone can do both: you can switch replay on in Settings." : "This phone can't do both at once, so replay stays off. Voice Coach still works.");
+    voiceStage = 1; b.textContent = "Start voice test";
+    if (r.recording) new Audio(URL.createObjectURL(r.recording)).play().catch(() => {});
   }
-  if (!wanted) parts.push("recording off");
-  else if (r.recording) parts.push(`recording OK (${Math.round(r.recording.size / 1024)} KB)`);
-  else parts.push(`no recording${r.recordingError ? " (" + r.recordingError + ")" : ""}`);
-  if (r.error === "audio-capture" && wanted) parts.push("Try again with recording off (Settings) to see if recording is the cause.");
-  s.textContent = parts.join(". ") + ".";
-  if (r.recording) { const a = new Audio(URL.createObjectURL(r.recording)); a.play().catch(() => {}); }
   $("#cReport").value = report();
 }
 let voiceHandle = null;

@@ -92,9 +92,9 @@ async function startListening(auto) {
   if (res.error) {
     setMic("ready");
     if (auto && res.error === "not-allowed") { S.auto = false; return; }        // the browser wanted a tap first
-    if (res.error === "audio-capture" && wasRecording) {
+    if (res.clash) {
       voice.setRecording(false); $("#sRecord").checked = false;
-      note("This phone can't record and recognise at the same time, so replay of your answers is now off. Tap the mic and try again.");
+      note("This phone can't record and check at the same time, so replay of your answers is now off. Tap the mic and try again.");
       return;
     }
     if (res.error === "not-allowed") S.auto = false;
