@@ -28,7 +28,7 @@ export function numberWords(n) {
 }
 
 // Spellings a French recogniser gives for names in the course, counted as the name itself.
-const SAME = { luc: "luke", louk: "luke", look: "luke", nottingam: "nottingham" };
+const SAME = { luc: "luke", luk: "luke", louk: "luke", look: "luke", louke: "luke", nottingam: "nottingham", ouifi: "wifi", weekend: "week end", sava: "ca va" };
 
 // Lower case, no accents or punctuation, digits as words, so "J'ai 3,50 €" and "j ai trois euros cinquante" compare equal.
 export function norm(s) {
@@ -56,7 +56,18 @@ export function lev(a, b) {
   }
   return prev[n];
 }
-const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
+// English names a French recogniser can't be expected to spell: they count for little in the score.
+const FOREIGN = new Set(["luke", "peak", "district", "nottingham", "wifi", "week", "sylvie"]);
+const weight = w => w.length * (FOREIGN.has(w) ? 0.25 : 1);
+
+// Rough key for how a French word sounds, so homophones count as the same word:
+// peux / peut / peu, répéter / répétez / répété, et / est, bien / biens.
+export function sound(w) {
+  return w.replace(/^h/, "").replace(/(er|ez|ee|ees|es|ait|ais|aient|et|est|ai)$/, "e").replace(/(eau|aux|au)/g, "o").replace(/(ai|ei)/g, "e")
+    .replace(/ph/g, "f").replace(/qu?/g, "k").replace(/c(?=[eiy])/g, "s").replace(/c(?!h)/g, "k").replace(/y/g, "i").replace(/em|en|am/g, "an").replace(/oeu/g, "eu")
+    .replace(/(.)\1/g, "$1").replace(/[stdxzp]+$/, "").replace(/e$/, "");
+}
+const sim = (a, b) => (a === b || (a.length > 1 && b.length > 1 && sound(a) && sound(a) === sound(b)) ? 1 : 1 - lev(a, b) / Math.max(a.length, b.length, 1));
 
 // Aligns expected words with heard words by word-level edit distance, where a substitution costs
 // by spelling, and one word may match two joined words ("wifi" / "wi fi", "steakfrites" / "steak frites").
@@ -99,7 +110,7 @@ export function scoreAttempt(expected, alts) {
     // Right words: each expected word earns its letters times how well it was matched; long (content) words count most.
     const { credit, extra } = alignWords(wantWords, n.split(" "));
     let got = 0, total = 0;
-    wantWords.forEach((w, i) => { total += w.length; got += w.length * (credit[i] >= 0.6 ? credit[i] : 0); });
+    wantWords.forEach((w, i) => { const k = weight(w); total += k; got += k * (credit[i] >= 0.6 ? credit[i] : 0); });
     const s = got / (total + 0.5 * extra);
     if (!best || s > best.words) best = { transcript: a.transcript.trim(), confidence: +a.confidence || 0, words: s, credit };
   }
@@ -113,8 +124,9 @@ export function scoreAttempt(expected, alts) {
   let k = 0;
   const words = tokens.map((text, i) => {
     if (!parts[i].length) return { text, state: "ok" };
+    const foreign = parts[i].some(p => FOREIGN.has(p));
     const s = Math.min(...parts[i].map(() => matched[k++]));
-    return { text, state: s >= 0.999 ? "ok" : s >= 0.6 ? "near" : "miss" };
+    return { text, state: s >= 0.999 ? "ok" : s >= 0.6 || foreign ? "near" : "miss" };
   });
   const band = score >= BANDS.right ? "right" : score >= BANDS.close ? "close" : "wrong";
   return { score, band, heard: best.transcript, words, clarity };

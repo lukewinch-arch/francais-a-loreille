@@ -65,7 +65,6 @@
         </select>
       </div>
       <label class="check" for="sShow"><input type="checkbox" id="sShow"> Show French text as it's spoken</label>
-      <label class="check" for="sRecord"><input type="checkbox" id="sRecord"> Voice Coach: record my answers for replay (not all phones can)</label>
       <div class="field">
         <span class="lbl">Offline audio</span>
         <div class="row"><span id="offlineS" class="note">Checking…</span><button class="btn small" id="offlineBtn" type="button" hidden>Download</button></div>
@@ -149,6 +148,14 @@
     <span class="p-time" id="kCount"></span>
   </div>
   <div class="bar" aria-hidden="true"><div id="kFill"></div></div>
+  <div class="plaque k-prompt" id="kGate" hidden>
+    <div class="eyebrow">One-off setup</div>
+    <p class="k-en">Download the French listener</p>
+    <p class="note">This is what checks your French. It runs on your phone, so nothing you say is sent anywhere, and it works with no signal afterwards. Best on Wi-Fi.</p>
+    <button class="btn solid" id="kGet" type="button">Download</button>
+    <p class="note" id="kGetS" aria-live="polite"></p>
+  </div>
+  <div class="view" id="kBody">
   <div class="plaque k-prompt">
     <div class="eyebrow">Say it in French</div>
     <p class="k-en" id="kEn"></p>
@@ -159,7 +166,6 @@
     <span class="sig-fr" id="kMicFr">Écoutez</span>
     <span class="sig-en" id="kMicEn"></span>
   </button>
-  <p class="k-live" id="kLive" aria-live="polite"></p>
   <div class="plaque k-result" id="kResult" hidden>
     <div class="k-score"><span class="k-num" id="kNum"></span><span class="k-band"><b id="kBand"></b><span id="kBandEn"></span></span></div>
     <p class="k-fr" id="kFr"></p>
@@ -173,7 +179,8 @@
     <button class="btn small solid" id="kNext" type="button">Skip</button>
   </div>
   <p class="note center" id="kNote"></p>
-  <p class="note center">The score shows whether a French speech recogniser understood the right words. It can't grade single sounds, so listen to Pierre and repeat him as well.</p>
+  <p class="note center">The score shows whether a French listener understood the right words. It can't grade single sounds, so compare yourself with Pierre by ear as well.</p>
+  </div>
 </section>
 
 <!-- SELF-CHECK -->
@@ -198,7 +205,7 @@
   </div>
   <div class="plaque locktest">
     <h2>Voice test</h2>
-    <p class="note">Tap the button and say « Bonjour, ça va ? ». This checks the microphone and the French recogniser, then optionally whether the phone can record you at the same time.</p>
+    <p class="note">Tap the button and say « Bonjour, ça va ? ». This checks the microphone and the French listener, then plays your recording back.</p>
     <button class="btn" id="cVoice" type="button">Start voice test</button>
     <p id="cVoiceS" class="note"></p>
   </div>

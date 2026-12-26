@@ -9,10 +9,10 @@ The course follows the CEFR. Each level is a line (Ligne A1, Ligne A2, Ligne B1)
 station. Available so far: the first A1 unit (5 lessons) and six A2 lessons. B1 is outlined; B2 comes later.
 
 **Voice Coach** (screen on, at home): you see an English phrase, say the French, and get a score
-out of 100 with the words to fix marked, then hear Pierre's model. Replaying your own attempt is optional and
-off by default, because many Android phones can't record and recognise at the same time. It uses Chrome's
-French speech recogniser, which needs a connection. The score shows whether the right words were
-understood; it can't grade single sounds. Results feed spaced review: right moves a phrase on,
+out of 100 with the words to fix marked, then hear your attempt next to Pierre's. The checking is done
+on the phone by a French speech model (`asr/`, an 83 MB one-off download), so nothing you say leaves the
+phone and it works offline. The score shows whether the right words were understood; it can't grade single
+sounds. Results feed spaced review: right moves a phrase on,
 wrong brings it back today.
 
 ## Using it on the phone
@@ -79,6 +79,8 @@ The full rules list is `rules` in `course.json`, shown under each unit in the ap
        git add -A && git commit -m "Add lesson" && git push
 
 4. Bump `VERSION` in `sw.js` and `APP_VERSION` in `js/app.js` when app files change.
+
+`node tools/asr_test.mjs clips.json` runs the phone's recogniser on WAV files, using the app's own code.
 
 `tools/qa_asr.py` runs a speech recogniser over every clip and lists the ones it mishears,
 as a stand-in for listening to them all.

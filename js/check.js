@@ -67,9 +67,12 @@ const CHECKS = [
     env.player.bindSession();
     return [ok.includes("previoustrack") && ok.includes("nexttrack") ? "pass" : "warn", "Supported: " + ok.join(", ")];
   }],
-  ["Speech recogniser", async () => {
-    if (!voice.recogniserAvailable()) return ["fail", "No speech recogniser in this browser, so Voice Coach can't work. Use Chrome."];
-    return [navigator.onLine ? "pass" : "warn", `Chrome's recogniser is available${navigator.onLine ? "" : ", but you're offline: it needs a connection"}. Replay of answers is ${voice.recordingWanted() ? "on" : "off"}.`];
+  ["French listener", async () => {
+    if (!voice.micAvailable()) return ["fail", "This browser can't record or run the recogniser. Use Chrome."];
+    const st = await voice.modelStatus();
+    if (!st.ready) return ["warn", `Not downloaded yet (${st.have} of ${st.total} files). Open Voice Coach to download it.`];
+    const ms = await voice.prepare();
+    return ["pass", `On this phone, starts in ${(ms / 1000).toFixed(1)} s`];
   }],
   ["Microphone permission", async () => {
     const p = await voice.micPermission();
@@ -133,32 +136,19 @@ function lockResult(ended) {
   $("#cReport").value = report();
 }
 
-// Two stages: the recogniser alone, then (if that passes) the recogniser with recording running beside it.
-let voiceStage = 1, stageOne = "";
 async function voiceTest() {
   const s = $("#cVoiceS"), b = $("#cVoice");
   if (b.dataset.on) { if (voiceHandle) voiceHandle.stop(); return; }
-  const stage = voiceStage, record = stage === 2;
-  b.dataset.on = "1"; b.textContent = "Tap when you've finished";
-  s.textContent = "Starting the microphone…";
-  voiceHandle = voice.listen({ record, onStart: () => { s.textContent = "Listening: say « Bonjour, ça va ? »"; }, onPartial: t => { s.textContent = "Hearing: " + t; } });
+  let st; try { st = await voice.modelStatus(); } catch (e) { s.textContent = "FAIL: " + (e.message || e); return; }
+  if (!st.ready) { s.textContent = "Open Voice Coach and download the French listener first, then run this."; return; }
+  b.dataset.on = "1"; b.textContent = "Tap when you've finished"; s.textContent = "Starting the microphone…";
+  voiceHandle = voice.listen({ onStart: () => { s.textContent = "Listening: say « Bonjour, ça va ? »"; }, onThinking: () => { s.textContent = "Checking…"; } });
   const r = await voiceHandle.done;
-  delete b.dataset.on;
+  delete b.dataset.on; b.textContent = "Start voice test";
   const sc = r.error ? null : scoreAttempt("Bonjour, ça va ?", r.alts);
-  const line = sc ? `${sc.score >= 85 ? "PASS" : "CHECK"}: heard “${sc.heard}”, score ${sc.score}` : `FAIL: ${voice.errorText(r.error)} (${r.error})`;
-  if (stage === 1) {
-    stageOne = `Speech check ${line} [${r.trace}].`;
-    voiceStage = sc ? 2 : 1;
-    b.textContent = sc ? "Now test with replay on" : "Start voice test";
-    s.textContent = stageOne + (sc ? " Voice Coach will work. The next test is optional: it shows whether this phone can also record you for replay." : " Copy the report and send it to Claude.");
-  } else {
-    const both = sc && r.recording;
-    if (!both) { voice.setRecording(false); $("#sRecord").checked = false; }
-    s.textContent = `${stageOne} With replay ${line} [${r.trace}], ${r.recording ? `recorded ${Math.round(r.recording.size / 1024)} KB` : "no recording" + (r.recordingError ? ` (${r.recordingError})` : "")}. ` +
-      (both ? "This phone can do both: you can switch replay on in Settings." : "This phone can't do both at once, so replay stays off. Voice Coach still works.");
-    voiceStage = 1; b.textContent = "Start voice test";
-    if (r.recording) new Audio(URL.createObjectURL(r.recording)).play().catch(() => {});
-  }
+  const d = Object.entries(r.detail).map(([k, v]) => `${k} ${v}`).join(", ");
+  s.textContent = (sc ? `${sc.score >= 85 ? "PASS" : "CHECK"}: heard “${sc.heard}”, score ${sc.score}` : `FAIL: ${voice.errorText(r.error)} (${r.error})`) + ` [${d}]`;
+  if (r.recording) new Audio(URL.createObjectURL(r.recording)).play().catch(() => {});
   $("#cReport").value = report();
 }
 let voiceHandle = null;

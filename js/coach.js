@@ -50,7 +50,6 @@ function renderPhrase() {
   $("#kFill").style.width = (S.i / S.ids.length * 100) + "%";
   $("#kEn").textContent = it.en;
   $("#kAsk").textContent = it.ask || "";
-  $("#kLive").textContent = "";
   $("#kResult").hidden = true;
   $("#kAgain").hidden = true; $("#kMine").hidden = true; $("#kModel").hidden = true;
   $("#kNext").textContent = S.i + 1 < S.ids.length ? "Skip" : "Finish";
@@ -59,7 +58,7 @@ function renderPhrase() {
   setMic("prompt");
   promptUrl(it).then(url => playUrls([url])).then(finished => {
     if (!S || S.mic !== "prompt") return;
-    if (finished && S.auto) startListening(true);
+    if (finished && S.auto) startListening();
     else setMic("ready");
   }).catch(() => { if (S && S.mic === "prompt") setMic("ready"); });
 }
@@ -80,40 +79,59 @@ function renderResult(r) {
 }
 
 /* ---------- listening ---------- */
-async function startListening(auto) {
+async function startListening() {
   if (!S || S.listening) return;
-  if (!voice.recogniserAvailable()) { note("This browser has no speech recogniser. Open the app in Chrome."); setMic("ready"); return; }
+  if (!voice.micAvailable()) { note("This browser can't record. Open the app in Chrome."); setMic("ready"); return; }
   stopPlayback();
-  const it = env.ctx.item[S.ids[S.i]], wasRecording = voice.recordingWanted();
-  S.listening = voice.listen({ onPartial: t => { $("#kLive").textContent = t; }, onStart: () => setMic("listening") });
+  const it = env.ctx.item[S.ids[S.i]], mic = $("#kMic");
+  S.listening = voice.listen({
+    onStart: () => setMic("listening"),
+    onLevel: v => { mic.style.boxShadow = `0 0 0 ${Math.round(v * 34)}px rgba(46,139,98,.35)`; },
+    onThinking: () => { mic.style.boxShadow = ""; if (S) setMic("thinking"); }
+  });
   setMic("listening", "Starting the microphone…");
   note("");
   const res = await S.listening.done;
+  mic.style.boxShadow = "";
+  if (!S) return;
   S.listening = null;
-  if (!S || env.ctx.item[S.ids[S.i]] !== it) return;
+  if (env.ctx.item[S.ids[S.i]] !== it) return;
+  if (S.mine) URL.revokeObjectURL(S.mine);
+  S.mine = res.recording ? URL.createObjectURL(res.recording) : null;
   if (res.error) {
-    setMic("ready");
-    if (auto && res.error === "not-allowed") { S.auto = false; return; }        // the browser wanted a tap first
-    if (res.clash) {
-      voice.setRecording(false); $("#sRecord").checked = false;
-      note("This phone can't record and check at the same time, so replay of your answers is now off. Tap the mic and try again.");
-      return;
-    }
-    if (res.error === "not-allowed") S.auto = false;
-    note(voice.errorText(res.error));
+    if (res.error === "not-allowed" || res.error === "no-mic") S.auto = false;
+    setMic("ready"); note(voice.errorText(res.error));
+    $("#kModel").hidden = false; $("#kMine").hidden = !S.mine;
     return;
   }
   S.auto = true;
   setMic("ready", "Tap to try again");
-  if (S.mine) URL.revokeObjectURL(S.mine);
-  S.mine = res.recording ? URL.createObjectURL(res.recording) : null;
-  if (wasRecording && !res.recording && res.recordingError) note("Your answer couldn't be recorded for replay (" + res.recordingError + "), but it was still checked.");
-  $("#kLive").textContent = "";
   const r = scoreAttempt(it.fr, res.alts);
   S.tries++;
   if (!S.best || r.score > S.best.score) S.best = r;
   renderResult(r);
   playUrls([S.mine, await modelUrl(it)]);
+}
+
+/* ---------- the one-off download ---------- */
+// Resolves true once the French listener is on the phone.
+async function ensureModel() {
+  const gate = $("#kGate"), btn = $("#kGet"), msg = $("#kGetS"), body = $("#kBody");
+  let st;
+  try { st = await voice.modelStatus(); } catch (e) { st = { ready: false, mb: 83, have: 0 }; }
+  if (st.ready) { gate.hidden = true; body.hidden = false; return true; }
+  gate.hidden = false; body.hidden = true; btn.hidden = false; btn.disabled = false;
+  btn.textContent = `Download (${st.mb} MB)`;
+  msg.textContent = navigator.onLine ? (st.have ? "Part of it is already saved, so this will pick up where it stopped." : "") : "You're offline. Connect once to download it.";
+  return new Promise(resolve => {
+    btn.onclick = async () => {
+      btn.disabled = true;
+      try {
+        await voice.downloadModel(p => { msg.textContent = `Downloading… ${Math.round(p * 100)}%`; });
+        gate.hidden = true; body.hidden = false; resolve(true);
+      } catch (e) { msg.textContent = "The download stopped: " + (e.message || e) + ". Tap to carry on."; btn.disabled = false; }
+    };
+  });
 }
 
 /* ---------- session ---------- */
@@ -164,7 +182,10 @@ export async function startCoach(ids, title) {
   S = { ids, i: 0, title, results: [], auto: false, tries: 0, best: null, mine: null, listening: null, mic: "" };
   env.show("coach");
   $("#kTitle").textContent = title ? "Voice Coach · " + title : "Voice Coach";
-  if (!navigator.onLine) note("You're offline. Voice Coach needs a connection to check your answers.");
+  $("#kCount").textContent = ""; $("#kFill").style.width = "0";
+  const mine = S;
+  if (!(await ensureModel()) || S !== mine) return;
+  voice.prepare().catch(() => {});
   try { await audio.decodeClips(ids.flatMap(id => { const it = env.ctx.item[id]; return [keyFor("en", prompts.recall(it, 2)), keyFor("a", it.fr)]; })); }
   catch (e) { note("The audio couldn't be loaded. Check the connection and try again."); }
   if (S) renderPhrase();
@@ -175,9 +196,9 @@ export function initCoach(e) {
   $("#kMic").onclick = () => {
     if (!S) return;
     if (S.listening) { S.listening.stop(); setMic("thinking"); return; }
-    startListening(false);
+    startListening();
   };
-  $("#kAgain").onclick = () => startListening(false);
+  $("#kAgain").onclick = () => startListening();
   $("#kModel").onclick = async () => { if (S) playUrls([await modelUrl(env.ctx.item[S.ids[S.i]])]); };
   $("#kMine").onclick = () => { if (S && S.mine) playUrls([S.mine]); };
   $("#kNext").onclick = () => S && next();

@@ -1,8 +1,8 @@
 // Service worker: keeps the app itself available offline.
 // Lesson audio packs are saved separately by the page (js/audio.js), so they are not handled here.
-const VERSION = "2.2.0";
+const VERSION = "2.3.0";
 const SHELL = "fo-shell-" + VERSION;
-const FILES = ["./", "index.html", "app.css", "js/app.js", "js/engine.js", "js/audio.js", "js/store.js", "js/check.js", "js/coach.js", "js/voice.js", "js/score.js",
+const FILES = ["./", "index.html", "app.css", "js/app.js", "js/engine.js", "js/audio.js", "js/store.js", "js/check.js", "js/coach.js", "js/voice.js", "js/score.js", "js/asr-core.js", "js/asr-worker.js", "asr/ort.wasm.bundle.min.mjs", "asr/files.json",
   "course.json", "audio/manifest.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   ...["barlow-condensed-latin-500", "barlow-condensed-latin-600", "barlow-condensed-latin-700", "atkinson-hyperlegible-latin-400", "atkinson-hyperlegible-latin-700"].map(f => `fonts/${f}-normal.woff2`),
   "fonts/atkinson-hyperlegible-latin-400-italic.woff2"];
@@ -26,6 +26,6 @@ async function networkFirst(req) {
 self.addEventListener("fetch", e => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== "GET") return;
-  if (url.origin !== location.origin || url.pathname.endsWith(".pack")) return;
+  if (url.origin !== location.origin || url.pathname.endsWith(".pack") || url.pathname.endsWith(".bin")) return;
   e.respondWith(req.mode === "navigate" ? networkFirst(new Request("index.html")) : networkFirst(req));
 });

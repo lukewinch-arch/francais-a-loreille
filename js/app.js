@@ -7,7 +7,7 @@ import { initCheck } from "./check.js";
 import { initCoach, startCoach } from "./coach.js";
 import * as voice from "./voice.js";
 
-export const APP_VERSION = "2.2.0";
+export const APP_VERSION = "2.3.0";
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -72,7 +72,7 @@ function renderHome() {
   // voice coach
   $("#coachBtn").disabled = !learned;
   $("#coachS").textContent = !learned ? "Finish a lesson to unlock Voice Coach"
-    : !voice.recogniserAvailable() ? "Needs Chrome's speech recogniser: open the app in Chrome"
+    : !voice.micAvailable() ? "This browser can't record: open the app in Chrome"
     : "Say it in French and get a score · 12 phrases · about 5 min";
   // lines
   const root = $("#lines"); root.innerHTML = "";
@@ -213,7 +213,7 @@ function finishSession() {
       : `${L.items.length} new phrases, and that's every lesson available so far. Use quick review to keep them fresh.`;
     $("#dListH").textContent = "Today's phrases";
     renderPhrases(L.items);
-    $("#dCoach").hidden = !voice.recogniserAvailable();
+    $("#dCoach").hidden = !voice.micAvailable();
     $("#dCoach").onclick = () => startCoach(store.pickCoach(ctx, L.id), L.fr);
   } else {
     $("#dEyebrow").textContent = "Révision rapide";
@@ -323,11 +323,9 @@ window.addEventListener("pagehide", () => { if (session && player.ready) { store
 function applySettings() {
   $("#sPause").value = String(store.state.settings.pause); if (!$("#sPause").value) $("#sPause").value = "1";
   $("#sShow").checked = !!store.state.settings.showFr;
-  $("#sRecord").checked = voice.recordingWanted();
 }
 $("#sPause").onchange = e => { store.state.settings.pause = +e.target.value; store.save(); renderHome(); };
 $("#sShow").onchange = e => { store.state.settings.showFr = e.target.checked; store.save(); };
-$("#sRecord").onchange = e => voice.setRecording(e.target.checked);
 $("#offlineBtn").onclick = saveOffline;
 $("#exportBtn").onclick = () => {
   const a = el("a"); a.href = URL.createObjectURL(new Blob([store.exportJSON()], { type: "application/json" }));
