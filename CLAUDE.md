@@ -8,6 +8,7 @@ Luke has approved the method below, so build without asking him to approve scrip
 
 Do the first unticked row, one unit per chat unless Luke says otherwise. Tick it here when it is live.
 
+- [ ] App features: Voice Coach by level, then Silent practice. Design in `FEATURES.md`; no lessons in this one
 - [ ] A1.2 Me and my family: 5 new lessons
 - [ ] A1.3 Daily life: 5 new
 - [ ] A1.4 Out and about: 5 new
@@ -18,7 +19,6 @@ Do the first unticked row, one unit per chat unless Luke says otherwise. Tick it
 - [ ] A2.3 Getting around: rewrite `l4`, 4 new
 - [ ] A2.4 Then and next: rewrite `l3` and `l5`, 3 new
 - [ ] A2.5 Work and interests: rewrite `l6`, 4 new
-- [ ] Unit checkpoints (spec, phase 4): 10 unprompted situations in Voice Coach per unit, 8 right ticks its can-dos
 
 B1 waits until Luke asks for it.
 
