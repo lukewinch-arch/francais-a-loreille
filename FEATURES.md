@@ -1,6 +1,6 @@
 # Voice Coach by level and Silent practice (design agreed with Luke, 26 December 2026)
 
-**Built in version 2.4.0.** Kept as the record of what was agreed. Settled while building:
+**Built in version 2.4.1.** Kept as the record of what was agreed. Settled while building:
 
 - Only the first answer to a prompt counts. A miss comes back once at the end of the session.
 - A checkpoint needs its whole unit recorded, so for now only A1.1 can offer one.
