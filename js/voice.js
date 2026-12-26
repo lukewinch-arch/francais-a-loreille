@@ -84,9 +84,9 @@ async function toSamples(blob) {
   return out;
 }
 
-// Records until the speaker stops for 1.3 s, handle.stop() is called, or maxMs passes, then transcribes.
+// Records until the speaker stops for quietMs, handle.stop() is called, or maxMs passes, then transcribes.
 // handle.done resolves with { alts, recording, error, detail }. onStart: recording. onLevel(0–1): loudness. onThinking: checking.
-export function listen({ onStart, onLevel, onThinking, maxMs = 9000 } = {}) {
+export function listen({ onStart, onLevel, onThinking, maxMs = 9000, quietMs = 1300 } = {}) {
   let stopped = false, finish = () => { stopped = true; };
   const done = (async () => {
     const info = {}, out = { alts: [], recording: null, error: null, detail: info };
@@ -115,7 +115,7 @@ export function listen({ onStart, onLevel, onThinking, maxMs = 9000 } = {}) {
           if (now - t0 < 250) return;                            // skip the click of the mic opening
           floor = floor == null ? rms : Math.min(floor * 1.02 + 1e-6, rms, 0.02);
           if (rms > Math.max(0.012, floor * 3.5)) { spoke++; last = now; }
-          if (spoke >= 4 && now - last > 1300) finish();
+          if (spoke >= 4 && now - last > quietMs) finish();
         }, 50);
       } catch (e) { info.meter = e.name; }                       // no meter: tap to finish still works
       await recorded; clearTimeout(cap); clearInterval(poll);

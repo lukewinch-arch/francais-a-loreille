@@ -81,7 +81,7 @@ const CHECKS = [
   ["Progress storage", async () => {
     try { localStorage.setItem("fo-test", "1"); localStorage.removeItem("fo-test"); } catch (e) { return ["fail", "This browser won't store progress (private mode?)"]; }
     const s = store.state;
-    return ["pass", `${Object.keys(s.done).length} lessons done, ${Object.keys(s.srs).length} phrases in review`];
+    return ["pass", `${Object.keys(s.done).length} lessons done, ${Object.keys(s.srs).length} phrases in review, ${Object.keys(s.coach.items).length} in Voice Coach, ${Object.keys(s.read.items).length} in Silent practice`];
   }]
 ];
 

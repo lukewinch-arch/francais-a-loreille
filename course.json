@@ -36,7 +36,6 @@
      "en": "The basics",
      "canDo": [
       "Greet people politely and handle a first conversation",
-      "Greet people politely and handle a first conversation",
       "Count to ten and understand prices",
       "Ask and tell the time and the day",
       "Say what you are and what you have",
@@ -106,7 +105,17 @@
           {
            "fr": "monsieur"
           }
-         ]
+         ],
+         "orders": [
+          "madame bonjour"
+         ],
+         "decoys": [
+          [
+           "madam",
+           "Madam is the English spelling. French adds an e: madame."
+          ]
+         ],
+         "readEn": "Hello, madam."
         },
         {
          "id": "f1b",
@@ -122,7 +131,10 @@
          "id": "f1c",
          "fr": "C'est combien ?",
          "en": "How much is it?",
-         "ask": "Ask how much it is."
+         "ask": "Ask how much it is.",
+         "orders": [
+          "combien c'est"
+         ]
         },
         {
          "id": "f1d",
@@ -138,12 +150,24 @@
         {
          "id": "f1e",
          "fr": "un, deux, trois, quatre, cinq",
-         "en": "One, two, three, four, five."
+         "en": "One, two, three, four, five.",
+         "decoys": [
+          [
+           "cent",
+           "Cent is a hundred. It sounds a little like cinq, which is five."
+          ]
+         ]
         },
         {
          "id": "f1f",
          "fr": "six, sept, huit, neuf, dix",
-         "en": "Six, seven, eight, nine, ten."
+         "en": "Six, seven, eight, nine, ten.",
+         "decoys": [
+          [
+           "seize",
+           "Seize is sixteen. Six is the one you want here."
+          ]
+         ]
         },
         {
          "id": "f1g",
@@ -185,6 +209,9 @@
          "en": "Thanks, have a good day!",
          "build": [
           "bonne journée !"
+         ],
+         "orders": [
+          "bonne journée merci"
          ]
         }
        ],
@@ -194,12 +221,21 @@
          "cue": "Bonjour monsieur, vous désirez ?",
          "setup": "The baker asks what you'd like.",
          "prompt": "Say hello, and ask for two croissants.",
-         "fr": "Bonjour madame. Deux croissants, s'il vous plaît."
+         "fr": "Bonjour madame. Deux croissants, s'il vous plaît.",
+         "also": [
+          "Bonjour, deux croissants, s'il vous plaît.",
+          "Bonjour, je voudrais deux croissants, s'il vous plaît.",
+          "Bonjour madame. Je voudrais deux croissants, s'il vous plaît."
+         ]
         },
         {
          "after": 4,
          "prompt": "Ask for two croissants, and ask how much it is.",
-         "fr": "Deux croissants, s'il vous plaît. C'est combien ?"
+         "fr": "Deux croissants, s'il vous plaît. C'est combien ?",
+         "also": [
+          "Je voudrais deux croissants, s'il vous plaît. C'est combien ?",
+          "Deux croissants. C'est combien ?"
+         ]
         },
         {
          "after": 6,
@@ -211,12 +247,18 @@
          "cue": "Ça fait trois euros cinquante.",
          "setup": "She tells you the total.",
          "prompt": "Ask if she takes card.",
-         "fr": "Vous acceptez la carte ?"
+         "fr": "Vous acceptez la carte ?",
+         "also": [
+          "Je peux payer par carte ?"
+         ]
         },
         {
          "after": 10,
          "prompt": "Say you'd like a coffee, and ask how much it is.",
-         "fr": "Je voudrais un café. C'est combien ?"
+         "fr": "Je voudrais un café. C'est combien ?",
+         "also": [
+          "Je voudrais un café, s'il vous plaît. C'est combien ?"
+         ]
         }
        ]
       },
@@ -312,7 +354,10 @@
          "id": "f2f",
          "fr": "C'est quel jour ?",
          "en": "What day is it?",
-         "ask": "Ask what day it is."
+         "ask": "Ask what day it is.",
+         "orders": [
+          "quel jour c'est"
+         ]
         },
         {
          "id": "f2g",
@@ -320,12 +365,21 @@
          "en": "Monday, Tuesday, Wednesday, Thursday, Friday.",
          "note": [
           "Days of the week don't take a capital letter in French."
+         ],
+         "decoys": [
+          [
+           "samedi",
+           "Samedi is Saturday, and it isn't in this list."
+          ]
          ]
         },
         {
          "id": "f2h",
          "fr": "samedi et dimanche",
-         "en": "Saturday and Sunday."
+         "en": "Saturday and Sunday.",
+         "orders": [
+          "dimanche et samedi"
+         ]
         },
         {
          "id": "f2i",
@@ -333,6 +387,10 @@
          "en": "Today is Monday.",
          "build": [
           "c'est lundi"
+         ],
+         "orders": [
+          "c'est lundi aujourd'hui",
+          "c'est aujourd'hui lundi"
          ]
         },
         {
@@ -347,7 +405,10 @@
          "cue": "Quelle heure est-il ?",
          "setup": "Someone asks you the time.",
          "prompt": "Say it's seven o'clock.",
-         "fr": "Il est sept heures."
+         "fr": "Il est sept heures.",
+         "also": [
+          "Sept heures."
+         ]
         },
         {
          "after": 3,
@@ -357,19 +418,28 @@
         {
          "after": 6,
          "prompt": "Ask what day it is, and at what time.",
-         "fr": "C'est quel jour ? Et à quelle heure ?"
+         "fr": "C'est quel jour ? Et à quelle heure ?",
+         "also": [
+          "C'est quel jour ? À quelle heure ?"
+         ]
         },
         {
          "after": 9,
          "cue": "C'est quel jour aujourd'hui ?",
          "setup": "She asks what day it is today.",
          "prompt": "Say today is Monday.",
-         "fr": "Aujourd'hui, c'est lundi."
+         "fr": "Aujourd'hui, c'est lundi.",
+         "also": [
+          "C'est lundi."
+         ]
         },
         {
          "after": 10,
          "prompt": "Say see you tomorrow, at eight in the morning.",
-         "fr": "À demain, à huit heures du matin !"
+         "fr": "À demain, à huit heures du matin !",
+         "also": [
+          "À demain, à huit heures !"
+         ]
         }
        ]
       },
@@ -529,19 +599,28 @@
          "cue": "Vous êtes en vacances ?",
          "setup": "Your neighbour asks if you're on holiday.",
          "prompt": "Say yes, you're on holiday.",
-         "fr": "Oui, je suis en vacances."
+         "fr": "Oui, je suis en vacances.",
+         "also": [
+          "Je suis en vacances."
+         ]
         },
         {
          "after": 4,
          "prompt": "Say you're on holiday with your family. We're English.",
-         "fr": "Je suis en vacances avec ma famille. Nous sommes anglais."
+         "fr": "Je suis en vacances avec ma famille. Nous sommes anglais.",
+         "also": [
+          "Je suis en vacances avec ma famille. On est anglais."
+         ]
         },
         {
          "after": 7,
          "cue": "Vous avez une voiture ?",
          "setup": "She asks if you have a car.",
          "prompt": "Say yes, you have a car, and we have bikes.",
-         "fr": "Oui, j'ai une voiture, et nous avons des vélos."
+         "fr": "Oui, j'ai une voiture, et nous avons des vélos.",
+         "also": [
+          "Oui, j'ai une voiture, et on a des vélos."
+         ]
         },
         {
          "after": 9,
@@ -553,7 +632,10 @@
          "cue": "Vous avez faim ? J'ai une tarte aux pommes !",
          "setup": "She offers you some apple tart.",
          "prompt": "Say yes, you're hungry. That's very kind.",
-         "fr": "Oui, j'ai faim ! C'est très gentil."
+         "fr": "Oui, j'ai faim ! C'est très gentil.",
+         "also": [
+          "Oui, j'ai faim. Merci, c'est très gentil."
+         ]
         }
        ]
       },
@@ -645,6 +727,9 @@
          "build": [
           "de bain",
           "la salle de bain ?"
+         ],
+         "orders": [
+          "la salle de bain est où"
          ]
         },
         {
@@ -653,6 +738,9 @@
          "en": "The bathroom is on the left.",
          "build": [
           "est à gauche"
+         ],
+         "orders": [
+          "à gauche est la salle de bain"
          ]
         },
         {
@@ -678,6 +766,9 @@
          "en": "The code is on the table.",
          "build": [
           "sur la table"
+         ],
+         "orders": [
+          "sur la table est le code"
          ]
         },
         {
@@ -708,31 +799,50 @@
         {
          "after": 3,
          "prompt": "Ask if there's an oven and a coffee machine.",
-         "fr": "Il y a un four et une machine à café ?"
+         "fr": "Il y a un four et une machine à café ?",
+         "also": [
+          "Il y a un four ? Il y a une machine à café ?"
+         ]
         },
         {
          "after": 5,
          "cue": "Où est la salle de bain ?",
          "setup": "Your friend asks where the bathroom is.",
          "prompt": "Say the bathroom is on the left.",
-         "fr": "La salle de bain est à gauche."
+         "fr": "La salle de bain est à gauche.",
+         "also": [
+          "Elle est à gauche.",
+          "C'est à gauche."
+         ]
         },
         {
          "after": 8,
          "prompt": "Ask if there's wifi, and if the code is on the table.",
-         "fr": "Il y a le wifi ? Le code est sur la table ?"
+         "fr": "Il y a le wifi ? Le code est sur la table ?",
+         "also": [
+          "Il y a le wifi ? Et le code est sur la table ?",
+          "Il y a le wifi ? Le code, il est sur la table ?"
+         ]
         },
         {
          "after": 9,
          "prompt": "Say you're looking for your phone and the keys.",
-         "fr": "Je cherche mon téléphone et les clés."
+         "fr": "Je cherche mon téléphone et les clés.",
+         "also": [
+          "Je cherche mon téléphone et mes clés."
+         ]
         },
         {
          "after": 10,
          "cue": "Je cherche mon téléphone !",
          "setup": "Your friend is looking for her phone.",
          "prompt": "Tell her it's under the bed.",
-         "fr": "Il est sous le lit."
+         "fr": "Il est sous le lit.",
+         "also": [
+          "Sous le lit.",
+          "Ton téléphone est sous le lit.",
+          "Votre téléphone est sous le lit."
+         ]
         }
        ]
       },
@@ -865,6 +975,10 @@
           "Say: very well, thanks. And you?",
           "How do you say: very well, thanks. And you?",
           "Someone polite asks how you are. Give the full answer, and ask them back."
+         ],
+         "orders": [
+          "merci très bien et vous",
+          "et vous très bien merci"
          ]
         },
         {
@@ -891,6 +1005,9 @@
           "Someone offers you a drink. Say yes please, thank you.",
           "How do you accept an offer: yes please, thank you?",
           "You're offered a slice of cake. Accept it, politely."
+         ],
+         "orders": [
+          "merci je veux bien"
          ]
         },
         {
@@ -1220,14 +1337,23 @@
          "cue": "Bonjour ! Vous allez bien ?",
          "prompt": "Tell her you're very well, thank her, and ask her back.",
          "fr": "Très bien, merci. Et vous ?",
-         "cheer": "Lovely. That's a proper bit of conversation already."
+         "cheer": "Lovely. That's a proper bit of conversation already.",
+         "also": [
+          "Je vais très bien, merci. Et vous ?",
+          "Très bien, merci. Vous allez bien ?"
+         ]
         },
         {
          "after": 4,
          "setup": "You're in the kitchen, and she turns round and asks:",
          "cue": "Vous voulez un café ?",
          "prompt": "Accept nicely.",
-         "fr": "Je veux bien, merci."
+         "fr": "Je veux bien, merci.",
+         "also": [
+          "Oui, je veux bien, merci.",
+          "Avec plaisir, merci.",
+          "Oui, avec plaisir, merci."
+         ]
         },
         {
          "after": 6,
@@ -1235,14 +1361,22 @@
          "cue": "Alors, avec ça, il vous faut un petit sac ou ça va aller comme ça ?",
          "prompt": "Don't panic. Say sorry, ask him to repeat that, and tell him you're trying to speak French.",
          "fr": "Pardon, vous pouvez répéter, s'il vous plaît ? J'essaie de parler français.",
-         "cheer": "That's a long one. If you got most of it, you're doing really well."
+         "cheer": "That's a long one. If you got most of it, you're doing really well.",
+         "also": [
+          "Je suis désolé, vous pouvez répéter, s'il vous plaît ? J'essaie de parler français.",
+          "Excusez-moi, vous pouvez répéter, s'il vous plaît ? J'essaie de parler français."
+         ]
         },
         {
          "after": 8,
          "setup": "On the bus, a woman treads on your foot.",
          "cue": "Oh, je suis désolée !",
          "prompt": "Tell her it doesn't matter, and ask if she's well.",
-         "fr": "Ce n'est pas grave. Vous allez bien ?"
+         "fr": "Ce n'est pas grave. Vous allez bien ?",
+         "also": [
+          "C'est pas grave. Vous allez bien ?",
+          "Pas de problème. Vous allez bien ?"
+         ]
         },
         {
          "after": 10,
@@ -1250,7 +1384,10 @@
          "cue": "On peut se tutoyer ?",
          "prompt": "Say with pleasure, and tell her she can call you Luke.",
          "fr": "Avec plaisir. Tu peux m'appeler Luke.",
-         "cheer": "And just like that, you've made a friend in the Cévennes."
+         "cheer": "And just like that, you've made a friend in the Cévennes.",
+         "also": [
+          "Oui, avec plaisir. Tu peux m'appeler Luke."
+         ]
         }
        ],
        "roleplay": [
@@ -1474,7 +1611,10 @@
          "id": "l1a",
          "fr": "Bonjour, ça va ?",
          "en": "Hello, how are you?",
-         "ask": "Say hello and ask how she is."
+         "ask": "Say hello and ask how she is.",
+         "orders": [
+          "ça va bonjour"
+         ]
         },
         {
          "id": "l1b",
@@ -1483,6 +1623,10 @@
          "build": [
           "Et vous ?",
           "merci. Et vous ?"
+         ],
+         "orders": [
+          "merci ça va bien et vous",
+          "et vous ça va bien merci"
          ]
         },
         {
@@ -1501,6 +1645,12 @@
          "en": "Pleased to meet you.",
          "note": [
           "A woman says it the same way, but writes it with an extra e."
+         ],
+         "decoys": [
+          [
+           "Enchanter",
+           "Enchanter is the verb, to delight. It sounds the same, but the greeting is enchanté."
+          ]
          ]
         },
         {
@@ -1530,6 +1680,10 @@
           {
            "fr": "vous habitez"
           }
+         ],
+         "orders": [
+          "où vous habitez",
+          "où habitez vous"
          ]
         },
         {
@@ -1560,6 +1714,9 @@
          ],
          "note": [
           "Literally: what do you do in life?"
+         ],
+         "orders": [
+          "dans la vie qu'est-ce que vous faites"
          ]
         }
        ],
@@ -1685,6 +1842,9 @@
          "build": [
           "s'il vous plaît",
           "pour deux, s'il vous plaît"
+         ],
+         "orders": [
+          "pour deux une table s'il vous plaît"
          ]
         },
         {
@@ -1765,6 +1925,9 @@
          "build": [
           "par carte ?",
           "payer par carte ?"
+         ],
+         "orders": [
+          "par carte je peux payer"
          ]
         }
        ],
@@ -1882,13 +2045,19 @@
          "build": [
           "la gare",
           "je cherche la gare"
+         ],
+         "orders": [
+          "je cherche la gare excusez-moi"
          ]
         },
         {
          "id": "l4b",
          "fr": "C'est loin d'ici ?",
          "en": "Is it far from here?",
-         "ask": "Ask if it's far from here."
+         "ask": "Ask if it's far from here.",
+         "orders": [
+          "d'ici c'est loin"
+         ]
         },
         {
          "id": "l4c",
@@ -1898,6 +2067,12 @@
          "build": [
           "à pied ?",
           "de minutes à pied ?"
+         ],
+         "orders": [
+          "à combien de minutes à pied c'est",
+          "à combien de minutes c'est à pied",
+          "à pied c'est à combien de minutes",
+          "c'est à pied à combien de minutes"
          ]
         },
         {
@@ -1914,6 +2089,12 @@
            "fr": "à droite"
           },
           "is on the right."
+         ],
+         "decoys": [
+          [
+           "toute",
+           "Straight on is a set phrase, tout droit, and it never changes."
+          ]
          ]
         },
         {
@@ -1932,6 +2113,9 @@
          "en": "At the traffic lights, turn left.",
          "build": [
           "tournez à gauche"
+         ],
+         "orders": [
+          "tournez à gauche au feu rouge"
          ]
         },
         {
@@ -1962,7 +2146,10 @@
          "id": "l4k",
          "fr": "Où est l'arrêt de bus ?",
          "en": "Where's the bus stop?",
-         "ask": "Ask where the bus stop is."
+         "ask": "Ask where the bus stop is.",
+         "orders": [
+          "l'arrêt de bus est où"
+         ]
         }
        ],
        "combos": [
@@ -2139,6 +2326,9 @@
           {
            "fr": "j'ai"
           }
+         ],
+         "orders": [
+          "je suis allé courir samedi"
          ]
         },
         {
@@ -2148,6 +2338,9 @@
          "build": [
           "un bon restaurant",
           "dans un bon restaurant"
+         ],
+         "orders": [
+          "dans un bon restaurant j'ai mangé"
          ]
         },
         {
@@ -2163,6 +2356,10 @@
           {
            "fr": "je suis resté"
           }
+         ],
+         "orders": [
+          "je suis resté à la maison dimanche",
+          "je suis resté dimanche à la maison"
          ]
         },
         {
@@ -2173,6 +2370,10 @@
          "build": [
           "vous avez fait ?",
           "qu'est-ce que vous avez fait ?"
+         ],
+         "orders": [
+          "et qu'est-ce que vous avez fait vous",
+          "qu'est-ce que vous avez fait et vous"
          ]
         },
         {
@@ -2277,6 +2478,9 @@
            "fr": "aller"
           },
           "plus a verb."
+         ],
+         "orders": [
+          "ce week-end qu'est-ce que vous allez faire"
          ]
         },
         {
@@ -2313,6 +2517,9 @@
          "en": "If the weather's nice, I'm going to go running.",
          "build": [
           "je vais courir"
+         ],
+         "orders": [
+          "je vais courir s'il fait beau"
          ]
         },
         {
@@ -2322,6 +2529,9 @@
          "build": [
           "rester à la maison",
           "je vais rester à la maison"
+         ],
+         "orders": [
+          "je vais rester à la maison s'il pleut"
          ]
         },
         {
@@ -2342,7 +2552,13 @@
         {
          "id": "l5i",
          "fr": "Avec plaisir !",
-         "en": "I'd love to!"
+         "en": "I'd love to!",
+         "decoys": [
+          [
+           "plaire",
+           "Plaire is the verb, to please. The noun is plaisir."
+          ]
+         ]
         },
         {
          "id": "l5j",
@@ -2352,6 +2568,9 @@
          "build": [
           "à quelle heure ?",
           "se retrouve à quelle heure ?"
+         ],
+         "orders": [
+          "à quelle heure on se retrouve"
          ]
         },
         {
@@ -2360,6 +2579,9 @@
          "en": "At ten o'clock, in front of the station.",
          "build": [
           "devant la gare"
+         ],
+         "orders": [
+          "devant la gare à dix heures"
          ]
         }
        ],
@@ -2490,6 +2712,9 @@
          "build": [
           "et des ponts",
           "des routes et des ponts"
+         ],
+         "orders": [
+          "on construit des ponts et des routes"
          ]
         },
         {
@@ -2506,6 +2731,10 @@
            "fr": "Je travaille"
           },
           "means both I work and I'm working."
+         ],
+         "orders": [
+          "je travaille en ce moment sur une autoroute",
+          "je travaille sur une autoroute en ce moment"
          ]
         },
         {
@@ -2575,6 +2804,10 @@
            "fr": "depuis"
           },
           "with the present tense, where English says “have been doing”."
+         ],
+         "orders": [
+          "vous faites ça depuis combien de temps",
+          "depuis combien de temps faites vous ça"
          ]
         },
         {
@@ -2583,6 +2816,9 @@
          "en": "I've been doing this for six years.",
          "build": [
           "depuis six ans"
+         ],
+         "orders": [
+          "depuis six ans je fais ça"
          ]
         }
        ],
@@ -2700,6 +2936,80 @@
      "Tu vas bien ?",
      "Are you well? (friend)"
     ]
+   ],
+   "quick": [
+    {
+     "q": "The woman behind the bakery counter",
+     "opts": [
+      "vous",
+      "tu"
+     ],
+     "why": "She's a stranger serving you: vous."
+    },
+    {
+     "q": "Your neighbour's dog",
+     "opts": [
+      "tu",
+      "vous"
+     ],
+     "why": "Pets always get tu."
+    },
+    {
+     "q": "A friend's eight-year-old",
+     "opts": [
+      "tu",
+      "vous"
+     ],
+     "why": "Children get tu."
+    },
+    {
+     "q": "A police officer you ask for directions",
+     "opts": [
+      "vous",
+      "tu"
+     ],
+     "why": "Stranger, and in uniform: vous."
+    },
+    {
+     "q": "The owner of your guest house, when you arrive",
+     "opts": [
+      "vous",
+      "tu"
+     ],
+     "why": "Hosts get vous until somebody offers tu."
+    },
+    {
+     "q": "A friend you've run with for years",
+     "opts": [
+      "tu",
+      "vous"
+     ],
+     "why": "Friends get tu."
+    },
+    {
+     "q": "A client at a first meeting",
+     "opts": [
+      "vous",
+      "tu"
+     ],
+     "why": "Work, and you've only just met: vous."
+    },
+    {
+     "q": "Two good friends at the same time",
+     "opts": [
+      "vous",
+      "tu"
+     ],
+     "why": "More than one person is always vous, friends included."
+    },
+    {
+     "q": "Someone who has just agreed: on peut se tutoyer",
+     "opts": [
+      "tu",
+      "vous"
+     ],
+     "why": "Se tutoyer means to say tu to each other. Off you go."
+    }
    ]
   },
   {
@@ -2716,6 +3026,78 @@
      "Vous pouvez répéter ?",
      "Can you repeat that?"
     ]
+   ],
+   "quick": [
+    {
+     "q": "Je peux ___ ?",
+     "en": "Can I pay?",
+     "opts": [
+      "payer",
+      "paye",
+      "payez"
+     ],
+     "why": "After je peux, use the whole verb: payer."
+    },
+    {
+     "q": "Vous pouvez ___ ?",
+     "en": "Can you repeat that?",
+     "opts": [
+      "répéter",
+      "répétez",
+      "répète"
+     ],
+     "why": "After vous pouvez, use the whole verb: répéter."
+    },
+    {
+     "q": "Tu peux ___ avec nous.",
+     "en": "You can come with us.",
+     "opts": [
+      "venir",
+      "viens",
+      "venez"
+     ],
+     "why": "After tu peux, use the whole verb: venir."
+    },
+    {
+     "q": "On peut ___ ici ?",
+     "en": "Can we eat here?",
+     "opts": [
+      "manger",
+      "mange",
+      "mangez"
+     ],
+     "why": "After on peut, use the whole verb: manger."
+    },
+    {
+     "q": "Vous ___ entrer.",
+     "en": "You can come in.",
+     "opts": [
+      "pouvez",
+      "peut",
+      "peux"
+     ],
+     "why": "Vous goes with pouvez."
+    },
+    {
+     "q": "Je ___ payer par carte ?",
+     "en": "Can I pay by card?",
+     "opts": [
+      "peux",
+      "peut",
+      "pouvez"
+     ],
+     "why": "Je goes with peux, with an x."
+    },
+    {
+     "q": "Tu ___ m'appeler Luke.",
+     "en": "You can call me Luke.",
+     "opts": [
+      "peux",
+      "peut",
+      "pouvez"
+     ],
+     "why": "Tu goes with peux, the same as je."
+    }
    ]
   },
   {
@@ -2733,7 +3115,73 @@
      "I'm on my way"
     ]
    ],
-   "watch": "Tu never shortens in careful French: tu es, tu as."
+   "watch": "Tu never shortens in careful French: tu es, tu as.",
+   "quick": [
+    {
+     "q": "je + arrive",
+     "opts": [
+      "j'arrive",
+      "je arrive"
+     ],
+     "why": "Arrive starts with a vowel, so je drops its e."
+    },
+    {
+     "q": "je + habite",
+     "opts": [
+      "j'habite",
+      "je habite"
+     ],
+     "why": "The h is silent, so it counts as a vowel."
+    },
+    {
+     "q": "je + cherche",
+     "opts": [
+      "je cherche",
+      "j'cherche"
+     ],
+     "why": "Cherche starts with a consonant, so nothing drops."
+    },
+    {
+     "q": "la + addition",
+     "opts": [
+      "l'addition",
+      "la addition"
+     ],
+     "why": "La drops its a before a vowel."
+    },
+    {
+     "q": "le + hôtel",
+     "opts": [
+      "l'hôtel",
+      "le hôtel"
+     ],
+     "why": "The h is silent, so it counts as a vowel."
+    },
+    {
+     "q": "je + me + appelle",
+     "opts": [
+      "je m'appelle",
+      "je me appelle"
+     ],
+     "why": "Me drops its e before a vowel."
+    },
+    {
+     "q": "une carafe + de + eau",
+     "opts": [
+      "une carafe d'eau",
+      "une carafe de eau"
+     ],
+     "why": "De drops its e before a vowel."
+    },
+    {
+     "q": "tu + es, in careful French",
+     "opts": [
+      "tu es",
+      "t'es"
+     ],
+     "why": "Tu never shortens in careful French. You'll hear t'es between friends."
+    }
+   ]
   },
   {
    "id": "ask-voice",
@@ -2753,6 +3201,26 @@
      "Avez-vous une table ?",
      "same, formal"
     ]
+   ],
+   "quick": [
+    {
+     "q": "___ vous avez une table ?",
+     "en": "Do you have a table?",
+     "opts": [
+      "Est-ce que",
+      "Qu'est-ce que"
+     ],
+     "why": "Est-ce que makes a yes or no question. Qu'est-ce que asks what."
+    },
+    {
+     "q": "___ vous faites ?",
+     "en": "What are you doing?",
+     "opts": [
+      "Qu'est-ce que",
+      "Est-ce que"
+     ],
+     "why": "Qu'est-ce que asks what. Est-ce que is for yes or no questions."
+    }
    ]
   },
   {
@@ -2774,7 +3242,68 @@
      "my friends"
     ]
    ],
-   "watch": "Before a vowel, use mon even if the word is feminine: mon amie."
+   "watch": "Before a vowel, use mon even if the word is feminine: mon amie.",
+   "quick": [
+    {
+     "q": "___ fils",
+     "en": "my son",
+     "opts": [
+      "mon",
+      "ma",
+      "mes"
+     ],
+     "why": "Fils is masculine: mon fils."
+    },
+    {
+     "q": "___ famille",
+     "en": "my family",
+     "opts": [
+      "ma",
+      "mon",
+      "mes"
+     ],
+     "why": "Famille is feminine: ma famille."
+    },
+    {
+     "q": "___ amis",
+     "en": "my friends",
+     "opts": [
+      "mes",
+      "mon",
+      "ma"
+     ],
+     "why": "More than one: mes amis."
+    },
+    {
+     "q": "___ amie",
+     "en": "my friend (a woman)",
+     "opts": [
+      "mon",
+      "ma"
+     ],
+     "why": "Before a vowel it's mon, even for a feminine word."
+    },
+    {
+     "q": "___ voiture",
+     "en": "your car",
+     "opts": [
+      "ta",
+      "ton",
+      "tes"
+     ],
+     "why": "Voiture is feminine: ta voiture."
+    },
+    {
+     "q": "___ vélos",
+     "en": "your bikes",
+     "opts": [
+      "tes",
+      "ton",
+      "ta"
+     ],
+     "why": "More than one: tes vélos."
+    }
+   ]
   },
   {
    "id": "fem-endings",
@@ -2927,6 +3456,40 @@
      "rester",
      "to stay (not to rest)"
     ]
+   ],
+   "quick": [
+    {
+     "q": "la librairie",
+     "opts": [
+      "the bookshop",
+      "the library"
+     ],
+     "why": "The library is la bibliothèque."
+    },
+    {
+     "q": "actuellement",
+     "opts": [
+      "at the moment",
+      "actually"
+     ],
+     "why": "Actually is en fait."
+    },
+    {
+     "q": "rester",
+     "opts": [
+      "to stay",
+      "to rest"
+     ],
+     "why": "To rest is se reposer."
+    },
+    {
+     "q": "assister à",
+     "opts": [
+      "to attend",
+      "to assist"
+     ],
+     "why": "To assist is aider."
+    }
    ]
   },
   {
@@ -2943,6 +3506,17 @@
      "Je veux dormir.",
      "I want to sleep."
     ]
+   ],
+   "quick": [
+    {
+     "q": "The polite way to order",
+     "en": "I'd like a coffee.",
+     "opts": [
+      "Je voudrais un café.",
+      "Je veux un café."
+     ],
+     "why": "Je veux is blunt when you're asking for something."
+    }
    ]
   },
   {
@@ -2984,6 +3558,38 @@
      "Vous devez payer ici.",
      "You have to pay here."
     ]
+   ],
+   "quick": [
+    {
+     "q": "Je dois ___.",
+     "en": "I have to leave.",
+     "opts": [
+      "partir",
+      "pars",
+      "partez"
+     ],
+     "why": "After je dois, use the whole verb: partir."
+    },
+    {
+     "q": "Vous ___ payer ici.",
+     "en": "You have to pay here.",
+     "opts": [
+      "devez",
+      "doit",
+      "dois"
+     ],
+     "why": "Vous goes with devez."
+    },
+    {
+     "q": "Tu dois ___ quelque chose.",
+     "en": "You must eat something.",
+     "opts": [
+      "manger",
+      "mange",
+      "mangez"
+     ],
+     "why": "After tu dois, use the whole verb: manger."
+    }
    ]
   },
   {
@@ -3000,6 +3606,32 @@
      "Tu dois me voir plus tard.",
      "You must see me later."
     ]
+   ],
+   "quick": [
+    {
+     "q": "You can call me Luke.",
+     "opts": [
+      "Tu peux m'appeler Luke.",
+      "Tu peux appeler moi Luke."
+     ],
+     "why": "Me goes before the verb it belongs to: m'appeler."
+    },
+    {
+     "q": "I can see you.",
+     "opts": [
+      "Je peux te voir.",
+      "Je peux voir te."
+     ],
+     "why": "Te goes before the second verb: te voir."
+    },
+    {
+     "q": "You're calling me.",
+     "opts": [
+      "Tu m'appelles.",
+      "Tu appelles moi."
+     ],
+     "why": "Me goes before the verb, and drops its e: m'appelles."
+    }
    ]
   },
   {
@@ -3016,6 +3648,24 @@
      "Tout le monde veut le voir.",
      "Everyone wants to see it."
     ]
+   ],
+   "quick": [
+    {
+     "q": "I want to repair it. (le vélo)",
+     "opts": [
+      "Je veux le réparer.",
+      "Je veux réparer le."
+     ],
+     "why": "Le goes in front of the verb it belongs to."
+    },
+    {
+     "q": "Can I see it? (la chambre)",
+     "opts": [
+      "Je peux la voir ?",
+      "Je peux voir la ?"
+     ],
+     "why": "La goes in front of voir."
+    }
    ]
   },
   {
@@ -3032,7 +3682,115 @@
      "Je peux te le montrer.",
      "I can show it to you."
     ]
+   ],
+   "quick": [
+    {
+     "q": "I can show it to you.",
+     "opts": [
+      "Je peux te le montrer.",
+      "Je peux le te montrer."
+     ],
+     "why": "Te comes before le."
+    },
+    {
+     "q": "I can't send it to you.",
+     "opts": [
+      "Je ne peux pas te l'envoyer.",
+      "Je ne peux pas l'envoyer te."
+     ],
+     "why": "Both little words go before envoyer, te first."
+    }
    ]
   }
- ]
+ ],
+ "nouns": {
+  "m": {
+   "croissant": "croissant",
+   "café": "coffee",
+   "euro": "euro",
+   "matin": "morning",
+   "jour": "day",
+   "vélo": "bike",
+   "four": "oven",
+   "wifi": "wifi",
+   "code": "code",
+   "téléphone": "phone",
+   "lit": "bed",
+   "appartement": "flat",
+   "pont": "bridge",
+   "plat": "dish",
+   "vin": "wine",
+   "verre": "glass",
+   "bus": "bus",
+   "arrêt": "stop",
+   "feu": "traffic light",
+   "pied": "foot",
+   "week-end": "weekend",
+   "match": "match",
+   "restaurant": "restaurant",
+   "point": "point",
+   "trail": "trail running",
+   "rugby": "rugby",
+   "pub": "pub",
+   "carbone": "carbon",
+   "béton": "concrete",
+   "travail": "work",
+   "an": "year",
+   "moment": "moment",
+   "sac": "bag",
+   "domaine": "field",
+   "steak-frites": "steak and chips",
+   "problème": "problem",
+   "livre": "book",
+   "groupe": "group",
+   "camion": "lorry",
+   "côté": "side",
+   "fromage": "cheese",
+   "voyage": "journey",
+   "hôpital": "hospital"
+  },
+  "f": {
+   "baguette": "baguette",
+   "carte": "card",
+   "journée": "day",
+   "heure": "hour",
+   "famille": "family",
+   "voiture": "car",
+   "tarte": "tart",
+   "cuisine": "kitchen",
+   "machine": "machine",
+   "salle": "room",
+   "clé": "key",
+   "table": "table",
+   "semaine": "week",
+   "route": "road",
+   "carafe": "jug",
+   "addition": "bill",
+   "gare": "station",
+   "eau": "water",
+   "minute": "minute",
+   "maison": "house",
+   "météo": "weather forecast",
+   "entreprise": "company",
+   "construction": "construction",
+   "autoroute": "motorway",
+   "empreinte": "footprint",
+   "émission": "emission",
+   "chaussure": "shoe",
+   "boisson": "drink",
+   "viande": "meat",
+   "pomme": "apple",
+   "vie": "life",
+   "page": "page",
+   "plage": "beach",
+   "image": "picture",
+   "situation": "situation",
+   "qualité": "quality",
+   "forêt": "forest",
+   "fête": "party",
+   "côte": "coast",
+   "école": "school",
+   "librairie": "bookshop"
+  }
+ }
 }

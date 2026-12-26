@@ -1,4 +1,11 @@
-# Features to build (design agreed with Luke, 26 December 2026)
+# Voice Coach by level and Silent practice (design agreed with Luke, 26 December 2026)
+
+**Built in version 2.4.0.** Kept as the record of what was agreed. Settled while building:
+
+- Only the first answer to a prompt counts. A miss comes back once at the end of the session.
+- A checkpoint needs its whole unit recorded, so for now only A1.1 can offer one.
+- Listening used to stop at a 2-day gap because Voice Coach did the rest. Now they are separate it goes up to 8 days.
+- A rule's quick-fire questions appear once its unit has a recorded lesson. Small units are topped up from the others.
 
 Three separate tracks, each with its own progress: **Listen** (audio lessons), **Speak** (Voice Coach) and
 **Read** (Silent practice). None is required for another, and nothing in the app is ever locked.

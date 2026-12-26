@@ -46,11 +46,16 @@
   </div>
 
   <div class="card">
-    <div class="grow"><div class="t">Voice Coach</div><div class="s" id="coachS">Finish a lesson to unlock Voice Coach</div></div>
-    <button class="btn" id="coachBtn" type="button" disabled>Practise</button>
+    <div class="grow"><div class="t">Voice Coach</div><div class="s" id="coachS">&nbsp;</div></div>
+    <button class="btn" id="coachBtn" type="button" disabled>Open</button>
   </div>
 
-  <div id="lines"></div>
+  <div class="card">
+    <div class="grow"><div class="t">Silent practice</div><div class="s">For when you can read but not listen · about 5 min</div></div>
+    <button class="btn" id="readBtn" type="button" disabled>Open</button>
+  </div>
+
+  <div id="lines" class="lines"></div>
 
   <details class="settings" id="settings">
     <summary>Settings</summary>
@@ -126,11 +131,11 @@
 <section class="view" id="done" hidden>
   <header class="plaque done-head">
     <div class="eyebrow" id="dEyebrow"></div>
-    <h1>Terminée</h1>
+    <h1 id="dTitle">Terminée</h1>
     <p id="dText"></p>
   </header>
   <button class="cta" id="dHome" type="button">
-    <span><span class="k">Back to the line</span><span class="s">See your lessons</span></span>
+    <span><span class="k" id="dBackK">Back to the line</span><span class="s" id="dBackS">See your lessons</span></span>
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
   </button>
   <button class="btn" id="dCoach" type="button" hidden>Practise these phrases in Voice Coach</button>
@@ -138,7 +143,28 @@
   <ul class="phr plaque" id="dList"></ul>
 </section>
 
-<!-- VOICE COACH -->
+<!-- VOICE COACH: THE LADDER -->
+<section class="view" id="ladder" hidden>
+  <div class="p-top">
+    <button class="iconbtn" id="vExit" type="button" aria-label="Back to lessons">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="p-title"><span class="p-name">Voice Coach</span></div>
+  </div>
+  <p class="note">Say it in French from the English alone. Each set is one lesson's phrases, and 8 in 10 right passes it, over as many goes as you like. Start anywhere: new phrases are taught first.</p>
+  <div class="banner" id="vNote" hidden>This browser can't record. Open the app in Chrome to use Voice Coach.</div>
+  <button class="cta" id="vNext" type="button">
+    <span><span class="k" id="vNextK"></span><span class="s" id="vNextS"></span></span>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <div class="card">
+    <div class="grow"><div class="t">Quick mix</div><div class="s" id="vMixS"></div></div>
+    <button class="btn" id="vMix" type="button">Practise</button>
+  </div>
+  <div id="vLines" class="lines"></div>
+</section>
+
+<!-- VOICE COACH: A SESSION -->
 <section class="view" id="coach" hidden>
   <div class="p-top">
     <button class="iconbtn" id="kExit" type="button" aria-label="Exit Voice Coach">
@@ -157,8 +183,9 @@
   </div>
   <div class="view" id="kBody">
   <div class="plaque k-prompt">
-    <div class="eyebrow">Say it in French</div>
+    <div class="eyebrow" id="kKind">Say it in French</div>
     <p class="k-en" id="kEn"></p>
+    <p class="k-fr" id="kTeach" lang="fr" hidden></p>
     <p class="note" id="kAsk"></p>
   </div>
   <button class="signal mic prompt" id="kMic" type="button" aria-label="Tap and say it in French">
@@ -168,11 +195,13 @@
   </button>
   <div class="plaque k-result" id="kResult" hidden>
     <div class="k-score"><span class="k-num" id="kNum"></span><span class="k-band"><b id="kBand"></b><span id="kBandEn"></span></span></div>
-    <p class="k-fr" id="kFr"></p>
+    <p class="k-fr" id="kFr" lang="fr"></p>
+    <p class="note" id="kModelFr" hidden></p>
     <p class="note">Heard: <span id="kHeard"></span></p>
     <p class="note" id="kRule" hidden></p>
   </div>
   <div class="row center">
+    <button class="btn small" id="kReplay" type="button" hidden>Hear it again</button>
     <button class="btn small" id="kAgain" type="button" hidden>Try again</button>
     <button class="btn small" id="kModel" type="button" hidden>Hear Pierre</button>
     <button class="btn small" id="kMine" type="button" hidden>Hear yourself</button>
@@ -181,6 +210,19 @@
   <p class="note center" id="kNote"></p>
   <p class="note center">The score shows whether a French listener understood the right words. It can't grade single sounds, so compare yourself with Pierre by ear as well.</p>
   </div>
+</section>
+
+<!-- SILENT PRACTICE -->
+<section class="view" id="read" hidden>
+  <div class="p-top">
+    <button class="iconbtn" id="rExit" type="button" aria-label="Exit Silent practice">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="p-title"><span class="p-name" id="rTitle">Silent practice</span></div>
+    <span class="p-time" id="rCount"></span>
+  </div>
+  <div class="bar" aria-hidden="true"><div id="rFill"></div></div>
+  <div class="view" id="rBody"></div>
 </section>
 
 <!-- SELF-CHECK -->

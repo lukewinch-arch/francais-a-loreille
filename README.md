@@ -8,12 +8,20 @@ French out loud in the pause, then hear the model answer. Lessons play with the 
 The course follows the CEFR. Each level is a line (Ligne A1, Ligne A2, Ligne B1), each unit a
 station. Available so far: the first A1 unit (5 lessons) and six A2 lessons. B1 is outlined; B2 comes later.
 
+There are three separate tracks, each with its own progress: **Listen** (the audio lessons), **Speak** (Voice Coach)
+and **Read** (Silent practice). None depends on another and nothing is locked.
+
 **Voice Coach** (screen on, at home): you see an English phrase, say the French, and get a score
 out of 100 with the words to fix marked, then hear your attempt next to Pierre's. The checking is done
 on the phone by a French speech model (`asr/`, an 83 MB one-off download), so nothing you say leaves the
 phone and it works offline. The score shows whether the right words were understood; it can't grade single
-sounds. Results feed spaced review: right moves a phrase on,
-wrong brings it back today.
+sounds. It has its own ladder: one set per lesson, passed when 8 phrases in 10 have been right from the English alone,
+over any number of sessions. Phrases he hasn't met are taught first. Only the first answer to a prompt counts, because
+after it the French is on screen; a miss comes back at the end. Passing every set of a fully recorded unit opens its
+checkpoint, 10 situations with no French shown. Quick mix brings back phrases due for speaking, weakest first.
+
+**Silent practice** (no sound, no signal): build the sentence from word tiles, rule quick-fire, and read a lesson's
+conversation then fill the gaps. About 5 minutes, always optional.
 
 ## Using it on the phone
 
@@ -45,6 +53,7 @@ No build step and no server: plain files served by GitHub Pages.
 | `js/store.js` | Progress, settings and spaced review, in one localStorage document |
 | `js/app.js`, `index.html`, `app.css` | Screens |
 | `js/coach.js`, `js/voice.js`, `js/score.js` | Voice Coach: screen, listening and recording, scoring |
+| `js/read.js`, `js/read-core.js` | Silent practice: screens, and the exercises made from the course |
 | `js/check.js` | Self-check |
 | `sw.js`, `manifest.webmanifest` | Offline use and home-screen install |
 | `audio/*.pack`, `audio/manifest.json` | Every spoken line, pre-recorded: one pack per lesson |
@@ -64,6 +73,22 @@ Voices are synthetic: Emma (Kokoro, English narrator), Pierre and Jessica (Piper
 `intro`, four `prompts` (one per recall) and a `rule` id, shown in Voice Coach when it is missed.
 The full rules list is `rules` in `course.json`, shown under each unit in the app.
 
+## Where progress lives
+
+One document: `srs` (listening), `coach` (`items[id] = { box, due, scores, right }`, `checks[unit]`, `lastSet`) and
+`read` (`items`). They never change each other. Listening can't tell whether an answer was right, so on its own it
+spaces a phrase out to 8 days at most. Progress saved before version 2.4 has its Voice Coach scores copied from `srs` once.
+
+## Data for Silent practice and the checkpoints
+
+All in `course.json`, all optional except where `tools/test.mjs` asks for it:
+
+- `nouns`: `m` and `f`, each `{ word: English }`. Used for le / la questions, wrong tiles and gaps.
+- `rules[].quick`: quick-fire questions, `{ q, en, opts, why }`. The first of `opts` is the right one.
+- On a phrase: `orders` (other correct word orders, without punctuation; `[]` means checked, none), `decoys`
+  (`[wrong tile, reason]`, only when the app can't make one itself) and `readEn` (clearer English for the tiles).
+- On a combo: `also`, other good answers the checkpoint should accept.
+
 ## Changing content
 
 1. Edit `course.json`. To add a lesson, replace a `"planned": true` entry with a full lesson
@@ -79,6 +104,9 @@ The full rules list is `rules` in `course.json`, shown under each unit in the ap
        git add -A && git commit -m "Add lesson" && git push
 
 4. Bump `VERSION` in `sw.js` and `APP_VERSION` in `js/app.js` when app files change.
+
+`python3 tools/smoke_features.py` tries Voice Coach and Silent practice in a phone-sized Chrome, speaking through a
+pretend microphone.
 
 `node tools/asr_test.mjs clips.json` runs the phone's recogniser on WAV files, using the app's own code.
 

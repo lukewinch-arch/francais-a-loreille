@@ -8,7 +8,7 @@ Luke has approved the method below, so build without asking him to approve scrip
 
 Do the first unticked row, one unit per chat unless Luke says otherwise. Tick it here when it is live.
 
-- [ ] App features: Voice Coach by level, then Silent practice. Design in `FEATURES.md`; no lessons in this one
+- [x] App features: Voice Coach by level, then Silent practice. Design in `FEATURES.md`; no lessons in this one
 - [ ] A1.2 Me and my family: 5 new lessons
 - [ ] A1.3 Daily life: 5 new
 - [ ] A1.4 Out and about: 5 new
@@ -36,6 +36,9 @@ Copy the shape of `f5` in `course.json` exactly; it is the lesson Luke approved.
   `rules` list, in the unit they belong to; add rules there when the unit's grammar needs them.
 - 5 `combos` that mix the phrases, some with a fast or unexpected `cue`; a `cheer` on two or three of them.
 - `bridges` link the parts. Praise now and then, never after every answer.
+- For Voice Coach and Silent practice (`README.md` explains the fields; `tools/test.mjs` says what is missing): add the
+  lesson's new nouns to `nouns`; give phrases whose words can move an `orders` list; give combos an `also` list of other
+  good answers; when a unit's first lesson lands, check its rules have `quick` questions.
 - Dialogue: 8–11 lines. Luke is always "you". The other speaker is always a woman (Jessica's voice).
 
 Style: a friendly British narrator telling a story. Short spoken sentences, dry humour, real situations from his
@@ -58,6 +61,8 @@ lesson id, and keep an item's id if its French is unchanged, so Luke's progress 
 - Pierre's one-word clips are often unclear. Always run the improve pass, and in rules prefer
   short phrases to single words where it reads naturally.
 - Whisper cannot judge single syllables (tu, je, où). A low score there means nothing.
+- The app makes its own wrong tiles for "Build the sentence". Look over the ones it makes for new phrases (`swaps` in
+  `js/read-core.js`): none may give a second correct sentence.
 - Nobody but Luke can hear the audio. Never tell him it sounds right; say what the recogniser matched.
 - Rendering is slow (about 5 minutes a lesson, plus as long again to improve). Run it in the background with `nohup`.
 

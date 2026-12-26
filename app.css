@@ -61,7 +61,7 @@ h2{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-sp
 .banner{border:2px solid var(--signal);border-radius:12px;padding:12px 14px;font-size:15px}
 
 /* A CEFR level is a Métro line; its units are stations; lessons hang off each station */
-#lines{display:flex;flex-direction:column;gap:14px}
+.lines{display:flex;flex-direction:column;gap:14px}
 .level-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:6px}
 .level-head .sub{color:var(--mist);font-size:14px}
 .line{list-style:none;margin:0;padding:0;position:relative;display:flex;flex-direction:column;gap:14px}
@@ -206,3 +206,49 @@ details.later{margin-top:6px}
 .rule .r-watch{color:var(--signal)}
 #kGet{align-self:flex-start}
 #kBody[hidden]{display:none}
+#kTeach{margin-top:4px}
+.can-ticks{list-style:none;margin:8px 0 0;padding:0;color:#7fe0ad;font-size:14px}
+.can-ticks li::before,.u-can li.ok::before{content:"✓ "}
+.u-can li.ok{color:#7fe0ad;list-style:none;margin-left:-18px}
+.check-row{box-shadow:inset 0 0 0 2px var(--frame)}
+
+/* Silent practice */
+.btn.wide{width:100%;padding:13px 16px;font-size:18px}
+.modes{display:grid;gap:8px}
+.mode{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--enamel);border:2px solid transparent;border-radius:12px;padding:12px 14px;cursor:pointer}
+.mode b{font-family:var(--display);font-weight:600;font-size:21px;text-transform:uppercase;letter-spacing:.04em;line-height:1.1}
+.mode span{color:var(--mist);font-size:15px}
+.mode[aria-checked="true"]{border-color:var(--signal)}
+.mode[aria-checked="true"] b{color:var(--signal)}
+.slots{min-height:122px;border-radius:12px;background:#17265c;padding:10px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.slots .note{margin:auto}
+.slots.ok{box-shadow:inset 0 0 0 2px var(--frame)}
+.slots.no{box-shadow:inset 0 0 0 2px var(--bad)}
+.slots .tile:disabled{opacity:1;cursor:default}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tile{min-height:46px;padding:8px 14px;border-radius:10px;border:0;background:var(--chalk);color:var(--night);font-weight:700;font-size:19px;cursor:pointer}
+.tile.used{visibility:hidden}
+.r-foot{display:flex;flex-direction:column;align-items:center;gap:8px}
+.linkbtn{min-height:44px}
+.r-verdict{margin:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--mist);font-size:15px}
+.r-verdict b{font-family:var(--display);font-size:24px;text-transform:uppercase;letter-spacing:.03em}
+.k-result.right .r-verdict b{color:#7fe0ad}.k-result.wrong .r-verdict b{color:var(--bad)}
+.k-result .rule{background:#17265c;margin-top:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px}
+.opts.long{grid-template-columns:1fr}
+.opt{min-height:58px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--enamel);font-weight:700;font-size:20px;cursor:pointer}
+.opt:disabled{cursor:default;opacity:.55}
+.opt.ok{background:var(--frame);border-color:var(--frame);opacity:1}
+.opt.no{border-color:var(--bad);color:var(--bad);opacity:1}
+.talk{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.talk li{display:flex}
+.talk li.me{justify-content:flex-end}
+.line-btn{max-width:88%;text-align:left;background:var(--enamel);border:0;border-radius:12px;padding:10px 13px;display:flex;flex-direction:column;gap:2px;cursor:pointer}
+.talk li.me .line-btn{background:#1f5c49}
+.who{font-size:12px;color:var(--mist);letter-spacing:.06em;text-transform:uppercase}
+.t-fr{font-size:18px;font-weight:700;line-height:1.35}
+.tr{color:var(--mist);font-style:italic;font-size:15px}
+.talk li.me .who,.talk li.me .tr{color:#cfe6dc}
+.hole{display:inline-block;min-width:64px;border-bottom:3px solid var(--signal);text-align:center;line-height:1.1}
+.hole.ok{color:#7fe0ad;border-color:#7fe0ad}.hole.no{color:var(--bad);border-color:var(--bad)}
+.phr .pill{color:var(--night)}.phr .pill.right{color:var(--chalk)}
