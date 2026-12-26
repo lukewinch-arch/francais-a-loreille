@@ -16,7 +16,11 @@
    "CO₂": "C O two",
    "A2": "A two",
    "B1": "B one",
-   "A1": "A one"
+   "A1": "A one",
+   "je": "zhuh",
+   "tu": "tew",
+   "vous": "voo",
+   "Cévennes": "Say-venn"
   }
  },
  "levels": [
@@ -31,6 +35,8 @@
      "fr": "Les bases",
      "en": "The basics",
      "canDo": [
+      "Greet people politely and handle a first conversation",
+      "Greet people politely and handle a first conversation",
       "Count to ten and understand prices",
       "Ask and tell the time and the day",
       "Say what you are and what you have",
@@ -729,6 +735,670 @@
          "fr": "Il est sous le lit."
         }
        ]
+      },
+      {
+       "id": "f5",
+       "fr": "Bonjour et politesse",
+       "en": "Greetings and politeness",
+       "place": "the Cévennes",
+       "scene": "You've just finished a long run in the Cévennes, and you're standing at the door of your guest house.",
+       "story": [
+        "You're tired, your shoes are covered in mud, and the owner, Sylvie, has come to the door. She doesn't speak any English, so this one's down to you. All you want is to be polite, get inside, and not make a mess. Have a listen to how it goes. Don't worry about catching every word. Just see if you can tell what goes wrong."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour madame. Je peux entrer ?",
+         "Hello. Can I come in?"
+        ],
+        [
+         "them",
+         "Bonjour ! Bien sûr. Vous allez bien ?",
+         "Hello! Of course. Are you well?"
+        ],
+        [
+         "you",
+         "Très bien, merci. Et vous ?",
+         "Very well, thanks. And you?"
+        ],
+        [
+         "them",
+         "Ça va, merci. Vous voulez un café ?",
+         "I'm fine, thanks. Do you want a coffee?"
+        ],
+        [
+         "you",
+         "Je veux bien, merci.",
+         "Yes please, thank you."
+        ],
+        [
+         "them",
+         "Vous pouvez laisser vos chaussures ici.",
+         "You can leave your shoes here."
+        ],
+        [
+         "you",
+         "Pardon, vous pouvez répéter, s'il vous plaît ? J'essaie de parler français.",
+         "Sorry, can you repeat that, please? I'm trying to speak French."
+        ],
+        [
+         "them",
+         "Bien sûr. Vos chaussures, ici !",
+         "Of course. Your shoes, here!"
+        ],
+        [
+         "you",
+         "Ah ! Je suis désolé.",
+         "Ah! I'm sorry."
+        ],
+        [
+         "them",
+         "Ce n'est pas grave. Moi, c'est Sylvie. On peut se tutoyer ?",
+         "It doesn't matter. I'm Sylvie. Shall we say tu to each other?"
+        ],
+        [
+         "you",
+         "Avec plaisir. Tu peux m'appeler Luke.",
+         "With pleasure. You can call me Luke."
+        ]
+       ],
+       "opening": [
+        "So, did you spot it? You walked straight in with your muddy shoes on. By the end of this lesson, you'll be able to do that whole conversation yourself, minus the mud. Let's start at the front door."
+       ],
+       "items": [
+        {
+         "id": "f5a",
+         "fr": "Je peux entrer ?",
+         "en": "Can I come in?",
+         "ask": "You're at the door. Ask if you can come in.",
+         "intro": "You've knocked, and the door's open. Before you step inside, you want to ask: can I come in?",
+         "note": [
+          {
+           "fr": "Je peux"
+          },
+          "is I can, and",
+          {
+           "fr": "entrer"
+          },
+          "sounds like enter. Notice that nothing moves around to make it a question. You just let your voice rise at the end."
+         ],
+         "prompts": [
+          "So, you're standing at the door. How do you ask if you can come in?",
+          null,
+          "How do you say: can I come in?",
+          "You're at a friend's front door this time. Ask if you can come in."
+         ]
+        },
+        {
+         "id": "f5b",
+         "fr": "Vous allez bien ?",
+         "en": "Are you well?",
+         "build": [
+          "allez bien ?"
+         ],
+         "ask": "Ask Sylvie if she's well.",
+         "intro": "Sylvie wants to know how you are. It's a slightly more polite way of asking than the one you know already.",
+         "note": [
+          "Word for word, that's: you go well? French people talk about how things are going, much as we do."
+         ],
+         "prompts": [
+          "Ask her the same thing back. Are you well?",
+          null,
+          "How do you say, politely: are you well?",
+          "You meet the owner on the stairs in the morning. Ask if she's well."
+         ]
+        },
+        {
+         "id": "f5c",
+         "fr": "Très bien, merci. Et vous ?",
+         "en": "Very well, thanks. And you?",
+         "build": [
+          "Et vous ?",
+          "merci. Et vous ?"
+         ],
+         "intro": "And here's the answer, with the question bounced straight back. Very well, thanks. And you?",
+         "note": [
+          "Always send the question back. Leaving it out sounds a little cold in French."
+         ],
+         "prompts": [
+          "She's asked how you are. Say you're very well, thank her, and ask her back.",
+          "Say: very well, thanks. And you?",
+          "How do you say: very well, thanks. And you?",
+          "Someone polite asks how you are. Give the full answer, and ask them back."
+         ]
+        },
+        {
+         "id": "f5d",
+         "fr": "Je veux bien, merci.",
+         "en": "Yes please, thank you.",
+         "build": [
+          "veux bien"
+         ],
+         "intro": "Now she's offering you a coffee. You could just say yes, but there's a much nicer way to accept.",
+         "note": [
+          "On its own,",
+          {
+           "fr": "je veux"
+          },
+          "means I want, and it can sound a bit blunt. Add",
+          {
+           "fr": "bien"
+          },
+          "and it softens into: yes please, I'd love that."
+         ],
+         "prompts": [
+          "She's holding up the coffee pot. How do you accept nicely?",
+          "Someone offers you a drink. Say yes please, thank you.",
+          "How do you accept an offer: yes please, thank you?",
+          "You're offered a slice of cake. Accept it, politely."
+         ]
+        },
+        {
+         "id": "f5e",
+         "fr": "Vous pouvez répéter, s'il vous plaît ?",
+         "en": "Can you repeat that, please?",
+         "build": [
+          "s'il vous plaît ?",
+          "répéter, s'il vous plaît ?"
+         ],
+         "ask": "Ask her to repeat that, please.",
+         "rule": "can",
+         "intro": "Then Sylvie says something about your shoes, and it goes straight past you. So you need the most useful sentence in this whole course. Can you repeat that, please?",
+         "prompts": [
+          "You missed that completely. Ask her to repeat it, please.",
+          null,
+          "How do you say, politely: can you repeat that, please?",
+          "The man at the station talks far too fast. Ask him to repeat that, please."
+         ]
+        },
+        {
+         "id": "f5f",
+         "fr": "J'essaie de parler français.",
+         "en": "I'm trying to speak French.",
+         "build": [
+          "parler français",
+          "de parler français"
+         ],
+         "rule": "contraction",
+         "intro": "This next one buys you a lot of goodwill. People slow down, and they usually smile. I'm trying to speak French.",
+         "note": [
+          "There's no separate word for am.",
+          {
+           "fr": "J'essaie"
+          },
+          "covers both I try and I'm trying."
+         ],
+         "prompts": [
+          "Tell her what you're doing. You're trying to speak French.",
+          "Someone switches to English. Tell them you're trying to speak French.",
+          "How do you say: I'm trying to speak French?",
+          "Explain, with a smile, that you're trying to speak French."
+         ]
+        },
+        {
+         "id": "f5g",
+         "fr": "Je suis désolé.",
+         "en": "I'm sorry.",
+         "intro": "And now you've looked down and seen the mud on her clean floor. Time to apologise. I'm sorry.",
+         "note": [
+          "Use",
+          {
+           "fr": "pardon"
+          },
+          "for small things, like bumping into someone, and",
+          {
+           "fr": "je suis désolé"
+          },
+          "when you really mean it."
+         ],
+         "prompts": [
+          "You've seen the mud. What do you say?",
+          "Apologise to Sylvie.",
+          "How do you say: I'm sorry?",
+          "You're twenty minutes late for dinner. Say you're sorry."
+         ]
+        },
+        {
+         "id": "f5h",
+         "fr": "Ce n'est pas grave.",
+         "en": "It doesn't matter.",
+         "build": [
+          "pas grave",
+          "n'est pas grave"
+         ],
+         "intro": "Luckily, she doesn't mind at all. It doesn't matter.",
+         "note": [
+          "Word for word: it's not serious. In everyday speech you'll often hear it squashed down to",
+          {
+           "fr": "c'est pas grave"
+          }
+         ],
+         "prompts": [
+          "Someone apologises to you. How do you say it doesn't matter?",
+          "Say: it doesn't matter.",
+          "How do you say: it doesn't matter?",
+          "A stranger steps on your foot and says sorry. Tell them it doesn't matter."
+         ]
+        },
+        {
+         "id": "f5i",
+         "fr": "On peut se tutoyer ?",
+         "en": "Shall we say tu to each other?",
+         "build": [
+          "se tutoyer ?",
+          "peut se tutoyer ?"
+         ],
+         "rule": "tu-vous",
+         "intro": "You're getting on well now, so Sylvie suggests dropping the formal word for you. Shall we say tu to each other?",
+         "note": [
+          "French has a verb just for this.",
+          {
+           "fr": "Tutoyer"
+          },
+          "means to call someone",
+          {
+           "fr": "tu"
+          }
+         ],
+         "prompts": [
+          "You and Sylvie are friends now. Suggest saying tu.",
+          "Suggest to a new friend that you say tu to each other.",
+          "How do you ask: shall we say tu to each other?",
+          "You've been chatting to another runner for an hour. Suggest saying tu."
+         ]
+        },
+        {
+         "id": "f5j",
+         "fr": "Tu peux m'appeler Luke.",
+         "en": "You can call me Luke.",
+         "build": [
+          "m'appeler Luke",
+          "peux m'appeler Luke"
+         ],
+         "rule": "pronoun-first",
+         "intro": "Last one. Now that you're friends, tell her what to call you. You can call me Luke.",
+         "note": [
+          "Listen to where me went. In English it comes after: call me. In French it jumps in front:",
+          {
+           "fr": "m'appeler"
+          },
+          "Keep that one in your back pocket. It comes back again and again."
+         ],
+         "prompts": [
+          "Tell your new friend she can call you Luke.",
+          "Say it to a friend: you can call me Luke.",
+          "How do you say, to a friend: you can call me Luke?",
+          "Another runner wants to know your name. Tell him he can call you Luke."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "tu-vous",
+         "before": "f5d",
+         "say": [
+          "Let's stop for a rule, because you've now met the French word for you. There are two of them.",
+          {
+           "fr": "Vous"
+          },
+          "is the polite one. Use it with strangers, and with anyone who's serving you or looking after you.",
+          {
+           "fr": "Tu"
+          },
+          "is for friends, family, children and dogs. If you're not sure, go with",
+          {
+           "fr": "vous"
+          },
+          "Nobody minds being treated too politely. The verb changes as well. So to Sylvie, it's",
+          {
+           "fr": "Vous allez bien ?"
+          },
+          "and to a friend, it's",
+          {
+           "fr": "Tu vas bien ?"
+          }
+         ],
+         "tries": [
+          {
+           "en": "So, you're phoning your best friend. Ask: are you well?",
+           "fr": "Tu vas bien ?"
+          },
+          {
+           "en": "And now the owner of the hotel. Are you well?",
+           "fr": "Vous allez bien ?"
+          }
+         ],
+         "check": {
+          "en": "Rule check. You bump into an old friend in town. Do you say tu, or vous? Ask if she's well.",
+          "fr": "Tu vas bien ?"
+         }
+        },
+        {
+         "id": "can",
+         "before": "f5f",
+         "say": [
+          "Here's a rule that gives you dozens of sentences for free. For can, you say",
+          {
+           "fr": "je peux"
+          },
+          {
+           "fr": "tu peux"
+          },
+          "or",
+          {
+           "fr": "vous pouvez"
+          },
+          "And whatever comes next never changes. It's the whole verb, just as you'd find it in a dictionary, like",
+          {
+           "fr": "entrer"
+          },
+          "or",
+          {
+           "fr": "répéter"
+          },
+          "So once you know a verb, you can say you can do it. Let's try that with some new ones."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To pay is",
+            {
+             "fr": "payer"
+            },
+            "How would you ask: can I pay?"
+           ],
+           "fr": "Je peux payer ?"
+          },
+          {
+           "en": [
+            "To try is",
+            {
+             "fr": "essayer"
+            },
+            "You've seen a jacket you like. Ask if you can try."
+           ],
+           "fr": "Je peux essayer ?"
+          },
+          {
+           "en": "And tell a friend: you can come in.",
+           "fr": "Tu peux entrer."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To start is",
+           {
+            "fr": "commencer"
+           },
+           "Put it together with can. Ask: can I start?"
+          ],
+          "fr": "Je peux commencer ?"
+         }
+        },
+        {
+         "id": "contraction",
+         "before": "f5g",
+         "say": [
+          "You might have noticed something there. The word",
+          {
+           "fr": "je"
+          },
+          "lost its last letter, and joined on to the next word. That's our third rule. French doesn't like two vowels bumping into each other. So when a little word like",
+          {
+           "fr": "je"
+          },
+          "or",
+          {
+           "fr": "me"
+          },
+          "or",
+          {
+           "fr": "le"
+          },
+          "meets a vowel, it drops its last letter and joins on.",
+          {
+           "fr": "J'essaie"
+          },
+          "You've been doing it all along, in",
+          {
+           "fr": "j'ai"
+          },
+          "and",
+          {
+           "fr": "s'il vous plaît"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To arrive is",
+            {
+             "fr": "arriver"
+            },
+            "Put je in front, join the two together, and tell Sylvie: I'm on my way."
+           ],
+           "fr": "J'arrive !"
+          },
+          {
+           "en": [
+            "To love something is",
+            {
+             "fr": "adorer"
+            },
+            "So how would you say: I love coffee?"
+           ],
+           "fr": "J'adore le café."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To listen is",
+           {
+            "fr": "écouter"
+           },
+           "What happens when je meets a vowel? Say: I'm listening."
+          ],
+          "fr": "J'écoute."
+         }
+        }
+       ],
+       "bridges": {
+        "f5c": [
+         "She's asked, so you'd better answer."
+        ],
+        "f5g": [
+         "Right, back to the hallway."
+        ],
+        "f5i": [
+         "She's laughing about it, so I think you're forgiven."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Let's put the start together. Sylvie opens the door and says:",
+         "cue": "Bonjour ! Vous allez bien ?",
+         "prompt": "Tell her you're very well, thank her, and ask her back.",
+         "fr": "Très bien, merci. Et vous ?",
+         "cheer": "Lovely. That's a proper bit of conversation already."
+        },
+        {
+         "after": 4,
+         "setup": "You're in the kitchen, and she turns round and asks:",
+         "cue": "Vous voulez un café ?",
+         "prompt": "Accept nicely.",
+         "fr": "Je veux bien, merci."
+        },
+        {
+         "after": 6,
+         "setup": "A man at the market says something, very quickly.",
+         "cue": "Alors, avec ça, il vous faut un petit sac ou ça va aller comme ça ?",
+         "prompt": "Don't panic. Say sorry, ask him to repeat that, and tell him you're trying to speak French.",
+         "fr": "Pardon, vous pouvez répéter, s'il vous plaît ? J'essaie de parler français.",
+         "cheer": "That's a long one. If you got most of it, you're doing really well."
+        },
+        {
+         "after": 8,
+         "setup": "On the bus, a woman treads on your foot.",
+         "cue": "Oh, je suis désolée !",
+         "prompt": "Tell her it doesn't matter, and ask if she's well.",
+         "fr": "Ce n'est pas grave. Vous allez bien ?"
+        },
+        {
+         "after": 10,
+         "setup": "Back at the guest house, Sylvie says:",
+         "cue": "On peut se tutoyer ?",
+         "prompt": "Say with pleasure, and tell her she can call you Luke.",
+         "fr": "Avec plaisir. Tu peux m'appeler Luke.",
+         "cheer": "And just like that, you've made a friend in the Cévennes."
+        }
+       ],
+       "roleplay": [
+        "Now for the real thing. You're back at Sylvie's front door, mud and all, and this time you're doing the talking. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Nicely done. You've been polite, you've apologised, and you've got a coffee out of it. Here are today's three rules, one last time. One:",
+        {
+         "fr": "vous"
+        },
+        "to be polite,",
+        {
+         "fr": "tu"
+        },
+        "for friends. Two: after can, use the whole verb. And three: when je meets a vowel, it joins on. They're all written down in the app, under this unit, if you want to look them over."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A1.2",
+     "fr": "Moi et ma famille",
+     "en": "Me and my family",
+     "canDo": [
+      "Say who you are, your age and where you're from",
+      "Introduce your family",
+      "Describe people and your home"
+     ],
+     "grammar": "Regular -er verbs, mon / ma / mes, adjective agreement, numbers to 100",
+     "lessons": [
+      {
+       "en": "Who I am",
+       "planned": true
+      },
+      {
+       "en": "My family",
+       "planned": true
+      },
+      {
+       "en": "Age and bigger numbers",
+       "planned": true
+      },
+      {
+       "en": "Describing people",
+       "planned": true
+      },
+      {
+       "en": "My home",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A1.3",
+     "fr": "La vie quotidienne",
+     "en": "Daily life",
+     "canDo": [
+      "Describe a normal day",
+      "Say what you like and don't like",
+      "Talk about dates and the weather"
+     ],
+     "grammar": "Ne… pas, aimer + infinitive, je me lève, faire",
+     "lessons": [
+      {
+       "en": "My day",
+       "planned": true
+      },
+      {
+       "en": "Likes and dislikes",
+       "planned": true
+      },
+      {
+       "en": "Food and drink",
+       "planned": true
+      },
+      {
+       "en": "Months and dates",
+       "planned": true
+      },
+      {
+       "en": "The weather",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A1.4",
+     "fr": "En sortie",
+     "en": "Out and about",
+     "canDo": [
+      "Order a drink and buy simple things",
+      "Name places in town and say where you're going",
+      "Ask for help"
+     ],
+     "grammar": "Aller, au / à la / aux, je voudrais, du / de la / des",
+     "lessons": [
+      {
+       "en": "At the café",
+       "planned": true
+      },
+      {
+       "en": "Simple shopping",
+       "planned": true
+      },
+      {
+       "en": "Places in town",
+       "planned": true
+      },
+      {
+       "en": "Where I'm going",
+       "planned": true
+      },
+      {
+       "en": "Asking for help",
+       "planned": true
+      }
+     ]
+    },
+    {
+     "id": "A1.5",
+     "fr": "Se débrouiller",
+     "en": "Getting things done",
+     "canDo": [
+      "Say what you can, want and have to do",
+      "Ask simple questions",
+      "Say what you're about to do"
+     ],
+     "grammar": "Pouvoir, vouloir, devoir; question words; aller + verb",
+     "lessons": [
+      {
+       "en": "I can and I want",
+       "planned": true
+      },
+      {
+       "en": "I have to",
+       "planned": true
+      },
+      {
+       "en": "Question words",
+       "planned": true
+      },
+      {
+       "en": "What I'm going to do",
+       "planned": true
+      },
+      {
+       "en": "Putting it together",
+       "planned": true
       }
      ]
     }
@@ -2012,6 +2682,356 @@
      "grammar": "Reported speech, comparatives and superlatives",
      "lessons": []
     }
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "tu-vous",
+   "unit": "A1.1",
+   "title": "Two words for you",
+   "text": "Vous is polite: strangers, staff, hosts. Tu is for friends, family, children and pets. If in doubt, say vous.",
+   "ex": [
+    [
+     "Vous allez bien ?",
+     "Are you well? (polite)"
+    ],
+    [
+     "Tu vas bien ?",
+     "Are you well? (friend)"
+    ]
+   ]
+  },
+  {
+   "id": "can",
+   "unit": "A1.1",
+   "title": "Can + the whole verb",
+   "text": "Je peux, tu peux, vous pouvez, then the whole verb, unchanged.",
+   "ex": [
+    [
+     "Je peux payer ?",
+     "Can I pay?"
+    ],
+    [
+     "Vous pouvez répéter ?",
+     "Can you repeat that?"
+    ]
+   ]
+  },
+  {
+   "id": "contraction",
+   "unit": "A1.1",
+   "title": "Little words join on to a vowel",
+   "text": "Je, me, te, le, la, de, ne and que drop their last letter before a vowel or a silent h.",
+   "ex": [
+    [
+     "je + essaie → j'essaie",
+     "I try"
+    ],
+    [
+     "je + arrive → j'arrive",
+     "I'm on my way"
+    ]
+   ],
+   "watch": "Tu never shortens in careful French: tu es, tu as."
+  },
+  {
+   "id": "ask-voice",
+   "unit": "A1.1",
+   "title": "Questions: raise your voice",
+   "text": "In speech, keep the word order and let your voice rise. Est-ce que in front also works anywhere. Swapping the order is more formal.",
+   "ex": [
+    [
+     "Vous avez une table ?",
+     "Do you have a table? (spoken)"
+    ],
+    [
+     "Est-ce que vous avez une table ?",
+     "same, neutral"
+    ],
+    [
+     "Avez-vous une table ?",
+     "same, formal"
+    ]
+   ]
+  },
+  {
+   "id": "my-your",
+   "unit": "A1.2",
+   "title": "Mon and ton are my and your",
+   "text": "They match the thing, not the owner: mon / ma / mes, ton / ta / tes.",
+   "ex": [
+    [
+     "mon fils",
+     "my son"
+    ],
+    [
+     "ma famille",
+     "my family"
+    ],
+    [
+     "mes amis",
+     "my friends"
+    ]
+   ],
+   "watch": "Before a vowel, use mon even if the word is feminine: mon amie."
+  },
+  {
+   "id": "fem-endings",
+   "unit": "A1.2",
+   "title": "Endings that are usually feminine",
+   "text": "-ion, -ette, -té and -ure usually take la.",
+   "ex": [
+    [
+     "la situation",
+     "the situation"
+    ],
+    [
+     "la baguette",
+     "the baguette"
+    ],
+    [
+     "la qualité",
+     "the quality"
+    ],
+    [
+     "la voiture",
+     "the car"
+    ]
+   ],
+   "watch": "Exceptions to know: le camion, un avion, le côté, l'été (m), le squelette."
+  },
+  {
+   "id": "masc-endings",
+   "unit": "A1.2",
+   "title": "Endings that are usually masculine",
+   "text": "-age and -ment take le.",
+   "ex": [
+    [
+     "le voyage",
+     "the journey"
+    ],
+    [
+     "le fromage",
+     "the cheese"
+    ],
+    [
+     "le moment",
+     "the moment"
+    ],
+    [
+     "l'appartement (m)",
+     "the flat"
+    ]
+   ],
+   "watch": "A few short -age words are feminine: la page, la plage, une image, la cage."
+  },
+  {
+   "id": "e-ending",
+   "unit": "A1.2",
+   "title": "Ends in -e: lean towards feminine",
+   "text": "A useful guess when you know nothing else, but a weak one. Check the stronger endings first.",
+   "ex": [
+    [
+     "la table",
+     "the table"
+    ],
+    [
+     "la route",
+     "the road"
+    ]
+   ],
+   "watch": "Plenty are masculine: le livre, le verre, le problème, le groupe, and all the -age words."
+  },
+  {
+   "id": "f-to-p",
+   "unit": "A1.2",
+   "title": "English f, French p",
+   "text": "A memory hook for some old, everyday words the two languages share.",
+   "ex": [
+    [
+     "father → père",
+     ""
+    ],
+    [
+     "foot → pied",
+     ""
+    ],
+    [
+     "fish → poisson",
+     ""
+    ]
+   ],
+   "watch": "It helps you remember words. Don't use it to invent them."
+  },
+  {
+   "id": "able-er",
+   "unit": "A1.3",
+   "title": "From -able to a verb",
+   "text": "-able words are mostly the same in French. Swap -able for -er and you often have a verb.",
+   "ex": [
+    [
+     "adorable → adorer",
+     "to adore"
+    ],
+    [
+     "acceptable → accepter",
+     "to accept"
+    ],
+    [
+     "confortable",
+     "comfortable"
+    ]
+   ],
+   "watch": "It doesn't always work: responsable and capable have no such verb."
+  },
+  {
+   "id": "ion-words",
+   "unit": "A1.3",
+   "title": "English -ion words are nearly free",
+   "text": "Most are spelled the same and are feminine. Say them the French way, with -sion at the end.",
+   "ex": [
+    [
+     "la situation",
+     "the situation"
+    ],
+    [
+     "la construction",
+     "the construction"
+    ],
+    [
+     "une émission",
+     "an emission, or a TV show"
+    ]
+   ]
+  },
+  {
+   "id": "false-friends",
+   "unit": "A1.3",
+   "title": "Beware false friends",
+   "text": "Some words look English and mean something else.",
+   "ex": [
+    [
+     "actuellement",
+     "at the moment (not actually)"
+    ],
+    [
+     "la librairie",
+     "the bookshop (not library)"
+    ],
+    [
+     "assister à",
+     "to attend (not to assist)"
+    ],
+    [
+     "rester",
+     "to stay (not to rest)"
+    ]
+   ]
+  },
+  {
+   "id": "would-like",
+   "unit": "A1.4",
+   "title": "I want, I'd like",
+   "text": "Je veux is blunt when you ask for something. Je voudrais is what you say in shops and cafés.",
+   "ex": [
+    [
+     "Je voudrais un café.",
+     "I'd like a coffee."
+    ],
+    [
+     "Je veux dormir.",
+     "I want to sleep."
+    ]
+   ]
+  },
+  {
+   "id": "lost-s",
+   "unit": "A1.4",
+   "title": "The hat marks a lost s",
+   "text": "Where English has st or sp, French often dropped the s. The hat (ˆ) shows where it was.",
+   "ex": [
+    [
+     "hôpital",
+     "hospital"
+    ],
+    [
+     "forêt",
+     "forest"
+    ],
+    [
+     "fête",
+     "feast, party"
+    ],
+    [
+     "côte",
+     "coast"
+    ]
+   ],
+   "watch": "Without the hat, the s can still have gone: étudiant (student), école (school)."
+  },
+  {
+   "id": "must",
+   "unit": "A1.5",
+   "title": "Must + the whole verb",
+   "text": "Je dois, tu dois, vous devez, then the whole verb. It works just like can.",
+   "ex": [
+    [
+     "Je dois partir.",
+     "I have to leave."
+    ],
+    [
+     "Vous devez payer ici.",
+     "You have to pay here."
+    ]
+   ]
+  },
+  {
+   "id": "pronoun-first",
+   "unit": "A1.5",
+   "title": "Me and you go before the verb",
+   "text": "Me and te come before the verb. With two verbs, they go before the second.",
+   "ex": [
+    [
+     "Tu peux m'appeler Luke.",
+     "You can call me Luke."
+    ],
+    [
+     "Tu dois me voir plus tard.",
+     "You must see me later."
+    ]
+   ]
+  },
+  {
+   "id": "it-first",
+   "unit": "A2.2",
+   "title": "It goes before the verb too",
+   "text": "Le or la (it) goes in front of the verb it belongs to.",
+   "ex": [
+    [
+     "Je veux le réparer.",
+     "I want to repair it."
+    ],
+    [
+     "Tout le monde veut le voir.",
+     "Everyone wants to see it."
+    ]
+   ]
+  },
+  {
+   "id": "two-pronouns",
+   "unit": "A2.4",
+   "title": "It to you: te goes first",
+   "text": "With both, say te before le. Ne and pas go round the first verb.",
+   "ex": [
+    [
+     "Je ne peux pas te l'envoyer.",
+     "I can't send it to you."
+    ],
+    [
+     "Je peux te le montrer.",
+     "I can show it to you."
+    ]
    ]
   }
  ]

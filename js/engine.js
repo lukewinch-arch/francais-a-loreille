@@ -44,7 +44,8 @@ export function indexCourse(course) {
     [new RegExp(`(?<![\\p{L}\\p{N}])${k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}])`, "giu"), v]);
   const fr = rules("fr"), en = rules("en");
   const say = (voice, text) => (voice === "en" ? en : fr).reduce((s, [re, v]) => s.replace(re, v), text);
-  return { course, lessons, byId, item, say };
+  const rule = Object.fromEntries((course.rules || []).map(r => [r.id, r]));
+  return { course, lessons, byId, item, rule, say };
 }
 export const clipKey = (voice, say) => `${voice}|${say}`;
 
@@ -68,11 +69,12 @@ function noteAtoms(A, note) {
 
 /* ---------- prompts: fixed per phrase and slot, so the set of clips is finite ---------- */
 export const prompts = {
-  intro: it => fill(pickBy(T.introNew, it.id + ":intro"), it),
+  intro: it => it.intro || fill(pickBy(T.introNew, it.id + ":intro"), it),
   listenRepeat: it => pickBy(T.listenRepeat, it.id + ":lr"),
   build: it => pickBy(T.build, it.id + ":build"),
   again: it => fill(pickBy(T.again, it.id + ":again"), it),
   recall: (it, stage) => {
+    if (it.prompts && it.prompts[stage]) return it.prompts[stage];
     if (stage === 0) return fill(pickBy(T.recallEarly, it.id + ":early"), it);
     if (it.ask && stage !== 2) return it.ask;
     return fill(T.recall[(hash(it.id) + stage) % T.recall.length], it);
@@ -96,20 +98,29 @@ function stepRecall(A, it, stage, kind) {
   if (stage <= 1) a.push(A.rep(it.fr));
   return { kind: kind || "recall", item: it.id, atoms: a };
 }
-function stepSituation(A, c) {
+function stepSituation(A, c, first) {
   const a = [];
   if (c.cue) a.push(A.en(c.setup || T.listen), A.fr(c.cue, "b"));
   a.push(A.en(c.prompt), A.ans(c.fr, 1.3), A.fr(c.fr), A.rep(c.fr));
+  if (first && c.cheer) a.push(A.en(c.cheer));
   return { kind: "situation", atoms: a };
 }
+// Rules: explained once in full with new sentences to work out, then checked again later.
+function stepRule(A, r) {
+  const a = noteAtoms(A, r.say);
+  (r.tries || []).forEach(q => a.push(...noteAtoms(A, q.en), A.ans(q.fr, 1.5), A.fr(q.fr), A.rep(q.fr)));
+  return { kind: "rule", rule: r.id, atoms: a };
+}
+const stepCheck = (A, r) => ({ kind: "check", rule: r.id, atoms: [...noteAtoms(A, r.check.en), A.ans(r.check.fr, 1.5), A.fr(r.check.fr), A.rep(r.check.fr)] });
+const stepTalk = (A, parts) => ({ kind: "talk", atoms: noteAtoms(A, parts) });
 export const lessonIntro = L => `Level ${L.level}, unit ${L.unitNo}, lesson ${L.no}: ${L.en}. ${L.scene}`;
 function stepDialogue(A, L) {
-  const a = [A.en(lessonIntro(L)), A.en(T.conversation, { tail: 0.7 })];
+  const a = [A.en(lessonIntro(L)), ...(L.story ? noteAtoms(A, L.story) : [A.en(T.conversation, { tail: 0.7 })])];
   L.dialogue.forEach(([who, fr, en]) => a.push(A.fr(fr, who === "you" ? "a" : "b", en, { tail: 0.6 })));
   return { kind: "dialogue", atoms: a };
 }
 function roleplaySteps(A, L) {
-  const out = [{ kind: "talk", atoms: [A.en(T.roleplay)] }];
+  const out = [L.roleplay ? stepTalk(A, L.roleplay) : { kind: "talk", atoms: [A.en(T.roleplay)] }];
   let buf = [];
   L.dialogue.forEach(([who, fr, en]) => {
     if (who === "them") { buf.push(A.fr(fr, "b", en)); return; }
@@ -158,13 +169,14 @@ export function buildLesson(ctx, lessonId, reviewIds = [], o = {}) {
     push({ kind: "talk", atoms: [A.en(T.reviewIntro[(o.variant || 0) % 2])] });
     early.forEach(id => push(stepRecall(A, ctx.item[id], variant(id), "review")));
   }
-  push({ kind: "talk", atoms: [A.en(T.newPhrases)] });
+  push(L.opening ? stepTalk(A, L.opening) : { kind: "talk", atoms: [A.en(T.newPhrases)] });
   const pending = later.map((id, k) => ({ id, due: t + 200 + k * 170, review: true }));
   const news = L.items.slice();
   const combos = L.combos.map(c => ({ ...c, used: false }));
   const recalls = {};
   let introduced = 0, sinceCombo = 0, guard = 0;
   const emitPending = p => {
+    if (p.check) { push(stepCheck(A, p.check)); sinceCombo++; return; }
     if (p.combo) { push(stepSituation(A, p.combo)); sinceCombo = 0; return; }
     const it = ctx.item[p.id];
     if (p.review) { push(stepRecall(A, it, variant(it.id), "review")); sinceCombo++; return; }
@@ -172,14 +184,18 @@ export function buildLesson(ctx, lessonId, reviewIds = [], o = {}) {
     recalls[it.id] = (recalls[it.id] || 0) + 1; sinceCombo++;
     if (p.stage + 1 < INTERVALS.length) pending.push({ id: it.id, due: t + INTERVALS[p.stage + 1], stage: p.stage + 1 });
   };
-  const emitCombo = c => { c.used = true; push(stepSituation(A, c)); sinceCombo = 0; pending.push({ combo: c, due: t + 240 }); };
+  const emitCombo = c => { c.used = true; push(stepSituation(A, c, true)); sinceCombo = 0; if (!L.story) pending.push({ combo: c, due: t + 240 }); };   // story lessons play each situation once, to keep their length down
   while (guard++ < 500) {
     pending.sort((a, b) => a.due - b.due);
     if (pending.length && pending[0].due <= t + 6) { emitPending(pending.shift()); continue; }
     const ready = combos.find(c => !c.used && introduced >= c.after && (recalls[L.items[c.after - 1].id] || 0) >= 1);
     if (ready && sinceCombo >= 3) { emitCombo(ready); continue; }
     if (news.length) {
-      const it = ctx.item[news.shift().id]; push(stepNew(A, it)); introduced++; sinceCombo++;
+      const it = ctx.item[news.shift().id];
+      const rule = (L.rules || []).find(r => r.before === it.id);
+      if (rule) { push(stepRule(A, rule)); if (rule.check) pending.push({ check: rule, due: t + 210 }); }
+      if (L.bridges && L.bridges[it.id]) push(stepTalk(A, L.bridges[it.id]));
+      push(stepNew(A, it)); introduced++; sinceCombo++;
       pending.push({ id: it.id, due: t + INTERVALS[0], stage: 0 });
       continue;
     }
@@ -190,6 +206,7 @@ export function buildLesson(ctx, lessonId, reviewIds = [], o = {}) {
     break;
   }
   roleplaySteps(A, L).forEach(push);
+  if (L.outro) push(stepTalk(A, L.outro));
   const last = L.order === ctx.lessons.length - 1;
   push({ kind: "talk", atoms: [A.en(last ? T.endLast : T.endNext)] });
   return steps;
@@ -208,6 +225,9 @@ export function buildReview(ctx, ids, doneLessonIds = [], o = {}) {
     if (k % 4 === 3 && sits.length) steps.push(stepSituation(A, sits.shift()));
   });
   sits.forEach(c => steps.push(stepSituation(A, c)));
+  // two rule checks from finished lessons
+  const checks = doneLessonIds.flatMap(id => (ctx.byId[id] && ctx.byId[id].rules || []).filter(r => r.check));
+  for (let k = 0; k < 2 && checks.length; k++) steps.push(stepCheck(A, checks.splice(Math.floor(rnd() * checks.length), 1)[0]));
   steps.push({ kind: "talk", atoms: [A.en(T.reviewEnd)] });
   return steps;
 }
@@ -225,7 +245,9 @@ export function allLines(ctx) {
       add(L.id, stepNew(A, it).atoms);
       [0, 1, 2, 3].forEach(st => add(L.id, stepRecall(A, it, st).atoms));
     });
-    L.combos.forEach(c => add(L.id, stepSituation(A, c).atoms));
+    L.combos.forEach(c => add(L.id, stepSituation(A, c, true).atoms));
+    (L.rules || []).forEach(r => { add(L.id, stepRule(A, r).atoms); if (r.check) add(L.id, stepCheck(A, r).atoms); });
+    [L.opening, L.outro, ...Object.values(L.bridges || {})].forEach(p => add(L.id, noteAtoms(A, p)));
   }
   return [...out.values()];
 }

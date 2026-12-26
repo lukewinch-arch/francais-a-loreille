@@ -196,3 +196,11 @@ select{font:inherit;font-size:16px;background:var(--night);color:var(--chalk);bo
 .pill.right{background:var(--frame)}.pill.close{background:var(--signal);color:var(--night)}.pill.wrong{background:var(--bad);color:var(--night)}
 #dCoach{align-self:flex-start}
 details.later{margin-top:6px}
+
+/* Rules */
+.rule{background:var(--enamel);border-radius:10px;padding:12px 14px;margin-top:8px;font-size:15px}
+.rule b{color:var(--chalk);font-size:16px}
+.rule p{margin:4px 0 0}
+.rule ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:2px}
+.rule .r-fr{color:var(--chalk);font-weight:700;margin-right:4px}
+.rule .r-watch{color:var(--signal)}

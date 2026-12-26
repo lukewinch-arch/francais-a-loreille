@@ -91,6 +91,8 @@ def main():
     if "--improve" in sys.argv:
         return improve(tries=int(os.environ.get("TRIES", "8")))
     lines = json.loads(subprocess.run(["node", str(ROOT / "tools" / "lines.mjs")], capture_output=True, check=True).stdout)
+    if os.environ.get("PACK"):                                      # check one lesson's clips only, e.g. PACK=f5
+        lines = [l for l in lines if l["pack"] == os.environ["PACK"]]
     only = sys.argv[1] if len(sys.argv) > 1 else None      # "fr" or "en" to check one language
     out = []
     for lang, voices in (("fr", ("a", "b")), ("en", ("en",))):

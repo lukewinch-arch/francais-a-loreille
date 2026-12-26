@@ -7,7 +7,7 @@ import { initCheck } from "./check.js";
 import { initCoach, startCoach } from "./coach.js";
 import * as voice from "./voice.js";
 
-export const APP_VERSION = "2.1.1";
+export const APP_VERSION = "2.2.0";
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -112,12 +112,24 @@ function renderHome() {
         });
         li.append(list);
       }
+      const rules = (ctx.course.rules || []).filter(r => r.unit === unit.id);
+      if (rules.length) {
+        const d = el("details", "u-can rules"); d.append(el("summary", null, `Rules (${rules.length})`));
+        rules.forEach(r => d.append(ruleCard(r))); li.append(d);
+      }
       if (planned.length) li.append(el("p", "soon", "À venir : " + planned.map(L => L.en).join(" · ")));
       ol.append(li);
     });
     root.append(ol);
   });
   renderOffline();
+}
+
+function ruleCard(r) {
+  const c = el("div", "rule"); c.append(el("b", null, r.title), el("p", null, r.text));
+  const ul = el("ul"); r.ex.forEach(([fr, en]) => { const li = el("li"); li.append(el("span", "r-fr", fr)); if (en) li.append(" " + en); ul.append(li); });
+  c.append(ul); if (r.watch) c.append(el("p", "r-watch", "Watch out: " + r.watch));
+  return c;
 }
 
 function renderOffline() {
@@ -222,7 +234,7 @@ function exitSession() {
 }
 
 /* ---------- player screen ---------- */
-const KIND = { dialogue: "Dialogue", talk: "", new: "Nouveau · new phrase", recall: "Rappel · recall", review: "Révision · review", situation: "Situation", roleplay: "À vous de jouer · your part" };
+const KIND = { dialogue: "Dialogue", talk: "", new: "Nouveau · new phrase", recall: "Rappel · recall", review: "Révision · review", situation: "Situation", rule: "La règle · rule", check: "La règle · rule check", roleplay: "À vous de jouer · your part" };
 const ICON_PLAY = '<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5l12 7.5-12 7.5z" fill="currentColor"/></svg>';
 const ICON_PAUSE = '<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1" fill="currentColor"/><rect x="14" y="4.5" width="4" height="15" rx="1" fill="currentColor"/></svg>';
 const CIRC = 590.6;
@@ -246,7 +258,7 @@ function renderTranscript(step, upTo) {
     if (a.t !== "en" && a.t !== "fr") return;
     if (a.inline) {
       let line = !a.first && tx.lastElementChild && tx.lastElementChild.classList.contains("mix") ? tx.lastElementChild : null;
-      if (!line) { line = el("p", "mix"); tx.append(line); } else line.append(" ");
+      if (!line) { line = el("p", "mix"); tx.append(line); } else line.append(a.t === "en" && /^[A-Z]/.test(a.text) && !/[.?!:,]\s*$/.test(line.textContent) ? ". " : " ");
       line.append(el("span", a.t === "fr" ? "f" : null, a.text));
     } else if (a.t === "en") tx.append(el("p", "en", a.text));
     else if (showFr) { const p = el("p", "fr", a.text); if (a.tr) p.append(el("small", null, a.tr)); tx.append(p); }

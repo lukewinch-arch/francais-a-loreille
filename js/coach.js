@@ -72,6 +72,8 @@ function renderResult(r) {
   $("#kBandEn").textContent = { right: "Right", close: "Close: check the marked words", wrong: "Not yet: listen to Pierre and try again" }[r.band];
   const fr = $("#kFr"); fr.innerHTML = "";
   r.words.forEach((w, i) => { if (i) fr.append(" "); fr.append(el("span", "w-" + w.state, w.text)); });
+  const rule = r.band !== "right" && env.ctx.rule[env.ctx.item[S.ids[S.i]].rule];
+  $("#kRule").hidden = !rule; $("#kRule").textContent = rule ? `Rule: ${rule.title}. ${rule.text}` : "";
   $("#kHeard").textContent = r.heard ? `“${r.heard}”` : "nothing";
   $("#kAgain").hidden = false; $("#kModel").hidden = false; $("#kMine").hidden = !S.mine;
   $("#kNext").textContent = S.i + 1 < S.ids.length ? "Next" : "Finish";

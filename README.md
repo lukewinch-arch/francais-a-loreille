@@ -6,7 +6,7 @@ French out loud in the pause, then hear the model answer. Lessons play with the 
 **App:** https://lukewinch-arch.github.io/francais-a-loreille/
 
 The course follows the CEFR. Each level is a line (Ligne A1, Ligne A2, Ligne B1), each unit a
-station. Available so far: the A1 unit (4 lessons) and six A2 lessons. B1 is outlined; B2 comes later.
+station. Available so far: the first A1 unit (5 lessons) and six A2 lessons. B1 is outlined; B2 comes later.
 
 **Voice Coach** (screen on, at home): you see an English phrase, say the French, and get a score
 out of 100 with the words to fix marked, then hear Pierre's model. Replaying your own attempt is optional and
@@ -55,6 +55,14 @@ Font License.
 
 Voices are synthetic: Emma (Kokoro, English narrator), Pierre and Jessica (Piper
 `fr_FR-upmc-medium`, French).
+
+## Story lessons and rules
+
+`f5` (A1.1 lesson 5) is the pattern for new lessons. On top of the usual fields a lesson can have
+`story`, `opening`, `roleplay` and `outro` (spoken narration), `bridges` (a line before a phrase) and
+`rules` (each has `say`, new sentences to work out in `tries`, and a later `check`). A phrase can have its own
+`intro`, four `prompts` (one per recall) and a `rule` id, shown in Voice Coach when it is missed.
+The full rules list is `rules` in `course.json`, shown under each unit in the app.
 
 ## Changing content
 
