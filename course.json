@@ -14952,8 +14952,522 @@
        ]
       },
       {
+       "id": "a21-4",
+       "fr": "Les invitations",
        "en": "Invitations",
-       "planned": true
+       "place": "Nottingham",
+       "scene": "Your phone's ringing. It's Lucie, who's moved to Nottingham for work, and she'd like you to come to dinner.",
+       "story": [
+        "Lucie's a lovely person. She'll give you her last crisp. But you've been on a picnic with her, and you know what she's like in a kitchen. So when she says Saturday night, you've got about two seconds to decide. Listen to how you wriggle, and see if you can tell what changes your mind."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Salut Luke ! Tu es libre samedi soir ?",
+         "Hi Luke! Are you free on Saturday evening?"
+        ],
+        [
+         "you",
+         "Samedi ? Euh... pourquoi ?",
+         "Saturday? Er... why?"
+        ],
+        [
+         "them",
+         "Ça te dit de venir dîner ?",
+         "Do you fancy coming for dinner?"
+        ],
+        [
+         "you",
+         "Je suis désolé, je ne peux pas. J'ai déjà quelque chose.",
+         "I'm sorry, I can't. I've already got something on."
+        ],
+        [
+         "them",
+         "Ah, dommage. C'est ma mère qui fait la cuisine.",
+         "Oh, what a shame. My mum's doing the cooking."
+        ],
+        [
+         "you",
+         "Ta mère ? Elle est là ?",
+         "Your mum? Is she here?"
+        ],
+        [
+         "them",
+         "Oui ! Elle fait son bœuf bourguignon.",
+         "Yes! She's making her beef bourguignon."
+        ],
+        [
+         "you",
+         "Ah. Attends... Samedi, c'est bon !",
+         "Ah. Wait... Saturday's fine!"
+        ],
+        [
+         "them",
+         "Super ! On mange vers huit heures.",
+         "Great! We're eating around eight."
+        ],
+        [
+         "you",
+         "Bonne idée. Qu'est-ce que j'apporte ?",
+         "Good idea. What shall I bring?"
+        ],
+        [
+         "them",
+         "Le couteau !",
+         "The knife!"
+        ]
+       ],
+       "opening": [
+        "So it wasn't you, Lucie. It was the thought of the cooking. By the end of this lesson, you'll be able to invite people, accept, say no without hurting anyone, and change your mind at speed. Your phone's buzzing. Here we go."
+       ],
+       "items": [
+        {
+         "id": "a21-4a",
+         "fr": "Tu es libre samedi soir ?",
+         "en": "Are you free on Saturday evening?",
+         "build": [
+          "samedi soir ?",
+          "libre samedi soir ?"
+         ],
+         "intro": "This is how it always begins. Be careful when you hear it. Are you free on Saturday evening?",
+         "note": [
+          {
+           "fr": "Libre"
+          },
+          "was for a seat at the café. It works for people as well. And there's no word for on. Just",
+          {
+           "fr": "samedi soir"
+          }
+         ],
+         "rule": "every-day",
+         "ask": "Ask her if she's free on Saturday evening.",
+         "prompts": [
+          "You've got two tickets. Ask Lucie if she's free on Saturday evening.",
+          null,
+          "How do you ask a friend: are you free on Saturday evening?",
+          "You need somebody to help you move a piano. Start gently. Are they free on Saturday evening?"
+         ],
+         "orders": [
+          "samedi soir tu es libre"
+         ]
+        },
+        {
+         "id": "a21-4b",
+         "fr": "Ça te dit de venir dîner ?",
+         "en": "Do you fancy coming for dinner?",
+         "build": [
+          "venir dîner ?",
+          "de venir dîner ?"
+         ],
+         "intro": "And here comes the real question. Do you fancy coming for dinner?",
+         "note": [
+          "It says to you, to come to dine? It's friendly, it's light, and it's easy to say no to. Well, fairly easy."
+         ],
+         "rule": "fancy",
+         "ask": "Ask her if she fancies coming for dinner.",
+         "prompts": [
+          "Now you're the one with a full fridge. Ask Lucie if she fancies coming for dinner.",
+          null,
+          "How do you ask a friend: do you fancy coming for dinner?",
+          "You've made far too much curry. Ring your friend, and ask if he fancies coming for dinner."
+         ]
+        },
+        {
+         "id": "a21-4c",
+         "fr": "Bonne idée !",
+         "en": "Good idea!",
+         "intro": "If you'd like to go, it's simple. Good idea!",
+         "note": [
+          {
+           "fr": "Une idée"
+          },
+          "is feminine, so it's",
+          {
+           "fr": "bonne"
+          },
+          "And the two words slide together:",
+          {
+           "fr": "bonne idée"
+          }
+         ],
+         "prompts": [
+          "Dinner? By the canal? Good idea!",
+          "Say: good idea!",
+          "How do you say: good idea?",
+          "Somebody suggests stopping for an ice cream. Good idea!"
+         ]
+        },
+        {
+         "id": "a21-4d",
+         "fr": "Je suis désolé, je ne peux pas.",
+         "en": "I'm sorry, I can't.",
+         "build": [
+          "je ne peux pas",
+          "désolé, je ne peux pas"
+         ],
+         "intro": "And if you wouldn't like to go? I'm sorry, I can't.",
+         "note": [
+          "Two sentences you know already, joined together. It's polite, it's firm, and you don't have to explain."
+         ],
+         "rule": "not",
+         "ask": "Tell her you're sorry, you can't.",
+         "prompts": [
+          "It's Lucie, and she's cooking. You're sorry, you can't.",
+          null,
+          "How do you say: I'm sorry, I can't?",
+          "Your neighbour's asking for help with his loft, on the day of the final. You're sorry, you can't."
+         ],
+         "orders": []
+        },
+        {
+         "id": "a21-4e",
+         "fr": "J'ai déjà quelque chose.",
+         "en": "I've already got something on.",
+         "build": [
+          "quelque chose",
+          "déjà quelque chose"
+         ],
+         "intro": "A small excuse helps. This one's perfect, because it doesn't actually say anything. I've already got something on.",
+         "note": [
+          {
+           "fr": "Déjà"
+          },
+          "is already.",
+          {
+           "fr": "Quelque chose"
+          },
+          "is something. Nobody can ask you what, without being rude."
+         ],
+         "ask": "Tell her you've already got something on.",
+         "prompts": [
+          "She's asking about Saturday. You've already got something on.",
+          null,
+          "How do you say: I've already got something on?",
+          "The choir's looking for new members, and practice is on Tuesdays. You've already got something on."
+         ]
+        },
+        {
+         "id": "a21-4f",
+         "fr": "Une autre fois, peut-être.",
+         "en": "Another time, maybe.",
+         "build": [
+          "peut-être",
+          "autre fois, peut-être"
+         ],
+         "intro": "Then you leave the door open. But only a crack. Another time, maybe.",
+         "note": [
+          {
+           "fr": "Une fois"
+          },
+          "is a time, as in once, twice, three times.",
+          {
+           "fr": "Peut-être"
+          },
+          "is maybe. It looks like can be."
+         ],
+         "prompts": [
+          "Let her down gently. Another time, maybe.",
+          "Say: another time, maybe.",
+          "How do you say: another time, maybe?",
+          "The man at the door's selling double glazing. Another time, maybe."
+         ],
+         "orders": [
+          "peut-être une autre fois"
+         ],
+         "decoys": [
+          [
+           "temps",
+           "Temps is time on a clock. A time, as in once or twice, is une fois."
+          ]
+         ]
+        },
+        {
+         "id": "a21-4g",
+         "fr": "Qu'est-ce que j'apporte ?",
+         "en": "What shall I bring?",
+         "build": [
+          "j'apporte ?"
+         ],
+         "intro": "But then she mentions her mother, and suddenly you're free. What shall I bring?",
+         "note": [
+          "No word for shall. It's just: what do I bring?",
+          {
+           "fr": "J'apporte"
+          },
+          "from",
+          {
+           "fr": "apporter"
+          },
+          "to bring."
+         ],
+         "rule": "soon-present",
+         "ask": "Ask what you should bring.",
+         "prompts": [
+          "You're going! Ask Lucie what you should bring.",
+          null,
+          "How do you ask: what shall I bring?",
+          "Your friends are having a barbecue. Ask what you should bring."
+         ]
+        },
+        {
+         "id": "a21-4h",
+         "fr": "J'apporte le dessert.",
+         "en": "I'll bring dessert.",
+         "build": [
+          "le dessert"
+         ],
+         "intro": "She says you don't need to bring a thing. Never believe that. I'll bring dessert.",
+         "note": [
+          "The plain present again. I bring the dessert. When you're offering, that's all it takes."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell her you'll bring dessert.",
+         "prompts": [
+          "Offer to do something. You'll bring dessert.",
+          null,
+          "How do you say: I'll bring dessert?",
+          "Everyone's dividing up the jobs for the picnic. Quick, before somebody gives you the salad. You'll bring dessert."
+         ]
+        },
+        {
+         "id": "a21-4i",
+         "fr": "On arrive vers huit heures.",
+         "en": "We'll be there around eight.",
+         "build": [
+          "vers huit heures"
+         ],
+         "intro": "She needs to know when to put the beef on. We'll be there around eight.",
+         "note": [
+          {
+           "fr": "Vers"
+          },
+          "is towards, or around. If a French person says eight, they mean ten past. So",
+          {
+           "fr": "vers huit heures"
+          },
+          "could be anything."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell her we'll be there around eight.",
+         "prompts": [
+          "What time? We'll be there around eight.",
+          null,
+          "How do you say: we'll be there around eight?",
+          "You're stuck behind a tractor. Ring the restaurant. We'll be there around eight."
+         ],
+         "orders": [
+          "vers huit heures on arrive"
+         ]
+        },
+        {
+         "id": "a21-4j",
+         "fr": "Merci pour l'invitation.",
+         "en": "Thanks for the invitation.",
+         "build": [
+          "pour l'invitation"
+         ],
+         "intro": "And as you leave, a little bit rounder than when you came: thanks for the invitation.",
+         "note": [
+          {
+           "fr": "Une invitation"
+          },
+          "I O N, so it's feminine, and you got it for free."
+         ],
+         "rule": "ion-words",
+         "ask": "Thank her for the invitation.",
+         "prompts": [
+          "It's midnight, and you're putting on your coat. Thanks for the invitation.",
+          null,
+          "How do you say: thanks for the invitation?",
+          "A card's come through the door, for a wedding in Lyon. Ring them up. Thanks for the invitation."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "fancy",
+         "before": "a21-4c",
+         "say": [
+          "If you'd like to invite someone, without making it sound like a summons, this is the phrase.",
+          {
+           "fr": "Ça te dit"
+          },
+          "it speaks to you.",
+          {
+           "fr": "Ça te dit de venir ?"
+          },
+          "Then",
+          {
+           "fr": "de"
+          },
+          "and the whole verb. You can use it for anything: a film, a run, a sandwich. If there are two of them, or you're being polite, it's",
+          {
+           "fr": "ça vous dit"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To go is",
+            {
+             "fr": "aller"
+            },
+            "It starts with a vowel, so watch the",
+            {
+             "fr": "de"
+            },
+            "Ask a friend: do you fancy going to the cinema?"
+           ],
+           "fr": "Ça te dit d'aller au cinéma ?"
+          },
+          {
+           "en": [
+            "Now to two people. To eat outside is",
+            {
+             "fr": "manger dehors"
+            },
+            "Do you fancy eating outside?"
+           ],
+           "fr": "Ça vous dit de manger dehors ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To have a drink is",
+           {
+            "fr": "boire un verre"
+           },
+           "Ask a friend: do you fancy having a drink?"
+          ],
+          "fr": "Ça te dit de boire un verre ?"
+         }
+        },
+        {
+         "id": "soon-present",
+         "before": "a21-4i",
+         "say": [
+          "In English, we're forever saying will and shall. I'll bring this, I'll call you, I'll be there. French doesn't bother. If it's soon, or it's settled, the plain present does the job.",
+          {
+           "fr": "J'apporte le dessert"
+          },
+          "I bring the dessert.",
+          {
+           "fr": "On arrive à huit heures"
+          },
+          "we arrive at eight. So don't go hunting for a word for will."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To call is",
+            {
+             "fr": "appeler"
+            },
+            "and I call you is",
+            {
+             "fr": "je t'appelle"
+            },
+            "Tell a friend: I'll call you tomorrow."
+           ],
+           "fr": "Je t'appelle demain."
+          },
+          {
+           "en": [
+            "To pay is",
+            {
+             "fr": "payer"
+            },
+            "There's a bill on the table. Say: I'll pay."
+           ],
+           "fr": "Je paie."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. No will. To start is",
+           {
+            "fr": "commencer"
+           },
+           "Say: we'll start tomorrow."
+          ],
+          "fr": "On commence demain."
+         }
+        }
+       ],
+       "bridges": {
+        "a21-4g": [
+         "You've said no, twice, very nicely. And then you smell the beef."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your friend's standing in the rain, outside a warm-looking pub.",
+         "cue": "Ça te dit de boire un verre ?",
+         "prompt": "Good idea! And you're paying.",
+         "fr": "Bonne idée ! C'est moi qui paie.",
+         "cheer": "Now you're the one with the good ideas.",
+         "also": [
+          "Bonne idée ! Je paie."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A woman you met once, at a conference, has just rung you.",
+         "cue": "Je joue du trombone samedi. Vous venez ?",
+         "prompt": "Oh dear. You're sorry, you can't. You've already got something on.",
+         "fr": "Je suis désolé, je ne peux pas. J'ai déjà quelque chose.",
+         "also": [
+          "Désolé, je ne peux pas. J'ai déjà quelque chose.",
+          "Je suis désolé, je ne peux pas, j'ai déjà quelque chose."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your colleague's just had some news.",
+         "cue": "J'ai une nouvelle terrasse ! On fait une fête samedi !",
+         "prompt": "Good idea! Ask what you should bring.",
+         "fr": "Bonne idée ! Qu'est-ce que j'apporte ?",
+         "also": [
+          "Super ! Qu'est-ce que j'apporte ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Lucie's mother has taken the phone.",
+         "cue": "Alors, vous arrivez à quelle heure ?",
+         "prompt": "We'll be there around eight. And you'll bring dessert.",
+         "fr": "On arrive vers huit heures. J'apporte le dessert.",
+         "also": [
+          "On arrive vers huit heures, et j'apporte le dessert.",
+          "Vers huit heures. J'apporte le dessert."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "It's one in the morning. Your hosts are yawning, but very politely.",
+         "cue": "Déjà ? Vous partez déjà ?",
+         "prompt": "Yes, you go to bed early. Thank them for the invitation.",
+         "fr": "Oui, je me couche tôt. Merci pour l'invitation.",
+         "cheer": "One in the morning. Early, for France.",
+         "also": [
+          "Oui. Je me couche tôt. Merci pour l'invitation !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right. The phone's ringing, and it's Lucie. You don't know about her mother yet, remember. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Nicely done. You said no, you said yes, and you've got beef on Saturday. Two rules to keep. One: to invite a friend, it's",
+        {
+         "fr": "ça te dit de"
+        },
+        "and the whole verb. And two: for something soon, or something settled, just use the present.",
+        {
+         "fr": "J'apporte le dessert"
+        }
+       ]
       },
       {
        "en": "Numbers, dates and the phone",
@@ -18925,6 +19439,106 @@
    ]
   },
   {
+   "id": "fancy",
+   "unit": "A2.1",
+   "title": "Do you fancy...? Ça te dit de",
+   "text": "Ça te dit de venir ? To a friend. Politely: ça vous dit de venir ?",
+   "ex": [
+    [
+     "ça te dit ?",
+     "do you fancy it?"
+    ],
+    [
+     "ça te dit de venir ?",
+     "do you fancy coming?"
+    ],
+    [
+     "ça vous dit de manger dehors ?",
+     "do you fancy eating outside?"
+    ]
+   ],
+   "watch": "Then the whole verb. On its own, ça te dit ? just means do you fancy it?",
+   "quick": [
+    {
+     "q": "Ça te dit de ___ ?",
+     "en": "Do you fancy coming?",
+     "opts": [
+      "venir",
+      "viens",
+      "venez"
+     ],
+     "why": "After ça te dit de, the whole verb."
+    },
+    {
+     "q": "Ça ___ dit de manger ici ?",
+     "en": "Do you fancy eating here? (to a couple)",
+     "opts": [
+      "vous",
+      "te",
+      "me"
+     ],
+     "why": "There are two of them, so vous."
+    },
+    {
+     "q": "Ça te dit ___ aller au cinéma ?",
+     "en": "Do you fancy going to the cinema?",
+     "opts": [
+      "d'",
+      "de",
+      "à"
+     ],
+     "why": "De joins on to the vowel: d'aller."
+    }
+   ]
+  },
+  {
+   "id": "soon-present",
+   "unit": "A2.1",
+   "title": "The plain present does for soon",
+   "text": "J'apporte le dessert: I'll bring dessert. If it's settled, you don't need going to.",
+   "ex": [
+    [
+     "j'arrive demain",
+     "I'm arriving tomorrow"
+    ],
+    [
+     "je t'appelle ce soir",
+     "I'll call you this evening"
+    ],
+    [
+     "on mange à huit heures",
+     "we're eating at eight"
+    ]
+   ],
+   "watch": "Add a time and it's quite clear: j'arrive demain.",
+   "quick": [
+    {
+     "q": "I'll bring the wine.",
+     "opts": [
+      "J'apporte le vin.",
+      "Je vais j'apporte le vin."
+     ],
+     "why": "The plain present is enough."
+    },
+    {
+     "q": "We'll be there tomorrow.",
+     "opts": [
+      "On arrive demain.",
+      "On arrive hier."
+     ],
+     "why": "Present, plus the time."
+    },
+    {
+     "q": "I'll do it!",
+     "opts": [
+      "Je le fais !",
+      "Je faire !"
+     ],
+     "why": "Offering on the spot takes the present."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -19166,7 +19780,9 @@
    "sport": "sport",
    "ballon": "ball",
    "score": "score",
-   "mur": "wall"
+   "mur": "wall",
+   "dessert": "dessert",
+   "dîner": "dinner"
   },
   "f": {
    "baguette": "baguette",
@@ -19288,7 +19904,12 @@
    "grand-mère": "grandmother",
    "natation": "swimming",
    "fois": "time",
-   "balle": "ball"
+   "balle": "ball",
+   "idée": "idea",
+   "invitation": "invitation",
+   "excuse": "excuse",
+   "soirée": "evening",
+   "fleur": "flower"
   }
  }
 }
