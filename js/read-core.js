@@ -107,8 +107,8 @@ export function swaps(ix, toks) {
       if (row) NEAR[s.p].forEach(p => { if (row[p] !== x) add(i, row[p], `${cap} goes with ${x}.`, "person"); });
       else if (s.p === 4 && /ez$/.test(x) && OTHER_EZ.test(x)) add(i, x.slice(0, -2) + "ons", `Vous goes with ${x}. The -ons ending belongs to nous.`, "person");
       else if (s.p === 4 && /ez$/.test(x)) { add(i, x.slice(0, -2) + "er", `Vous goes with ${x}, ending in -ez. ${x.charAt(0).toUpperCase() + x.slice(1, -2)}er is the whole verb.`, "person"); if (!SHIFTS.test(x)) add(i, x.slice(0, -1), `Vous goes with ${x}, ending in -ez.`, "person"); }
-      else if (s.p === 0 && /e$/.test(x) && !OBJ.has(x)) { if (!/ll?e$|è.e$/.test(x) || /aille$|eille$/.test(x)) add(i, x + "z", `Je goes with ${x}. The -ez ending belongs to vous.`, "person"); add(i, x + "s", `Je goes with ${x}. The -es ending belongs to tu.`, "person"); }
-      else if (s.p === 2 && /e$/.test(x) && !OBJ.has(x) && (!/ll?e$|è.e$/.test(x) || /aille$|eille$/.test(x))) add(i, x + "z", `${cap} goes with ${x}. The -ez ending belongs to vous.`, "person");
+      else if (s.p === 0 && /e$/.test(x) && !OBJ.has(x)) { if (!/ll?e$|è.e$|[oau]ie$/.test(x) || /aille$|eille$/.test(x)) add(i, x + "z", `Je goes with ${x}. The -ez ending belongs to vous.`, "person"); add(i, x + "s", `Je goes with ${x}. The -es ending belongs to tu.`, "person"); }
+      else if (s.p === 2 && /e$/.test(x) && !OBJ.has(x) && (!/ll?e$|è.e$|[oau]ie$/.test(x) || /aille$|eille$/.test(x))) add(i, x + "z", `${cap} goes with ${x}. The -ez ending belongs to vous.`, "person");
     } else if (x === "est" && prev && !(prev in PERSON)) add(i, "es", "Es only goes with tu.", "person");
     // tu / vous
     if (x === "vous" && YOU.vous.test(next)) add(i, "tu", `${next.charAt(0).toUpperCase() + next.slice(1)} is the vous form.`, "person");
@@ -178,7 +178,7 @@ export function accepted(it, tiles) {
       todo.push([a[at], ...rest], [...rest, a[at]]);
       const m = rest.findIndex(t => MODAL.test(t)); if (m >= 0) { const k = /^(vous|on)$/i.test(rest[m + 1] || "") ? m + 2 : m + 1; todo.push([...rest.slice(0, k), a[at], ...rest.slice(k)]); }
     }
-    if (/\?\s*$/.test(it.fr) && !a.slice(2).some(t => /^(d')?(où|quel|quelle|quels|quelles|combien|comment|quand|pourquoi|qui|quoi|qu'est-ce)$/i.test(t))) {   // Vous habitez où ? can't start with its verb
+    if (/\?\s*$/.test(it.fr) && (a[0] === tiles[0] || a.at(-1) === SVP) && !a.slice(2).some(t => /^(d')?(où|quel|quelle|quels|quelles|combien|comment|quand|pourquoi|qui|quoi|qu'est-ce)$/i.test(t))) {   // Vous habitez où ? can't start with its verb
       const p = a[0].toLowerCase(), v = a[1] || "";
       if ((p === "vous" && /(ez|êtes|faites)$/.test(v)) || (p === "tu" && /[sx]$/.test(v)) || (p === "on" && v === "peut")) todo.push([v, a[0], ...a.slice(2)]);
     }

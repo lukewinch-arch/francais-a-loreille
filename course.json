@@ -22,7 +22,8 @@
    "vous": "voo",
    "Cévennes": "Say-venn",
    "Odile": "Ohdeel",
-   "Dordogne": "Dordoyn"
+   "Dordogne": "Dordoyn",
+   "Vercors": "Vaircor"
   }
  },
  "levels": [
@@ -2422,8 +2423,501 @@
        ]
       },
       {
+       "id": "a12-3",
+       "fr": "L'âge et les grands nombres",
        "en": "Age and bigger numbers",
-       "planned": true
+       "place": "the Vercors",
+       "scene": "You're in a village hall in the Vercors on a Sunday morning, collecting your number for a trail race.",
+       "story": [
+        "You've trained for this one. You've got the shoes, you've got the bananas, and all you need is a number. But the woman at the desk wants your age first, and your numbers aren't quite awake yet. Listen carefully to what you tell her. Then listen for what happens next."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! Quel âge avez-vous ?",
+         "Hello! How old are you?"
+        ],
+        [
+         "you",
+         "J'ai soixante-quinze ans.",
+         "I'm seventy-five."
+        ],
+        [
+         "them",
+         "Soixante-quinze ? Bravo, monsieur !",
+         "Seventy-five? Well done, sir!"
+        ],
+        [
+         "you",
+         "Oh, pardon ! Il y a une erreur. J'ai trente-cinq ans.",
+         "Oh, sorry! There's a mistake. I'm thirty-five."
+        ],
+        [
+         "them",
+         "Ah, d'accord ! Voici votre numéro.",
+         "Ah, right! Here's your number."
+        ],
+        [
+         "you",
+         "Merci. Mon numéro, c'est le soixante-douze.",
+         "Thanks. My number is seventy-two."
+        ],
+        [
+         "them",
+         "Voilà. Il y a cent coureurs aujourd'hui.",
+         "That's it. There are a hundred runners today."
+        ],
+        [
+         "you",
+         "La course commence à quelle heure ?",
+         "What time does the race start?"
+        ],
+        [
+         "them",
+         "À neuf heures. C'est votre première course ici ?",
+         "At nine. Is it your first race here?"
+        ],
+        [
+         "you",
+         "Oui, c'est ma première course en France.",
+         "Yes, it's my first race in France."
+        ],
+        [
+         "them",
+         "Alors, bonne chance, jeune homme !",
+         "Good luck then, young man!"
+        ]
+       ],
+       "opening": [
+        "You told her you were seventy-five. She was very impressed. By the end of this lesson, your numbers will go all the way to a hundred, and you'll be in the right age group. Let's start with what she asked you."
+       ],
+       "items": [
+        {
+         "id": "a12-3a",
+         "fr": "Quel âge avez-vous ?",
+         "en": "How old are you?",
+         "build": [
+          "avez-vous ?",
+          "âge avez-vous ?"
+         ],
+         "intro": "It's the first thing on her form. How old are you?",
+         "note": [
+          "Word for word, that's: what age have you? Hold on to that word have. It's about to matter."
+         ],
+         "ask": "Ask, politely: how old are you?",
+         "prompts": [
+          "Put yourself on her side of the desk. Ask a runner how old he is.",
+          null,
+          "How do you ask, politely: how old are you?",
+          "A man of about eighty has just overtaken you. Ask him how old he is."
+         ]
+        },
+        {
+         "id": "a12-3b",
+         "fr": "J'ai trente-cinq ans.",
+         "en": "I'm thirty-five.",
+         "build": [
+          "trente-cinq ans"
+         ],
+         "intro": "And here's the answer you were looking for. I'm thirty-five.",
+         "note": [
+          "You don't say I am. You say I have, and then you count the years:",
+          {
+           "fr": "ans"
+          }
+         ],
+         "rule": "have-age",
+         "ask": "Tell her you're thirty-five.",
+         "prompts": [
+          "She's got her pen ready. Tell her you're thirty-five.",
+          null,
+          "How do you say: I'm thirty-five?",
+          "You're filling in a form at the doctor's. Say you're thirty-five."
+         ]
+        },
+        {
+         "id": "a12-3c",
+         "fr": "dix, vingt, trente, quarante, cinquante",
+         "en": "Ten, twenty, thirty, forty, fifty.",
+         "build": [
+          "quarante, cinquante",
+          "trente, quarante, cinquante"
+         ],
+         "intro": "Now let's sort out those numbers, so it never happens again. We'll go up in tens. Ten, twenty, thirty, forty, fifty.",
+         "note": [
+          "Once you know the tens, you just add the small ones on the end.",
+          {
+           "fr": "Trente-cinq"
+          },
+          "thirty-five."
+         ],
+         "prompts": [
+          "Count up in tens, from ten to fifty.",
+          "From ten to fifty, in tens.",
+          "How do you say: ten, twenty, thirty, forty, fifty?",
+          "You're counting out paper cups in stacks of ten. Go up to fifty."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "quatorze",
+           "Quatorze is fourteen. Forty is quarante."
+          ]
+         ]
+        },
+        {
+         "id": "a12-3d",
+         "fr": "soixante, soixante-dix, quatre-vingts",
+         "en": "Sixty, seventy, eighty.",
+         "build": [
+          "quatre-vingts",
+          "soixante-dix, quatre-vingts"
+         ],
+         "intro": "Up to sixty it's easy. Then the French got bored of inventing words, and started doing sums. Sixty, seventy, eighty.",
+         "note": [
+          "Seventy is sixty-ten. Eighty is four twenties. I'm not making this up."
+         ],
+         "rule": "seventy",
+         "prompts": [
+          "Carry on up, in tens. Sixty, seventy, eighty.",
+          "Say sixty, seventy, eighty.",
+          "How do you say: sixty, seventy, eighty?",
+          "You're reading out numbers at a raffle. Sixty, seventy, eighty."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "seize",
+           "Seize is sixteen. Sixty is soixante."
+          ]
+         ]
+        },
+        {
+         "id": "a12-3e",
+         "fr": "quatre-vingt-dix, cent",
+         "en": "Ninety, a hundred.",
+         "build": [
+          "cent"
+         ],
+         "intro": "And the last two. Ninety, a hundred.",
+         "note": [
+          "So ninety is four twenties, ten. After that,",
+          {
+           "fr": "cent"
+          },
+          "comes as a great relief."
+         ],
+         "rule": "seventy",
+         "prompts": [
+          "Finish the count. Ninety, a hundred.",
+          "Say ninety, then a hundred.",
+          "How do you say: ninety, a hundred?",
+          "You're counting down the last steps to a summit. Ninety, a hundred."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "sans",
+           "Sans means without. It sounds just like cent."
+          ]
+         ]
+        },
+        {
+         "id": "a12-3f",
+         "fr": "Mon numéro, c'est le soixante-douze.",
+         "en": "My number is seventy-two.",
+         "build": [
+          "c'est le soixante-douze"
+         ],
+         "intro": "She's handed you a square of paper and four safety pins. My number is seventy-two.",
+         "note": [
+          "Sixty, twelve. You've got to do the sum before you can pin it on."
+         ],
+         "rule": "seventy",
+         "ask": "Tell her your number is seventy-two.",
+         "prompts": [
+          "She wants to check. Tell her your number is seventy-two.",
+          null,
+          "How do you say: my number is seventy-two?",
+          "You're picking up your bag after the race. Tell them your number is seventy-two."
+         ],
+         "orders": [
+          "c'est le soixante-douze mon numéro"
+         ]
+        },
+        {
+         "id": "a12-3g",
+         "fr": "Il y a cent coureurs.",
+         "en": "There are a hundred runners.",
+         "build": [
+          "cent coureurs"
+         ],
+         "intro": "You look round the hall. It's all beards and calf muscles. There are a hundred runners.",
+         "note": [
+          {
+           "fr": "Un coureur"
+          },
+          "is a runner. It comes from the same place as",
+          {
+           "fr": "courir"
+          }
+         ],
+         "ask": "Say that there are a hundred runners.",
+         "prompts": [
+          "How busy is it? There are a hundred runners.",
+          null,
+          "How do you say: there are a hundred runners?",
+          "The baker asks why it's so noisy. Tell her there are a hundred runners."
+         ]
+        },
+        {
+         "id": "a12-3h",
+         "fr": "La course commence à neuf heures.",
+         "en": "The race starts at nine.",
+         "build": [
+          "à neuf heures",
+          "commence à neuf heures"
+         ],
+         "intro": "You've got just enough time for one more banana. The race starts at nine.",
+         "note": [
+          "Listen to how",
+          {
+           "fr": "neuf"
+          },
+          "changes before",
+          {
+           "fr": "heures"
+          },
+          "The F turns into a V.",
+          {
+           "fr": "Neuf heures"
+          }
+         ],
+         "ask": "Say that the race starts at nine.",
+         "prompts": [
+          "Someone's still in bed. Tell him the race starts at nine.",
+          null,
+          "How do you say: the race starts at nine?",
+          "A woman wants to watch the race. Tell her it starts at nine: the race starts at nine."
+         ]
+        },
+        {
+         "id": "a12-3i",
+         "fr": "C'est ma première course en France.",
+         "en": "It's my first race in France.",
+         "build": [
+          "en France",
+          "course en France",
+          "première course en France"
+         ],
+         "intro": "You look a bit nervous, so you explain. It's my first race in France.",
+         "note": [
+          {
+           "fr": "Première"
+          },
+          "is first. For something masculine, the end drops off:",
+          {
+           "fr": "premier"
+          }
+         ],
+         "rule": "my-your",
+         "ask": "Tell her it's your first race in France.",
+         "prompts": [
+          "Why the nerves? Tell her it's your first race in France.",
+          null,
+          "How do you say: it's my first race in France?",
+          "The runner next to you asks if you've done this before. It's your first race in France."
+         ]
+        },
+        {
+         "id": "a12-3j",
+         "fr": "Il y a une erreur.",
+         "en": "There's a mistake.",
+         "build": [
+          "une erreur"
+         ],
+         "intro": "And finally, the sentence that saved your morning. There's a mistake.",
+         "note": [
+          "It's polite, because it doesn't say whose mistake it is. Very handy with bills."
+         ],
+         "ask": "Say there's a mistake.",
+         "prompts": [
+          "She's written seventy-five. Tell her there's a mistake.",
+          null,
+          "How do you say: there's a mistake?",
+          "They've charged you for three bottles of wine. You had one. Say there's a mistake."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "have-age",
+         "before": "a12-3c",
+         "say": [
+          "Let's stop there for a rule. In English, you are thirty-five. In French, you have thirty-five years.",
+          {
+           "fr": "J'ai trente-cinq ans"
+          },
+          "And it isn't only age. There's a little group of things that French people have, where we just are. You already know",
+          {
+           "fr": "j'ai faim"
+          },
+          "and",
+          {
+           "fr": "j'ai soif"
+          },
+          "Heat and cold work the same way."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Cold is",
+            {
+             "fr": "froid"
+            },
+            "You're standing on the start line in shorts. Say: I'm cold."
+           ],
+           "fr": "J'ai froid."
+          },
+          {
+           "en": [
+            "Hot is",
+            {
+             "fr": "chaud"
+            },
+            "Now ask a friend: are you hot?"
+           ],
+           "fr": "Tu as chaud ?"
+          }
+         ],
+         "check": {
+          "en": "Rule check. Is it I am, or I have? Tell someone you're forty.",
+          "fr": "J'ai quarante ans."
+         }
+        },
+        {
+         "id": "seventy",
+         "before": "a12-3f",
+         "say": [
+          "Right, the famous French numbers. From sixty, you're doing sums. Seventy is sixty plus ten:",
+          {
+           "fr": "soixante-dix"
+          },
+          "Eighty is four twenties:",
+          {
+           "fr": "quatre-vingts"
+          },
+          "And ninety is four twenties plus ten:",
+          {
+           "fr": "quatre-vingt-dix"
+          },
+          "So for seventy-five, you say sixty, fifteen.",
+          {
+           "fr": "Soixante-quinze"
+          },
+          "That's how you got into trouble at the desk."
+         ],
+         "tries": [
+          {
+           "en": [
+            "So work this one out. Eleven is",
+            {
+             "fr": "onze"
+            },
+            "How do you say: seventy-one? It's sixty and eleven."
+           ],
+           "fr": "soixante et onze"
+          },
+          {
+           "en": "Now eighty-two. That's four twenties, two.",
+           "fr": "quatre-vingt-deux"
+          }
+         ],
+         "check": {
+          "en": "Rule check. Four twenties, fifteen. How do you say: ninety-five?",
+          "fr": "quatre-vingt-quinze"
+         }
+        }
+       ],
+       "bridges": {
+        "a12-3f": [
+         "Right, that's the hard bit done. Back to the desk."
+        ],
+        "a12-3j": [
+         "Before you go and stretch, have another look at that form."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "At the hotel, a man is filling in a form for you.",
+         "cue": "Et vous avez quel âge, monsieur ?",
+         "prompt": "Tell him you're thirty-five.",
+         "fr": "J'ai trente-cinq ans.",
+         "also": [
+          "Trente-cinq ans."
+         ]
+        },
+        {
+         "after": 6,
+         "setup": "A volunteer is ticking off names on the start line. She shouts:",
+         "cue": "Votre numéro, s'il vous plaît ? Vite, vite !",
+         "prompt": "Tell her your number is seventy-two.",
+         "fr": "Mon numéro, c'est le soixante-douze.",
+         "cheer": "And you did the sum under pressure. Very good.",
+         "also": [
+          "C'est le soixante-douze.",
+          "Le soixante-douze."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "A tourist stops her car, and leans out of the window.",
+         "cue": "Qu'est-ce qui se passe ici ?",
+         "prompt": "Tell her there are a hundred runners, and the race starts at nine.",
+         "fr": "Il y a cent coureurs. La course commence à neuf heures.",
+         "also": [
+          "Il y a cent coureurs, et la course commence à neuf heures."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "You're lining up next to a runner who looks as if he's made of rope.",
+         "cue": "Alors, ça va ?",
+         "prompt": "Tell him you're well, and it's your first race in France.",
+         "fr": "Ça va bien. C'est ma première course en France.",
+         "also": [
+          "Oui, ça va. C'est ma première course en France.",
+          "Ça va, c'est ma première course en France.",
+          "Ça va bien, merci. C'est ma première course en France."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "At the finish, a woman hands you a medal.",
+         "cue": "Premier de la catégorie soixante-dix ans ! Bravo !",
+         "prompt": "Oh dear. Say there's a mistake. You're thirty-five.",
+         "fr": "Il y a une erreur. J'ai trente-cinq ans.",
+         "cheer": "Honest, too. You could have kept the medal.",
+         "also": [
+          "Pardon, il y a une erreur. J'ai trente-cinq ans."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, let's go back to that desk and do it properly. Well, nearly properly. You do still have to get your age wrong once. I'll give you a hint before each of your lines."
+       ],
+       "outro": [
+        "Well done. You can now count to a hundred, which is more than you managed at the desk. Two things to remember. One: in French you have your age, so it's",
+        {
+         "fr": "j'ai"
+        },
+        "and don't forget",
+        {
+         "fr": "ans"
+        },
+        "And two: from seventy upwards, do the sum."
+       ]
       },
       {
        "en": "Describing people",
@@ -4524,6 +5018,104 @@
    ]
   },
   {
+   "id": "have-age",
+   "unit": "A1.2",
+   "title": "Things you have, not things you are",
+   "text": "Age, hunger, thirst, heat and cold all take avoir: j'ai trente ans, j'ai faim, j'ai froid.",
+   "ex": [
+    [
+     "J'ai trente ans.",
+     "I'm thirty."
+    ],
+    [
+     "J'ai froid.",
+     "I'm cold."
+    ],
+    [
+     "Il a chaud.",
+     "He's hot."
+    ]
+   ],
+   "watch": "Say ans at the end. J'ai trente means I've got thirty of something.",
+   "quick": [
+    {
+     "q": "I'm forty.",
+     "opts": [
+      "J'ai quarante ans.",
+      "Je suis quarante.",
+      "Je suis quarante ans."
+     ],
+     "why": "French says I have forty years."
+    },
+    {
+     "q": "She's cold.",
+     "opts": [
+      "Elle a froid.",
+      "Elle est froid."
+     ],
+     "why": "Cold is something you have: elle a froid."
+    },
+    {
+     "q": "Are you hungry?",
+     "opts": [
+      "Vous avez faim ?",
+      "Vous êtes faim ?"
+     ],
+     "why": "Hunger is something you have: vous avez faim."
+    }
+   ]
+  },
+  {
+   "id": "seventy",
+   "unit": "A1.2",
+   "title": "Seventy to ninety-nine: do the sum",
+   "text": "70 is sixty-ten, 80 is four twenties, 90 is four-twenties-ten.",
+   "ex": [
+    [
+     "soixante-dix",
+     "70 (60 + 10)"
+    ],
+    [
+     "quatre-vingts",
+     "80 (4 x 20)"
+    ],
+    [
+     "quatre-vingt-dix",
+     "90 (80 + 10)"
+    ]
+   ],
+   "watch": "72 is soixante-douze: sixty, twelve.",
+   "quick": [
+    {
+     "q": "soixante-quinze",
+     "opts": [
+      "75",
+      "65",
+      "95"
+     ],
+     "why": "Sixty plus fifteen."
+    },
+    {
+     "q": "quatre-vingt-deux",
+     "opts": [
+      "82",
+      "42",
+      "92"
+     ],
+     "why": "Four twenties, plus two."
+    },
+    {
+     "q": "quatre-vingt-onze",
+     "opts": [
+      "91",
+      "81",
+      "71"
+     ],
+     "why": "Four twenties, plus eleven."
+    }
+   ]
+  },
+  {
    "id": "able-er",
    "unit": "A1.3",
    "title": "From -able to a verb",
@@ -4885,7 +5477,10 @@
    "poisson": "fish",
    "chien": "dog",
    "enfant": "child",
-   "fils": "son"
+   "fils": "son",
+   "numéro": "number",
+   "coureur": "runner",
+   "âge": "age"
   },
   "f": {
    "baguette": "baguette",
@@ -4935,7 +5530,9 @@
    "sœur": "sister",
    "mère": "mother",
    "photo": "photo",
-   "retraite": "retirement"
+   "retraite": "retirement",
+   "course": "race",
+   "erreur": "mistake"
   }
  }
 }
