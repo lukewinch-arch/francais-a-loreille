@@ -23204,8 +23204,559 @@
        ]
       },
       {
+       "id": "a24-4",
+       "fr": "La météo et les projets",
        "en": "Weather and plans",
-       "planned": true
+       "place": "Annecy",
+       "scene": "You and Isabelle have rented a boat for the day on the lake at Annecy. You're both standing at the window, looking at the lake.",
+       "story": [
+        "You can't see the lake. There's supposed to be a mountain behind it as well. You've been planning this for a month, there's a picnic in the fridge, and the boat's been paid for. Isabelle thinks that it's going to clear up. She's thought that since eight o'clock. Listen to the plans change, one by one."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Il va faire beau, tu crois ?",
+         "Do you think it's going to be nice?"
+        ],
+        [
+         "them",
+         "Ils annoncent de la pluie. Mais ça va s'arranger !",
+         "They're forecasting rain. But it'll clear up!"
+        ],
+        [
+         "you",
+         "Hier, il faisait meilleur. On change de programme ?",
+         "It was nicer yesterday. Shall we change the plan?"
+        ],
+        [
+         "them",
+         "Non ! On peut y aller quand même.",
+         "No! We can go anyway."
+        ],
+        [
+         "you",
+         "En bateau ? S'il y a un orage ?",
+         "In a boat? If there's a storm?"
+        ],
+        [
+         "them",
+         "Bon. Qu'est-ce qu'on fait, alors ?",
+         "Right. What shall we do, then?"
+        ],
+        [
+         "you",
+         "On pourrait aller au musée.",
+         "We could go to the museum."
+        ],
+        [
+         "them",
+         "C'est lundi. C'est fermé.",
+         "It's Monday. It's closed."
+        ],
+        [
+         "you",
+         "Tant pis. On reste ici, on mange le pique-nique.",
+         "Never mind. We'll stay here and eat the picnic."
+        ],
+        [
+         "them",
+         "Regarde ! Il y a du soleil !",
+         "Look! The sun's out!"
+        ],
+        [
+         "you",
+         "Non. C'est la lumière du frigo.",
+         "No. That's the light from the fridge."
+        ]
+       ],
+       "opening": [
+        "The fridge. She had her hat on and everything. By the end of this lesson, you'll be able to make a plan, drop it, and find a better one, and stay friends the whole time. So, go and stand by the window with Isabelle. Try to sound hopeful."
+       ],
+       "items": [
+        {
+         "id": "a24-4a",
+         "fr": "Il va faire beau, tu crois ?",
+         "en": "Do you think it's going to be nice?",
+         "build": [
+          "tu crois ?",
+          "faire beau, tu crois ?"
+         ],
+         "intro": "You can't see across the road. But you ask. Do you think it's going to be nice?",
+         "note": [
+          {
+           "fr": "Il va faire beau"
+          },
+          "it's going to be nice. And",
+          {
+           "fr": "tu crois ?"
+          },
+          "on the end, you think? It's a lovely lazy way to ask for an opinion."
+         ],
+         "rule": "going-to",
+         "ask": "Ask Isabelle if she thinks it's going to be nice.",
+         "prompts": [
+          "Look at that cloud. Ask Isabelle if she thinks it's going to be nice.",
+          null,
+          "How do you ask a friend: do you think it's going to be nice?",
+          "You're standing in a car park, holding a kite. Ask your friend if he thinks it's going to be nice."
+         ],
+         "orders": [
+          "tu crois il va faire beau"
+         ]
+        },
+        {
+         "id": "a24-4b",
+         "fr": "Ils annoncent de la pluie.",
+         "en": "They're forecasting rain.",
+         "build": [
+          "de la pluie",
+          "annoncent de la pluie"
+         ],
+         "intro": "She's got the forecast on her phone, and she's holding it a bit too close to her chest. They're forecasting rain.",
+         "note": [
+          "They're announcing some rain. Nobody ever says who they are.",
+          {
+           "fr": "La pluie"
+          },
+          "is feminine, so some rain is",
+          {
+           "fr": "de la pluie"
+          }
+         ],
+         "rule": "some",
+         "ask": "Say that they're forecasting rain.",
+         "prompts": [
+          "Read it out. They're forecasting rain.",
+          null,
+          "How do you say: they're forecasting rain?",
+          "Your neighbour's just hung out four loads of washing. They're forecasting rain."
+         ]
+        },
+        {
+         "id": "a24-4c",
+         "fr": "Ça va s'arranger.",
+         "en": "It'll sort itself out.",
+         "build": [
+          "va s'arranger"
+         ],
+         "intro": "But you've got to stay cheerful. It'll sort itself out.",
+         "note": [
+          {
+           "fr": "S'arranger"
+          },
+          "to arrange itself. It's for the weather, for arguments, and for flat-pack furniture. The French are very fond of it."
+         ],
+         "rule": "going-to",
+         "ask": "Tell her it'll sort itself out.",
+         "prompts": [
+          "Be the cheerful one. It'll sort itself out.",
+          null,
+          "How do you say: it'll sort itself out?",
+          "Your friend's had a row with his brother, about a lawnmower. It'll sort itself out."
+         ]
+        },
+        {
+         "id": "a24-4d",
+         "fr": "On peut y aller quand même.",
+         "en": "We can go anyway.",
+         "build": [
+          "quand même",
+          "y aller quand même"
+         ],
+         "intro": "She's not giving up that easily. We can go anyway.",
+         "note": [
+          {
+           "fr": "Quand même"
+          },
+          "anyway, all the same. You'll hear it on the end of nearly everything. And there's",
+          {
+           "fr": "y"
+          },
+          "for there, in front of its verb."
+         ],
+         "rule": "can",
+         "ask": "Tell her we can go anyway.",
+         "prompts": [
+          "It's only water. We can go anyway.",
+          null,
+          "How do you say: we can go anyway?",
+          "You've lost the tickets, but it's a very big stadium. We can go anyway."
+         ]
+        },
+        {
+         "id": "a24-4e",
+         "fr": "Il faisait meilleur hier.",
+         "en": "It was nicer yesterday.",
+         "build": [
+          "meilleur hier",
+          "faisait meilleur hier"
+         ],
+         "intro": "You can't help pointing out one small fact. It was nicer yesterday.",
+         "note": [
+          {
+           "fr": "Meilleur"
+          },
+          "is better. You can't say",
+          {
+           "fr": "plus bon"
+          },
+          "just as we don't say more good.",
+          {
+           "fr": "Il faisait"
+          },
+          "because it's how it was."
+         ],
+         "rule": "better-worse",
+         "ask": "Say that it was nicer yesterday.",
+         "prompts": [
+          "Yesterday you could see the mountains. It was nicer yesterday.",
+          null,
+          "How do you say, about the weather: it was nicer yesterday?",
+          "You've come out in your shorts, and you're already sorry. It was nicer yesterday."
+         ],
+         "orders": [
+          "hier il faisait meilleur"
+         ],
+         "decoys": [
+          [
+           "plus",
+           "Meilleur already means more good, so it never takes plus."
+          ],
+          [
+           "demain",
+           "Demain is tomorrow. Yesterday is hier."
+          ]
+         ]
+        },
+        {
+         "id": "a24-4f",
+         "fr": "On change de programme ?",
+         "en": "Shall we change the plan?",
+         "build": [
+          "de programme ?"
+         ],
+         "intro": "And then you say what you're both thinking. Shall we change the plan?",
+         "note": [
+          {
+           "fr": "Changer de"
+          },
+          "again, from the noisy hotel.",
+          {
+           "fr": "Changer de chambre"
+          },
+          {
+           "fr": "changer de programme"
+          },
+          "You swap one for another."
+         ],
+         "rule": "soon-present",
+         "ask": "Suggest changing the plan.",
+         "prompts": [
+          "Let's be sensible. Shall we change the plan?",
+          null,
+          "How do you ask: shall we change the plan?",
+          "The restaurant's on fire. It isn't serious, but there won't be any dessert. Shall we change the plan?"
+         ]
+        },
+        {
+         "id": "a24-4g",
+         "fr": "Qu'est-ce qu'on fait ?",
+         "en": "What shall we do?",
+         "build": [
+          "on fait ?"
+         ],
+         "intro": "So, back to the beginning. What shall we do?",
+         "note": [
+          "What does one do? It's the plain present, doing the job of shall. You'll hear this at every street corner, from every group of friends in France."
+         ],
+         "rule": "soon-present",
+         "ask": "Ask what we shall do.",
+         "prompts": [
+          "It's ten o'clock, and it's pouring. Ask what we shall do.",
+          null,
+          "How do you ask: what shall we do?",
+          "The film's sold out, and there are six of you on the pavement. Ask what we shall do."
+         ]
+        },
+        {
+         "id": "a24-4h",
+         "fr": "On pourrait aller au musée.",
+         "en": "We could go to the museum.",
+         "build": [
+          "au musée",
+          "aller au musée",
+          "pourrait aller au musée"
+         ],
+         "intro": "You've had an idea. It's indoors. We could go to the museum.",
+         "note": [
+          {
+           "fr": "On pourrait"
+          },
+          "we could. It's softer than",
+          {
+           "fr": "on peut"
+          },
+          "It leaves her room to say no."
+         ],
+         "rule": "could",
+         "ask": "Suggest going to the museum.",
+         "prompts": [
+          "Somewhere with a roof. We could go to the museum.",
+          null,
+          "How do you say: we could go to the museum?",
+          "Your cousins are visiting, they're bored, and they've eaten everything. We could go to the museum."
+         ]
+        },
+        {
+         "id": "a24-4i",
+         "fr": "Tant pis.",
+         "en": "Never mind, too bad.",
+         "intro": "The museum's shut. Well, there you go. Never mind, too bad.",
+         "note": [
+          "So much the worse. It's a shrug, in two words. The opposite's",
+          {
+           "fr": "tant mieux"
+          },
+          "so much the better, for when things turn out well."
+         ],
+         "prompts": [
+          "No boat, no museum. Never mind, too bad.",
+          "Say: never mind, too bad.",
+          "How do you say: never mind, too bad?",
+          "The last slice of tart's gone. Never mind, too bad."
+         ],
+         "decoys": [
+          [
+           "temps",
+           "Temps is time, or weather. It sounds the same, but this one's tant."
+          ]
+         ]
+        },
+        {
+         "id": "a24-4j",
+         "fr": "On reste ici, alors.",
+         "en": "We'll stay here, then.",
+         "build": [
+          "ici, alors"
+         ],
+         "intro": "So that settles it. You've got a sofa, and a picnic. We'll stay here, then.",
+         "note": [
+          {
+           "fr": "Alors"
+          },
+          "is then, or so. The French can fit it in anywhere. On its own, with your eyebrows up, it's: well?"
+         ],
+         "rule": "soon-present",
+         "ask": "Say that we'll stay here, then.",
+         "prompts": [
+          "Take your boots off. We'll stay here, then.",
+          null,
+          "How do you say: we'll stay here, then?",
+          "The last bus has gone, and your friend's got a spare room. We'll stay here, then."
+         ],
+         "orders": [
+          "alors on reste ici"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "better-worse",
+         "before": "a24-4g",
+         "say": [
+          "Better comes in two sizes, and here's how to choose. If it's describing a thing, it's",
+          {
+           "fr": "meilleur"
+          },
+          {
+           "fr": "un meilleur film"
+          },
+          "a better film.",
+          {
+           "fr": "Une meilleure idée"
+          },
+          "a better idea. But if it goes with what you're doing, or how it's going, it's",
+          {
+           "fr": "mieux"
+          },
+          {
+           "fr": "Ça va mieux"
+          },
+          "I'm feeling better.",
+          {
+           "fr": "C'est mieux"
+          },
+          "that's better. If you could say good, it's",
+          {
+           "fr": "meilleur"
+          },
+          "If you could say well, it's",
+          {
+           "fr": "mieux"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "I've got is",
+            {
+             "fr": "j'ai"
+            },
+            "Tell Isabelle: I have a better idea."
+           ],
+           "fr": "J'ai une meilleure idée."
+          },
+          {
+           "en": "Yesterday you had a cold. Today, not so bad. Say: I'm feeling better today.",
+           "fr": "Ça va mieux aujourd'hui."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Good, or well? A coffee's a thing. Say: it's a better coffee.",
+          "fr": "C'est un meilleur café."
+         }
+        },
+        {
+         "id": "could",
+         "before": "a24-4i",
+         "say": [
+          "If",
+          {
+           "fr": "on peut"
+          },
+          "is we can, then",
+          {
+           "fr": "on pourrait"
+          },
+          "is we could. It's how you put an idea on the table, without pushing it at anyone.",
+          {
+           "fr": "On pourrait aller au cinéma"
+          },
+          "And it's also how you ask a big favour.",
+          {
+           "fr": "Vous pouvez"
+          },
+          "can you.",
+          {
+           "fr": "Vous pourriez"
+          },
+          "could you. Then the whole verb, as ever."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To play cards is",
+            {
+             "fr": "jouer aux cartes"
+            },
+            "Say: we could play cards."
+           ],
+           "fr": "On pourrait jouer aux cartes."
+          },
+          {
+           "en": [
+            "A big favour. To call me back is",
+            {
+             "fr": "me rappeler"
+            },
+            "Ask politely: could you call me back?"
+           ],
+           "fr": "Vous pourriez me rappeler ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To eat here is",
+           {
+            "fr": "manger ici"
+           },
+           "Say: we could eat here."
+          ],
+          "fr": "On pourrait manger ici."
+         }
+        }
+       ],
+       "bridges": {
+        "a24-4e": [
+         "She's got her boots on. You're going to have to be firm."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your friend's barbecue is under four umbrellas and a tablecloth.",
+         "cue": "Je suis désolée, tout est mouillé !",
+         "prompt": "It doesn't matter. It'll sort itself out.",
+         "fr": "Ce n'est pas grave. Ça va s'arranger.",
+         "also": [
+          "Pas de problème, ça va s'arranger.",
+          "C'est pas grave, ça va s'arranger."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "The guide's looking up at the pass, and sucking her teeth.",
+         "cue": "Hmm. Je n'aime pas ce ciel.",
+         "prompt": "They're forecasting rain. But we can go anyway?",
+         "fr": "Ils annoncent de la pluie. On peut y aller quand même ?",
+         "cheer": "She's gone very quiet. I think that's a no.",
+         "also": [
+          "Ils annoncent de la pluie. Mais on peut y aller quand même ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "You're all standing outside a restaurant with its shutters down.",
+         "cue": "Ah. C'est fermé.",
+         "prompt": "Never mind the plan. Shall we change it? What shall we do?",
+         "fr": "On change de programme ? Qu'est-ce qu'on fait ?",
+         "also": [
+          "Qu'est-ce qu'on fait ? On change de programme ?",
+          "On change de programme. Qu'est-ce qu'on fait ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "There are two hours to go before your train, and your friend's sitting on her suitcase.",
+         "cue": "On a deux heures. Tu as une idée ?",
+         "prompt": "Yes. We could go to the museum.",
+         "fr": "Oui, on pourrait aller au musée.",
+         "also": [
+          "On pourrait aller au musée.",
+          "Oui. On pourrait aller au musée."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Isabelle's holding one wellington boot. She can't find the other one.",
+         "cue": "Bon. J'ai perdu une botte.",
+         "prompt": "Never mind, too bad. We'll stay here, then.",
+         "fr": "Tant pis. On reste ici, alors.",
+         "cheer": "Put the kettle on. This is the best plan yet.",
+         "also": [
+          "Tant pis, on reste ici, alors.",
+          "Tant pis ! On reste ici."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now, back to the window. It's eight o'clock, there's a boat with your name on it, and you still believe. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. No boat, no museum, but a very good picnic on a very good sofa. Two rules for wet days. One:",
+        {
+         "fr": "meilleur"
+        },
+        "for a better thing,",
+        {
+         "fr": "mieux"
+        },
+        "for going better. And two:",
+        {
+         "fr": "on pourrait"
+        },
+        "we could, for an idea that nobody has to say yes to."
+       ]
       },
       {
        "en": "Arranging to meet",
@@ -27712,6 +28263,98 @@
      "why": "Déjà goes in the middle."
     }
    ]
+  },
+  {
+   "id": "could",
+   "unit": "A2.4",
+   "title": "We could: on pourrait",
+   "text": "The soft way to suggest or ask: on pourrait, je pourrais, vous pourriez, then the whole verb.",
+   "ex": [
+    [
+     "on pourrait sortir",
+     "we could go out"
+    ],
+    [
+     "vous pourriez m'aider ?",
+     "could you help me?"
+    ]
+   ],
+   "watch": "Can you is vous pouvez. Could you is vous pourriez.",
+   "quick": [
+    {
+     "q": "On ___ aller au musée.",
+     "en": "We could go to the museum.",
+     "opts": [
+      "pourrait",
+      "peut",
+      "pourra"
+     ],
+     "why": "Could is pourrait."
+    },
+    {
+     "q": "Vous ___ m'aider ?",
+     "en": "Could you help me?",
+     "opts": [
+      "pourriez",
+      "pouvez",
+      "pourrait"
+     ],
+     "why": "Vous goes with pourriez."
+    },
+    {
+     "q": "On pourrait ___ demain.",
+     "en": "We could leave tomorrow.",
+     "opts": [
+      "partir",
+      "part",
+      "parti"
+     ],
+     "why": "Then the whole verb."
+    }
+   ]
+  },
+  {
+   "id": "better-worse",
+   "unit": "A2.4",
+   "title": "Better: mieux or meilleur",
+   "text": "Meilleur describes a thing: un meilleur film. Mieux goes with a verb: ça va mieux.",
+   "ex": [
+    [
+     "un meilleur temps",
+     "better weather"
+    ],
+    [
+     "ça va mieux",
+     "it's going better"
+    ],
+    [
+     "c'est mieux",
+     "that's better"
+    ]
+   ],
+   "watch": "Never plus bon. For weather, both il fait meilleur and il fait mieux turn up.",
+   "quick": [
+    {
+     "q": "une ___ idée",
+     "en": "a better idea",
+     "opts": [
+      "meilleure",
+      "mieux",
+      "plus bonne"
+     ],
+     "why": "It describes a thing: meilleure."
+    },
+    {
+     "q": "Ça va ___.",
+     "en": "I'm feeling better.",
+     "opts": [
+      "mieux",
+      "meilleur",
+      "plus bien"
+     ],
+     "why": "It goes with a verb: mieux."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -27938,7 +28581,11 @@
    "ferry": "ferry",
    "gîte": "holiday cottage",
    "souvenir": "memory",
-   "pays": "country"
+   "pays": "country",
+   "programme": "plan",
+   "parapluie": "umbrella",
+   "jeu": "game",
+   "plateau": "board"
   },
   "f": {
    "baguette": "baguette",
@@ -28115,7 +28762,10 @@
    "Corse": "Corsica",
    "frontière": "border",
    "Bretagne": "Brittany",
-   "Écosse": "Scotland"
+   "Écosse": "Scotland",
+   "partie": "game",
+   "éclaircie": "sunny spell",
+   "averse": "shower"
   }
  }
 }
