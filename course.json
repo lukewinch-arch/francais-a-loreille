@@ -22093,17 +22093,30 @@
        "fr": "Ce week-end",
        "en": "Making plans",
        "place": "Nottingham",
-       "scene": "It's Friday evening. Julie, who moved over from Lyon, asks about your plans.",
+       "scene": "It's Friday evening in Nottingham, and Julie, who moved over from Lyon last month, has found you by the coats.",
+       "story": [
+        "Julie's new here. She doesn't know anyone, she doesn't know what people do at weekends, and she's heard that there's a national park. You tell her about your plans, and there's only one thing they depend on. It's the same thing that all plans depend on, in England. Listen for what she's packed."
+       ],
        "dialogue": [
         [
          "them",
          "Bonsoir Luke ! Qu'est-ce que vous allez faire ce week-end ?",
-         "Evening, Luke! What are you going to do this weekend?"
+         "Good evening Luke! What are you going to do this weekend?"
         ],
         [
          "you",
-         "Ça dépend de la météo. S'il fait beau, je vais faire du trail.",
-         "It depends on the weather. If it's nice, I'm going to go trail running."
+         "Ça dépend de la météo. S'il fait beau, je vais courir.",
+         "It depends on the weather. If the weather's nice, I'm going to go running."
+        ],
+        [
+         "them",
+         "Où ça ?",
+         "Whereabouts?"
+        ],
+        [
+         "you",
+         "Je vais aller dans le Peak District. Je vais faire du trail.",
+         "I'm going to go to the Peak District. I'm going to go trail running."
         ],
         [
          "them",
@@ -22117,8 +22130,8 @@
         ],
         [
          "them",
-         "Ah, le rugby ! Moi aussi, j'adore ça.",
-         "Ah, rugby! I love it too."
+         "Ah, le rugby ! J'adore ça.",
+         "Ah, rugby! I love it."
         ],
         [
          "you",
@@ -22132,26 +22145,35 @@
         ],
         [
          "you",
-         "À trois heures, devant le pub.",
-         "At three, outside the pub."
+         "À dix heures, devant la gare. Prenez une veste !",
+         "At ten o'clock, in front of the station. Bring a jacket!"
+        ],
+        [
+         "them",
+         "Une veste ? J'ai pris mon maillot de bain !",
+         "A jacket? I packed my swimming costume!"
         ]
+       ],
+       "opening": [
+        "A swimming costume. In the Peak District. Somebody's got to tell her. By the end of this lesson, you'll be able to make a plan, make another one for when it rains, and invite somebody along. She's waiting for an answer, and you've got one arm in your coat."
        ],
        "items": [
         {
          "id": "l5a",
          "fr": "Qu'est-ce que vous allez faire ce week-end ?",
          "en": "What are you going to do this weekend?",
-         "ask": "Ask her what she's going to do this weekend.",
          "build": [
           "ce week-end ?",
           "vous allez faire ce week-end ?"
          ],
-         "note": [
-          "Just like English “going to”, use",
-          {
-           "fr": "aller"
-          },
-          "plus a verb."
+         "intro": "It's five o'clock on a Friday, so there's only one question. What are you going to do this weekend?",
+         "rule": "going-to",
+         "ask": "Ask her what she's going to do this weekend.",
+         "prompts": [
+          "Ask her first. What's she going to do this weekend?",
+          null,
+          "How do you ask, politely: what are you going to do this weekend?",
+          "It's Friday, you're in a lift with your new boss, and it's a slow lift. Ask her what she's going to do this weekend."
          ],
          "orders": [
           "ce week-end qu'est-ce que vous allez faire"
@@ -22161,11 +22183,17 @@
          "id": "l5b",
          "fr": "Je vais faire du trail.",
          "en": "I'm going to go trail running.",
-         "note": [
-          "Trail running is simply",
-          {
-           "fr": "le trail"
-          }
+         "build": [
+          "du trail",
+          "faire du trail"
+         ],
+         "intro": "You've been thinking about it since Tuesday. I'm going to go trail running.",
+         "rule": "play-do",
+         "prompts": [
+          "What's the plan? You're going to go trail running.",
+          "Tell her you're going to go trail running.",
+          "How do you say: I'm going to go trail running?",
+          "Why have you got a head torch and nine cereal bars? You're going to go trail running."
          ]
         },
         {
@@ -22175,6 +22203,23 @@
          "build": [
           "dans le Peak District",
           "aller dans le Peak District"
+         ],
+         "intro": "She'll need to know where. I'm going to go to the Peak District.",
+         "note": [
+          {
+           "fr": "Je vais aller"
+          },
+          "I'm going to go. It sounds like a stutter, but it's perfectly normal. And for a region, it's",
+          {
+           "fr": "dans le"
+          }
+         ],
+         "rule": "going-to",
+         "prompts": [
+          "Where? You're going to go to the Peak District.",
+          "Tell her you're going to go to the Peak District.",
+          "How do you say: I'm going to go to the Peak District?",
+          "A French friend asks where to find some hills. Tell him where you're going. The Peak District."
          ]
         },
         {
@@ -22182,7 +22227,25 @@
          "fr": "Ça dépend de la météo.",
          "en": "It depends on the weather.",
          "build": [
-          "de la météo"
+          "de la météo",
+          "dépend de la météo"
+         ],
+         "intro": "Now add the small print. It depends on the weather.",
+         "note": [
+          "It depends of.",
+          {
+           "fr": "La météo"
+          },
+          "is the weather forecast. The weather outside is",
+          {
+           "fr": "le temps"
+          }
+         ],
+         "prompts": [
+          "Are you sure? Well. It depends on the weather.",
+          "Tell her it depends on the weather.",
+          "How do you say: it depends on the weather?",
+          "Someone's planning a garden party, in April. It depends on the weather."
          ]
         },
         {
@@ -22191,6 +22254,28 @@
          "en": "If the weather's nice, I'm going to go running.",
          "build": [
           "je vais courir"
+         ],
+         "intro": "So here's plan A. If the weather's nice, I'm going to go running.",
+         "note": [
+          {
+           "fr": "Si"
+          },
+          "is if, and it squeezes on to",
+          {
+           "fr": "il"
+          },
+          "You've been saying it for ages, in",
+          {
+           "fr": "s'il vous plaît"
+          },
+          "If it pleases you."
+         ],
+         "rule": "si-present",
+         "prompts": [
+          "Plan A. If the weather's nice, you're going to go running.",
+          "Tell her plan A: if the weather's nice, I'm going to go running.",
+          "How do you say: if the weather's nice, I'm going to go running?",
+          "What are you doing tomorrow morning? If the weather's nice, you're going to go running."
          ],
          "orders": [
           "je vais courir s'il fait beau"
@@ -22204,6 +22289,21 @@
           "rester à la maison",
           "je vais rester à la maison"
          ],
+         "intro": "And here's plan B, which is usually the one you need. If it rains, I'm going to stay at home.",
+         "note": [
+          "Listen to the first half.",
+          {
+           "fr": "S'il pleut"
+          },
+          "if it rains. It's the plain present. No going to in that bit."
+         ],
+         "rule": "si-present",
+         "prompts": [
+          "Plan B. If it rains, you're going to stay at home.",
+          "Tell her plan B: if it rains, I'm going to stay at home.",
+          "How do you say: if it rains, I'm going to stay at home?",
+          "You've been invited to watch some cricket. If it rains, you're going to stay at home."
+         ],
          "orders": [
           "je vais rester à la maison s'il pleut"
          ]
@@ -22211,22 +22311,66 @@
         {
          "id": "l5g",
          "fr": "On va regarder le rugby.",
-         "en": "We're going to watch the rugby."
+         "en": "We're going to watch the rugby.",
+         "build": [
+          "le rugby",
+          "regarder le rugby"
+         ],
+         "intro": "Plan B isn't so bad. We're going to watch the rugby.",
+         "rule": "going-to",
+         "prompts": [
+          "And what will we do indoors? We're going to watch the rugby.",
+          "Tell her: we're going to watch the rugby.",
+          "How do you say: we're going to watch the rugby?",
+          "The sofa's been moved, and there's a bowl of crisps the size of a bath. We're going to watch the rugby."
+         ]
         },
         {
          "id": "l5h",
          "fr": "Vous voulez venir avec nous ?",
          "en": "Do you want to come with us?",
-         "ask": "Ask her if she wants to come with you.",
          "build": [
           "avec nous ?",
           "venir avec nous ?"
+         ],
+         "intro": "She doesn't know anyone yet. Do the decent thing. Do you want to come with us?",
+         "note": [
+          {
+           "fr": "Avec nous"
+          },
+          "is with us. After",
+          {
+           "fr": "avec"
+          },
+          "you can't use",
+          {
+           "fr": "on"
+          }
+         ],
+         "rule": "want",
+         "ask": "Ask her if she wants to come with you.",
+         "prompts": [
+          "Go on, ask her. Does she want to come with us?",
+          null,
+          "How do you ask, politely: do you want to come with us?",
+          "There's a man at the campsite on his own, and you're all off for a pizza. Ask him along."
          ]
         },
         {
          "id": "l5i",
          "fr": "Avec plaisir !",
          "en": "I'd love to!",
+         "intro": "And here's what you'd like to hear. I'd love to!",
+         "note": [
+          "With pleasure. It's still the nicest way to say yes."
+         ],
+         "rule": "fancy",
+         "prompts": [
+          "Someone's asked you along. You'd love to!",
+          "Say: I'd love to!",
+          "How do you say: I'd love to?",
+          "Your neighbours are having people round, and it smells of garlic. You'd love to!"
+         ],
          "decoys": [
           [
            "plaire",
@@ -22238,10 +22382,24 @@
          "id": "l5j",
          "fr": "On se retrouve à quelle heure ?",
          "en": "What time shall we meet?",
-         "ask": "Ask what time you're meeting.",
          "build": [
           "à quelle heure ?",
           "se retrouve à quelle heure ?"
+         ],
+         "intro": "It's getting serious. What time shall we meet?",
+         "note": [
+          {
+           "fr": "Se retrouver"
+          },
+          "to find each other again. It's what you do when you meet up. The plain present does for shall."
+         ],
+         "rule": "soon-present",
+         "ask": "Ask what time you're meeting.",
+         "prompts": [
+          "Sort out the details. Ask what time we're meeting.",
+          null,
+          "How do you ask: what time shall we meet?",
+          "Everybody's agreed on the film, and nobody's said when. Ask what time we're meeting."
          ],
          "orders": [
           "à quelle heure on se retrouve"
@@ -22254,42 +22412,210 @@
          "build": [
           "devant la gare"
          ],
+         "intro": "And be exact, because it's a big station. At ten o'clock, in front of the station.",
+         "note": [
+          {
+           "fr": "Devant"
+          },
+          "is in front of. There's no extra word for of."
+         ],
+         "rule": "clock",
+         "prompts": [
+          "When, and where? At ten o'clock, in front of the station.",
+          "Tell her: at ten o'clock, in front of the station.",
+          "How do you say: at ten o'clock, in front of the station?",
+          "You're meeting a client in a strange town. Pick somewhere he can't miss. At ten o'clock, in front of the station."
+         ],
          "orders": [
           "devant la gare à dix heures"
          ]
         }
        ],
-       "combos": [
+       "rules": [
         {
-         "after": 4,
-         "cue": "Qu'est-ce que vous allez faire ce week-end ?",
-         "setup": "Julie asks about your plans.",
-         "prompt": "Say it depends on the weather.",
-         "fr": "Ça dépend de la météo."
+         "id": "si-present",
+         "before": "l5g",
+         "say": [
+          "Let's look at how",
+          {
+           "fr": "si"
+          },
+          "works, because it's much tidier than you'd think. After if, use the plain present.",
+          {
+           "fr": "S'il pleut"
+          },
+          "if it rains. Then say what's going to happen, with",
+          {
+           "fr": "je vais"
+          },
+          "And",
+          {
+           "fr": "si"
+          },
+          "only shrinks in front of",
+          {
+           "fr": "il"
+          },
+          "With everyone else, it stays whole:",
+          {
+           "fr": "si on gagne"
+          },
+          {
+           "fr": "si tu veux"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "It's windy is",
+            {
+             "fr": "il y a du vent"
+            },
+            "Say: if it's windy, I'm going to stay here."
+           ],
+           "fr": "S'il y a du vent, je vais rester ici."
+          },
+          {
+           "en": [
+            "We win is",
+            {
+             "fr": "on gagne"
+            },
+            "Say: if we win, I'm going to pay!"
+           ],
+           "fr": "Si on gagne, je vais payer !"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. It snows is",
+           {
+            "fr": "il neige"
+           },
+           "Say: if it snows, we're going to stay at home."
+          ],
+          "fr": "S'il neige, on va rester à la maison."
+         }
         },
         {
-         "after": 6,
-         "prompt": "Say if the weather's nice, you're going to go trail running.",
-         "fr": "S'il fait beau, je vais faire du trail."
+         "id": "going-to",
+         "before": "l5k",
+         "say": [
+          "A quick workout with going to, because you'll use it more than anything else in this lesson.",
+          {
+           "fr": "Je vais"
+          },
+          {
+           "fr": "on va"
+          },
+          {
+           "fr": "vous allez"
+          },
+          "and then the whole verb. And remember, if there's a not in it, the sandwich goes round the first verb.",
+          {
+           "fr": "Je ne vais pas courir"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To swim is",
+            {
+             "fr": "nager"
+            },
+            "Tell Julie the truth. Say: we're not going to swim."
+           ],
+           "fr": "On ne va pas nager."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To love, or to adore, is",
+           {
+            "fr": "adorer"
+           },
+           "Tell her: you're going to love the Peak District."
+          ],
+          "fr": "Vous allez adorer le Peak District."
+         }
+        }
+       ],
+       "combos": [
+        {
+         "after": 3,
+         "setup": "The physio's bending your leg in a direction it doesn't like.",
+         "cue": "Et ce week-end, du repos, hein ?",
+         "prompt": "Not exactly. You're going to go to the Peak District. You're going to go trail running.",
+         "fr": "Je vais aller dans le Peak District. Je vais faire du trail.",
+         "cheer": "He's put his head in his hands.",
+         "also": [
+          "Euh... je vais aller dans le Peak District. Je vais faire du trail."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Your friend's lying on the grass with a guidebook.",
+         "cue": "On fait quoi, demain ?",
+         "prompt": "It depends on the weather. If it's nice, you're going to go running.",
+         "fr": "Ça dépend de la météo. S'il fait beau, je vais courir.",
+         "also": [
+          "Ça dépend de la météo, mais s'il fait beau, je vais courir."
+         ]
         },
         {
          "after": 7,
-         "prompt": "Say if it rains, we're going to watch the rugby.",
-         "fr": "S'il pleut, on va regarder le rugby."
+         "setup": "Julie's looking at the sky. It's gone the colour of slate.",
+         "cue": "Et s'il pleut ?",
+         "prompt": "If it rains, we're going to watch the rugby.",
+         "fr": "S'il pleut, on va regarder le rugby.",
+         "also": [
+          "On va regarder le rugby.",
+          "S'il pleut, on va regarder le rugby !"
+         ]
         },
         {
-         "after": 10,
-         "cue": "Vous voulez venir avec nous ?",
-         "setup": "Julie invites you along.",
-         "prompt": "Say you'd love to, and ask what time you're meeting.",
-         "fr": "Avec plaisir ! On se retrouve à quelle heure ?"
+         "after": 9,
+         "setup": "A colleague's got a spare seat in her car.",
+         "cue": "On va à la mer, dimanche. Vous voulez venir avec nous ?",
+         "prompt": "You'd love to! Ask what you should bring.",
+         "fr": "Avec plaisir ! Qu'est-ce que j'apporte ?",
+         "cheer": "Bring a jacket. Always bring a jacket.",
+         "also": [
+          "Avec plaisir. Qu'est-ce que j'apporte ?"
+         ]
         },
         {
          "after": 11,
-         "prompt": "Say if it's nice, you're going to go to the Peak District. Ask if she wants to come with you.",
-         "fr": "S'il fait beau, je vais aller dans le Peak District. Vous voulez venir avec nous ?"
+         "setup": "Everyone's putting their coats on at once.",
+         "cue": "Bon, alors, à demain ! C'est où, déjà ?",
+         "prompt": "At ten o'clock, in front of the station. See you tomorrow!",
+         "fr": "À dix heures, devant la gare. À demain !",
+         "also": [
+          "À dix heures devant la gare ! À demain !"
+         ]
         }
-       ]
+       ],
+       "roleplay": [
+        "So, one arm in your coat, and here comes Julie. Be nice. And somebody tell her about the water. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. You've got a plan A, a plan B, and a new friend with the wrong bag. Two rules for the weekend. One: after",
+        {
+         "fr": "si"
+        },
+        "use the plain present, then going to. And two:",
+        {
+         "fr": "je vais"
+        },
+        {
+         "fr": "on va"
+        },
+        {
+         "fr": "vous allez"
+        },
+        "and the whole verb. Pack something waterproof."
+       ],
+       "bridges": {}
       },
       {
        "en": "Last holiday",
@@ -26652,6 +26978,58 @@
      "why": "Voir isn't about going or staying, so avoir: j'ai vu."
     }
    ]
+  },
+  {
+   "id": "si-present",
+   "unit": "A2.4",
+   "title": "If: si + present, then going to",
+   "text": "S'il pleut, je vais rester. Never a future right after si.",
+   "ex": [
+    [
+     "s'il pleut, je vais rester",
+     "if it rains, I'm going to stay"
+    ],
+    [
+     "si tu veux",
+     "if you like"
+    ],
+    [
+     "si on gagne",
+     "if we win"
+    ]
+   ],
+   "watch": "Si only shortens before il and ils: s'il pleut, but si elle vient.",
+   "quick": [
+    {
+     "q": "S'il ___, je vais rester.",
+     "en": "If it rains, I'm going to stay.",
+     "opts": [
+      "pleut",
+      "va pleuvoir",
+      "pleuvoir"
+     ],
+     "why": "After si, the plain present."
+    },
+    {
+     "q": "___ elle vient, on va manger dehors.",
+     "en": "If she comes, we're going to eat outside.",
+     "opts": [
+      "Si",
+      "S'",
+      "S'il"
+     ],
+     "why": "Si only shortens before il and ils."
+    },
+    {
+     "q": "if you like",
+     "opts": [
+      "si tu veux",
+      "si tu vas vouloir",
+      "s'tu veux"
+     ],
+     "why": "Plain present, and no shortening."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -26873,7 +27251,8 @@
    "commissariat": "police station",
    "remboursement": "refund",
    "passeport": "passport",
-   "collègue": "colleague"
+   "collègue": "colleague",
+   "canal": "canal"
   },
   "f": {
    "baguette": "baguette",
@@ -27044,7 +27423,9 @@
    "assurance": "insurance",
    "police": "police",
    "réunion": "meeting",
-   "victoire": "win"
+   "victoire": "win",
+   "balade": "walk",
+   "promenade": "walk"
   }
  }
 }
