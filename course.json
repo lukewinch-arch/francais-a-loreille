@@ -54,7 +54,8 @@
    "Maïté": "My-tay",
    "Montpellier": "Mom-pellyay",
    "éclair": "ay-clair",
-   "éclairs": "ay-clairs"
+   "éclairs": "ay-clairs",
+   "Uzès": "Ooz-ess"
   }
  },
  "levels": [
@@ -17045,8 +17046,564 @@
        ]
       },
       {
+       "id": "a22-3",
+       "fr": "Au marché",
        "en": "Market",
-       "planned": true
+       "place": "Uzès",
+       "scene": "It's Saturday morning at the market in Uzès, and you've come for some tomatoes.",
+       "story": [
+        "You've got a list. It says tomatoes. But the woman on the fruit stall has a theory, which is that nobody ever bought anything they hadn't tasted. So she's cutting things up, and she keeps putting them in your hand. You're a polite person. You find it very hard to say no. Listen for how much you end up carrying."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Allez, goûtez-moi ça ! Un melon ?",
+         "Go on, taste this! A melon?"
+        ],
+        [
+         "you",
+         "Bonjour ! Un kilo de tomates, s'il vous plaît.",
+         "Hello! A kilo of tomatoes, please."
+        ],
+        [
+         "them",
+         "Voilà. Et les fraises ? Goûtez !",
+         "Here you are. And the strawberries? Taste!"
+        ],
+        [
+         "you",
+         "Mmm. Elles sont à combien ?",
+         "Mmm. How much are they?"
+        ],
+        [
+         "them",
+         "Quatre euros la barquette.",
+         "Four euros a punnet."
+        ],
+        [
+         "you",
+         "D'accord, je la prends. Et le melon, je peux goûter ?",
+         "Okay, I'll take it. And the melon, can I taste it?"
+        ],
+        [
+         "them",
+         "Bien sûr ! C'est pour aujourd'hui ?",
+         "Of course! Is it for today?"
+        ],
+        [
+         "you",
+         "Non, c'est pour ce soir. Il est bien mûr ?",
+         "No, it's for this evening. Is it nice and ripe?"
+        ],
+        [
+         "them",
+         "Celui-là, il est parfait. Et quatre tranches de jambon ?",
+         "That one's perfect. And four slices of ham?"
+        ],
+        [
+         "you",
+         "Oui... non ! C'est trop ! Vous avez un grand sac ?",
+         "Yes... no! It's too much! Do you have a big bag?"
+        ]
+       ],
+       "opening": [
+        "You came for tomatoes. You needed a big bag. By the end of this lesson, you'll be able to ask for the right amount, find out what it costs, and escape before the cheese stall. It smells wonderful, it's ten o'clock, and you've got both hands free. For now."
+       ],
+       "items": [
+        {
+         "id": "a22-3a",
+         "fr": "Un kilo de tomates, s'il vous plaît.",
+         "en": "A kilo of tomatoes, please.",
+         "build": [
+          "s'il vous plaît",
+          "de tomates, s'il vous plaît"
+         ],
+         "intro": "Start with the list. It's a good list. A kilo of tomatoes, please.",
+         "note": [
+          "A kilo of,",
+          {
+           "fr": "un kilo de"
+          },
+          "Just",
+          {
+           "fr": "de"
+          },
+          "however many there are. If you only want half, it's",
+          {
+           "fr": "une livre"
+          },
+          "which is a pound."
+         ],
+         "rule": "quantities",
+         "ask": "Ask for a kilo of tomatoes.",
+         "prompts": [
+          "Be strong. Ask for a kilo of tomatoes.",
+          null,
+          "How do you say: a kilo of tomatoes, please?",
+          "You're making a sauce for ten people. Ask the greengrocer for a kilo of tomatoes."
+         ]
+        },
+        {
+         "id": "a22-3b",
+         "fr": "Je peux goûter ?",
+         "en": "Can I taste?",
+         "intro": "She's got a knife in one hand, and half a melon in the other. Can I taste?",
+         "note": [
+          {
+           "fr": "Goûter"
+          },
+          "is to taste. Look at the hat on the U. There used to be an S there. Think of gusto."
+         ],
+         "rule": "can",
+         "ask": "Ask if you can taste.",
+         "prompts": [
+          "That smells good. Ask if you can taste.",
+          null,
+          "How do you ask: can I taste?",
+          "There's a pot of something on the stove, and your friend's got a spoon. Ask if you can taste."
+         ]
+        },
+        {
+         "id": "a22-3c",
+         "fr": "Elles sont à combien ?",
+         "en": "How much are they?",
+         "build": [
+          "à combien ?"
+         ],
+         "intro": "You've had three strawberries already. You really ought to ask. How much are they?",
+         "note": [
+          "They're at how much? It's",
+          {
+           "fr": "elles"
+          },
+          "because",
+          {
+           "fr": "les fraises"
+          },
+          "are feminine. For",
+          {
+           "fr": "les abricots"
+          },
+          "it'd be",
+          {
+           "fr": "ils"
+          }
+         ],
+         "ask": "Ask how much the strawberries are.",
+         "prompts": [
+          "Those strawberries! Ask how much they are.",
+          null,
+          "How do you ask, about the strawberries: how much are they?",
+          "You're holding a bunch of roses, and there's no price on them. Ask how much they are."
+         ],
+         "orders": [
+          "à combien elles sont"
+         ]
+        },
+        {
+         "id": "a22-3d",
+         "fr": "Quatre tranches de jambon.",
+         "en": "Four slices of ham.",
+         "build": [
+          "de jambon",
+          "tranches de jambon"
+         ],
+         "intro": "Next door, there's a whole ham, and a man with a very long knife. Four slices of ham.",
+         "note": [
+          {
+           "fr": "Une tranche"
+          },
+          "is a slice. Then",
+          {
+           "fr": "de"
+          },
+          "and nothing else. He'll hold up the knife to ask you how thick."
+         ],
+         "rule": "quantities",
+         "prompts": [
+          "One each for everybody. Four slices of ham.",
+          "Ask for four slices of ham.",
+          "How do you say: four slices of ham?",
+          "You're making sandwiches for a long walk. Four slices of ham."
+         ]
+        },
+        {
+         "id": "a22-3e",
+         "fr": "Un peu plus, s'il vous plaît.",
+         "en": "A bit more, please.",
+         "build": [
+          "s'il vous plaît",
+          "plus, s'il vous plaît"
+         ],
+         "intro": "He's holding the knife over the cheese. That's a very small piece. A bit more, please.",
+         "note": [
+          "Here, you do hear the S on",
+          {
+           "fr": "plus"
+          },
+          "It's more, not no more.",
+          {
+           "fr": "Un peu plus"
+          }
+         ],
+         "prompts": [
+          "He's being mean with that cheese. A bit more, please.",
+          "Ask for a bit more.",
+          "How do you say: a bit more, please?",
+          "The waiter's pouring, and he's stopped too soon. A bit more, please."
+         ],
+         "decoys": [
+          [
+           "trop",
+           "Trop is too much. A bit more is un peu plus."
+          ],
+          [
+           "peur",
+           "Peur is fear. A little is peu."
+          ]
+         ]
+        },
+        {
+         "id": "a22-3f",
+         "fr": "C'est trop.",
+         "en": "It's too much.",
+         "intro": "Then he overdoes it, and it's the size of a car tyre. It's too much.",
+         "note": [
+          "You had",
+          {
+           "fr": "trop cher"
+          },
+          "too expensive. On its own,",
+          {
+           "fr": "trop"
+          },
+          "is too much, or too many."
+         ],
+         "rule": "too-very",
+         "prompts": [
+          "Whoa. It's too much.",
+          "Tell him it's too much.",
+          "How do you say: it's too much?",
+          "Your friend's grandmother is serving you a sixth potato. It's too much."
+         ]
+        },
+        {
+         "id": "a22-3g",
+         "fr": "Je la prends.",
+         "en": "I'll take it.",
+         "intro": "She's holding up a punnet of strawberries, and the sun's shining on it. Oh, all right. I'll take it.",
+         "note": [
+          "It goes in front of the verb.",
+          {
+           "fr": "Je la prends"
+          },
+          "for something feminine, like",
+          {
+           "fr": "la barquette"
+          },
+          "For a melon, it'd be",
+          {
+           "fr": "je le prends"
+          }
+         ],
+         "rule": "it-first",
+         "ask": "Tell her you'll take the punnet.",
+         "prompts": [
+          "One punnet of strawberries, and it's feminine. You'll take it.",
+          null,
+          "How do you say, about a feminine thing: I'll take it?",
+          "You've tried on a jacket, and it fits like a dream. Jacket's feminine. You'll take it."
+         ]
+        },
+        {
+         "id": "a22-3h",
+         "fr": "C'est pour ce soir.",
+         "en": "It's for this evening.",
+         "build": [
+          "pour ce soir"
+         ],
+         "intro": "Now she wants to know when you're going to eat it. She takes this very seriously. It's for this evening.",
+         "note": [
+          "She'll squeeze every melon on the stall until she finds one that'll be ready at eight o'clock tonight. She's never wrong."
+         ],
+         "ask": "Tell her it's for this evening.",
+         "prompts": [
+          "When are you eating the melon? It's for this evening.",
+          null,
+          "How do you say: it's for this evening?",
+          "You're choosing a bottle, and the wine man wants to know if it's to keep. No. It's for this evening."
+         ]
+        },
+        {
+         "id": "a22-3i",
+         "fr": "Il est bien mûr ?",
+         "en": "Is it nice and ripe?",
+         "build": [
+          "bien mûr ?"
+         ],
+         "intro": "Show her that you know a thing or two. Is it nice and ripe?",
+         "note": [
+          {
+           "fr": "Mûr"
+          },
+          "is ripe.",
+          {
+           "fr": "Bien"
+          },
+          "here means nice and, or properly, as it did with the bread."
+         ],
+         "rule": "adj-agree",
+         "ask": "Ask if the melon's nice and ripe.",
+         "prompts": [
+          "Give it a tap. Ask if it's nice and ripe.",
+          null,
+          "How do you ask, about a melon: is it nice and ripe?",
+          "You're holding an avocado, and it feels like a cricket ball. Ask if it's nice and ripe."
+         ]
+        },
+        {
+         "id": "a22-3j",
+         "fr": "Vous êtes là tous les samedis ?",
+         "en": "Are you here every Saturday?",
+         "build": [
+          "les samedis ?",
+          "tous les samedis ?"
+         ],
+         "intro": "You've got eleven bags, and you've never been so happy. Are you here every Saturday?",
+         "note": [
+          {
+           "fr": "Tous les"
+          },
+          "is every, for things you can count off.",
+          {
+           "fr": "Tous les samedis"
+          },
+          "every Saturday,",
+          {
+           "fr": "tous les jours"
+          },
+          "every day."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if she's here every Saturday.",
+         "prompts": [
+          "You'd like to come back. Ask if she's here every Saturday.",
+          null,
+          "How do you ask, politely: are you here every Saturday?",
+          "There's a man selling oysters by the harbour, and you're here all month. Ask if he's there every Saturday."
+         ],
+         "orders": [
+          "tous les samedis vous êtes là"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "quantities",
+         "before": "a22-3e",
+         "say": [
+          "A nice simple rule. After an amount, it's always",
+          {
+           "fr": "de"
+          },
+          "It doesn't matter if it's masculine, or feminine, or if there are forty of them.",
+          {
+           "fr": "Un kilo de tomates"
+          },
+          {
+           "fr": "une tranche de jambon"
+          },
+          {
+           "fr": "un verre de vin"
+          },
+          {
+           "fr": "un peu de sel"
+          },
+          "The words",
+          {
+           "fr": "du"
+          },
+          {
+           "fr": "de la"
+          },
+          "and",
+          {
+           "fr": "des"
+          },
+          "are for when you're not counting. As soon as you measure it, it's",
+          {
+           "fr": "de"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Cheese is",
+            {
+             "fr": "le fromage"
+            },
+            "Say: a little cheese."
+           ],
+           "fr": "un peu de fromage"
+          },
+          {
+           "en": [
+            "Bottle is",
+            {
+             "fr": "une bouteille"
+            },
+            "Ask for it: a bottle of water, please. Watch the vowel."
+           ],
+           "fr": "Une bouteille d'eau, s'il vous plaît."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Olives are",
+           {
+            "fr": "les olives"
+           },
+           "Ask for a kilo of olives, please."
+          ],
+          "fr": "Un kilo d'olives, s'il vous plaît."
+         }
+        },
+        {
+         "id": "it-first",
+         "before": "a22-3i",
+         "say": [
+          "Let's look at",
+          {
+           "fr": "je la prends"
+          },
+          "In English, it goes after the verb. I'll take it. In French, it goes in front, exactly like",
+          {
+           "fr": "me"
+          },
+          "and",
+          {
+           "fr": "vous"
+          },
+          "There's only one thing to think about, and that's which it. If the thing's masculine, it's",
+          {
+           "fr": "le"
+          },
+          "If it's feminine, it's",
+          {
+           "fr": "la"
+          },
+          "And they're the same words as the, which is handy."
+         ],
+         "tries": [
+          {
+           "en": "The melon's masculine. Say: I'll take it.",
+           "fr": "Je le prends."
+          },
+          {
+           "en": [
+            "Now with two verbs. To taste is",
+            {
+             "fr": "goûter"
+            },
+            "She's cut a slice of tart,",
+            {
+             "fr": "la tarte"
+            },
+            "Ask: can I taste it?"
+           ],
+           "fr": "Je peux la goûter ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Look at that basket,",
+           {
+            "fr": "le panier"
+           },
+           "Masculine. Say: I'll take it."
+          ],
+          "fr": "Je le prends."
+         }
+        }
+       ],
+       "bridges": {
+        "a22-3d": [
+         "Strawberries, tick. The next stall's just as dangerous."
+        ],
+        "a22-3h": [
+         "Good. Now, about that melon."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "The stallholder's holding out a paper bag, and she's already opened it.",
+         "cue": "Et pour le jeune homme ?",
+         "prompt": "A kilo of tomatoes, please. Then point at the strawberries, and ask how much they are.",
+         "fr": "Un kilo de tomates, s'il vous plaît. Et les fraises, elles sont à combien ?",
+         "cheer": "Young man. She's good at this.",
+         "also": [
+          "Un kilo de tomates, s'il vous plaît. Elles sont à combien, les fraises ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A cheese seller's got her wire over a huge yellow wheel.",
+         "cue": "Comme ça, ou un peu plus ?",
+         "prompt": "A bit more, please. And ask if you can taste.",
+         "fr": "Un peu plus, s'il vous plaît. Je peux goûter ?",
+         "also": [
+          "Un peu plus, s'il vous plaît. Et je peux goûter ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A woman at the antiques stall is holding up a lamp shaped like a goose.",
+         "cue": "Allez, pour vous, dix euros !",
+         "prompt": "Oh, go on. A lamp's feminine. You'll take it. That's all, thanks.",
+         "fr": "Je la prends. C'est tout, merci.",
+         "also": [
+          "D'accord, je la prends. C'est tout, merci."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "She's lined up six melons, and she's got her ear against one of them.",
+         "cue": "Alors, c'est pour quand ?",
+         "prompt": "It's for this evening. Ask if it's nice and ripe.",
+         "fr": "C'est pour ce soir. Il est bien mûr ?",
+         "also": [
+          "C'est pour ce soir. Et il est bien mûr ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The oyster woman's wiping down her table.",
+         "cue": "Ça vous a plu, les huîtres ?",
+         "prompt": "Yes, it was delicious! Ask if she's here every Saturday.",
+         "fr": "Oui, c'était délicieux ! Vous êtes là tous les samedis ?",
+         "cheer": "She is now.",
+         "also": [
+          "Oui ! C'était délicieux. Vous êtes là tous les samedis ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, start again, with empty hands and a short list. She's seen you coming. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Good work. You came for tomatoes, and you've got dinner for a week. Two rules from the market. One: after an amount, it's always",
+        {
+         "fr": "de"
+        },
+        "And two: it goes in front of the verb.",
+        {
+         "fr": "Je le prends"
+        },
+        {
+         "fr": "je la prends"
+        }
+       ]
       },
       {
        "en": "Clothes and sizes",
@@ -21241,6 +21798,59 @@
    ]
   },
   {
+   "id": "quantities",
+   "unit": "A2.2",
+   "title": "Amounts take de",
+   "text": "Un kilo de tomates, une tranche de jambon, un peu de sel. Never du or des after an amount.",
+   "ex": [
+    [
+     "un kilo de tomates",
+     "a kilo of tomatoes"
+    ],
+    [
+     "une tranche de jambon",
+     "a slice of ham"
+    ],
+    [
+     "beaucoup de monde",
+     "a lot of people"
+    ]
+   ],
+   "watch": "Before a vowel, d': un kilo d'oranges.",
+   "quick": [
+    {
+     "q": "un kilo ___ tomates",
+     "en": "a kilo of tomatoes",
+     "opts": [
+      "de",
+      "des",
+      "du"
+     ],
+     "why": "After an amount, just de."
+    },
+    {
+     "q": "un peu ___ sel",
+     "en": "a little salt",
+     "opts": [
+      "de",
+      "du",
+      "le"
+     ],
+     "why": "After un peu, just de."
+    },
+    {
+     "q": "un kilo ___ oranges",
+     "en": "a kilo of oranges",
+     "opts": [
+      "d'",
+      "de",
+      "des"
+     ],
+     "why": "De joins on to the vowel: d'oranges."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -21460,7 +22070,12 @@
    "chausson": "turnover",
    "citron": "lemon",
    "noix": "walnut",
-   "client": "customer"
+   "client": "customer",
+   "kilo": "kilo",
+   "melon": "melon",
+   "marchand": "stallholder",
+   "abricot": "apricot",
+   "panier": "basket"
   },
   "f": {
    "baguette": "baguette",
@@ -21598,7 +22213,12 @@
    "file": "queue",
    "tranche": "slice",
    "fraise": "strawberry",
-   "pâtisserie": "cake shop"
+   "pâtisserie": "cake shop",
+   "tomate": "tomato",
+   "pêche": "peach",
+   "olive": "olive",
+   "saison": "season",
+   "odeur": "smell"
   }
  }
 }
