@@ -34,7 +34,8 @@
    "Monique": "Moneek",
    "Laure": "Lor",
    "café": "cafe",
-   "Ardèche": "Ardesh"
+   "Ardèche": "Ardesh",
+   "Besançon": "Bezzonson"
   }
  },
  "levels": [
@@ -7672,8 +7673,530 @@
        ]
       },
       {
+       "id": "a14-3",
+       "fr": "Dans la ville",
        "en": "Places in town",
-       "planned": true
+       "place": "Besançon",
+       "scene": "You've got a free afternoon in Besançon, a free map from the tourist office, and you want to go for a swim.",
+       "story": [
+        "You've been walking for forty minutes. By your reckoning, the swimming pool should be right in front of you. Instead, there's a church. It's the same church as last time. A woman with a dog has been watching you go round. She takes a look at your map, and she's very kind about it."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Vous cherchez quelque chose ?",
+         "Are you looking for something?"
+        ],
+        [
+         "you",
+         "Oui, je suis perdu. Où est la piscine ?",
+         "Yes, I'm lost. Where's the swimming pool?"
+        ],
+        [
+         "them",
+         "La piscine ? Vous avez un plan ?",
+         "The swimming pool? Do you have a map?"
+        ],
+        [
+         "you",
+         "Oui. L'église est ici, et la mairie est en face.",
+         "Yes. The church is here, and the town hall is opposite."
+        ],
+        [
+         "them",
+         "Non, regardez. La mairie est derrière l'église.",
+         "No, look. The town hall is behind the church."
+        ],
+        [
+         "you",
+         "Mais... le marché est sur la place ?",
+         "But... the market is on the square?"
+        ],
+        [
+         "them",
+         "Oui. Et la piscine est entre la banque et le cinéma.",
+         "Yes. And the pool is between the bank and the cinema."
+        ],
+        [
+         "you",
+         "Ah ! C'est loin ?",
+         "Ah! Is it far?"
+        ],
+        [
+         "them",
+         "Non, c'est tout près. Monsieur, votre plan...",
+         "No, it's very close. Sir, your map..."
+        ],
+        [
+         "you",
+         "Oui ?",
+         "Yes?"
+        ],
+        [
+         "them",
+         "Il est à l'envers.",
+         "It's upside down."
+        ]
+       ],
+       "opening": [
+        "Forty minutes, with the map upside down. It could happen to anyone. By the end of this lesson, you'll be able to find your way round any town in France, whichever way up you're holding it. Let's go back to the start. You need some breakfast first."
+       ],
+       "items": [
+        {
+         "id": "a14-3a",
+         "fr": "Où est la boulangerie ?",
+         "en": "Where's the bakery?",
+         "build": [
+          "la boulangerie ?",
+          "est la boulangerie ?"
+         ],
+         "intro": "Every plan in France begins at the same place. Where's the bakery?",
+         "note": [
+          "You can swap in anything after",
+          {
+           "fr": "où est"
+          },
+          "and you're away.",
+          {
+           "fr": "La gare"
+          },
+          {
+           "fr": "la plage"
+          },
+          {
+           "fr": "la sortie"
+          }
+         ],
+         "ask": "Ask where the bakery is.",
+         "prompts": [
+          "You're hungry. Ask where the bakery is.",
+          null,
+          "How do you ask: where's the bakery?",
+          "You've just arrived in a village, it's Sunday, and it's nearly noon. Where's the bakery?"
+         ],
+         "orders": [
+          "la boulangerie est où"
+         ]
+        },
+        {
+         "id": "a14-3b",
+         "fr": "Il y a une pharmacie près d'ici ?",
+         "en": "Is there a chemist's near here?",
+         "build": [
+          "près d'ici ?",
+          "une pharmacie près d'ici ?"
+         ],
+         "intro": "Then there's the way to ask when you don't know if there is one. Is there a chemist's near here?",
+         "note": [
+          {
+           "fr": "Près d'ici"
+          },
+          "is near here. Look for the green cross. They light up like a disco."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if there's a chemist's near here.",
+         "prompts": [
+          "That blister's back. Ask if there's a chemist's near here.",
+          null,
+          "How do you ask: is there a chemist's near here?",
+          "Your friend's been stung by something. Ask the waiter if there's a chemist's near here."
+         ]
+        },
+        {
+         "id": "a14-3c",
+         "fr": "La mairie est en face.",
+         "en": "The town hall is opposite.",
+         "build": [
+          "en face",
+          "est en face"
+         ],
+         "intro": "People will send you to the biggest building with a flag on it. The town hall is opposite.",
+         "note": [
+          {
+           "fr": "La mairie"
+          },
+          "is where the mayor works.",
+          {
+           "fr": "En face"
+          },
+          "is opposite, or just over the road."
+         ],
+         "ask": "Say that the town hall's opposite.",
+         "prompts": [
+          "You're standing by the church. The town hall is opposite.",
+          null,
+          "How do you say: the town hall is opposite?",
+          "Someone's late for a wedding. Tell him the town hall is opposite."
+         ]
+        },
+        {
+         "id": "a14-3d",
+         "fr": "C'est à droite de l'église.",
+         "en": "It's to the right of the church.",
+         "build": [
+          "de l'église",
+          "à droite de l'église"
+         ],
+         "intro": "And every town has one of these as well. It's to the right of the church.",
+         "note": [
+          {
+           "fr": "À droite"
+          },
+          "on the right. Then",
+          {
+           "fr": "de l'église"
+          },
+          "of the church."
+         ],
+         "rule": "of-the",
+         "ask": "Say it's to the right of the church.",
+         "prompts": [
+          "Where's the bakery, then? It's to the right of the church.",
+          null,
+          "How do you say: it's to the right of the church?",
+          "A friend's driving, and you've got the map. The hotel's to the right of the church."
+         ]
+        },
+        {
+         "id": "a14-3e",
+         "fr": "Le marché est sur la place.",
+         "en": "The market is on the square.",
+         "build": [
+          "sur la place",
+          "est sur la place"
+         ],
+         "intro": "You can smell roast chicken, so you must be getting close. The market is on the square.",
+         "note": [
+          "Here's",
+          {
+           "fr": "place"
+          },
+          "again. At the café it was a seat, and in a town it's a square."
+         ],
+         "ask": "Say that the market's on the square.",
+         "prompts": [
+          "Follow your nose. The market is on the square.",
+          null,
+          "How do you say: the market is on the square?",
+          "The kitchen's empty, and it's Saturday. Good news: the market is on the square."
+         ]
+        },
+        {
+         "id": "a14-3f",
+         "fr": "C'est derrière la poste.",
+         "en": "It's behind the post office.",
+         "build": [
+          "derrière la poste"
+         ],
+         "intro": "Now for something harder to find. It's behind the post office.",
+         "note": [
+          {
+           "fr": "Derrière"
+          },
+          "is behind. In front of is",
+          {
+           "fr": "devant"
+          },
+          "Neither of them needs a word for of."
+         ],
+         "ask": "Say it's behind the post office.",
+         "prompts": [
+          "Where's the car park? It's behind the post office.",
+          null,
+          "How do you say: it's behind the post office?",
+          "Somebody's lost a scooter, and you've just seen one. It's behind the post office."
+         ]
+        },
+        {
+         "id": "a14-3g",
+         "fr": "C'est entre la banque et le cinéma.",
+         "en": "It's between the bank and the cinema.",
+         "build": [
+          "et le cinéma",
+          "la banque et le cinéma",
+          "entre la banque et le cinéma"
+         ],
+         "intro": "And at last, she tells you where the pool is. It's between the bank and the cinema.",
+         "note": [
+          {
+           "fr": "Entre"
+          },
+          "is between. No surprises, for once."
+         ],
+         "ask": "Say it's between the bank and the cinema.",
+         "prompts": [
+          "Where's the pool? It's between the bank and the cinema.",
+          null,
+          "How do you say: it's between the bank and the cinema?",
+          "Friends are meeting you at the pizzeria. It's between the bank and the cinema."
+         ],
+         "orders": [
+          "c'est entre le cinéma et la banque"
+         ]
+        },
+        {
+         "id": "a14-3h",
+         "fr": "Je suis perdu.",
+         "en": "I'm lost.",
+         "intro": "You've been past this fountain three times. Time to be honest. I'm lost.",
+         "note": [
+          "You're a man, so it's",
+          {
+           "fr": "perdu"
+          },
+          "A woman writes it with an E on the end, but it sounds the same."
+         ],
+         "ask": "Tell her you're lost.",
+         "prompts": [
+          "Same fountain. Same pigeon. You're lost.",
+          null,
+          "How do you say: I'm lost?",
+          "You're ringing the hotel from a very dark lane. Tell them you're lost."
+         ]
+        },
+        {
+         "id": "a14-3i",
+         "fr": "Vous avez un plan de la ville ?",
+         "en": "Do you have a map of the town?",
+         "build": [
+          "de la ville ?",
+          "un plan de la ville ?"
+         ],
+         "intro": "The tourist office will be glad to help. Ask them this. Do you have a map of the town?",
+         "note": [
+          "For a town, it's",
+          {
+           "fr": "un plan"
+          },
+          "For the whole country, with roads and mountains, it's",
+          {
+           "fr": "une carte"
+          }
+         ],
+         "ask": "Ask if they have a map of the town.",
+         "prompts": [
+          "You're at the tourist office. Ask for a map of the town.",
+          null,
+          "How do you ask: do you have a map of the town?",
+          "You're checking into a hotel in Dijon, and you've never been before. Ask if they have a map."
+         ]
+        },
+        {
+         "id": "a14-3j",
+         "fr": "C'est tout près.",
+         "en": "It's very close.",
+         "build": [
+          "tout près"
+         ],
+         "intro": "And the nicest thing anyone can tell you when your feet hurt. It's very close.",
+         "note": [
+          "You've had",
+          {
+           "fr": "tout petit"
+          },
+          "for tiny. This is the same trick. All near."
+         ],
+         "ask": "Say it's very close.",
+         "prompts": [
+          "Is it far to the pool? No, it's very close.",
+          null,
+          "How do you say: it's very close?",
+          "A friend wants to call a taxi. No need. It's very close."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "of-the",
+         "before": "a14-3f",
+         "say": [
+          "When you say next to, near, or opposite, French needs its little word for of. And you know what little words are like. Of and the, when it's masculine, squash together:",
+          {
+           "fr": "du"
+          },
+          "So it's",
+          {
+           "fr": "à côté du parc"
+          },
+          "For feminine, nothing happens:",
+          {
+           "fr": "à côté de la gare"
+          },
+          "And before a vowel, you say",
+          {
+           "fr": "de l'"
+          },
+          "as in",
+          {
+           "fr": "de l'église"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Museum is masculine,",
+            {
+             "fr": "le musée"
+            },
+            "Say: it's next to the museum."
+           ],
+           "fr": "C'est à côté du musée."
+          },
+          {
+           "en": [
+            "Near is",
+            {
+             "fr": "près"
+            },
+            "Beach is feminine,",
+            {
+             "fr": "la plage"
+            },
+            "Say: it's near the beach."
+           ],
+           "fr": "C'est près de la plage."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Market is masculine,",
+           {
+            "fr": "le marché"
+           },
+           "Say: it's next to the market."
+          ],
+          "fr": "C'est à côté du marché."
+         }
+        },
+        {
+         "id": "lost-s",
+         "before": "a14-3i",
+         "say": [
+          "Now, a secret that'll unlock a lot of French words. You know that little hat they put on some letters? Very often, there used to be an S after it. So look for the S, and you'll find the English word.",
+          {
+           "fr": "Une forêt"
+          },
+          "is a forest.",
+          {
+           "fr": "Un hôpital"
+          },
+          "is a hospital. And",
+          {
+           "fr": "une île"
+          },
+          "is an isle."
+         ],
+         "tries": [
+          {
+           "en": [
+            "An island is",
+            {
+             "fr": "une île"
+            },
+            "So say: it's a small island. Small goes in front."
+           ],
+           "fr": "C'est une petite île."
+          },
+          {
+           "en": [
+            "Hospital is",
+            {
+             "fr": "l'hôpital"
+            },
+            "Ask: where's the hospital?"
+           ],
+           "fr": "Où est l'hôpital ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Coast has lost its S. It's",
+           {
+            "fr": "la côte"
+           },
+           "Say: I like the coast."
+          ],
+          "fr": "J'aime la côte."
+         }
+        }
+       ],
+       "bridges": {
+        "a14-3h": [
+         "Good. That's where it is. The question is, where are you?"
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "A lorry driver leans out, blocking the whole street.",
+         "cue": "Excusez-moi, la mairie, c'est par où ?",
+         "prompt": "Tell her the town hall's opposite. It's very big.",
+         "fr": "La mairie est en face. C'est très grand.",
+         "also": [
+          "La mairie est en face. Elle est très grande.",
+          "En face. C'est très grand.",
+          "La mairie est en face, c'est très grand."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A woman's holding an empty basket, and looking worried.",
+         "cue": "Pardon, il y a un marché, ici ?",
+         "prompt": "Yes, the market's on the square. It's to the right of the church.",
+         "fr": "Oui, le marché est sur la place. C'est à droite de l'église.",
+         "cheer": "You sound as if you were born here.",
+         "also": [
+          "Oui, le marché est sur la place, à droite de l'église.",
+          "Oui. Le marché est sur la place. Il est à droite de l'église."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your friend rings. She's getting off the bus.",
+         "cue": "Alors, il est où, ce restaurant ?",
+         "prompt": "It's behind the post office, between the bank and the cinema.",
+         "fr": "C'est derrière la poste, entre la banque et le cinéma.",
+         "also": [
+          "Il est derrière la poste, entre la banque et le cinéma."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "A policewoman's been watching you turn round in circles.",
+         "cue": "Je peux vous aider, monsieur ?",
+         "prompt": "Tell her you're lost. Ask if she has a map of the town.",
+         "fr": "Je suis perdu. Vous avez un plan de la ville ?",
+         "also": [
+          "Oui, je suis perdu. Vous avez un plan de la ville ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "An old woman's standing in the rain with a prescription in her hand.",
+         "cue": "La pharmacie, c'est loin ?",
+         "prompt": "No, it's very close. It's opposite.",
+         "fr": "Non, c'est tout près. C'est en face.",
+         "cheer": "You've done your good deed for today.",
+         "also": [
+          "Non, c'est tout près, en face.",
+          "C'est tout près. C'est en face."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to the fountain, then. Here comes the woman with the dog. Hold your map any way you like. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. You found the pool, and it only shuts in twenty minutes. Two rules to keep. One: next to the, near the, opposite the. It's",
+        {
+         "fr": "du"
+        },
+        "for masculine and",
+        {
+         "fr": "de la"
+        },
+        "for feminine. And two: when you see a hat on a letter, look for a missing S."
+       ]
       },
       {
        "en": "Where I'm going",
@@ -10533,7 +11056,36 @@
      "coast"
     ]
    ],
-   "watch": "Without the hat, the s can still have gone: étudiant (student), école (school)."
+   "watch": "Without the hat, the s can still have gone: étudiant (student), école (school).",
+   "quick": [
+    {
+     "q": "une forêt",
+     "opts": [
+      "a forest",
+      "a fort",
+      "a foray"
+     ],
+     "why": "The hat marks a lost s: forest."
+    },
+    {
+     "q": "une île",
+     "opts": [
+      "an isle, an island",
+      "an oil",
+      "a hill"
+     ],
+     "why": "The hat marks a lost s: isle."
+    },
+    {
+     "q": "un hôpital",
+     "opts": [
+      "a hospital",
+      "a hotel",
+      "a host"
+     ],
+     "why": "The hat marks a lost s: hospital."
+    }
+   ]
   },
   {
    "id": "some",
@@ -10642,6 +11194,59 @@
       "C'est grand assez."
      ],
      "why": "Assez goes in front, unlike enough."
+    }
+   ]
+  },
+  {
+   "id": "of-the",
+   "unit": "A1.4",
+   "title": "Next to the, near the: du, de la",
+   "text": "De + le becomes du. De + la stays de la.",
+   "ex": [
+    [
+     "à côté du parc",
+     "next to the park"
+    ],
+    [
+     "près de la gare",
+     "near the station"
+    ],
+    [
+     "en face de l'hôtel",
+     "opposite the hotel"
+    ]
+   ],
+   "watch": "Before a vowel: de l'église. Behind and in front of don't need de at all.",
+   "quick": [
+    {
+     "q": "à côté ___ marché",
+     "en": "next to the market",
+     "opts": [
+      "du",
+      "de le",
+      "de la"
+     ],
+     "why": "De and le squash together into du."
+    },
+    {
+     "q": "près ___ gare",
+     "en": "near the station",
+     "opts": [
+      "de la",
+      "du",
+      "de"
+     ],
+     "why": "Gare is feminine: de la gare."
+    },
+    {
+     "q": "en face ___ église",
+     "en": "opposite the church",
+     "opts": [
+      "de l'",
+      "de la",
+      "du"
+     ],
+     "why": "Before a vowel: de l'église."
     }
    ]
   },
@@ -10913,7 +11518,14 @@
    "billet": "note",
    "savon": "soap",
    "miel": "honey",
-   "stylo": "pen"
+   "stylo": "pen",
+   "marché": "market",
+   "cinéma": "cinema",
+   "plan": "map",
+   "musée": "museum",
+   "château": "castle",
+   "hôtel": "hotel",
+   "supermarché": "supermarket"
   },
   "f": {
    "baguette": "baguette",
@@ -10988,13 +11600,21 @@
    "pluie": "rain",
    "neige": "snow",
    "confiture": "jam",
-   "place": "seat",
+   "place": "square",
    "chaise": "chair",
    "chose": "thing",
    "terrasse": "terrace",
    "espèce": "cash",
    "boutique": "shop",
-   "poste": "post office"
+   "poste": "post office",
+   "boulangerie": "bakery",
+   "pharmacie": "chemist",
+   "mairie": "town hall",
+   "église": "church",
+   "banque": "bank",
+   "rue": "street",
+   "piscine": "swimming pool",
+   "île": "island"
   }
  }
 }
