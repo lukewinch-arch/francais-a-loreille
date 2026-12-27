@@ -30,7 +30,8 @@
    "Denise": "Deneez",
    "Troyes": "Trwah",
    "andouillette": "ondoo-yet",
-   "Auvergne": "Ohvairn"
+   "Auvergne": "Ohvairn",
+   "Monique": "Moneek"
   }
  },
  "levels": [
@@ -5537,8 +5538,501 @@
        ]
       },
       {
+       "id": "a13-4",
+       "fr": "Les mois et les dates",
        "en": "Months and dates",
-       "planned": true
+       "place": "Brittany",
+       "scene": "You're trying to book a room by the sea in Brittany, over the phone, and the hotel's owner is called Monique.",
+       "story": [
+        "You've got one free week this summer. How hard can it be? Well, Monique's hotel is lovely, it's right on the beach, and it's shut quite a lot. As far as you can tell, it's shut most of the time. Listen out for the dates. See if you can tell which week you end up with."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour madame. Je voudrais faire une réservation.",
+         "Hello. I'd like to make a booking."
+        ],
+        [
+         "them",
+         "Bien sûr. Pour quelle date ?",
+         "Of course. For what date?"
+        ],
+        [
+         "you",
+         "Pour le quatorze juillet.",
+         "For the fourteenth of July."
+        ],
+        [
+         "them",
+         "Ah non, c'est la fête nationale. C'est complet !",
+         "Oh no, that's Bastille Day. We're full!"
+        ],
+        [
+         "you",
+         "Et le premier août ?",
+         "And the first of August?"
+        ],
+        [
+         "them",
+         "C'est un lundi. C'est fermé le lundi.",
+         "That's a Monday. It's closed on Mondays."
+        ],
+        [
+         "you",
+         "C'est ouvert en été ?",
+         "Is it open in summer?"
+        ],
+        [
+         "them",
+         "Mais oui ! Du cinq au douze août, ça va ?",
+         "Of course! From the fifth to the twelfth of August, is that all right?"
+        ],
+        [
+         "you",
+         "C'est parfait ! Merci, madame.",
+         "That's perfect! Thank you."
+        ],
+        [
+         "them",
+         "Ah, pardon. En août, nous sommes en vacances.",
+         "Ah, sorry. In August, we're on holiday."
+        ]
+       ],
+       "opening": [
+        "A hotel that goes on holiday in August. Only in France. By the end of this lesson, you'll know the months, you'll be able to give any date, and you may even get a room. So, pick up the phone. Start with what you want."
+       ],
+       "items": [
+        {
+         "id": "a13-4a",
+         "fr": "Je voudrais faire une réservation.",
+         "en": "I'd like to make a booking.",
+         "build": [
+          "une réservation",
+          "faire une réservation"
+         ],
+         "intro": "This is the line that gets you started, for a table, a room, or a train. I'd like to make a booking.",
+         "note": [
+          {
+           "fr": "Je voudrais"
+          },
+          "you know from the bakery.",
+          {
+           "fr": "Faire"
+          },
+          "is to make, or to do. And",
+          {
+           "fr": "réservation"
+          },
+          "explains itself."
+         ],
+         "rule": "ion-words",
+         "ask": "Tell Monique you'd like to make a booking.",
+         "prompts": [
+          "She's picked up. Tell her you'd like to make a booking.",
+          null,
+          "How do you say: I'd like to make a booking?",
+          "You're ringing a restaurant about Saturday night. Say you'd like to make a booking."
+         ]
+        },
+        {
+         "id": "a13-4b",
+         "fr": "janvier, février, mars, avril",
+         "en": "January, February, March, April.",
+         "build": [
+          "mars, avril",
+          "février, mars, avril"
+         ],
+         "intro": "She needs a month. So let's learn all twelve, in three easy bites. January, February, March, April.",
+         "note": [
+          "They're close cousins of ours. But they don't get a capital letter, because the French don't think months are that important."
+         ],
+         "prompts": [
+          "First four months, please. January to April.",
+          "Say January, February, March, April.",
+          "How do you say: January, February, March, April?",
+          "When's rugby season at its best? Go through the months from January to April."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "mardi",
+           "Mardi is Tuesday. Mars is March."
+          ]
+         ]
+        },
+        {
+         "id": "a13-4c",
+         "fr": "mai, juin, juillet, août",
+         "en": "May, June, July, August.",
+         "build": [
+          "juillet, août",
+          "juin, juillet, août"
+         ],
+         "intro": "And now the good ones. May, June, July, August.",
+         "note": [
+          "August is the odd one. It's written with four letters and it comes out as",
+          {
+           "fr": "août"
+          },
+          "Almost nothing left of it."
+         ],
+         "prompts": [
+          "Now the next four. May to August.",
+          "Say May, June, July, August.",
+          "How do you say: May, June, July, August?",
+          "When's it warm enough to swim? Go through the months from May to August."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "jeudi",
+           "Jeudi is Thursday. June is juin."
+          ]
+         ]
+        },
+        {
+         "id": "a13-4d",
+         "fr": "septembre, octobre, novembre, décembre",
+         "en": "September, October, November, December.",
+         "build": [
+          "novembre, décembre",
+          "octobre, novembre, décembre"
+         ],
+         "intro": "And the last four are practically a gift. September, October, November, December.",
+         "prompts": [
+          "And the last four. September to December.",
+          "Say September, October, November, December.",
+          "How do you say: September, October, November, December?",
+          "When's the hotel quiet? Go through the months from September to December."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "dimanche",
+           "Dimanche is Sunday. December is décembre."
+          ]
+         ]
+        },
+        {
+         "id": "a13-4e",
+         "fr": "On est le combien ?",
+         "en": "What's the date today?",
+         "build": [
+          "le combien ?"
+         ],
+         "intro": "You can't plan much if you don't know where you are. What's the date today?",
+         "note": [
+          "It's a funny one, word for word. We are the how many? But everybody says it."
+         ],
+         "ask": "Ask what the date is today.",
+         "prompts": [
+          "You've lost track of time. Ask what the date is today.",
+          null,
+          "How do you ask: what's the date today?",
+          "You're signing a form, and you've no idea of the date. Ask."
+         ]
+        },
+        {
+         "id": "a13-4f",
+         "fr": "C'est le quatorze juillet.",
+         "en": "It's the fourteenth of July.",
+         "build": [
+          "quatorze juillet",
+          "le quatorze juillet"
+         ],
+         "intro": "Suppose somebody asks you. And there are fireworks going off. It's the fourteenth of July.",
+         "note": [
+          "No of, and no T H. Just the, fourteen, July."
+         ],
+         "rule": "dates",
+         "ask": "Say it's the fourteenth of July.",
+         "prompts": [
+          "Fireworks, dancing, flags. What's the date? It's the fourteenth of July.",
+          null,
+          "How do you say: it's the fourteenth of July?",
+          "Why's the bank shut? Because it's the fourteenth of July."
+         ]
+        },
+        {
+         "id": "a13-4g",
+         "fr": "C'est fermé le lundi.",
+         "en": "It's closed on Mondays.",
+         "build": [
+          "le lundi",
+          "fermé le lundi"
+         ],
+         "intro": "Now, Monique's favourite word: closed. It's closed on Mondays.",
+         "note": [
+          {
+           "fr": "Le lundi"
+          },
+          "doesn't mean one Monday. It means every Monday, all year long."
+         ],
+         "rule": "dates",
+         "ask": "Say that it's closed on Mondays.",
+         "prompts": [
+          "Your friend wants to eat there on Monday. No luck. It's closed on Mondays.",
+          null,
+          "How do you say: it's closed on Mondays?",
+          "Someone's pushing at the museum door. Tell him it's closed on Mondays."
+         ]
+        },
+        {
+         "id": "a13-4h",
+         "fr": "C'est ouvert en été ?",
+         "en": "Is it open in summer?",
+         "build": [
+          "en été ?",
+          "ouvert en été ?"
+         ],
+         "intro": "You're starting to wonder about this hotel. So you ask her outright. Is it open in summer?",
+         "note": [
+          {
+           "fr": "Ouvert"
+          },
+          "is open. Listen to how the T joins on to the next word:",
+          {
+           "fr": "ouvert en été"
+          }
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if it's open in summer.",
+         "prompts": [
+          "Ask Monique. Is it open in summer?",
+          null,
+          "How do you ask: is it open in summer?",
+          "You're looking at a mountain refuge, and it's covered in snow. Ask if it's open in summer."
+         ]
+        },
+        {
+         "id": "a13-4i",
+         "fr": "Du cinq au douze août.",
+         "en": "From the fifth to the twelfth of August.",
+         "build": [
+          "au douze août"
+         ],
+         "intro": "Then, a miracle. She's found some dates. From the fifth to the twelfth of August.",
+         "note": [
+          "From is",
+          {
+           "fr": "du"
+          },
+          "and to is",
+          {
+           "fr": "au"
+          },
+          "You only say the month once, at the end."
+         ],
+         "rule": "dates",
+         "ask": "Give her the dates. From the fifth to the twelfth of August.",
+         "prompts": [
+          "Check it with her. From the fifth to the twelfth of August.",
+          null,
+          "How do you say: from the fifth to the twelfth of August?",
+          "Your boss wants to know when you're away. From the fifth to the twelfth of August."
+         ],
+         "decoys": [
+          [
+           "aux",
+           "Aux is for more than one. This is one date, so au."
+          ],
+          [
+           "six",
+           "Six is six, and it isn't in these dates."
+          ]
+         ]
+        },
+        {
+         "id": "a13-4j",
+         "fr": "Mon anniversaire est en mars.",
+         "en": "My birthday is in March.",
+         "build": [
+          "en mars",
+          "est en mars"
+         ],
+         "intro": "You're chatting now. Monique's told you all about her birthday, so you tell her about yours. My birthday is in March.",
+         "note": [
+          {
+           "fr": "En"
+          },
+          "works for any month.",
+          {
+           "fr": "En mars"
+          },
+          {
+           "fr": "en août"
+          },
+          "And it works for years as well."
+         ],
+         "rule": "my-your",
+         "ask": "Tell her your birthday's in March.",
+         "prompts": [
+          "When's your birthday? It's in March. Say the whole thing.",
+          null,
+          "How do you say: my birthday is in March?",
+          "A friend's buying a calendar, and she's filling in birthdays. Yours is in March."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "dates",
+         "before": "a13-4g",
+         "say": [
+          "Dates are easier in French than in English. You don't need of, and you don't need fifteenth or twentieth. It's just the, the number, and the month.",
+          {
+           "fr": "Le quinze mars"
+          },
+          "There's only one special date, and that's the first:",
+          {
+           "fr": "le premier"
+          },
+          "So the first of May is",
+          {
+           "fr": "le premier mai"
+          },
+          "And when you say",
+          {
+           "fr": "le"
+          },
+          "with a day, it means every week."
+         ],
+         "tries": [
+          {
+           "en": [
+            "The twentieth is just twenty,",
+            {
+             "fr": "vingt"
+            },
+            "Say: it's the twentieth of June."
+           ],
+           "fr": "C'est le vingt juin."
+          },
+          {
+           "en": "The first is special. Say: it's the first of April. And it's no joke.",
+           "fr": "C'est le premier avril."
+          }
+         ],
+         "check": {
+          "en": "Rule check. What does le do, with a day? Museums. Say: it's closed on Tuesdays.",
+          "fr": "C'est fermé le mardi."
+         }
+        },
+        {
+         "id": "ion-words",
+         "before": "a13-4h",
+         "say": [
+          "Here's a present for you. English has hundreds of words ending in I O N, and most of them are French already.",
+          {
+           "fr": "Réservation"
+          },
+          {
+           "fr": "situation"
+          },
+          {
+           "fr": "information"
+          },
+          "You just have to say them the French way, with the weight on the end. And they're nearly all feminine, so it's",
+          {
+           "fr": "une réservation"
+          }
+         ],
+         "tries": [
+          {
+           "en": "So take an English word: solution. Tell Monique: it's a good solution.",
+           "fr": "C'est une bonne solution."
+          },
+          {
+           "en": "And now: tradition. Say: it's a tradition.",
+           "fr": "C'est une tradition."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Take the word question, and give it a French ending. Say: I have a question.",
+          "fr": "J'ai une question."
+         }
+        }
+       ],
+       "bridges": {
+        "a13-4e": [
+         "Twelve months. That's the hard work done. Now, let's use them."
+        ],
+        "a13-4j": [
+         "She's still looking through her book. You can hear the pages."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "A restaurant picks up the phone. It's very noisy.",
+         "cue": "Allô, oui ? La Sardine Bleue, bonsoir !",
+         "prompt": "Say good evening. You'd like to make a booking.",
+         "fr": "Bonsoir. Je voudrais faire une réservation.",
+         "also": [
+          "Bonsoir madame. Je voudrais faire une réservation.",
+          "Bonsoir, je voudrais faire une réservation."
+         ]
+        },
+        {
+         "after": 6,
+         "setup": "A tourist's standing in front of the town hall. There are flags everywhere.",
+         "cue": "Qu'est-ce qui se passe ? On est le combien ?",
+         "prompt": "Tell her it's the fourteenth of July.",
+         "fr": "C'est le quatorze juillet !",
+         "cheer": "And now the fireworks make sense.",
+         "also": [
+          "C'est le quatorze juillet, madame.",
+          "On est le quatorze juillet !"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your friend's very keen on that little restaurant by the port.",
+         "cue": "On mange là-bas, lundi soir ?",
+         "prompt": "It's closed on Mondays. How about Tuesday?",
+         "fr": "C'est fermé le lundi. Mardi ?",
+         "also": [
+          "C'est fermé le lundi. Et mardi ?",
+          "Non, c'est fermé le lundi. Mardi ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Your colleague's drawing up the holiday chart.",
+         "cue": "Et vous, Luke, vos dates ?",
+         "prompt": "From the fifth to the twelfth of August. Then ask what the date is today.",
+         "fr": "Du cinq au douze août. On est le combien ?",
+         "also": [
+          "Du cinq au douze août. On est le combien aujourd'hui ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Monique calls you back, all excited.",
+         "cue": "J'ai une chambre en mars ! Ça vous va ?",
+         "prompt": "Say that's perfect. Your birthday's in March.",
+         "fr": "C'est parfait. Mon anniversaire est en mars.",
+         "cheer": "There. A birthday by the sea. Take a coat.",
+         "also": [
+          "C'est parfait ! Mon anniversaire est en mars.",
+          "Parfait ! Mon anniversaire est en mars."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now, let's ring that hotel again. You know how this ends, but do it anyway. She's very nice. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. You know all twelve months, and you know when not to visit Monique. Two rules to keep. One: for a date, say",
+        {
+         "fr": "le"
+        },
+        "then the number, then the month, and it's",
+        {
+         "fr": "le premier"
+        },
+        "for the first. And two: words in I O N are nearly free, and nearly always feminine."
+       ]
       },
       {
        "en": "The weather",
@@ -7946,6 +8440,34 @@
      "une émission",
      "an emission, or a TV show"
     ]
+   ],
+   "quick": [
+    {
+     "q": "information",
+     "opts": [
+      "l'information",
+      "l'informacion",
+      "l'informatie"
+     ],
+     "why": "Spelled just the same, and feminine."
+    },
+    {
+     "q": "___ réservation",
+     "en": "the booking",
+     "opts": [
+      "la",
+      "le"
+     ],
+     "why": "Words in -ion are nearly all feminine."
+    },
+    {
+     "q": "a condition",
+     "opts": [
+      "une condition",
+      "un condition"
+     ],
+     "why": "Feminine, like nearly all -ion words."
+    }
    ]
   },
   {
@@ -8236,6 +8758,56 @@
       "la"
      ],
      "why": "After pas, de la turns into de."
+    }
+   ]
+  },
+  {
+   "id": "dates",
+   "unit": "A1.3",
+   "title": "Dates: le, number, month",
+   "text": "Le quatorze juillet. No of, no -th, no capital letter.",
+   "ex": [
+    [
+     "le quatorze juillet",
+     "the fourteenth of July"
+    ],
+    [
+     "le premier mai",
+     "the first of May"
+    ],
+    [
+     "le lundi",
+     "on Mondays"
+    ]
+   ],
+   "watch": "Only the first is special: le premier mai.",
+   "quick": [
+    {
+     "q": "the tenth of June",
+     "opts": [
+      "le dix juin",
+      "le dixième de juin",
+      "dix de juin"
+     ],
+     "why": "Just le, the number, and the month."
+    },
+    {
+     "q": "the first of August",
+     "opts": [
+      "le premier août",
+      "le un août"
+     ],
+     "why": "The first is the only special one: le premier."
+    },
+    {
+     "q": "on Mondays",
+     "en": "It's closed on Mondays.",
+     "opts": [
+      "le lundi",
+      "sur lundi",
+      "en lundi"
+     ],
+     "why": "Le with a day means every week."
     }
    ]
   },
@@ -8532,7 +9104,12 @@
    "rocher": "rock",
    "pique-nique": "picnic",
    "œuf": "egg",
-   "sandwich": "sandwich"
+   "sandwich": "sandwich",
+   "anniversaire": "birthday",
+   "été": "summer",
+   "mois": "month",
+   "juillet": "July",
+   "août": "August"
   },
   "f": {
    "baguette": "baguette",
@@ -8600,7 +9177,9 @@
    "bouteille": "bottle",
    "prune": "plum",
    "moutarde": "mustard",
-   "frite": "chip"
+   "frite": "chip",
+   "réservation": "booking",
+   "date": "date"
   }
  }
 }
