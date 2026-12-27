@@ -21507,12 +21507,15 @@
        "fr": "Le week-end dernier",
        "en": "What you did",
        "place": "the office",
-       "scene": "It's Monday morning. Claire, a French colleague, asks about your weekend.",
+       "scene": "It's Monday morning. Claire, a French colleague, is standing by the coffee machine, and she'd like to hear about your weekend.",
+       "story": [
+        "In a French office, you don't start work on a Monday. You start with this. She'll ask, you'll tell her, and then you'll ask her back. You've had a perfectly nice weekend: a run, a match, and a lot of sofa. You're feeling quite pleased with it. Then you ask Claire about hers."
+       ],
        "dialogue": [
         [
          "them",
          "Bonjour Luke ! Vous avez passé un bon week-end ?",
-         "Morning, Luke! Did you have a good weekend?"
+         "Hello Luke! Did you have a good weekend?"
         ],
         [
          "you",
@@ -21541,52 +21544,142 @@
         ],
         [
          "them",
-         "Moi, je suis allée à Paris. J'ai mangé dans un bon restaurant.",
-         "I went to Paris. I ate in a good restaurant."
+         "Moi, je suis allée à Rome.",
+         "I went to Rome."
         ],
         [
          "you",
-         "Super !",
-         "Great!"
+         "À Rome ? Ce week-end ?",
+         "To Rome? This weekend?"
+        ],
+        [
+         "them",
+         "Oui. J'ai mangé dans un bon restaurant, et j'ai rencontré l'homme de ma vie.",
+         "Yes. I ate in a good restaurant, and I met the love of my life."
+        ],
+        [
+         "you",
+         "Ah. C'était super, alors.",
+         "Ah. It was great, then."
+        ],
+        [
+         "them",
+         "Oui. Un café ?",
+         "Yes. Coffee?"
         ]
+       ],
+       "opening": [
+        "Rome, and the love of her life. You had a lie-in. By the end of this lesson, you'll be able to tell anyone what you did, even if it wasn't much. This is where French opens up, because now you can talk about yesterday. The coffee's dripping. She's got her head on one side."
        ],
        "items": [
         {
          "id": "l3a",
          "fr": "Vous avez passé un bon week-end ?",
          "en": "Did you have a good weekend?",
-         "ask": "Ask her if she had a good weekend.",
          "build": [
           "un bon week-end ?",
           "passé un bon week-end ?"
+         ],
+         "intro": "Here it comes, at two minutes past nine. Did you have a good weekend?",
+         "note": [
+          "You have passed a good weekend?",
+          {
+           "fr": "Avez"
+          },
+          "is have,",
+          {
+           "fr": "passé"
+          },
+          "is the past bit. And notice there's no word for did."
+         ],
+         "rule": "past-avoir",
+         "ask": "Ask her if she had a good weekend.",
+         "prompts": [
+          "Get in first, for once. Ask Claire if she had a good weekend.",
+          null,
+          "How do you ask, politely: did you have a good weekend?",
+          "It's Monday, you're on the phone to a supplier, and you need a favour. Ask if she had a good weekend."
          ]
         },
         {
          "id": "l3b",
          "fr": "J'ai passé un très bon week-end.",
          "en": "I had a really good weekend.",
+         "build": [
+          "très bon week-end",
+          "un très bon week-end"
+         ],
+         "intro": "And your answer. Keep it simple. I had a really good weekend.",
          "note": [
-          "For most past actions, use",
           {
-           "fr": "j'ai"
+           "fr": "J'ai passé"
           },
-          "plus the past form of the verb."
+          "I spent, or I've spent. It's the same in French."
+         ],
+         "rule": "past-avoir",
+         "prompts": [
+          "She wants to know. You had a really good weekend.",
+          "Tell her you had a really good weekend.",
+          "How do you say: I had a really good weekend?",
+          "You're sunburnt, you're hoarse, and you're smiling. You had a really good weekend."
          ]
         },
         {
          "id": "l3c",
          "fr": "J'ai regardé le match.",
-         "en": "I watched the match."
+         "en": "I watched the match.",
+         "build": [
+          "le match",
+          "regardé le match"
+         ],
+         "intro": "Now the details. I watched the match.",
+         "note": [
+          {
+           "fr": "Regarder"
+          },
+          "is to watch. Chop off the E R, and put an",
+          {
+           "fr": "é"
+          },
+          "on the end:",
+          {
+           "fr": "regardé"
+          },
+          "They sound the same, so nobody'll ever know which one you meant."
+         ],
+         "rule": "past-avoir",
+         "prompts": [
+          "What did you do on Saturday afternoon? You watched the match.",
+          "Tell her you watched the match.",
+          "How do you say: I watched the match?",
+          "Someone's explaining the score to you. No need. You watched the match."
+         ]
         },
         {
          "id": "l3d",
          "fr": "On a gagné !",
          "en": "We won!",
+         "intro": "If it went well, there's this. We won!",
          "note": [
           {
            "fr": "On"
           },
-          "is the everyday way to say “we”."
+          "for we,",
+          {
+           "fr": "a"
+          },
+          "for have, and",
+          {
+           "fr": "gagné"
+          },
+          "won. You'll hear this in the street until about four in the morning."
+         ],
+         "rule": "past-avoir",
+         "prompts": [
+          "Tell the whole office. We won!",
+          "Shout it. We won!",
+          "How do you say: we won?",
+          "The pub quiz has just finished, and your team's called Concrete Evidence. We won!"
          ]
         },
         {
@@ -21594,8 +21687,26 @@
          "fr": "On a perdu de deux points.",
          "en": "We lost by two points.",
          "build": [
-          "de deux points",
+          "deux points",
           "perdu de deux points"
+         ],
+         "intro": "And if it didn't: we lost by two points.",
+         "note": [
+          {
+           "fr": "Perdu"
+          },
+          "is lost. You had it in Besançon, with the map.",
+          {
+           "fr": "De deux points"
+          },
+          "by two points."
+         ],
+         "rule": "past-avoir",
+         "prompts": [
+          "Ah, well. We lost by two points.",
+          "Tell her we lost by two points.",
+          "How do you say: we lost by two points?",
+          "Your friend was at a wedding, with no signal. Break it to him. We lost by two points."
          ]
         },
         {
@@ -21606,15 +21717,24 @@
           "allé courir",
           "je suis allé courir"
          ],
+         "intro": "Before the match, there was some exercise. On Saturday, I went running.",
          "note": [
-          "Going somewhere takes",
+          "Listen to the start. It isn't",
+          {
+           "fr": "j'ai"
+          },
+          "it's",
           {
            "fr": "je suis"
           },
-          "rather than",
-          {
-           "fr": "j'ai"
-          }
+          "There's a small gang of verbs that do this, and we'll come to them."
+         ],
+         "rule": "past-etre",
+         "prompts": [
+          "Tell her something healthy. On Saturday, you went running.",
+          "Tell her: on Saturday, I went running.",
+          "How do you say: on Saturday, I went running?",
+          "The physio's asking when your knee started to hurt. On Saturday, you went running."
          ],
          "orders": [
           "je suis allé courir samedi"
@@ -21628,6 +21748,27 @@
           "un bon restaurant",
           "dans un bon restaurant"
          ],
+         "intro": "In the evening, you had a treat. I ate in a good restaurant.",
+         "note": [
+          {
+           "fr": "Manger"
+          },
+          {
+           "fr": "mangé"
+          },
+          "Back with",
+          {
+           "fr": "j'ai"
+          },
+          "Eating's not in the gang."
+         ],
+         "rule": "past-avoir",
+         "prompts": [
+          "And Saturday night? You ate in a good restaurant.",
+          "Tell her you ate in a good restaurant.",
+          "How do you say: I ate in a good restaurant?",
+          "The dentist's asking when you broke that tooth. You ate in a good restaurant."
+         ],
          "orders": [
           "dans un bon restaurant j'ai mangé"
          ]
@@ -21640,11 +21781,22 @@
           "à la maison",
           "je suis resté à la maison"
          ],
+         "intro": "And then there was Sunday, which was mostly horizontal. On Sunday, I stayed at home.",
          "note": [
-          "Staying works the same way:",
           {
-           "fr": "je suis resté"
+           "fr": "Resté"
+          },
+          "stayed. It looks like rested, and in this case, both are true. It's in the gang, so it's",
+          {
+           "fr": "je suis"
           }
+         ],
+         "rule": "past-etre",
+         "prompts": [
+          "And after all that? On Sunday, you stayed at home.",
+          "Tell her: on Sunday, I stayed at home.",
+          "How do you say: on Sunday, I stayed at home?",
+          "The police are asking everyone in the street. It wasn't you. On Sunday, you stayed at home."
          ],
          "orders": [
           "je suis resté à la maison dimanche",
@@ -21655,10 +21807,31 @@
          "id": "l3i",
          "fr": "Et vous, qu'est-ce que vous avez fait ?",
          "en": "And you, what did you do?",
-         "ask": "Ask her what she did.",
          "build": [
           "vous avez fait ?",
           "qu'est-ce que vous avez fait ?"
+         ],
+         "intro": "Never forget this part. It's the whole point of the conversation. And you, what did you do?",
+         "note": [
+          {
+           "fr": "Fait"
+          },
+          "is done, from",
+          {
+           "fr": "faire"
+          },
+          "What is it that you have done? With a friend, it's",
+          {
+           "fr": "qu'est-ce que tu as fait ?"
+          }
+         ],
+         "rule": "ask-what",
+         "ask": "Ask her what she did.",
+         "prompts": [
+          "Your turn to listen. Ask Claire what she did.",
+          null,
+          "How do you ask, politely: and you, what did you do?",
+          "Your neighbour's come back from two weeks away, and she's glowing. Ask her what she did."
          ],
          "orders": [
           "et qu'est-ce que vous avez fait vous",
@@ -21668,38 +21841,250 @@
         {
          "id": "l3j",
          "fr": "C'était super.",
-         "en": "It was great."
+         "en": "It was great.",
+         "intro": "And wrap it up with your favourite little word. It was great.",
+         "note": [
+          {
+           "fr": "C'était"
+          },
+          "from the restaurant in Lyon. It goes with anything.",
+          {
+           "fr": "Super"
+          },
+          {
+           "fr": "nul"
+          },
+          {
+           "fr": "long"
+          },
+          {
+           "fr": "bizarre"
+          }
+         ],
+         "rule": "it-was",
+         "prompts": [
+          "So, how was it? It was great.",
+          "Say it was great.",
+          "How do you say: it was great?",
+          "You're coming out of the cinema, with popcorn in your hair. It was great."
+         ]
         }
        ],
+       "rules": [
+        {
+         "id": "past-avoir",
+         "before": "l3e",
+         "say": [
+          "Here's how to talk about yesterday. You need two pieces. The first is have:",
+          {
+           "fr": "j'ai"
+          },
+          {
+           "fr": "vous avez"
+          },
+          {
+           "fr": "on a"
+          },
+          "The second is what you did, and for all those verbs in E R, you just change the end:",
+          {
+           "fr": "regarder"
+          },
+          {
+           "fr": "regardé"
+          },
+          {
+           "fr": "manger"
+          },
+          {
+           "fr": "mangé"
+          },
+          "So",
+          {
+           "fr": "j'ai regardé"
+          },
+          "is I watched, and it's also I've watched. English has two. French has one."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To play is",
+            {
+             "fr": "jouer"
+            },
+            "Say: I played tennis."
+           ],
+           "fr": "J'ai joué au tennis."
+          },
+          {
+           "en": [
+            "To find is",
+            {
+             "fr": "trouver"
+            },
+            "You've been on your hands and knees. Say: I found my keys."
+           ],
+           "fr": "J'ai trouvé mes clés."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To work is",
+           {
+            "fr": "travailler"
+           },
+           "Say: I worked on Saturday."
+          ],
+          "fr": "J'ai travaillé samedi."
+         }
+        },
+        {
+         "id": "past-etre",
+         "before": "l3i",
+         "say": [
+          "So, that gang. A few verbs don't use I have. They use I am:",
+          {
+           "fr": "je suis allé"
+          },
+          "I went,",
+          {
+           "fr": "je suis resté"
+          },
+          "I stayed. They're nearly all about going somewhere, or not going. Going, coming, arriving, leaving, going home, staying put. So before you speak, ask yourself: did I move, from one place to another? If it's yes, it's",
+          {
+           "fr": "je suis"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To arrive is",
+            {
+             "fr": "arriver"
+            },
+            "Say: I arrived on Monday."
+           ],
+           "fr": "Je suis arrivé lundi."
+          },
+          {
+           "en": [
+            "To go home is",
+            {
+             "fr": "rentrer"
+            },
+            "Say: I went home at midnight. That's",
+            {
+             "fr": "à minuit"
+            }
+           ],
+           "fr": "Je suis rentré à minuit."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Did you move, or not? To eat is",
+           {
+            "fr": "manger"
+           },
+           "To leave is",
+           {
+            "fr": "partir"
+           },
+           "and left is",
+           {
+            "fr": "parti"
+           },
+           "Say: I ate, and I left."
+          ],
+          "fr": "J'ai mangé et je suis parti."
+         }
+        }
+       ],
+       "bridges": {
+        "l3f": [
+         "That's enough about the score. It still hurts."
+        ]
+       },
        "combos": [
         {
-         "after": 2,
-         "cue": "Vous avez passé un bon week-end ?",
-         "setup": "Claire asks about your weekend.",
-         "prompt": "Say yes, you had a really good weekend.",
-         "fr": "Oui, j'ai passé un très bon week-end."
+         "after": 3,
+         "setup": "The woman in the lift has seen your red eyes.",
+         "cue": "Oh ! Vous êtes fatigué, vous !",
+         "prompt": "You had a really good weekend. You watched the match.",
+         "fr": "J'ai passé un très bon week-end. J'ai regardé le match.",
+         "also": [
+          "Oui, j'ai passé un très bon week-end. J'ai regardé le match."
+         ]
         },
         {
          "after": 5,
-         "prompt": "Say you watched the match, and we lost by two points.",
-         "fr": "J'ai regardé le match, et on a perdu de deux points."
+         "setup": "Your friend's been on a plane for eleven hours.",
+         "cue": "Alors, le match ? Dis-moi !",
+         "prompt": "Oh dear. We lost by two points.",
+         "fr": "On a perdu de deux points.",
+         "also": [
+          "Ah... On a perdu de deux points.",
+          "Désolé, on a perdu de deux points."
+         ]
         },
         {
-         "after": 8,
-         "prompt": "Say on Saturday you went running, and on Sunday you stayed at home.",
-         "fr": "Samedi, je suis allé courir, et dimanche, je suis resté à la maison."
+         "after": 7,
+         "setup": "Your aunt's on the phone, and she wants all of it.",
+         "cue": "Et samedi, tu as fait quoi ?",
+         "prompt": "On Saturday, you went running. And you ate in a good restaurant.",
+         "fr": "Samedi, je suis allé courir. Et j'ai mangé dans un bon restaurant.",
+         "cheer": "She's writing it down for your mother.",
+         "also": [
+          "Samedi, je suis allé courir et j'ai mangé dans un bon restaurant.",
+          "Je suis allé courir, et j'ai mangé dans un bon restaurant."
+         ]
         },
         {
          "after": 9,
-         "cue": "Moi, je suis allée à Paris.",
-         "setup": "Claire tells you where she went.",
-         "prompt": "Ask her what she did in Paris.",
-         "fr": "Qu'est-ce que vous avez fait à Paris ?"
+         "setup": "A colleague puts her head round the door.",
+         "cue": "Je ne vous ai pas vu, hier, à la fête !",
+         "prompt": "No. On Sunday, you stayed at home. Ask her what she did.",
+         "fr": "Non, dimanche, je suis resté à la maison. Et vous, qu'est-ce que vous avez fait ?",
+         "also": [
+          "Non, je suis resté à la maison. Et vous, qu'est-ce que vous avez fait ?"
+         ]
         },
         {
          "after": 10,
-         "prompt": "Say you ate in a good restaurant. It was great.",
-         "fr": "J'ai mangé dans un bon restaurant. C'était super."
+         "setup": "Claire's showing you a photo of a man on a scooter.",
+         "cue": "Et voilà, c'est lui ! Vous avez passé un bon week-end, vous aussi ?",
+         "prompt": "Yes, it was great. We won!",
+         "fr": "Oui, c'était super. On a gagné !",
+         "cheer": "It's not quite Rome. But it'll do.",
+         "also": [
+          "Oui, c'était super ! On a gagné !",
+          "C'était super. On a gagné !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right. It's Monday, it's nine o'clock, and Claire's got two cups out. You don't know about Rome yet. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very good. You can talk about yesterday, and that changes everything. Two rules for Mondays. One:",
+        {
+         "fr": "j'ai"
+        },
+        "and the past word.",
+        {
+         "fr": "J'ai regardé"
+        },
+        {
+         "fr": "j'ai mangé"
+        },
+        "And two: if you went somewhere, or you stayed put, it's",
+        {
+         "fr": "je suis"
+        },
+        {
+         "fr": "Je suis allé"
+        },
+        {
+         "fr": "je suis resté"
         }
        ]
       },
@@ -26142,6 +26527,131 @@
      "why": "Both little words go before envoyer, te first."
     }
    ]
+  },
+  {
+   "id": "past-avoir",
+   "unit": "A2.4",
+   "title": "What I did: j'ai + mangé",
+   "text": "I have, plus the past word. -er verbs end in -é: mangé, regardé, joué.",
+   "ex": [
+    [
+     "j'ai mangé",
+     "I ate, I've eaten"
+    ],
+    [
+     "j'ai vu",
+     "I saw, I've seen"
+    ],
+    [
+     "on a gagné",
+     "we won"
+    ]
+   ],
+   "watch": "A few to learn: fait, vu, pris, perdu, bu, lu.",
+   "quick": [
+    {
+     "q": "J'ai ___ le match.",
+     "en": "I watched the match.",
+     "opts": [
+      "regardé",
+      "regarder",
+      "regarde"
+     ],
+     "why": "After j'ai, the past word: regardé."
+    },
+    {
+     "q": "J'ai ___ un bon film.",
+     "en": "I saw a good film.",
+     "opts": [
+      "vu",
+      "voir",
+      "vois"
+     ],
+     "why": "The past word for voir is vu."
+    },
+    {
+     "q": "On ___ mangé dehors.",
+     "en": "We ate outside.",
+     "opts": [
+      "a",
+      "est",
+      "va"
+     ],
+     "why": "Manger takes avoir: on a mangé."
+    },
+    {
+     "q": "I played tennis.",
+     "opts": [
+      "J'ai joué au tennis.",
+      "Je joué au tennis.",
+      "J'ai jouer au tennis."
+     ],
+     "why": "You need both halves: j'ai, and joué."
+    }
+   ]
+  },
+  {
+   "id": "past-etre",
+   "unit": "A2.4",
+   "title": "Where I went: je suis + allé",
+   "text": "Going, coming, leaving, arriving and staying take je suis, not j'ai.",
+   "ex": [
+    [
+     "je suis allé",
+     "I went"
+    ],
+    [
+     "je suis resté",
+     "I stayed"
+    ],
+    [
+     "je suis rentré",
+     "I went home"
+    ]
+   ],
+   "watch": "The past word matches the person: she writes je suis allée. It sounds the same.",
+   "quick": [
+    {
+     "q": "Je ___ allé à Paris.",
+     "en": "I went to Paris.",
+     "opts": [
+      "suis",
+      "ai",
+      "vais"
+     ],
+     "why": "Aller takes être: je suis allé."
+    },
+    {
+     "q": "On ___ parti à midi.",
+     "en": "We left at noon.",
+     "opts": [
+      "est",
+      "a",
+      "va"
+     ],
+     "why": "Partir takes être: on est parti."
+    },
+    {
+     "q": "Je ___ resté à la maison.",
+     "en": "I stayed at home.",
+     "opts": [
+      "suis",
+      "ai",
+      "vais"
+     ],
+     "why": "Rester takes être."
+    },
+    {
+     "q": "J'___ vu le match.",
+     "en": "I saw the match.",
+     "opts": [
+      "ai",
+      "suis",
+      "est"
+     ],
+     "why": "Voir isn't about going or staying, so avoir: j'ai vu."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -26362,7 +26872,8 @@
    "gazole": "diesel",
    "commissariat": "police station",
    "remboursement": "refund",
-   "passeport": "passport"
+   "passeport": "passport",
+   "collègue": "colleague"
   },
   "f": {
    "baguette": "baguette",
@@ -26531,7 +27042,9 @@
    "grève": "strike",
    "panne": "breakdown",
    "assurance": "insurance",
-   "police": "police"
+   "police": "police",
+   "réunion": "meeting",
+   "victoire": "win"
   }
  }
 }
