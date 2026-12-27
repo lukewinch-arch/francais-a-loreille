@@ -18,7 +18,7 @@ Do the first unticked row, one unit per chat unless Luke says otherwise. Tick it
 - [x] A2.2 Food, shops and services: rewrite `l2`, 4 new
 - [x] A2.3 Getting around: rewrite `l4`, 4 new
 - [x] A2.4 Then and next: rewrite `l3` and `l5`, 3 new
-- [ ] A2.5 Work and interests: rewrite `l6`, 4 new
+- [x] A2.5 Work and interests: rewrite `l6`, 4 new
 
 B1 waits until Luke asks for it.
 

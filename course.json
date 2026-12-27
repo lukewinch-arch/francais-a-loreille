@@ -22365,7 +22365,7 @@
          "en": "I'd love to!",
          "intro": "And here's what you'd like to hear. I'd love to!",
          "note": [
-          "With pleasure. It's still the nicest way to say yes."
+          "With pleasure."
          ],
          "rule": "fancy",
          "prompts": [
@@ -22394,7 +22394,7 @@
           {
            "fr": "Se retrouver"
           },
-          "to find each other again. It's what you do when you meet up. The plain present does for shall."
+          "to find each other again. It's what you do when you meet up."
          ],
          "rule": "soon-present",
          "ask": "Ask what time you're meeting.",
@@ -22514,7 +22514,7 @@
           {
            "fr": "vous allez"
           },
-          "and then the whole verb. And remember, if there's a not in it, the sandwich goes round the first verb.",
+          "and then the whole verb. If there's a not in it, the sandwich goes round the first verb.",
           {
            "fr": "Je ne vais pas courir"
           }
@@ -22526,7 +22526,7 @@
             {
              "fr": "nager"
             },
-            "Tell Julie the truth. Say: we're not going to swim."
+            "Say: we're not going to swim."
            ],
            "fr": "On ne va pas nager."
           }
@@ -22550,7 +22550,7 @@
          "cue": "Et ce week-end, du repos, hein ?",
          "prompt": "Not exactly. You're going to go to the Peak District. You're going to go trail running.",
          "fr": "Je vais aller dans le Peak District. Je vais faire du trail.",
-         "cheer": "He's put his head in his hands.",
+         "cheer": "She's put her head in her hands.",
          "also": [
           "Euh... je vais aller dans le Peak District. Je vais faire du trail."
          ]
