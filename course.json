@@ -63,7 +63,9 @@
    "Grenoble": "Gronobel",
    "Sandrine": "Sandreen",
    "Mâcon": "Mackon",
-   "Nîmes": "Neem"
+   "Nîmes": "Neem",
+   "Clermont-Ferrand": "Clairmon Ferron",
+   "Véro": "Vay-roe"
   }
  },
  "levels": [
@@ -24803,8 +24805,579 @@
        ]
       },
       {
+       "id": "a25-2",
+       "fr": "Le rugby",
        "en": "Rugby",
-       "planned": true
+       "place": "Clermont-Ferrand",
+       "scene": "France are playing England, you're in a bar in Clermont-Ferrand, and you're the only one in white.",
+       "story": [
+        "It's eleven all, with a minute to go before half-time. There are two hundred people in here, and every one of them has got a view about the referee. You've been adopted by a woman called Véro, who used to play on the wing, and could still knock you over. You've promised to be fair. Listen to how long that lasts."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Allez les Bleus ! Tu supportes quelle équipe ?",
+         "Come on France! Which team do you support?"
+        ],
+        [
+         "you",
+         "L'Angleterre. Pardon !",
+         "England. Sorry!"
+        ],
+        [
+         "them",
+         "Courageux ! Oh, regarde, regarde... essai !",
+         "Brave! Oh, look, look... it's a try!"
+        ],
+        [
+         "you",
+         "Quel essai ! C'est qui, le numéro neuf ?",
+         "What a try! Who's number nine?"
+        ],
+        [
+         "them",
+         "C'est notre petit génie. La France est plus forte !",
+         "He's our little genius. France are stronger!"
+        ],
+        [
+         "you",
+         "Vous jouez mieux que nous, c'est vrai. Mais il y avait une faute !",
+         "You're playing better than us, it's true. But there was a foul!"
+        ],
+        [
+         "them",
+         "Une faute ? Où ça ?",
+         "A foul? Where?"
+        ],
+        [
+         "you",
+         "L'arbitre n'a rien vu !",
+         "The referee didn't see anything!"
+        ],
+        [
+         "them",
+         "C'est la mi-temps. Tu veux une bière ?",
+         "It's half-time. Do you want a beer?"
+        ],
+        [
+         "you",
+         "Oui. On va perdre.",
+         "Yes. We're going to lose."
+        ],
+        [
+         "them",
+         "Mais non ! C'est moi qui paie.",
+         "No you're not! I'm paying."
+        ]
+       ],
+       "opening": [
+        "You lost by nineteen. But you had four free beers, so it's hard to say who won. By the end of this lesson, you'll be able to watch a match in French, shout at the right moments, and lose like a gentleman. The anthems are over. Find a place to stand."
+       ],
+       "items": [
+        {
+         "id": "a25-2a",
+         "fr": "Tu supportes quelle équipe ?",
+         "en": "Which team do you support?",
+         "build": [
+          "quelle équipe ?",
+          "supportes quelle équipe ?"
+         ],
+         "intro": "She's looking at your shirt. She knows. But she asks. Which team do you support?",
+         "note": [
+          {
+           "fr": "Supporter"
+          },
+          "means to support a team, or to put up with somebody. In this bar, it's a bit of both. And",
+          {
+           "fr": "équipe"
+          },
+          "is feminine, so",
+          {
+           "fr": "quelle"
+          }
+         ],
+         "rule": "which",
+         "ask": "Ask a friend which team he supports.",
+         "prompts": [
+          "Ask Véro's friend. He's hiding under a scarf. Which team does he support?",
+          null,
+          "How do you ask a friend: which team do you support?",
+          "The new man in the office has got a rugby ball on his desk. Ask him which team he supports."
+         ],
+         "orders": [
+          "quelle équipe tu supportes"
+         ]
+        },
+        {
+         "id": "a25-2b",
+         "fr": "Allez les Bleus !",
+         "en": "Come on France!",
+         "intro": "You'll hear this one about nine hundred times this evening. Come on France!",
+         "note": [
+          "Go, the blues! It's the same",
+          {
+           "fr": "allez"
+          },
+          "as in",
+          {
+           "fr": "allez tout droit"
+          },
+          "You can put any team after it.",
+          {
+           "fr": "Allez les Verts !"
+          }
+         ],
+         "rule": "tell-to",
+         "prompts": [
+          "You've swapped shirts for a bet. Shout it. Come on France!",
+          "Shout: come on France!",
+          "How do you shout: come on France?",
+          "You're in Paris, it's the final, and England aren't in it. Pick a side. Come on France!"
+         ],
+         "decoys": [
+          [
+           "bleu",
+           "There are fifteen of them, so bleus, with an s."
+          ]
+         ]
+        },
+        {
+         "id": "a25-2c",
+         "fr": "C'est qui, le numéro neuf ?",
+         "en": "Who's number nine?",
+         "build": [
+          "le numéro neuf ?"
+         ],
+         "intro": "He's tiny, he's everywhere, and nobody can catch him. Who's number nine?",
+         "note": [
+          "It's who, the number nine? French likes to ask first, and tell you what it's talking about afterwards."
+         ],
+         "rule": "question-words",
+         "ask": "Ask who number nine is.",
+         "prompts": [
+          "There he goes again! Ask Véro who number nine is.",
+          null,
+          "How do you ask: who's number nine?",
+          "You're watching your friend's daughter play. One of them's twice as fast as the rest. Ask who number nine is."
+         ],
+         "orders": [
+          "le numéro neuf c'est qui"
+         ]
+        },
+        {
+         "id": "a25-2d",
+         "fr": "Quel match !",
+         "en": "What a match!",
+         "intro": "Forty minutes, and nobody's sat down. What a match!",
+         "note": [
+          "No word for a. Just what, and match.",
+          {
+           "fr": "Quel match !"
+          },
+          "It works for good things and for terrible things. Your face does the rest."
+         ],
+         "rule": "what-a",
+         "prompts": [
+          "Turn to Véro. What a match!",
+          "Say: what a match!",
+          "How do you say: what a match?",
+          "Your niece's under-nines have just won, fifty-four to fifty-two. What a match!"
+         ]
+        },
+        {
+         "id": "a25-2e",
+         "fr": "L'arbitre n'a rien vu !",
+         "en": "The referee didn't see anything!",
+         "build": [
+          "rien vu !",
+          "n'a rien vu !"
+         ],
+         "intro": "There was a hand in there. You saw it. Everyone in white saw it. The referee didn't see anything!",
+         "note": [
+          {
+           "fr": "Vu"
+          },
+          "is seen, from",
+          {
+           "fr": "voir"
+          },
+          "And",
+          {
+           "fr": "rien"
+          },
+          "goes right in the middle, in the same place as",
+          {
+           "fr": "jamais"
+          }
+         ],
+         "rule": "never",
+         "ask": "Shout that the referee didn't see anything.",
+         "prompts": [
+          "That was a forward pass! The referee didn't see anything!",
+          null,
+          "How do you say: the referee didn't see anything?",
+          "Somebody's dog has scored a goal in the park. The referee didn't see anything."
+         ]
+        },
+        {
+         "id": "a25-2f",
+         "fr": "Ils jouent mieux que nous.",
+         "en": "They're playing better than us.",
+         "build": [
+          "que nous",
+          "mieux que nous"
+         ],
+         "intro": "All right. You said you'd be fair. They're playing better than us.",
+         "note": [
+          {
+           "fr": "Mieux"
+          },
+          "is better, for how you do something. And than is",
+          {
+           "fr": "que"
+          },
+          "It's",
+          {
+           "fr": "nous"
+          },
+          "at the end, not",
+          {
+           "fr": "on"
+          }
+         ],
+         "rule": "better-worse",
+         "ask": "Admit that they're playing better than us.",
+         "prompts": [
+          "Be honest. They're playing better than us.",
+          null,
+          "How do you say: they're playing better than us?",
+          "It's the pub quiz, and the table in the corner's got every answer right. They're playing better than us."
+         ],
+         "decoys": [
+          [
+           "meilleur",
+           "Meilleur describes a thing. With a verb, better is mieux."
+          ],
+          [
+           "de",
+           "Than is que."
+          ]
+         ]
+        },
+        {
+         "id": "a25-2g",
+         "fr": "La France est plus forte.",
+         "en": "France are stronger.",
+         "build": [
+          "plus forte",
+          "est plus forte"
+         ],
+         "intro": "It hurts, but there it is. France are stronger.",
+         "note": [
+          "Countries are nearly always feminine, if they end in E. So",
+          {
+           "fr": "la France"
+          },
+          "and",
+          {
+           "fr": "forte"
+          },
+          "with a T that you can hear."
+         ],
+         "rule": "more-than",
+         "ask": "Admit that France are stronger.",
+         "prompts": [
+          "Say it quietly. France are stronger.",
+          null,
+          "How do you say: France are stronger?",
+          "Your cousin in Leeds wants to know what went wrong. Nothing went wrong. France are stronger."
+         ]
+        },
+        {
+         "id": "a25-2h",
+         "fr": "C'est la mi-temps.",
+         "en": "It's half-time.",
+         "build": [
+          "la mi-temps"
+         ],
+         "intro": "The whistle goes. Two hundred people all breathe in. It's half-time.",
+         "note": [
+          {
+           "fr": "Mi"
+          },
+          "is half, or mid, as in",
+          {
+           "fr": "midi"
+          },
+          "So it's mid-time. You don't hear the P, or the S."
+         ],
+         "ask": "Say that it's half-time.",
+         "prompts": [
+          "Why's everyone running to the bar? It's half-time.",
+          null,
+          "How do you say: it's half-time?",
+          "Your friend's phoned at the worst moment, but you've got fifteen minutes. It's half-time."
+         ]
+        },
+        {
+         "id": "a25-2i",
+         "fr": "On va perdre.",
+         "en": "We're going to lose.",
+         "build": [
+          "va perdre"
+         ],
+         "intro": "You look at the score. You look at the clock. We're going to lose.",
+         "note": [
+          {
+           "fr": "Perdre"
+          },
+          "is to lose,",
+          {
+           "fr": "on a perdu"
+          },
+          "we lost. You've now got it in advance, and afterwards."
+         ],
+         "rule": "going-to",
+         "prompts": [
+          "Nineteen points. We're going to lose.",
+          "Say: we're going to lose.",
+          "How do you say: we're going to lose?",
+          "There are five minutes left in the board game, and your friend's bought all the hotels. We're going to lose."
+         ],
+         "decoys": [
+          [
+           "perdu",
+           "Perdu is lost, for when it's over. After va, use the whole verb."
+          ]
+         ]
+        },
+        {
+         "id": "a25-2j",
+         "fr": "Il reste dix minutes.",
+         "en": "There are ten minutes left.",
+         "build": [
+          "dix minutes",
+          "reste dix minutes"
+         ],
+         "intro": "But it's never over until it's over. There are ten minutes left.",
+         "note": [
+          {
+           "fr": "Il reste"
+          },
+          "from the feed station, and the bakery. Kilometres, croissants, minutes. It'll do for all of them."
+         ],
+         "ask": "Say that there are ten minutes left.",
+         "prompts": [
+          "Don't put your coat on yet! There are ten minutes left.",
+          null,
+          "How do you say: there are ten minutes left?",
+          "It's an exam, and somebody at the back's asking how long they've got. There are ten minutes left."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "what-a",
+         "before": "a25-2e",
+         "say": [
+          "When something takes your breath away, you say what a something. What a match, what a try, what a mess. In French, it's",
+          {
+           "fr": "quel"
+          },
+          "and then the thing, straight away.",
+          {
+           "fr": "Quel match !"
+          },
+          "There's no a. And it changes for feminine things, on paper:",
+          {
+           "fr": "quelle équipe !"
+          },
+          "But it sounds the same, so shout away."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Try is",
+            {
+             "fr": "un essai"
+            },
+            "Your number nine has just gone over in the corner. Say: what a try!"
+           ],
+           "fr": "Quel essai !"
+          },
+          {
+           "en": [
+            "Surprise is",
+            {
+             "fr": "une surprise"
+            },
+            "Somebody's jumped out of a cake. Say: what a surprise!"
+           ],
+           "fr": "Quelle surprise !"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. A shame is",
+           {
+            "fr": "dommage"
+           },
+           "Say: what a shame!"
+          ],
+          "fr": "Quel dommage !"
+         }
+        },
+        {
+         "id": "more-than",
+         "before": "a25-2h",
+         "say": [
+          "Now let's compare. English does it in all sorts of ways: bigger, cheaper, more expensive. French has one.",
+          {
+           "fr": "Plus"
+          },
+          "for more,",
+          {
+           "fr": "moins"
+          },
+          "for less.",
+          {
+           "fr": "Plus grand"
+          },
+          {
+           "fr": "plus fort"
+          },
+          {
+           "fr": "moins cher"
+          },
+          "And than is",
+          {
+           "fr": "que"
+          },
+          "So",
+          {
+           "fr": "plus fort que nous"
+          },
+          "stronger than us. The only awkward one's good. That's",
+          {
+           "fr": "meilleur"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Fast is",
+            {
+             "fr": "rapide"
+            },
+            "He's number nine, he's masculine. Say: he's faster than me. That's",
+            {
+             "fr": "que moi"
+            }
+           ],
+           "fr": "Il est plus rapide que moi."
+          },
+          {
+           "en": "Now with less. Say: it's less expensive than Paris.",
+           "fr": "C'est moins cher que Paris."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Tall is",
+           {
+            "fr": "grande"
+           },
+           "Véro's looking down at you. Say: she's taller than me."
+          ],
+          "fr": "Elle est plus grande que moi."
+         }
+        }
+       ],
+       "bridges": {
+        "a25-2f": [
+         "So much for the referee. Time for some honesty."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "A woman in a beret's just spilled your drink. She's crying with joy.",
+         "cue": "Tu as vu ça ? Tu as vu ça ?",
+         "prompt": "Yes! What a match! And ask who number nine is.",
+         "fr": "Oui ! Quel match ! C'est qui, le numéro neuf ?",
+         "also": [
+          "Oui, quel match ! C'est qui, le numéro neuf ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Your friend was in the queue for the toilets.",
+         "cue": "Quoi ? Pourquoi tout le monde crie ?",
+         "prompt": "It was a foul! But the referee didn't see anything!",
+         "fr": "Il y avait une faute, mais l'arbitre n'a rien vu !",
+         "also": [
+          "Il y avait une faute ! L'arbitre n'a rien vu !"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A journalist's put a microphone under your nose.",
+         "cue": "Vous êtes anglais ! Votre réaction ?",
+         "prompt": "They're playing better than us. France are stronger.",
+         "fr": "Ils jouent mieux que nous. La France est plus forte.",
+         "cheer": "You'll be on the evening news. Your family will never forgive you.",
+         "also": [
+          "Ils jouent mieux que nous, la France est plus forte."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Véro's looking at your face.",
+         "cue": "Ça va ? Tu es tout blanc !",
+         "prompt": "We're going to lose. But it doesn't matter. What a match!",
+         "fr": "On va perdre. Mais ce n'est pas grave. Quel match !",
+         "also": [
+          "On va perdre, mais ce n'est pas grave. Quel match !"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "An old woman's putting on her scarf.",
+         "cue": "Bon, c'est fini, je rentre.",
+         "prompt": "No! There are ten minutes left.",
+         "fr": "Non ! Il reste dix minutes !",
+         "cheer": "She's sat back down. And you know what happened next.",
+         "also": [
+          "Non, il reste dix minutes !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to the bar. You're in white, everyone else is in blue, and Véro's looking for somebody to look after. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well played. You lost, you were fair, and you didn't pay for a thing. Two rules from the match. One: what a something is",
+        {
+         "fr": "quel"
+        },
+        "with no word for a. And two:",
+        {
+         "fr": "plus"
+        },
+        "more,",
+        {
+         "fr": "moins"
+        },
+        "less, and",
+        {
+         "fr": "que"
+        },
+        "for than.",
+        {
+         "fr": "Plus fort que nous"
+        },
+        "There's always next year."
+       ]
       },
       {
        "en": "Running and the outdoors",
@@ -29314,6 +29887,100 @@
      "why": "Ne and pas go round faut."
     }
    ]
+  },
+  {
+   "id": "more-than",
+   "unit": "A2.5",
+   "title": "Comparing: plus... que, moins... que",
+   "text": "Plus grand que, moins cher que. That's all there is to bigger, smaller, cheaper, stronger.",
+   "ex": [
+    [
+     "plus grand que moi",
+     "taller than me"
+    ],
+    [
+     "moins cher que l'autre",
+     "cheaper than the other one"
+    ],
+    [
+     "aussi fort que nous",
+     "as strong as us"
+    ]
+   ],
+   "watch": "Good is the exception: meilleur que. After que, use moi, toi, nous.",
+   "quick": [
+    {
+     "q": "plus fort ___ nous",
+     "en": "stronger than us",
+     "opts": [
+      "que",
+      "de",
+      "comme"
+     ],
+     "why": "Than is que."
+    },
+    {
+     "q": "___ cher",
+     "en": "cheaper (less expensive)",
+     "opts": [
+      "moins",
+      "plus",
+      "aussi"
+     ],
+     "why": "Less expensive: moins cher."
+    },
+    {
+     "q": "better than us (as a team)",
+     "opts": [
+      "meilleurs que nous",
+      "plus bons que nous",
+      "mieux de nous"
+     ],
+     "why": "Good becomes meilleur, never plus bon."
+    }
+   ]
+  },
+  {
+   "id": "what-a",
+   "unit": "A2.5",
+   "title": "What a match! Quel match !",
+   "text": "Quel plus the thing, with no word for a. Quel match, quelle équipe.",
+   "ex": [
+    [
+     "quel match !",
+     "what a match!"
+    ],
+    [
+     "quelle surprise !",
+     "what a surprise!"
+    ],
+    [
+     "quel dommage !",
+     "what a shame!"
+    ]
+   ],
+   "watch": "Same spelling rule as the question: quel, quelle, quels, quelles.",
+   "quick": [
+    {
+     "q": "___ équipe !",
+     "en": "What a team!",
+     "opts": [
+      "Quelle",
+      "Quel",
+      "Qu'est-ce que"
+     ],
+     "why": "Équipe is feminine, and there's no word for a."
+    },
+    {
+     "q": "What a match!",
+     "opts": [
+      "Quel match !",
+      "Quel un match !",
+      "Qu'est-ce match !"
+     ],
+     "why": "No word for a."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -29549,7 +30216,11 @@
    "rendez-vous": "appointment",
    "lieu": "place",
    "ciment": "cement",
-   "métier": "trade"
+   "métier": "trade",
+   "essai": "try",
+   "arbitre": "referee",
+   "joueur": "player",
+   "maillot": "shirt"
   },
   "f": {
    "baguette": "baguette",
@@ -29734,7 +30405,10 @@
    "réponse": "answer",
    "usine": "factory",
    "solution": "solution",
-   "question": "question"
+   "question": "question",
+   "mi-temps": "half-time",
+   "mêlée": "scrum",
+   "passe": "pass"
   }
  }
 }
