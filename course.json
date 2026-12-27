@@ -37,7 +37,9 @@
    "Ardèche": "Ardesh",
    "Besançon": "Bezzonson",
    "Arles": "Arl",
-   "Creuse": "Cruhz"
+   "Creuse": "Cruhz",
+   "Rennes": "Ren",
+   "Mathilde": "Mateeld"
   }
  },
  "levels": [
@@ -9818,8 +9820,544 @@
        ]
       },
       {
+       "id": "a15-2",
+       "fr": "Il faut, je dois",
        "en": "I have to",
-       "planned": true
+       "place": "Rennes",
+       "scene": "You're visiting a bridge site near Rennes, and before you can see any concrete, you have to get past Mathilde, the safety manager.",
+       "story": [
+        "You've been on a hundred building sites, so you've brought all your own gear. Hard hat, boots, gloves, the lot. Mathilde's got a form with eleven pages, and she's going to go through every one of them. You're doing very well until she gets to the jacket. Listen out for the colour."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Bonjour. Vous devez signer ici, s'il vous plaît.",
+         "Hello. You have to sign here, please."
+        ],
+        [
+         "you",
+         "D'accord. Et ici aussi ?",
+         "Okay. And here as well?"
+        ],
+        [
+         "them",
+         "Oui. Et là. Vous avez votre casque ?",
+         "Yes. And there. Do you have your helmet?"
+        ],
+        [
+         "you",
+         "Oui, voilà. Je peux voir le pont ?",
+         "Yes, here it is. Can I see the bridge?"
+        ],
+        [
+         "them",
+         "Pas encore. Il faut attendre.",
+         "Not yet. You have to wait."
+        ],
+        [
+         "you",
+         "Je n'ai pas le temps, je dois partir à midi.",
+         "I don't have time, I have to leave at noon."
+        ],
+        [
+         "them",
+         "C'est la règle. Votre veste, elle est où ?",
+         "It's the rule. Where's your jacket?"
+        ],
+        [
+         "you",
+         "Elle est dans la voiture. C'est obligatoire ?",
+         "It's in the car. Is it compulsory?"
+        ],
+        [
+         "them",
+         "Oui ! Tenez. C'est la dernière.",
+         "Yes! Here. It's the last one."
+        ],
+        [
+         "you",
+         "Elle est... rose ?",
+         "It's... pink?"
+        ],
+        [
+         "them",
+         "C'est la veste des visiteurs !",
+         "It's the visitors' jacket!"
+        ]
+       ],
+       "opening": [
+        "Extra small, and bright pink. The whole site waved at you. By the end of this lesson, you'll be able to say what you have to do, what you're not allowed to do, and why you're in a hurry. So, Mathilde's holding out a pen."
+       ],
+       "items": [
+        {
+         "id": "a15-2a",
+         "fr": "Je dois signer ici ?",
+         "en": "Do I have to sign here?",
+         "build": [
+          "signer ici ?",
+          "dois signer ici ?"
+         ],
+         "intro": "Eleven pages, and a cross at the bottom of each one. Do I have to sign here?",
+         "note": [
+          {
+           "fr": "Je dois"
+          },
+          "is I have to, or I must. Then the whole verb, as always."
+         ],
+         "rule": "must",
+         "ask": "Ask if you have to sign here.",
+         "prompts": [
+          "She's pointing at a cross. Ask if you have to sign here.",
+          null,
+          "How do you ask: do I have to sign here?",
+          "The delivery man's holding out a small screen. Ask if you have to sign there."
+         ]
+        },
+        {
+         "id": "a15-2b",
+         "fr": "Vous devez porter un casque.",
+         "en": "You have to wear a helmet.",
+         "build": [
+          "un casque",
+          "porter un casque",
+          "devez porter un casque"
+         ],
+         "intro": "There's a man behind you in a woolly hat. Mathilde isn't having it. You have to wear a helmet.",
+         "note": [
+          {
+           "fr": "Porter"
+          },
+          "was for the red coat, and it works for anything on your body.",
+          {
+           "fr": "Un casque"
+          },
+          "is a hard hat, or a bike helmet, or headphones."
+         ],
+         "rule": "must",
+         "ask": "Tell him he has to wear a helmet.",
+         "prompts": [
+          "The man in the woolly hat! Tell him he has to wear a helmet.",
+          null,
+          "How do you say, politely: you have to wear a helmet?",
+          "You're hiring out bikes for the day. Tell your customer she has to wear a helmet."
+         ]
+        },
+        {
+         "id": "a15-2c",
+         "fr": "C'est obligatoire ?",
+         "en": "Is it compulsory?",
+         "intro": "You left your jacket in the car. It's a long way back to the car. Is it compulsory?",
+         "note": [
+          "In France, the answer's usually",
+          {
+           "fr": "oui"
+          },
+          "But it's always worth asking."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if it's compulsory.",
+         "prompts": [
+          "Do you really need that jacket? Ask if it's compulsory.",
+          null,
+          "How do you ask: is it compulsory?",
+          "The pool attendant says you need tight swimming trunks. Yes, really. Ask if it's compulsory."
+         ]
+        },
+        {
+         "id": "a15-2d",
+         "fr": "C'est interdit.",
+         "en": "It's not allowed.",
+         "intro": "You're about to lean on a railing. She clears her throat. It's not allowed.",
+         "note": [
+          "You'll see it on signs all over France, usually in red.",
+          {
+           "fr": "Interdit"
+          },
+          "The T at the end is silent."
+         ],
+         "ask": "Tell someone it's not allowed.",
+         "prompts": [
+          "Someone's lit a cigarette by the fuel tank. It's not allowed.",
+          null,
+          "How do you say: it's not allowed?",
+          "The children want to feed the ducks, but there's a sign. It's not allowed."
+         ]
+        },
+        {
+         "id": "a15-2e",
+         "fr": "Il faut attendre.",
+         "en": "We have to wait.",
+         "build": [
+          "faut attendre"
+         ],
+         "intro": "There's a crane moving overhead. Nobody's going anywhere. We have to wait.",
+         "note": [
+          {
+           "fr": "Il faut"
+          },
+          "is a wonderful thing. It means it's necessary, for me, for you, for everybody. It never changes."
+         ],
+         "rule": "must",
+         "ask": "Say that we have to wait.",
+         "prompts": [
+          "The crane's still moving. We have to wait.",
+          null,
+          "How do you say: we have to wait?",
+          "The restaurant's full, but there are two people putting their coats on. We have to wait."
+         ]
+        },
+        {
+         "id": "a15-2f",
+         "fr": "Je n'ai pas le temps.",
+         "en": "I don't have time.",
+         "build": [
+          "pas le temps",
+          "n'ai pas le temps"
+         ],
+         "intro": "You look at your watch. It's twenty to twelve. I don't have time.",
+         "note": [
+          {
+           "fr": "Le temps"
+          },
+          "was the weather, and it's also time. You have to guess which. If someone's looking at a watch, it isn't the weather."
+         ],
+         "rule": "not",
+         "ask": "Tell her you don't have time.",
+         "prompts": [
+          "Another form? You don't have time.",
+          null,
+          "How do you say: I don't have time?",
+          "A man in the street would like to ask you twelve questions about toothpaste. You don't have time."
+         ]
+        },
+        {
+         "id": "a15-2g",
+         "fr": "Je dois partir à midi.",
+         "en": "I have to leave at noon.",
+         "build": [
+          "partir à midi",
+          "dois partir à midi"
+         ],
+         "intro": "And explain why. I have to leave at noon.",
+         "note": [
+          {
+           "fr": "Partir"
+          },
+          "is the whole verb. You had a piece of it in",
+          {
+           "fr": "je pars au travail"
+          }
+         ],
+         "rule": "must",
+         "ask": "Tell her you have to leave at noon.",
+         "prompts": [
+          "She needs to know how long she's got. You have to leave at noon.",
+          null,
+          "How do you say: I have to leave at noon?",
+          "Your host's planning a five-hour lunch. Warn her that you have to leave at noon."
+         ],
+         "orders": [
+          "à midi je dois partir"
+         ]
+        },
+        {
+         "id": "a15-2h",
+         "fr": "Je dois appeler mon chef.",
+         "en": "I have to call my boss.",
+         "build": [
+          "mon chef",
+          "appeler mon chef"
+         ],
+         "intro": "Now somebody else is ringing you. You need to take this. I have to call my boss.",
+         "note": [
+          {
+           "fr": "Le chef"
+          },
+          "isn't only for kitchens. It's anybody in charge.",
+          {
+           "fr": "Mon chef"
+          },
+          "is my boss."
+         ],
+         "rule": "must",
+         "ask": "Tell her you have to call your boss.",
+         "prompts": [
+          "You need a minute. You have to call your boss.",
+          null,
+          "How do you say: I have to call my boss?",
+          "You've missed the last train, and tomorrow's Monday. You have to call your boss."
+         ]
+        },
+        {
+         "id": "a15-2i",
+         "fr": "On doit finir aujourd'hui.",
+         "en": "We have to finish today.",
+         "build": [
+          "aujourd'hui",
+          "finir aujourd'hui",
+          "doit finir aujourd'hui"
+         ],
+         "intro": "Meanwhile, the foreman's shouting at the sky. There's rain on the way, and concrete doesn't wait. We have to finish today.",
+         "note": [
+          {
+           "fr": "On"
+          },
+          "again, for we.",
+          {
+           "fr": "On doit"
+          },
+          "sounds just like",
+          {
+           "fr": "je dois"
+          },
+          "You don't hear the T."
+         ],
+         "rule": "must",
+         "ask": "Say that we have to finish today.",
+         "prompts": [
+          "It's going to rain tomorrow. We have to finish today.",
+          null,
+          "How do you say: we have to finish today?",
+          "Your friends are painting the hall, and somebody wants to go to the pub. No. We have to finish today."
+         ],
+         "orders": [
+          "aujourd'hui on doit finir"
+         ]
+        },
+        {
+         "id": "a15-2j",
+         "fr": "Vous pouvez me montrer ?",
+         "en": "Can you show me?",
+         "build": [
+          "me montrer ?",
+          "pouvez me montrer ?"
+         ],
+         "intro": "And at long last, the bridge. There's something odd about that joint. Can you show me?",
+         "note": [
+          {
+           "fr": "Montrer"
+          },
+          "is to show. And the me goes right in front of it.",
+          {
+           "fr": "Me montrer"
+          }
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask Mathilde to show you.",
+         "prompts": [
+          "You want a closer look. Ask Mathilde if she can show you.",
+          null,
+          "How do you ask, politely: can you show me?",
+          "You can't work out the coffee machine in the hotel. Ask someone if they can show you."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "must",
+         "before": "a15-2c",
+         "say": [
+          "This rule comes free, because you've already got two just like it.",
+          {
+           "fr": "Je peux"
+          },
+          {
+           "fr": "je veux"
+          },
+          "and now",
+          {
+           "fr": "je dois"
+          },
+          "After all of them, you use the whole verb.",
+          {
+           "fr": "Je dois signer"
+          },
+          {
+           "fr": "tu dois signer"
+          },
+          {
+           "fr": "vous devez signer"
+          },
+          "And if you'd rather not say who has to do it, there's",
+          {
+           "fr": "il faut"
+          },
+          "It's needed. Then the whole verb again."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To pay is",
+            {
+             "fr": "payer"
+            },
+            "Say: I have to pay."
+           ],
+           "fr": "Je dois payer."
+          },
+          {
+           "en": [
+            "To choose is",
+            {
+             "fr": "choisir"
+            },
+            "Tell someone, politely: you have to choose."
+           ],
+           "fr": "Vous devez choisir."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To go home is",
+           {
+            "fr": "rentrer"
+           },
+           "Say: I have to go home."
+          ],
+          "fr": "Je dois rentrer."
+         }
+        },
+        {
+         "id": "pronoun-first",
+         "before": "a15-2f",
+         "say": [
+          "You've heard this one quite a few times now, so let's make it official. In English, me goes after the verb. Call me. Help me. Show me. In French, it goes in front.",
+          {
+           "fr": "M'appeler"
+          },
+          {
+           "fr": "m'aider"
+          },
+          {
+           "fr": "me montrer"
+          },
+          "And when there are two verbs, it sits in front of the second one, the one it belongs to."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To follow is",
+            {
+             "fr": "suivre"
+            },
+            "Ask politely: can you follow me?"
+           ],
+           "fr": "Vous pouvez me suivre ?"
+          },
+          {
+           "en": [
+            "To listen to is",
+            {
+             "fr": "écouter"
+            },
+            "It starts with a vowel, so join it on. Ask politely: can you listen to me?"
+           ],
+           "fr": "Vous pouvez m'écouter ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To drop somebody off is",
+           {
+            "fr": "déposer"
+           },
+           "Ask your taxi driver: can you drop me here?"
+          ],
+          "fr": "Vous pouvez me déposer ici ?"
+         }
+        }
+       ],
+       "bridges": {
+        "a15-2e": [
+         "That's page nine. Two to go."
+        ],
+        "a15-2j": [
+         "The crane's stopped. You're allowed in."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "At the gate, a woman's holding a pair of enormous boots.",
+         "cue": "Et ça, c'est pour vous, monsieur.",
+         "prompt": "Ask if it's compulsory. And ask if you have to sign here.",
+         "fr": "C'est obligatoire ? Je dois signer ici ?",
+         "also": [
+          "C'est obligatoire ? Et je dois signer ici ?"
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "A cyclist's about to set off through a tunnel, with nothing on her head.",
+         "cue": "Ne vous inquiétez pas, je connais la route !",
+         "prompt": "Tell her she has to wear a helmet. It's compulsory.",
+         "fr": "Vous devez porter un casque. C'est obligatoire.",
+         "cheer": "She's gone to get one. You've got the voice for it.",
+         "also": [
+          "Vous devez porter un casque, c'est obligatoire."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your host's opening a second bottle.",
+         "cue": "Vous restez encore un peu ?",
+         "prompt": "Say you're sorry. You have to leave at noon.",
+         "fr": "Je suis désolé, je dois partir à midi.",
+         "also": [
+          "Désolé, je dois partir à midi.",
+          "Je suis désolé. Je dois partir à midi."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "A colleague's got her coat on, and it's only half past three.",
+         "cue": "Bon, on finit ça demain ?",
+         "prompt": "No. We have to finish today.",
+         "fr": "Non, on doit finir aujourd'hui.",
+         "also": [
+          "Non ! On doit finir aujourd'hui.",
+          "On doit finir aujourd'hui."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The woman at the garage waves a hand at your engine.",
+         "cue": "Le problème, il est là, vous voyez ?",
+         "prompt": "Not really. Ask her if she can show you. But tell her you don't have time.",
+         "fr": "Vous pouvez me montrer ? Mais je n'ai pas le temps.",
+         "cheer": "Honest. And a little bit rude. Very French.",
+         "also": [
+          "Vous pouvez me montrer ? Je n'ai pas le temps."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, back to the site cabin. Mathilde's clicked her pen, and page one's in front of you. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very good. You've signed everything, you've seen the bridge, and you looked lovely in pink. Two rules for the site. One: after",
+        {
+         "fr": "je dois"
+        },
+        "and",
+        {
+         "fr": "il faut"
+        },
+        "use the whole verb. And two:",
+        {
+         "fr": "me"
+        },
+        "goes in front.",
+        {
+         "fr": "Me montrer"
+        },
+        {
+         "fr": "m'aider"
+        },
+        {
+         "fr": "m'appeler"
+        }
+       ]
       },
       {
        "en": "Question words",
@@ -13019,34 +13557,24 @@
    ],
    "quick": [
     {
-     "q": "Je dois ___.",
-     "en": "I have to leave.",
+     "q": "On ___ finir aujourd'hui.",
+     "en": "We have to finish today.",
      "opts": [
-      "partir",
-      "pars",
-      "partez"
-     ],
-     "why": "After je dois, use the whole verb: partir."
-    },
-    {
-     "q": "Vous ___ payer ici.",
-     "en": "You have to pay here.",
-     "opts": [
-      "devez",
       "doit",
-      "dois"
+      "dois",
+      "devons"
      ],
-     "why": "Vous goes with devez."
+     "why": "On goes with doit."
     },
     {
-     "q": "Tu dois ___ quelque chose.",
-     "en": "You must eat something.",
+     "q": "Il faut ___.",
+     "en": "We have to wait.",
      "opts": [
-      "manger",
-      "mange",
-      "mangez"
+      "attendre",
+      "attends",
+      "attendez"
      ],
-     "why": "After tu dois, use the whole verb: manger."
+     "why": "After il faut, the whole verb as well."
     }
    ]
   },
@@ -13067,28 +13595,13 @@
    ],
    "quick": [
     {
-     "q": "You can call me Luke.",
+     "q": "Can you show me?",
      "opts": [
-      "Tu peux m'appeler Luke.",
-      "Tu peux appeler moi Luke."
+      "Vous pouvez me montrer ?",
+      "Vous me pouvez montrer ?",
+      "Vous pouvez montrer moi ?"
      ],
-     "why": "Me goes before the verb it belongs to: m'appeler."
-    },
-    {
-     "q": "I can see you.",
-     "opts": [
-      "Je peux te voir.",
-      "Je peux voir te."
-     ],
-     "why": "Te goes before the second verb: te voir."
-    },
-    {
-     "q": "You're calling me.",
-     "opts": [
-      "Tu m'appelles.",
-      "Tu appelles moi."
-     ],
-     "why": "Me goes before the verb, and drops its e: m'appelles."
+     "why": "Me goes in front of the verb it belongs to: me montrer."
     }
    ]
   },
@@ -13345,7 +13858,7 @@
    "mois": "month",
    "juillet": "July",
    "août": "August",
-   "temps": "weather",
+   "temps": "time",
    "vent": "wind",
    "orage": "storm",
    "soleil": "sun",
@@ -13384,7 +13897,12 @@
    "canoë": "canoe",
    "casque": "helmet",
    "gilet": "life jacket",
-   "bateau": "boat"
+   "bateau": "boat",
+   "chef": "boss",
+   "chantier": "building site",
+   "gant": "glove",
+   "pantalon": "trousers",
+   "ascenseur": "lift"
   },
   "f": {
    "baguette": "baguette",
@@ -13481,7 +13999,10 @@
    "voisine": "neighbour",
    "lumière": "light",
    "rivière": "river",
-   "leçon": "lesson"
+   "leçon": "lesson",
+   "botte": "boot",
+   "sécurité": "safety",
+   "signature": "signature"
   }
  }
 }
