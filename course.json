@@ -46,7 +46,8 @@
    "Jurançon": "Joorah-son",
    "Hélène": "Ellen",
    "Luchon": "Loosh-on",
-   "Jeanne": "Jhan"
+   "Jeanne": "Jhan",
+   "Valérie": "Valaree"
   }
  },
  "levels": [
@@ -1555,12 +1556,15 @@
        "fr": "Les choses autour de vous",
        "en": "Things around you",
        "place": "Nantes",
-       "scene": "You've just arrived at a holiday flat in Nantes. The owner shows you round.",
+       "scene": "You've just arrived at a holiday flat in Nantes, and the owner, Valérie, is showing you round.",
+       "story": [
+        "It looked bigger in the photos. Valérie's very proud of it, and she's doing the full tour, which takes about four seconds, because there's only one and a half rooms. You've got the usual questions: the oven, the bathroom, the wifi. And then something goes missing. See if you can work out where it was."
+       ],
        "dialogue": [
         [
          "them",
-         "Voilà l'appartement. Ici, c'est la cuisine.",
-         "Here's the flat. This is the kitchen."
+         "Voilà l'appartement ! Ici, c'est la cuisine.",
+         "Here's the flat! This is the kitchen."
         ],
         [
          "you",
@@ -1569,13 +1573,13 @@
         ],
         [
          "them",
-         "Oui, et il y a une machine à café.",
-         "Yes, and there's a coffee machine."
+         "Non, mais il y a une machine à café.",
+         "No, but there's a coffee machine."
         ],
         [
          "you",
-         "Super ! Où est la salle de bain ?",
-         "Great! Where's the bathroom?"
+         "Super ! Et où est la salle de bain ?",
+         "Great! And where's the bathroom?"
         ],
         [
          "them",
@@ -1591,34 +1595,75 @@
          "them",
          "Oui, le code est sur la table.",
          "Yes, the code is on the table."
+        ],
+        [
+         "you",
+         "Euh... où est la table ?",
+         "Er... where's the table?"
+        ],
+        [
+         "them",
+         "Elle est dans le placard !",
+         "It's in the cupboard!"
+        ],
+        [
+         "you",
+         "Ah. Et je cherche mon téléphone.",
+         "Ah. And I'm looking for my phone."
+        ],
+        [
+         "them",
+         "Regardez, il est sous le lit !",
+         "Look, it's under the bed!"
         ]
+       ],
+       "opening": [
+        "A table in the cupboard, and a phone under the bed. That's holiday flats for you. By the end of this lesson, you'll be able to ask what there is, and where they've hidden it. Valérie's got the door open. In you go, and breathe in."
        ],
        "items": [
         {
          "id": "f4a",
          "fr": "C'est la cuisine.",
          "en": "This is the kitchen.",
+         "build": [
+          "la cuisine"
+         ],
+         "intro": "She waves an arm at a sink. This is the kitchen.",
          "note": [
-          "Every noun is masculine or feminine: the is",
           {
-           "fr": "le"
+           "fr": "C'est"
           },
-          "or",
-          {
-           "fr": "la"
-          }
+          "means this is, that is, or it is. You can point at anything and use it."
+         ],
+         "ask": "Tell someone this is the kitchen.",
+         "prompts": [
+          "Now you're showing a friend round. Start with the sink. This is the kitchen.",
+          null,
+          "How do you say: this is the kitchen?",
+          "Someone's opened the wrong door, looking for the loo. No, this is the kitchen."
          ]
         },
         {
          "id": "f4b",
          "fr": "Il y a un four ?",
          "en": "Is there an oven?",
-         "ask": "Ask if there's an oven.",
+         "build": [
+          "un four ?"
+         ],
+         "intro": "You were hoping to cook. Is there an oven?",
          "note": [
           {
            "fr": "Il y a"
           },
-          "means there is, or there are."
+          "is there is. And with your voice up at the end, it's: is there?"
+         ],
+         "rule": "there-is",
+         "ask": "Ask if there's an oven.",
+         "prompts": [
+          "Look round that kitchen. Ask if there's an oven.",
+          null,
+          "How do you ask: is there an oven?",
+          "You've just bought a frozen pizza, and you're having doubts. Ask if there's an oven."
          ]
         },
         {
@@ -1628,16 +1673,49 @@
          "build": [
           "à café",
           "une machine à café"
+         ],
+         "intro": "No oven. But she's got something better. There's a coffee machine.",
+         "note": [
+          "A machine for coffee.",
+          {
+           "fr": "Une machine à café"
+          },
+          "It's nearly English, and it's the most beautiful sentence of the day."
+         ],
+         "rule": "there-is",
+         "ask": "Say that there's a coffee machine.",
+         "prompts": [
+          "Tell your friend the good news. There's a coffee machine.",
+          null,
+          "How do you say: there's a coffee machine?",
+          "Everyone in the office looks half asleep. Remind them. There's a coffee machine."
          ]
         },
         {
          "id": "f4d",
          "fr": "Où est la salle de bain ?",
          "en": "Where's the bathroom?",
-         "ask": "Ask where the bathroom is.",
          "build": [
           "de bain",
           "la salle de bain ?"
+         ],
+         "intro": "It's been a long journey. Where's the bathroom?",
+         "note": [
+          {
+           "fr": "Où est"
+          },
+          "is where is.",
+          {
+           "fr": "La salle de bain"
+          },
+          "is the room of bath. It might only have a shower, but never mind."
+         ],
+         "ask": "Ask where the bathroom is.",
+         "prompts": [
+          "Ask Valérie where the bathroom is.",
+          null,
+          "How do you ask: where's the bathroom?",
+          "You're at a friend's house for the first time, and your hands are covered in paint. Ask where the bathroom is."
          ],
          "orders": [
           "la salle de bain est où"
@@ -1648,7 +1726,26 @@
          "fr": "La salle de bain est à gauche.",
          "en": "The bathroom is on the left.",
          "build": [
+          "à gauche",
           "est à gauche"
+         ],
+         "intro": "It's hard to miss, in a flat this size. The bathroom is on the left.",
+         "note": [
+          {
+           "fr": "À gauche"
+          },
+          "is on the left. On the right is",
+          {
+           "fr": "à droite"
+          },
+          "You'll need both of those on the road."
+         ],
+         "ask": "Say that the bathroom's on the left.",
+         "prompts": [
+          "Your friend's hopping from foot to foot. The bathroom's on the left.",
+          null,
+          "How do you say: the bathroom is on the left?",
+          "A guest's wandering down the corridor. The bathroom is on the left."
          ],
          "orders": [
           "à gauche est la salle de bain"
@@ -1658,25 +1755,84 @@
          "id": "f4f",
          "fr": "Voici les clés.",
          "en": "Here are the keys.",
+         "build": [
+          "les clés"
+         ],
+         "intro": "She drops something heavy into your hand. Here are the keys.",
          "note": [
-          "With more than one thing, the is",
+          {
+           "fr": "Voici"
+          },
+          "is here is, or here are. And for more than one thing, the is always",
           {
            "fr": "les"
           }
+         ],
+         "rule": "two-kinds",
+         "ask": "Hand over the keys.",
+         "prompts": [
+          "You're off to the airport, and your friend's staying on. Here are the keys.",
+          null,
+          "How do you say: here are the keys?",
+          "You've sold your car, and the new owner's holding out his hand. Here are the keys."
          ]
         },
         {
          "id": "f4g",
          "fr": "Il y a le wifi ?",
          "en": "Is there wifi?",
-         "ask": "Ask if there's wifi."
+         "build": [
+          "le wifi ?"
+         ],
+         "intro": "You've been in the flat for a whole minute. Somebody had to ask. Is there wifi?",
+         "note": [
+          "It's wee-fee in French. And it needs its",
+          {
+           "fr": "le"
+          },
+          "You're asking for the wifi."
+         ],
+         "rule": "there-is",
+         "ask": "Ask if there's wifi.",
+         "prompts": [
+          "Ask Valérie if there's wifi.",
+          null,
+          "How do you ask: is there wifi?",
+          "You're in a small café, and there's work to finish. Ask if there's wifi."
+         ]
         },
         {
          "id": "f4h",
          "fr": "Le code est sur la table.",
          "en": "The code is on the table.",
          "build": [
-          "sur la table"
+          "sur la table",
+          "est sur la table"
+         ],
+         "intro": "Good news, there is. The code is on the table.",
+         "note": [
+          {
+           "fr": "Sur"
+          },
+          "is on. Don't mix it up with",
+          {
+           "fr": "sous"
+          },
+          "which is under. Listen:",
+          {
+           "fr": "sur"
+          },
+          {
+           "fr": "sous"
+          },
+          "You'd be surprised how often it matters."
+         ],
+         "ask": "Say that the code's on the table.",
+         "prompts": [
+          "Your friend's asking for the wifi code. It's on the table.",
+          null,
+          "How do you say: the code is on the table?",
+          "The guests are here, and nobody can get online. Tell them the code is on the table."
          ],
          "orders": [
           "sur la table est le code"
@@ -1688,28 +1844,187 @@
          "en": "I'm looking for my phone.",
          "build": [
           "mon téléphone"
+         ],
+         "intro": "You've got the code. So where's your... hang on. I'm looking for my phone.",
+         "note": [
+          {
+           "fr": "Je cherche"
+          },
+          "is I'm looking for. The for's already inside it."
+         ],
+         "ask": "Tell her you're looking for your phone.",
+         "prompts": [
+          "It was in your hand a minute ago. You're looking for your phone.",
+          null,
+          "How do you say: I'm looking for my phone?",
+          "You're crawling about under a restaurant table. Explain. You're looking for your phone."
          ]
         },
         {
          "id": "f4j",
          "fr": "Il est sous le lit.",
          "en": "It's under the bed.",
+         "build": [
+          "sous le lit"
+         ],
+         "intro": "And there it is, with the dust, and somebody's old sock. It's under the bed.",
          "note": [
+          "French hasn't got a word for it. A phone is masculine, so it's he:",
           {
-           "fr": "Sur"
+           "fr": "il est"
           },
-          "is on, and",
-          {
-           "fr": "sous"
-          },
-          "is under."
+          "He's under the bed."
+         ],
+         "prompts": [
+          "Your friend's lost his phone, but you can see it. It's under the bed.",
+          "Say: it's under the bed.",
+          "How do you say: it's under the bed?",
+          "Where's the cat? Same place as always. It's under the bed."
          ]
         }
        ],
+       "rules": [
+        {
+         "id": "there-is",
+         "before": "f4d",
+         "say": [
+          "Here's one of the best bargains in French.",
+          {
+           "fr": "Il y a"
+          },
+          "It means there is, and it also means there are. One oven, two ovens, a hundred ovens, it never changes. Say it as one word:",
+          {
+           "fr": "il y a"
+          },
+          "And to ask is there, or are there, you only have to lift your voice."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Balcony is",
+            {
+             "fr": "un balcon"
+            },
+            "Ask: is there a balcony?"
+           ],
+           "fr": "Il y a un balcon ?"
+          },
+          {
+           "en": [
+            "Beds are",
+            {
+             "fr": "lits"
+            },
+            "Say: there are two beds."
+           ],
+           "fr": "Il y a deux lits."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Fridge is",
+           {
+            "fr": "un frigo"
+           },
+           "Say: there's a fridge."
+          ],
+          "fr": "Il y a un frigo."
+         }
+        },
+        {
+         "id": "two-kinds",
+         "before": "f4g",
+         "say": [
+          "You've met",
+          {
+           "fr": "un"
+          },
+          "and",
+          {
+           "fr": "une"
+          },
+          "Now for the. It's",
+          {
+           "fr": "le"
+          },
+          "for the",
+          {
+           "fr": "un"
+          },
+          "words, and",
+          {
+           "fr": "la"
+          },
+          "for the",
+          {
+           "fr": "une"
+          },
+          "words. So",
+          {
+           "fr": "un code"
+          },
+          {
+           "fr": "le code"
+          },
+          "And",
+          {
+           "fr": "une table"
+          },
+          {
+           "fr": "la table"
+          },
+          "For more than one of anything, it's",
+          {
+           "fr": "les"
+          },
+          "and that's a relief, because then you don't need to know which kind it is."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Cupboard is",
+            {
+             "fr": "un placard"
+            },
+            "So say: the cupboard is on the left."
+           ],
+           "fr": "Le placard est à gauche."
+          },
+          {
+           "en": [
+            "Lamp is",
+            {
+             "fr": "une lampe"
+            },
+            "Say: the lamp is on the table."
+           ],
+           "fr": "La lampe est sur la table."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Sofa is",
+           {
+            "fr": "un canapé"
+           },
+           "Le, or la? Ask: where's the sofa?"
+          ],
+          "fr": "Où est le canapé ?"
+         }
+        }
+       ],
+       "bridges": {
+        "f4d": [
+         "That's the kitchen. It took a while, but we got there."
+        ],
+        "f4i": [
+         "She's gone, and you've got the place to yourself."
+        ]
+       },
        "combos": [
         {
          "after": 3,
-         "prompt": "Ask if there's an oven and a coffee machine.",
+         "prompt": "You're on the phone to a different owner, about a different flat. Ask if there's an oven and a coffee machine.",
          "fr": "Il y a un four et une machine à café ?",
          "also": [
           "Il y a un four ? Il y a une machine à café ?"
@@ -1717,18 +2032,20 @@
         },
         {
          "after": 5,
-         "cue": "Où est la salle de bain ?",
-         "setup": "Your friend asks where the bathroom is.",
-         "prompt": "Say the bathroom is on the left.",
+         "setup": "Your friend's just walked in, and she's in a hurry.",
+         "cue": "Vite ! Où est la salle de bain ?",
+         "prompt": "Tell her the bathroom's on the left.",
          "fr": "La salle de bain est à gauche.",
+         "cheer": "Just in time.",
          "also": [
           "Elle est à gauche.",
-          "C'est à gauche."
+          "C'est à gauche.",
+          "À gauche !"
          ]
         },
         {
          "after": 8,
-         "prompt": "Ask if there's wifi, and if the code is on the table.",
+         "prompt": "You're in another flat, with another owner. Ask if there's wifi, and if the code is on the table.",
          "fr": "Il y a le wifi ? Le code est sur la table ?",
          "also": [
           "Il y a le wifi ? Et le code est sur la table ?",
@@ -1737,7 +2054,7 @@
         },
         {
          "after": 9,
-         "prompt": "Say you're looking for your phone and the keys.",
+         "prompt": "It's time to go out, and your pockets are empty. Say you're looking for your phone and the keys.",
          "fr": "Je cherche mon téléphone et les clés.",
          "also": [
           "Je cherche mon téléphone et mes clés."
@@ -1745,16 +2062,39 @@
         },
         {
          "after": 10,
-         "cue": "Je cherche mon téléphone !",
-         "setup": "Your friend is looking for her phone.",
+         "setup": "Your friend's turning the sofa upside down.",
+         "cue": "Mais où il est ? Je cherche mon téléphone !",
          "prompt": "Tell her it's under the bed.",
          "fr": "Il est sous le lit.",
+         "cheer": "It's always under the bed.",
          "also": [
           "Sous le lit.",
           "Ton téléphone est sous le lit.",
           "Votre téléphone est sous le lit."
          ]
         }
+       ],
+       "roleplay": [
+        "Right, let's do that tour again. It won't take long. You're Luke, you're hungry, and you were promised a table. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Good work. You've found the bathroom, the wifi, the table, and your phone. Two rules to remember. One:",
+        {
+         "fr": "il y a"
+        },
+        "is there is, and there are, and is there. And two: it's",
+        {
+         "fr": "le"
+        },
+        "for one kind,",
+        {
+         "fr": "la"
+        },
+        "for the other, and",
+        {
+         "fr": "les"
+        },
+        "for more than one of anything."
        ]
       },
       {
@@ -14853,6 +15193,59 @@
    ]
   },
   {
+   "id": "there-is",
+   "unit": "A1.1",
+   "title": "There is, there are: il y a",
+   "text": "One thing or twenty, it's always il y a.",
+   "ex": [
+    [
+     "il y a un four",
+     "there's an oven"
+    ],
+    [
+     "il y a deux lits",
+     "there are two beds"
+    ],
+    [
+     "il y a le wifi ?",
+     "is there wifi?"
+    ]
+   ],
+   "watch": "In fast speech it shrinks to y a. The question is the same words with your voice up.",
+   "quick": [
+    {
+     "q": "___ deux lits.",
+     "en": "There are two beds.",
+     "opts": [
+      "Il y a",
+      "Il est",
+      "C'est"
+     ],
+     "why": "There are is il y a, however many."
+    },
+    {
+     "q": "___ la cuisine.",
+     "en": "This is the kitchen.",
+     "opts": [
+      "C'est",
+      "Il y a",
+      "Il est"
+     ],
+     "why": "You're pointing at it: c'est."
+    },
+    {
+     "q": "___ un parking ?",
+     "en": "Is there a car park?",
+     "opts": [
+      "Il y a",
+      "Est",
+      "C'est"
+     ],
+     "why": "You're asking if one exists: il y a."
+    }
+   ]
+  },
+  {
    "id": "my-your",
    "unit": "A1.2",
    "title": "Mon and ton are my and your",
@@ -16957,7 +17350,11 @@
    "jeudi": "Thursday",
    "club": "club",
    "lundi": "Monday",
-   "gâteau": "cake"
+   "gâteau": "cake",
+   "frigo": "fridge",
+   "canapé": "sofa",
+   "balcon": "balcony",
+   "escalier": "stairs"
   },
   "f": {
    "baguette": "baguette",
@@ -17067,7 +17464,9 @@
    "banane": "banana",
    "soupe": "soup",
    "médaille": "medal",
-   "ligne": "line"
+   "ligne": "line",
+   "télévision": "television",
+   "lampe": "lamp"
   }
  }
 }
