@@ -23,7 +23,8 @@
    "Cévennes": "Say-venn",
    "Odile": "Ohdeel",
    "Dordogne": "Dordoyn",
-   "Vercors": "Vaircor"
+   "Vercors": "Vaircor",
+   "Lyon": "Lee-on"
   }
  },
  "levels": [
@@ -1851,9 +1852,9 @@
        "combos": [
         {
          "after": 3,
-         "setup": "You're in the queue for the showers. A man turns round and says:",
+         "setup": "You're in the queue for the showers. A woman turns round and says:",
          "cue": "Vous êtes hollandais ?",
-         "prompt": "Say no, not at all, and tell him you come from England.",
+         "prompt": "Say no, not at all, and tell her you come from England.",
          "fr": "Non, pas du tout. Je viens d'Angleterre.",
          "cheer": "Perfect. That's a whole nation's honour restored.",
          "also": [
@@ -1886,7 +1887,7 @@
          "after": 9,
          "setup": "A cyclist sits down next to you.",
          "cue": "Et vous, qu'est-ce que vous faites ?",
-         "prompt": "Tell him you work in construction, and you like running in the mountains.",
+         "prompt": "Tell her you work in construction, and you like running in the mountains.",
          "fr": "Je travaille dans la construction. J'aime courir en montagne.",
          "also": [
           "Je travaille dans la construction et j'aime courir en montagne."
@@ -2365,7 +2366,7 @@
          "after": 5,
          "setup": "A friend looks over your shoulder at a photo on your phone.",
          "cue": "C'est qui, elle ?",
-         "prompt": "Tell him it's your sister, and that she's a nurse.",
+         "prompt": "Tell her it's your sister, and that she's a nurse.",
          "fr": "C'est ma sœur. Elle est infirmière.",
          "also": [
           "C'est ma sœur, elle est infirmière."
@@ -2384,9 +2385,9 @@
         },
         {
          "after": 8,
-         "setup": "A man at the next table points at a photo of a caravan.",
+         "setup": "A woman at the next table points at a photo of a caravan.",
          "cue": "Ils sont toujours en vacances, vos parents ?",
-         "prompt": "Tell him your parents are retired. Then ask if he has any children.",
+         "prompt": "Tell her your parents are retired. Then ask if she has any children.",
          "fr": "Mes parents sont à la retraite. Vous avez des enfants ?",
          "also": [
           "Oui, mes parents sont à la retraite. Vous avez des enfants ?"
@@ -2850,9 +2851,9 @@
        "combos": [
         {
          "after": 3,
-         "setup": "At the hotel, a man is filling in a form for you.",
+         "setup": "At the hotel, a woman is filling in a form for you.",
          "cue": "Et vous avez quel âge, monsieur ?",
-         "prompt": "Tell him you're thirty-five.",
+         "prompt": "Tell her you're thirty-five.",
          "fr": "J'ai trente-cinq ans.",
          "also": [
           "Trente-cinq ans."
@@ -2882,9 +2883,9 @@
         },
         {
          "after": 9,
-         "setup": "You're lining up next to a runner who looks as if he's made of rope.",
+         "setup": "You're lining up next to a runner who looks as if she's made of rope.",
          "cue": "Alors, ça va ?",
-         "prompt": "Tell him you're well, and it's your first race in France.",
+         "prompt": "Tell her you're well, and it's your first race in France.",
          "fr": "Ça va bien. C'est ma première course en France.",
          "also": [
           "Oui, ça va. C'est ma première course en France.",
@@ -2920,8 +2921,517 @@
        ]
       },
       {
+       "id": "a12-4",
+       "fr": "Décrire les gens",
        "en": "Describing people",
-       "planned": true
+       "place": "Lyon",
+       "scene": "You're at the station in Lyon, meeting a client called Camille. You've never seen her before.",
+       "story": [
+        "A colleague has given you a description, over the phone, and it isn't a great one. Tall, dark hair, red coat. How hard can it be? Well, it's the middle of January, and red coats are in fashion. You ring your colleague, Sabine, for some help. See if you can hear what makes the difference in the end."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Allô, Sabine ? Camille, elle est comment ?",
+         "Hello, Sabine? What does Camille look like?"
+        ],
+        [
+         "them",
+         "Elle est grande et brune. Elle porte un manteau rouge.",
+         "She's tall with dark hair. She's wearing a red coat."
+        ],
+        [
+         "you",
+         "Il y a quatre manteaux rouges !",
+         "There are four red coats!"
+        ],
+        [
+         "them",
+         "Ah. Elle a les cheveux courts.",
+         "Ah. She has short hair."
+        ],
+        [
+         "you",
+         "D'accord. Elle porte des lunettes ?",
+         "Right. Does she wear glasses?"
+        ],
+        [
+         "them",
+         "Oui. Et elle est avec Hugo. Il est petit et blond.",
+         "Yes. And she's with Hugo. He's short with fair hair."
+        ],
+        [
+         "you",
+         "Il a une barbe ?",
+         "Does he have a beard?"
+        ],
+        [
+         "them",
+         "Oui ! Ils sont un peu en retard, je crois.",
+         "Yes! They're a bit late, I think."
+        ],
+        [
+         "you",
+         "Attends... Pardon, c'est vous, Camille ?",
+         "Hang on... Excuse me, are you Camille?"
+        ],
+        [
+         "them",
+         "Oui, c'est moi. Bonjour !",
+         "Yes, that's me. Hello!"
+        ]
+       ],
+       "opening": [
+        "Four red coats, and you got the right one. By the end of this lesson, you'll be able to pick anyone out of a crowd. You've got Sabine on the phone, and you need to know who you're looking for."
+       ],
+       "items": [
+        {
+         "id": "a12-4a",
+         "fr": "Elle est comment ?",
+         "en": "What's she like?",
+         "build": [
+          "est comment ?"
+         ],
+         "intro": "You want a description, so you ask. What's she like?",
+         "note": [
+          {
+           "fr": "Comment"
+          },
+          "is how. She is how? You can use it for looks, or for character. It covers both."
+         ],
+         "ask": "Ask Sabine what Camille's like.",
+         "prompts": [
+          "Ask Sabine for a description. What's she like?",
+          null,
+          "How do you ask: what's she like?",
+          "Your friend has a new boss. Ask what she's like."
+         ],
+         "orders": [
+          "comment elle est"
+         ]
+        },
+        {
+         "id": "a12-4b",
+         "fr": "Elle est grande et brune.",
+         "en": "She's tall with dark hair.",
+         "build": [
+          "et brune",
+          "grande et brune"
+         ],
+         "intro": "And here comes the description. She's tall with dark hair.",
+         "note": [
+          {
+           "fr": "Brune"
+          },
+          "on its own means she has dark hair. No need to mention the hair at all."
+         ],
+         "rule": "adj-agree",
+         "ask": "Say that she's tall with dark hair.",
+         "prompts": [
+          "Repeat it back to be sure. She's tall with dark hair.",
+          null,
+          "How do you say: she's tall with dark hair?",
+          "You've lost a friend in the market. Tell them she's tall with dark hair."
+         ],
+         "orders": [
+          "elle est brune et grande"
+         ]
+        },
+        {
+         "id": "a12-4c",
+         "fr": "Elle porte un manteau rouge.",
+         "en": "She's wearing a red coat.",
+         "build": [
+          "un manteau rouge"
+         ],
+         "intro": "Now something you can spot from a distance. You hope. She's wearing a red coat.",
+         "note": [
+          {
+           "fr": "Porter"
+          },
+          "is to wear, and also to carry. The red comes after the coat. We'll get to that."
+         ],
+         "rule": "colour-after",
+         "ask": "Say that she's wearing a red coat.",
+         "prompts": [
+          "What are you looking for? She's wearing a red coat.",
+          null,
+          "How do you say: she's wearing a red coat?",
+          "Someone's walked off without paying. Tell the waiter she's wearing a red coat."
+         ]
+        },
+        {
+         "id": "a12-4d",
+         "fr": "Elle a les cheveux courts.",
+         "en": "She has short hair.",
+         "build": [
+          "cheveux courts",
+          "les cheveux courts"
+         ],
+         "intro": "You've got four of those. You need more to go on. She has short hair.",
+         "note": [
+          "French counts every one.",
+          {
+           "fr": "Les cheveux"
+          },
+          "is plural, the hairs. So",
+          {
+           "fr": "courts"
+          },
+          "is plural too."
+         ],
+         "ask": "Say that she has short hair.",
+         "prompts": [
+          "Narrow it down. She has short hair.",
+          null,
+          "How do you say: she has short hair?",
+          "Describe the woman on the bike. She has short hair."
+         ]
+        },
+        {
+         "id": "a12-4e",
+         "fr": "Elle porte des lunettes.",
+         "en": "She wears glasses.",
+         "build": [
+          "des lunettes"
+         ],
+         "intro": "That's two of them out. What else? She wears glasses.",
+         "note": [
+          "Same verb as the coat. You wear a coat, you wear glasses, you even wear a beard in French, if you like."
+         ],
+         "ask": "Say that she wears glasses.",
+         "prompts": [
+          "One more detail. She wears glasses.",
+          null,
+          "How do you say: she wears glasses?",
+          "You're describing your doctor. She wears glasses."
+         ]
+        },
+        {
+         "id": "a12-4f",
+         "fr": "Il est petit et blond.",
+         "en": "He's short with fair hair.",
+         "build": [
+          "et blond",
+          "petit et blond"
+         ],
+         "intro": "She isn't alone, either. She's brought a colleague, Hugo. He's short with fair hair.",
+         "note": [
+          "For him, no extra letter on the end:",
+          {
+           "fr": "petit"
+          },
+          "For her, you'd hear a T:",
+          {
+           "fr": "petite"
+          }
+         ],
+         "rule": "adj-agree",
+         "ask": "Say that he's short with fair hair.",
+         "prompts": [
+          "What does Hugo look like? He's short with fair hair.",
+          null,
+          "How do you say: he's short with fair hair?",
+          "Who sold you the tickets? He's short with fair hair."
+         ],
+         "orders": [
+          "il est blond et petit"
+         ]
+        },
+        {
+         "id": "a12-4g",
+         "fr": "Il a une barbe.",
+         "en": "He has a beard.",
+         "build": [
+          "une barbe"
+         ],
+         "intro": "That could be half of Lyon. Anything else? He has a beard.",
+         "note": [
+          "It's feminine,",
+          {
+           "fr": "une barbe"
+          },
+          "which seems unfair on the beard."
+         ],
+         "ask": "Say that he has a beard.",
+         "prompts": [
+          "Good news, Hugo's easy to spot. He has a beard.",
+          null,
+          "How do you say: he has a beard?",
+          "Which one's the engineer? He has a beard. That may not narrow it down."
+         ]
+        },
+        {
+         "id": "a12-4h",
+         "fr": "Ils sont un peu en retard.",
+         "en": "They're a bit late.",
+         "build": [
+          "en retard",
+          "un peu en retard"
+         ],
+         "intro": "You check the clock. No sign of either of them. They're a bit late.",
+         "note": [
+          {
+           "fr": "En retard"
+          },
+          "is late. You'll hear it in every station in France."
+         ],
+         "ask": "Say that they're a bit late.",
+         "prompts": [
+          "Where are they? They're a bit late.",
+          null,
+          "How do you say: they're a bit late?",
+          "You've booked a table for four, and there are two of you. Tell the waiter they're a bit late."
+         ]
+        },
+        {
+         "id": "a12-4i",
+         "fr": "C'est vous, Camille ?",
+         "en": "Are you Camille?",
+         "build": [
+          "vous, Camille ?"
+         ],
+         "intro": "There she is. Red coat, glasses, short hair. And a man with a beard. Go for it. Are you Camille?",
+         "note": [
+          "Don't say are you. Say: is it you?",
+          {
+           "fr": "C'est vous ?"
+          }
+         ],
+         "ask": "Ask her if she's Camille.",
+         "prompts": [
+          "Walk up and ask. Is she Camille?",
+          null,
+          "How do you ask: are you Camille?",
+          "You're picking someone up at the airport, and a woman's waving at you. Ask if she's Camille."
+         ],
+         "orders": [
+          "Camille c'est vous"
+         ]
+        },
+        {
+         "id": "a12-4j",
+         "fr": "Elle est très sympa.",
+         "en": "She's really nice.",
+         "build": [
+          "très sympa"
+         ],
+         "intro": "That evening, Sabine rings to see how it went. You tell her about Camille. She's really nice.",
+         "note": [
+          {
+           "fr": "Sympa"
+          },
+          "is short for",
+          {
+           "fr": "sympathique"
+          },
+          "It's what everybody says, and it never changes."
+         ],
+         "ask": "Tell her that Camille's really nice.",
+         "prompts": [
+          "What's Camille like? She's really nice.",
+          null,
+          "How do you say: she's really nice?",
+          "Someone asks about your new neighbour. She's really nice."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "colour-after",
+         "before": "a12-4d",
+         "say": [
+          "Did you notice where the red went? In English, it's a red coat. In French, it's a coat red:",
+          {
+           "fr": "un manteau rouge"
+          },
+          "Most describing words go after the thing, and colours always do. Only a few short, everyday ones go in front, like",
+          {
+           "fr": "petit"
+          },
+          {
+           "fr": "grand"
+          },
+          "and",
+          {
+           "fr": "bon"
+          },
+          "So it's",
+          {
+           "fr": "un petit café"
+          },
+          "but",
+          {
+           "fr": "un café noir"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Green is",
+            {
+             "fr": "vert"
+            },
+            "So say: he's wearing a green coat."
+           ],
+           "fr": "Il porte un manteau vert."
+          },
+          {
+           "en": [
+            "White wine is",
+            {
+             "fr": "le vin blanc"
+            },
+            "Ask for it politely: I'd like a white wine."
+           ],
+           "fr": "Je voudrais un vin blanc."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Blue is",
+           {
+            "fr": "bleu"
+           },
+           "and a bike is",
+           {
+            "fr": "un vélo"
+           },
+           "Say: I have a blue bike."
+          ],
+          "fr": "J'ai un vélo bleu."
+         }
+        },
+        {
+         "id": "adj-agree",
+         "before": "a12-4g",
+         "say": [
+          "Now listen to these two.",
+          {
+           "fr": "Il est petit"
+          },
+          {
+           "fr": "Elle est petite"
+          },
+          "That T at the end only wakes up for a woman. When you describe a woman, or anything feminine, you add an E. You don't really hear the E itself. You hear the letter in front of it. So",
+          {
+           "fr": "grand"
+          },
+          "becomes",
+          {
+           "fr": "grande"
+          },
+          "and",
+          {
+           "fr": "vert"
+          },
+          "becomes",
+          {
+           "fr": "verte"
+          }
+         ],
+         "tries": [
+          {
+           "en": "Hugo is short. Now say it about Camille: she's short.",
+           "fr": "Elle est petite."
+          },
+          {
+           "en": "Camille is tall. Now say it about Hugo: he's tall.",
+           "fr": "Il est grand."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. A house is feminine:",
+           {
+            "fr": "la maison"
+           },
+           "Say: the house is small."
+          ],
+          "fr": "La maison est petite."
+         }
+        }
+       ],
+       "bridges": {
+        "a12-4f": [
+         "While you're at it, who's that standing next to her?"
+        ],
+        "a12-4i": [
+         "Hold on. Look over there, by the coffee stand."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "You're meeting a guide outside a castle, and her boss phones.",
+         "cue": "Vous cherchez Élise ? Elle est grande et brune.",
+         "prompt": "Check it. She's tall with dark hair, and she's wearing a red coat?",
+         "fr": "Elle est grande et brune, et elle porte un manteau rouge ?",
+         "also": [
+          "Elle est grande et brune et elle porte un manteau rouge ?",
+          "Elle est grande et brune. Elle porte un manteau rouge ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "You're helping a lost boy at a festival. The woman at the desk asks about his mother.",
+         "cue": "Elle est comment, sa maman ?",
+         "prompt": "She has short hair, and she wears glasses.",
+         "fr": "Elle a les cheveux courts et elle porte des lunettes.",
+         "cheer": "Good. She'll be found in no time.",
+         "also": [
+          "Elle a les cheveux courts. Elle porte des lunettes."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A policewoman's looking for the man who took your sandwich.",
+         "cue": "Vous pouvez me décrire cet homme ?",
+         "prompt": "He's short with fair hair, and he has a beard.",
+         "fr": "Il est petit et blond, et il a une barbe.",
+         "also": [
+          "Il est petit et blond. Il a une barbe."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "The waitress is looking at your empty table.",
+         "cue": "Vous êtes combien, finalement ?",
+         "prompt": "Point at the empty chairs, and tell her they're a bit late.",
+         "fr": "Ils sont un peu en retard.",
+         "also": [
+          "Pardon, ils sont un peu en retard.",
+          "Je suis désolé, ils sont un peu en retard."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "On the platform, a tall woman in a red coat comes towards you.",
+         "cue": "Bonjour ! Vous êtes Luke ?",
+         "prompt": "Say yes, that's me. And ask if she's Camille.",
+         "fr": "Oui, c'est moi. C'est vous, Camille ?",
+         "cheer": "And this time you got her on the first try.",
+         "also": [
+          "Oui, c'est moi. Vous êtes Camille ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now it's back to the station, and the four red coats. Sabine is on the phone. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Nicely done. You found her, and you've learned to describe half of France. Two rules from today. One: colours and most describing words go after the thing.",
+        {
+         "fr": "Un manteau rouge"
+        },
+        "And two: for a woman, or anything feminine, add an E, and wake up the letter before it.",
+        {
+         "fr": "Petit"
+        },
+        {
+         "fr": "petite"
+        }
+       ]
       },
       {
        "en": "My home",
@@ -5116,6 +5626,116 @@
    ]
   },
   {
+   "id": "adj-agree",
+   "unit": "A1.2",
+   "title": "Describing words match",
+   "text": "For a woman or a feminine thing, add -e. For more than one, add -s.",
+   "ex": [
+    [
+     "il est petit",
+     "he's short"
+    ],
+    [
+     "elle est petite",
+     "she's short"
+    ],
+    [
+     "ils sont grands",
+     "they're tall"
+    ]
+   ],
+   "watch": "The -e often wakes up a silent letter: petit, petite. The -s is silent.",
+   "quick": [
+    {
+     "q": "Elle est ___.",
+     "en": "She's tall.",
+     "opts": [
+      "grande",
+      "grand",
+      "grands"
+     ],
+     "why": "A woman, so add -e: grande."
+    },
+    {
+     "q": "Il est ___.",
+     "en": "He's short.",
+     "opts": [
+      "petit",
+      "petite",
+      "petits"
+     ],
+     "why": "A man, so nothing to add: petit."
+    },
+    {
+     "q": "La voiture est ___.",
+     "en": "The car's green.",
+     "opts": [
+      "verte",
+      "vert",
+      "verts"
+     ],
+     "why": "Voiture is feminine: verte."
+    },
+    {
+     "q": "Ils sont ___.",
+     "en": "They're tall.",
+     "opts": [
+      "grands",
+      "grand",
+      "grande"
+     ],
+     "why": "More than one: grands. You can't hear the s."
+    }
+   ]
+  },
+  {
+   "id": "colour-after",
+   "unit": "A1.2",
+   "title": "Most describing words go after",
+   "text": "Un manteau rouge, not un rouge manteau.",
+   "ex": [
+    [
+     "un manteau rouge",
+     "a red coat"
+    ],
+    [
+     "une rue calme",
+     "a quiet street"
+    ],
+    [
+     "un petit café",
+     "a small coffee"
+    ]
+   ],
+   "watch": "A few short, common ones go in front: grand, petit, bon, beau, vieux, jeune.",
+   "quick": [
+    {
+     "q": "a red coat",
+     "opts": [
+      "un manteau rouge",
+      "un rouge manteau"
+     ],
+     "why": "Colours always go after."
+    },
+    {
+     "q": "a small house",
+     "opts": [
+      "une petite maison",
+      "une maison petite"
+     ],
+     "why": "Petit is one of the few that go in front."
+    },
+    {
+     "q": "a good restaurant",
+     "opts": [
+      "un bon restaurant",
+      "un restaurant bon"
+     ],
+     "why": "Bon goes in front."
+    }
+   ]
+  },
+  {
    "id": "able-er",
    "unit": "A1.3",
    "title": "From -able to a verb",
@@ -5480,7 +6100,13 @@
    "fils": "son",
    "numéro": "number",
    "coureur": "runner",
-   "âge": "age"
+   "âge": "age",
+   "manteau": "coat",
+   "train": "train",
+   "cheveu": "hair",
+   "chapeau": "hat",
+   "quai": "platform",
+   "homme": "man"
   },
   "f": {
    "baguette": "baguette",
@@ -5532,7 +6158,10 @@
    "photo": "photo",
    "retraite": "retirement",
    "course": "race",
-   "erreur": "mistake"
+   "erreur": "mistake",
+   "barbe": "beard",
+   "lunette": "glasses",
+   "robe": "dress"
   }
  }
 }

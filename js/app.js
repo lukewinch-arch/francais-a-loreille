@@ -8,7 +8,7 @@ import { initCoach, openLadder, startSet } from "./coach.js";
 import { initRead, openRead } from "./read.js";
 import * as voice from "./voice.js";
 
-export const APP_VERSION = "2.5.2";
+export const APP_VERSION = "2.5.3";
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -139,7 +139,7 @@ function renderOffline() {
   if (!offline.total) { s.textContent = "Checking…"; b.hidden = true; return; }
   if (offline.busy) { s.textContent = `Downloading audio ${offline.saved} of ${offline.total}…`; b.hidden = true; return; }
   if (offline.saved === offline.total) { s.textContent = `All lesson audio is saved on this phone (${offline.total} files).`; b.hidden = true; return; }
-  s.textContent = offline.error || `${offline.saved} of ${offline.total} audio files saved.`; b.hidden = false;
+  s.textContent = offline.error || `${offline.saved} of ${offline.total} audio files saved.${offline.waiting ? " The rest will download on Wi-Fi, or you can save them now." : ""}`; b.hidden = false;
 }
 async function refreshOffline() {
   try { const st = await audio.packStatus(); offline.total = Object.keys(st).length; offline.saved = Object.values(st).filter(Boolean).length; } catch (e) { /* no cache storage */ }
@@ -147,7 +147,7 @@ async function refreshOffline() {
 }
 async function saveOffline() {
   if (offline.busy) return;
-  offline.busy = true; offline.error = ""; renderOffline();
+  offline.busy = true; offline.waiting = false; offline.error = ""; renderOffline();
   try { await audio.downloadAll((n, total) => { offline.saved = n; offline.total = total; renderOffline(); }); }
   catch (e) { offline.error = "Couldn't download the audio. Check your connection and try again."; }
   offline.busy = false; await refreshOffline();
@@ -373,7 +373,11 @@ async function boot() {
   initRead({ ctx, show, done, label, ruleCard });
   renderHome();
   await refreshOffline();
-  if (navigator.onLine && offline.saved < offline.total) saveOffline();   // about 8 MB, once
+  // About 2 MB a lesson. On mobile data a big batch waits for Wi-Fi or the button; a lesson you start still downloads itself.
+  const mobileData = navigator.connection && navigator.connection.type === "cellular";
+  if (navigator.onLine && offline.saved < offline.total) {
+    if (mobileData && offline.total - offline.saved > 3) { offline.waiting = true; renderOffline(); } else saveOffline();
+  }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if (location.hash === "#check") show("check");
 }

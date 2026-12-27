@@ -6,7 +6,7 @@ French out loud in the pause, then hear the model answer. Lessons play with the 
 **App:** https://lukewinch-arch.github.io/francais-a-loreille/
 
 The course follows the CEFR. Each level is a line (Ligne A1, Ligne A2, Ligne B1), each unit a
-station. Available so far: the first A1 unit (5 lessons) and six A2 lessons. B1 is outlined; B2 comes later.
+station. A1 and A2 are 25 lessons each (any not recorded yet are marked planned). B1 is outlined; B2 comes later.
 
 There are three separate tracks, each with its own progress: **Listen** (the audio lessons), **Speak** (Voice Coach)
 and **Read** (Silent practice). None depends on another and nothing is locked.
@@ -27,7 +27,8 @@ conversation then fill the gaps. About 5 minutes, always optional.
 
 1. Open the app address in Chrome on the phone.
 2. Chrome menu › **Add to Home screen** › **Install**. The app then opens full screen.
-3. The lesson audio (about 5 MB) downloads on first visit. After that, lessons work with no signal.
+3. The lesson audio (about 2 MB a lesson) downloads by itself on Wi-Fi. On mobile data it waits if there is a lot to
+   fetch; Settings has a button to save it straight away. After that, lessons work with no signal.
 4. Start a lesson, then lock the phone. The lock screen and earbuds can pause, go back one
    prompt, or skip one.
 
@@ -91,8 +92,9 @@ All in `course.json`, all optional except where `tools/test.mjs` asks for it:
 
 ## Changing content
 
-1. Edit `course.json`. To add a lesson, replace a `"planned": true` entry with a full lesson
-   (copy the shape of an existing one).
+1. Edit `course.json`. To add a lesson, write it in the short text format described at the top of
+   `tools/lesson.py` and run `python3 tools/lesson.py lesson.txt`. It replaces the planned entry with the
+   same English title, or the lesson with the same id, and refuses anything incomplete.
 2. Render the audio for any new or changed lines:
 
        bash tools/get_models.sh     # once per machine

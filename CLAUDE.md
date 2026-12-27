@@ -49,6 +49,10 @@ native would say, masculine forms for Luke. Check every French line for grammar,
 **The repo is public.** Luke's first name, Nottingham and his line of work are fine. Never use real names or
 details of his family or anyone else he knows: invent the people in family lessons.
 
+The quickest way to write one is the short text format at the top of `tools/lesson.py`, which compiles it into
+`course.json` and checks counts, rule ids, repeats and stray French. The lines before a combo (`cue`) are always in
+Jessica's voice, so whoever says them has to be a woman.
+
 IDs: new lessons `a12-1`…`a12-5` (level, unit, lesson), items `a12-1a`…`a12-1j`. When rewriting a lesson keep its
 lesson id, and keep an item's id if its French is unchanged, so Luke's progress survives.
 
