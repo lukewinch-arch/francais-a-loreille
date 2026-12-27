@@ -55,7 +55,9 @@
    "Montpellier": "Mom-pellyay",
    "éclair": "ay-clair",
    "éclairs": "ay-clairs",
-   "Uzès": "Ooz-ess"
+   "Uzès": "Ooz-ess",
+   "Chamonix": "Shammo-nee",
+   "Élodie": "Ellodee"
   }
  },
  "levels": [
@@ -17606,8 +17608,523 @@
        ]
       },
       {
+       "id": "a22-4",
+       "fr": "Les vêtements et les tailles",
        "en": "Clothes and sizes",
-       "planned": true
+       "place": "Chamonix",
+       "scene": "You're in a running shop in Chamonix, the shoe capital of the Alps, with a hole in your left shoe that you can put your thumb through.",
+       "story": [
+        "You need some new trail shoes. Just the shoes. The assistant's name is Élodie, she's run up Mont Blanc twice, and she's looking at your old pair the way a vet looks at a very old dog. She'd like to know your size. In French sizes, which is where the trouble starts. Listen for what else you nearly walk out with."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour. Je cherche des chaussures de trail.",
+         "Hello. I'm looking for some trail shoes."
+        ],
+        [
+         "them",
+         "Je vois ça. Vous faites quelle pointure ?",
+         "I can see that. What shoe size are you?"
+        ],
+        [
+         "you",
+         "Euh... du neuf ?",
+         "Er... a nine?"
+        ],
+        [
+         "them",
+         "Ça, c'est pour un enfant !",
+         "That's for a child!"
+        ],
+        [
+         "you",
+         "Ah, pardon. Je fais du quarante-trois.",
+         "Ah, sorry. I'm a forty-three."
+        ],
+        [
+         "them",
+         "Tenez, essayez ces chaussures.",
+         "Here, try these shoes."
+        ],
+        [
+         "you",
+         "Elles sont trop serrées. Vous avez la taille au-dessus ?",
+         "They're too tight. Do you have the next size up?"
+        ],
+        [
+         "them",
+         "Voilà. Elles vous vont bien !",
+         "Here you are. They suit you!"
+        ],
+        [
+         "you",
+         "Parfait, je les prends. Et cette veste, elle est en solde ?",
+         "Perfect, I'll take them. And this jacket, is it in the sale?"
+        ],
+        [
+         "them",
+         "Non. Quatre cents euros.",
+         "No. Four hundred euros."
+        ],
+        [
+         "you",
+         "Ah. Je vais réfléchir.",
+         "Ah. I'll think about it."
+        ]
+       ],
+       "opening": [
+        "Four hundred euros. You're still thinking about it. By the end of this lesson, you'll be able to buy shoes, trousers, or a very expensive coat, and get the right size first time. Or second time. Élodie's put your old ones in a plastic bag, and she's tied a knot in it."
+       ],
+       "items": [
+        {
+         "id": "a22-4a",
+         "fr": "Je cherche des chaussures de trail.",
+         "en": "I'm looking for some trail shoes.",
+         "build": [
+          "de trail",
+          "chaussures de trail"
+         ],
+         "intro": "Start with what you came for. I'm looking for some trail shoes.",
+         "note": [
+          "Shoes of trail. It's a French sport with an English name, and they say it their own way:",
+          {
+           "fr": "trail"
+          }
+         ],
+         "rule": "some",
+         "ask": "Tell her you're looking for some trail shoes.",
+         "prompts": [
+          "She's waiting. You're looking for some trail shoes.",
+          null,
+          "How do you say: I'm looking for some trail shoes?",
+          "You've left your shoes in a hotel in Annecy, and there's a race tomorrow. Go in, and say what you're looking for."
+         ]
+        },
+        {
+         "id": "a22-4b",
+         "fr": "Vous faites quelle pointure ?",
+         "en": "What shoe size are you?",
+         "build": [
+          "quelle pointure ?"
+         ],
+         "intro": "Next, the question you should have looked up on the train. What shoe size are you?",
+         "note": [
+          "You make which size?",
+          {
+           "fr": "La pointure"
+          },
+          "is only for feet and gloves. For everything else, it's",
+          {
+           "fr": "la taille"
+          }
+         ],
+         "rule": "which",
+         "ask": "Ask what shoe size he is.",
+         "prompts": [
+          "You're helping out in the shop. Ask the next man what shoe size he is.",
+          null,
+          "How do you ask, politely: what shoe size are you?",
+          "A friend's coming walking, and she's got no boots. Your neighbour's got some spare. Ask what size she is."
+         ],
+         "orders": [
+          "quelle pointure vous faites"
+         ]
+        },
+        {
+         "id": "a22-4c",
+         "fr": "Je fais du quarante-trois.",
+         "en": "I'm a forty-three.",
+         "build": [
+          "quarante-trois",
+          "du quarante-trois"
+         ],
+         "intro": "And now you know. I'm a forty-three.",
+         "note": [
+          "I make some forty-three. It's an odd way to put it, but that's how everybody says it.",
+          {
+           "fr": "Je fais du"
+          }
+         ],
+         "rule": "seventy",
+         "prompts": [
+          "Not a nine. You're a forty-three.",
+          "Tell her you're a forty-three.",
+          "How do you say: I'm a forty-three?",
+          "You're hiring ski boots, and there's a queue behind you. You're a forty-three."
+         ]
+        },
+        {
+         "id": "a22-4d",
+         "fr": "Je peux les essayer ?",
+         "en": "Can I try them on?",
+         "build": [
+          "les essayer ?",
+          "peux les essayer ?"
+         ],
+         "intro": "She's holding up a pair, and they're a rather exciting orange. Can I try them on?",
+         "note": [
+          "Them is",
+          {
+           "fr": "les"
+          },
+          "and it's in front of the verb it belongs to.",
+          {
+           "fr": "Les essayer"
+          },
+          "Listen for the Z where they join."
+         ],
+         "rule": "them-first",
+         "ask": "Ask if you can try them on.",
+         "prompts": [
+          "Orange. Why not? Ask if you can try them on.",
+          null,
+          "How do you ask, about shoes: can I try them on?",
+          "There's a pair of sunglasses in the window, and you'd look like a film star. Ask if you can try them on."
+         ]
+        },
+        {
+         "id": "a22-4e",
+         "fr": "Elles sont trop serrées.",
+         "en": "They're too tight.",
+         "build": [
+          "trop serrées"
+         ],
+         "intro": "You stand up. You take one step. No. They're too tight.",
+         "note": [
+          {
+           "fr": "Serrées"
+          },
+          "squeezed. It's",
+          {
+           "fr": "elles"
+          },
+          "because shoes are feminine, so there's an extra E, and an S for two of them. You can't hear any of it."
+         ],
+         "rule": "too-very",
+         "ask": "Say that they're too tight.",
+         "prompts": [
+          "Your toes have gone numb. They're too tight.",
+          null,
+          "How do you say, about shoes: they're too tight?",
+          "You've bought some boots online, and you can't get your heel in. Ring the shop. They're too tight."
+         ]
+        },
+        {
+         "id": "a22-4f",
+         "fr": "Vous avez la taille au-dessus ?",
+         "en": "Do you have the next size up?",
+         "build": [
+          "au-dessus ?",
+          "la taille au-dessus ?"
+         ],
+         "intro": "Don't suffer. Ask. Do you have the next size up?",
+         "note": [
+          "The size above.",
+          {
+           "fr": "Au-dessus"
+          },
+          "is above, and",
+          {
+           "fr": "en dessous"
+          },
+          "is below. The size down is",
+          {
+           "fr": "la taille en dessous"
+          }
+         ],
+         "ask": "Ask if she has the next size up.",
+         "prompts": [
+          "Set your toes free. Ask for the next size up.",
+          null,
+          "How do you ask, politely: do you have the next size up?",
+          "You're stuck in a shirt, in a changing room, with one arm in the air. Ask if they have the next size up."
+         ]
+        },
+        {
+         "id": "a22-4g",
+         "fr": "Ça me va ?",
+         "en": "Does it suit me?",
+         "intro": "You've put on a jacket, while you're waiting. Just to see. Does it suit me?",
+         "note": [
+          "It goes to me? It's about size, and it's about looks. And yes, there's",
+          {
+           "fr": "me"
+          },
+          "in front of the verb, where it always is."
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask if it suits you.",
+         "prompts": [
+          "Turn round slowly. Ask Élodie if it suits you.",
+          null,
+          "How do you ask: does it suit me?",
+          "It's a hat, and it's got a feather in it. Ask your friend if it suits you."
+         ]
+        },
+        {
+         "id": "a22-4h",
+         "fr": "Cette veste est en solde ?",
+         "en": "Is this jacket in the sale?",
+         "build": [
+          "en solde ?",
+          "est en solde ?"
+         ],
+         "intro": "It does suit you. That's the problem. Is this jacket in the sale?",
+         "note": [
+          {
+           "fr": "En solde"
+          },
+          "is in the sale. In France, the sales are twice a year, and the dates are set by law."
+         ],
+         "rule": "this",
+         "ask": "Ask if this jacket's in the sale.",
+         "prompts": [
+          "There's no label on it. That's never a good sign. Ask if this jacket's in the sale.",
+          null,
+          "How do you ask: is this jacket in the sale?",
+          "It's January, there are red signs everywhere, and you've found just the thing. Ask if this jacket's in the sale."
+         ]
+        },
+        {
+         "id": "a22-4i",
+         "fr": "Je vais réfléchir.",
+         "en": "I'll think about it.",
+         "build": [
+          "vais réfléchir"
+         ],
+         "intro": "She tells you the price. You take the jacket off, very carefully. I'll think about it.",
+         "note": [
+          {
+           "fr": "Réfléchir"
+          },
+          "is to think, or to reflect. Everyone in the shop knows what this means. But it lets you leave with your head up."
+         ],
+         "rule": "going-to",
+         "ask": "Tell her you'll think about it.",
+         "prompts": [
+          "Four hundred euros. You'll think about it.",
+          null,
+          "How do you say: I'll think about it?",
+          "The man in the showroom's put a car key in your hand. Give it back. You'll think about it."
+         ]
+        },
+        {
+         "id": "a22-4j",
+         "fr": "Vous avez le ticket de caisse ?",
+         "en": "Do you have the receipt?",
+         "build": [
+          "de caisse ?",
+          "le ticket de caisse ?"
+         ],
+         "intro": "And if you bring them back tomorrow, this is what they'll ask you. Do you have the receipt?",
+         "note": [
+          {
+           "fr": "La caisse"
+          },
+          "is the till. So it's a till ticket. Put it somewhere safe, then try to remember where that was."
+         ],
+         "ask": "Ask if he has the receipt.",
+         "prompts": [
+          "You're behind the counter, and a man wants his money back. Ask if he has the receipt.",
+          null,
+          "How do you ask, politely: do you have the receipt?",
+          "A friend bought you a toaster, and it's caught fire. Ask her, nicely, if she has the receipt."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "them-first",
+         "before": "a22-4e",
+         "say": [
+          "You know that it goes in front of the verb. Well, so does them. And them is easier, because there's only one word:",
+          {
+           "fr": "les"
+          },
+          "Masculine, feminine, shoes, trousers, children.",
+          {
+           "fr": "Je les prends"
+          },
+          "I'll take them. And when there are two verbs, it goes in front of the second one, the one it belongs to.",
+          {
+           "fr": "Je peux les essayer ?"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Keys are",
+            {
+             "fr": "les clés"
+            },
+            "Someone's found yours. Point at them. Say: I'm looking for them."
+           ],
+           "fr": "Je les cherche."
+          },
+          {
+           "en": [
+            "To see is",
+            {
+             "fr": "voir"
+            },
+            "Your friend's got new shoes. Ask: can I see them?"
+           ],
+           "fr": "Je peux les voir ?"
+          }
+         ],
+         "check": {
+          "en": "Rule check. The strawberries look perfect. Say: I'll take them.",
+          "fr": "Je les prends."
+         }
+        },
+        {
+         "id": "this",
+         "before": "a22-4i",
+         "say": [
+          "Time for this and that. French uses one word for both. It's",
+          {
+           "fr": "ce"
+          },
+          "for masculine things,",
+          {
+           "fr": "cette"
+          },
+          "for feminine, and",
+          {
+           "fr": "ces"
+          },
+          "for more than one. So",
+          {
+           "fr": "ce magasin"
+          },
+          "this shop,",
+          {
+           "fr": "cette veste"
+          },
+          "this jacket,",
+          {
+           "fr": "ces chaussures"
+          },
+          "these shoes. And if it's really important which one you mean, you point. That's allowed."
+         ],
+         "tries": [
+          {
+           "en": [
+            "T-shirt is masculine,",
+            {
+             "fr": "le tee-shirt"
+            },
+            "Ask: is this T-shirt in the sale?"
+           ],
+           "fr": "Ce tee-shirt est en solde ?"
+          },
+          {
+           "en": "More than one now. Say: I like these shoes.",
+           "fr": "J'aime ces chaussures."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Size is feminine,",
+           {
+            "fr": "la taille"
+           },
+           "Say: I'd like this size."
+          ],
+          "fr": "Je voudrais cette taille."
+         }
+        }
+       ],
+       "bridges": {
+        "a22-4d": [
+         "Right. We've settled the numbers. Now for the colour."
+        ],
+        "a22-4g": [
+         "She's gone down to the stockroom. That leaves you alone with the jackets."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "A woman in a sports shop has a measuring gadget, and she's kneeling in front of you.",
+         "cue": "Vous faites quelle pointure, monsieur ?",
+         "prompt": "You're a forty-three. And you're looking for some trail shoes.",
+         "fr": "Je fais du quarante-trois. Je cherche des chaussures de trail.",
+         "cheer": "Not a nine. Very good.",
+         "also": [
+          "Du quarante-trois. Je cherche des chaussures de trail."
+         ]
+        },
+        {
+         "after": 6,
+         "setup": "Your feet are in, but only just.",
+         "cue": "Alors, elles sont comment ?",
+         "prompt": "They're too tight. Ask if she has the next size up.",
+         "fr": "Elles sont trop serrées. Vous avez la taille au-dessus ?",
+         "also": [
+          "Elles sont trop serrées, vous avez la taille au-dessus ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "You come out of the changing room in a bright green suit.",
+         "cue": "Oh ! Alors là...",
+         "prompt": "Hmm. Ask your friend if it suits you.",
+         "fr": "Ça me va ?",
+         "also": [
+          "Alors, ça me va ?",
+          "Ça me va, tu crois ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "The woman in the gallery's put a red sticker in her pocket, ready.",
+         "cue": "Il est magnifique, n'est-ce pas ?",
+         "prompt": "Yes. But it's too expensive. You'll think about it.",
+         "fr": "Oui, mais c'est trop cher. Je vais réfléchir.",
+         "cheer": "A graceful exit. Nicely done.",
+         "also": [
+          "Oui. Mais c'est trop cher. Je vais réfléchir.",
+          "Oui, mais il est trop cher. Je vais réfléchir."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "You're on the shop floor, and a customer's holding up a jumper with one very long arm.",
+         "cue": "Je voudrais me faire rembourser, s'il vous plaît.",
+         "prompt": "Of course. Ask if she has the receipt.",
+         "fr": "Bien sûr. Vous avez le ticket de caisse ?",
+         "also": [
+          "Bien sûr, vous avez le ticket de caisse ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to Chamonix. Old shoes, new shop, and a very honest assistant. You'll still say nine, I'm afraid. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very good. New shoes, no jacket, and a clean conscience. Two rules from the shop. One:",
+        {
+         "fr": "ce"
+        },
+        {
+         "fr": "cette"
+        },
+        "and",
+        {
+         "fr": "ces"
+        },
+        "mean this, that, these and those. And two: them is",
+        {
+         "fr": "les"
+        },
+        "and it goes in front.",
+        {
+         "fr": "Je les prends"
+        },
+        "Now go and get them muddy."
+       ]
       },
       {
        "en": "Hotel",
@@ -21851,6 +22368,96 @@
    ]
   },
   {
+   "id": "this",
+   "unit": "A2.2",
+   "title": "This and these: ce, cette, ces",
+   "text": "Ce for masculine, cette for feminine, ces for several. They mean that and those as well.",
+   "ex": [
+    [
+     "ce pantalon",
+     "these trousers, those trousers"
+    ],
+    [
+     "cette veste",
+     "this jacket"
+    ],
+    [
+     "ces chaussures",
+     "these shoes"
+    ]
+   ],
+   "watch": "Before a vowel, ce becomes cet: cet hôtel.",
+   "quick": [
+    {
+     "q": "___ veste est en solde ?",
+     "en": "Is this jacket in the sale?",
+     "opts": [
+      "Cette",
+      "Ce",
+      "Ces"
+     ],
+     "why": "Veste is feminine: cette."
+    },
+    {
+     "q": "___ chaussures sont belles.",
+     "en": "These shoes are lovely.",
+     "opts": [
+      "Ces",
+      "Cette",
+      "Ce"
+     ],
+     "why": "Several: ces."
+    },
+    {
+     "q": "___ hôtel est complet.",
+     "en": "This hotel is full.",
+     "opts": [
+      "Cet",
+      "Ce",
+      "Cette"
+     ],
+     "why": "Masculine, before a vowel sound: cet hôtel."
+    }
+   ]
+  },
+  {
+   "id": "them-first",
+   "unit": "A2.2",
+   "title": "Them goes in front too: les",
+   "text": "Je les prends: I'll take them. Je peux les essayer ? Can I try them on?",
+   "ex": [
+    [
+     "je les prends",
+     "I'll take them"
+    ],
+    [
+     "je peux les essayer ?",
+     "can I try them on?"
+    ]
+   ],
+   "watch": "Les for both kinds. No choosing.",
+   "quick": [
+    {
+     "q": "I'll take them.",
+     "opts": [
+      "Je les prends.",
+      "Je prends les.",
+      "Je prends eux."
+     ],
+     "why": "Them is les, in front of the verb."
+    },
+    {
+     "q": "Can I try them on?",
+     "opts": [
+      "Je peux les essayer ?",
+      "Je les peux essayer ?",
+      "Je peux essayer les ?"
+     ],
+     "why": "With two verbs, les goes in front of the second."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -22075,7 +22682,11 @@
    "melon": "melon",
    "marchand": "stallholder",
    "abricot": "apricot",
-   "panier": "basket"
+   "panier": "basket",
+   "ticket": "ticket",
+   "orteil": "toe",
+   "lacet": "lace",
+   "modèle": "model"
   },
   "f": {
    "baguette": "baguette",
@@ -22218,7 +22829,12 @@
    "pêche": "peach",
    "olive": "olive",
    "saison": "season",
-   "odeur": "smell"
+   "odeur": "smell",
+   "pointure": "shoe size",
+   "taille": "size",
+   "caisse": "till",
+   "semelle": "sole",
+   "chaussette": "sock"
   }
  }
 }
