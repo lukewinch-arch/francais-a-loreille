@@ -16035,12 +16035,15 @@
        "fr": "Au restaurant",
        "en": "Ordering a meal",
        "place": "Lyon",
-       "scene": "It's lunchtime at a busy brasserie in Lyon.",
+       "scene": "It's ten past two in Lyon. There's one restaurant still serving lunch, and the waitress has already looked at the clock.",
+       "story": [
+        "In Lyon, lunch stops at two. Everybody knows that. But the waitress has seen your face, and she's let you in. She's going to take your order at some speed. The menu's written on a blackboard, in handwriting that a doctor would be ashamed of. So you do the only sensible thing, and ask her. Listen for what's left in the kitchen."
+       ],
        "dialogue": [
         [
          "them",
-         "Bonjour monsieur. Vous êtes combien ?",
-         "Hello, sir. How many of you are there?"
+         "Bonjour. Vous êtes combien ?",
+         "Hello. How many of you are there?"
         ],
         [
          "you",
@@ -16049,44 +16052,72 @@
         ],
         [
          "them",
-         "Voilà. Vous avez choisi ?",
-         "Here you are. Have you chosen?"
+         "Allez, vite ! Vous avez choisi ?",
+         "Come on, quick! Have you chosen?"
         ],
         [
          "you",
-         "Qu'est-ce que vous me conseillez ?",
-         "What do you recommend?"
+         "Euh... qu'est-ce que vous me conseillez ?",
+         "Er... what do you recommend?"
         ],
         [
          "them",
-         "Le plat du jour, c'est un steak-frites.",
-         "The dish of the day is steak and chips."
+         "Le poisson, c'est fini. Le poulet, c'est fini.",
+         "The fish is finished. The chicken's finished."
         ],
         [
          "you",
-         "Parfait. Je vais prendre le steak-frites, à point.",
-         "Perfect. I'll have the steak and chips, medium."
+         "Alors, je vais prendre le plat du jour.",
+         "Then I'll have the dish of the day."
         ],
         [
          "them",
-         "Et comme boisson ?",
-         "And to drink?"
+         "C'est le steak-frites. Quelle cuisson ?",
+         "It's steak and chips. How would you like it cooked?"
         ],
         [
          "you",
-         "Un verre de vin rouge et une carafe d'eau, s'il vous plaît.",
-         "A glass of red wine and a jug of water, please."
+         "À point, s'il vous plaît. Et un verre de vin rouge.",
+         "Medium, please. And a glass of red wine."
+        ],
+        [
+         "them",
+         "Et pour madame ?",
+         "And for madam?"
+        ],
+        [
+         "you",
+         "La même chose. Et une carafe d'eau, s'il vous plaît.",
+         "The same. And a jug of tap water, please."
+        ],
+        [
+         "them",
+         "Parfait. Il en reste deux !",
+         "Perfect. There are two left!"
         ]
+       ],
+       "opening": [
+        "Two steaks left, and two of you. That's what I call a close thing. By the end of this lesson, you'll be able to get a table, get fed, and get the bill, all before they stack the chairs. She's standing at the door with her arms folded. Say something nice."
        ],
        "items": [
         {
          "id": "l2a",
          "fr": "Une table pour deux, s'il vous plaît.",
          "en": "A table for two, please.",
-         "ask": "Ask for a table for two.",
          "build": [
           "s'il vous plaît",
           "pour deux, s'il vous plaît"
+         ],
+         "intro": "First things first. You need somewhere to sit. A table for two, please.",
+         "note": [
+          "It's the same as English, word for word. For once, there's no trick."
+         ],
+         "ask": "Ask for a table for two.",
+         "prompts": [
+          "She's in the doorway. Ask for a table for two.",
+          null,
+          "How do you say: a table for two, please?",
+          "It's your anniversary, and you've forgotten to book. Look hopeful, and ask for a table for two."
          ],
          "orders": [
           "pour deux une table s'il vous plaît"
@@ -16096,10 +16127,28 @@
          "id": "l2b",
          "fr": "Qu'est-ce que vous me conseillez ?",
          "en": "What do you recommend?",
-         "ask": "Ask the waitress what she recommends.",
          "build": [
           "me conseillez ?",
           "vous me conseillez ?"
+         ],
+         "intro": "You can't read the blackboard. So ask her this. What do you recommend?",
+         "note": [
+          {
+           "fr": "Conseiller"
+          },
+          "is to advise. And there's",
+          {
+           "fr": "me"
+          },
+          "sitting in front of the verb again. You advise me what?"
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask the waitress what she recommends.",
+         "prompts": [
+          "Is that a six, or a snail? Ask her what she recommends.",
+          null,
+          "How do you ask, politely: what do you recommend?",
+          "There are ninety cheeses on that counter. Ask the woman what she recommends."
          ]
         },
         {
@@ -16110,36 +16159,90 @@
           "du jour",
           "le plat du jour"
          ],
+         "intro": "She taps the top line with her pencil. All right, then. I'll have the dish of the day.",
          "note": [
-          "The natural way to order is “I'm going to take”:",
           {
-           "fr": "je vais prendre"
-          }
+           "fr": "Prendre"
+          },
+          "again. You had it with a shower and a coffee. In a restaurant, it means I'll have."
+         ],
+         "rule": "have-it",
+         "prompts": [
+          "Trust her. You'll have the dish of the day.",
+          "Order the dish of the day.",
+          "How do you say: I'll have the dish of the day?",
+          "You've got twenty minutes before a meeting. It's quick, and it's cheap. Order the dish of the day."
          ]
         },
         {
          "id": "l2d",
          "fr": "Je vais prendre le steak-frites.",
-         "en": "I'll have the steak and chips."
+         "en": "I'll have the steak and chips.",
+         "build": [
+          "le steak-frites"
+         ],
+         "intro": "Or, if you already know what you want: I'll have the steak and chips.",
+         "note": [
+          {
+           "fr": "Un steak-frites"
+          },
+          "It's one word, and one thing. You can't have one without the other."
+         ],
+         "rule": "have-it",
+         "prompts": [
+          "You're starving, and you've seen somebody else's. You'll have the steak and chips.",
+          "Order the steak and chips.",
+          "How do you say: I'll have the steak and chips?",
+          "The menu's twelve pages long. You don't need it. You'll have the steak and chips."
+         ]
         },
         {
          "id": "l2e",
          "fr": "À point, s'il vous plaît.",
          "en": "Medium, please.",
+         "build": [
+          "s'il vous plaît"
+         ],
+         "intro": "Then she fires a question at you. It's about how you'd like it cooked. Medium, please.",
          "note": [
-          "There are three ways to have meat cooked:",
           {
-           "fr": "Saignant, à point, bien cuit."
+           "fr": "À point"
           },
-          "That's rare, medium, and well done."
+          "is French medium, so there'll be some blood.",
+          {
+           "fr": "Bien cuit"
+          },
+          "is well done, and it may make the chef cry."
+         ],
+         "prompts": [
+          "How would you like your steak? Medium, please.",
+          "Tell her medium, please.",
+          "How do you say, about a steak: medium, please?",
+          "The waiter's waiting. Your friend wants it well done, but you don't. Medium, please."
          ]
         },
         {
          "id": "l2f",
          "fr": "Une carafe d'eau, s'il vous plaît.",
          "en": "A jug of tap water, please.",
+         "build": [
+          "s'il vous plaît",
+          "d'eau, s'il vous plaît"
+         ],
+         "intro": "You're thirsty, but you're not made of money. A jug of tap water, please.",
          "note": [
-          "Ask for this and you'll get free tap water."
+          "If you just ask for water, you'll get a bottle, and you'll pay for it.",
+          {
+           "fr": "Une carafe d'eau"
+          },
+          "is free, everywhere in France."
+         ],
+         "rule": "contraction",
+         "prompts": [
+          "You'd like some water, but not the sort with a price. A jug of tap water, please.",
+          "Ask for a jug of tap water.",
+          "How do you say: a jug of tap water, please?",
+          "It's a hot night, and there are six of you. Ask for a jug of tap water."
          ]
         },
         {
@@ -16149,65 +16252,276 @@
          "build": [
           "vin rouge",
           "de vin rouge"
+         ],
+         "intro": "And with the steak? A glass of red wine.",
+         "note": [
+          "The red goes after the wine, as colours do. And",
+          {
+           "fr": "un verre de"
+          },
+          "is a glass of. No",
+          {
+           "fr": "du"
+          },
+          "this time, just",
+          {
+           "fr": "de"
+          }
+         ],
+         "rule": "colour-after",
+         "prompts": [
+          "Just the one. It's lunchtime. A glass of red wine.",
+          "Ask for a glass of red wine.",
+          "How do you say: a glass of red wine?",
+          "The man behind the bar's got three bottles open. You'd like a glass of red wine."
          ]
         },
         {
          "id": "l2h",
          "fr": "C'était délicieux.",
-         "en": "It was delicious."
+         "en": "It was delicious.",
+         "intro": "She comes back for the plates. There's nothing left on yours but the pattern. It was delicious.",
+         "note": [
+          {
+           "fr": "C'est"
+          },
+          "it is,",
+          {
+           "fr": "c'était"
+          },
+          "it was. You're getting your first look at the past."
+         ],
+         "rule": "it-was",
+         "prompts": [
+          "She's asking if everything was all right. It was delicious.",
+          "Say: it was delicious.",
+          "How do you say: it was delicious?",
+          "Your friend's mother has cooked for eight hours. Tell her it was delicious."
+         ]
         },
         {
          "id": "l2i",
          "fr": "L'addition, s'il vous plaît.",
          "en": "The bill, please.",
-         "ask": "Ask for the bill."
+         "build": [
+          "s'il vous plaît"
+         ],
+         "intro": "They won't bring it until you ask. That would be rude. The bill, please.",
+         "note": [
+          {
+           "fr": "L'addition"
+          },
+          "because they add it all up. Catch her eye, and say it quietly. No writing in the air."
+         ],
+         "rule": "fem-endings",
+         "ask": "Ask for the bill.",
+         "prompts": [
+          "They're putting the chairs on the tables. Ask for the bill.",
+          null,
+          "How do you say: the bill, please?",
+          "You've had a coffee, you've got a train to catch, and nobody's looking your way. Ask for the bill."
+         ]
         },
         {
          "id": "l2j",
          "fr": "Je peux payer par carte ?",
          "en": "Can I pay by card?",
-         "ask": "Ask if you can pay by card.",
          "build": [
           "par carte ?",
           "payer par carte ?"
+         ],
+         "intro": "And finally. Can I pay by card?",
+         "note": [
+          "You had",
+          {
+           "fr": "en espèces"
+          },
+          "for cash. For a card, it's",
+          {
+           "fr": "par"
+          },
+          "She'll come to you with the little machine."
+         ],
+         "rule": "can",
+         "ask": "Ask if you can pay by card.",
+         "prompts": [
+          "She's put a saucer on the table. Ask if you can pay by card.",
+          null,
+          "How do you ask: can I pay by card?",
+          "You're at a farm shop, up a very long track. It's worth checking. Ask if you can pay by card."
          ],
          "orders": [
           "par carte je peux payer"
          ]
         }
        ],
+       "rules": [
+        {
+         "id": "have-it",
+         "before": "l2e",
+         "say": [
+          "When you order in English, you say I'll have. In French, you don't have it, you take it.",
+          {
+           "fr": "Je vais prendre"
+          },
+          "I'm going to take. Or if you're in a hurry, just",
+          {
+           "fr": "je prends"
+          },
+          "And that's really all there is to it. After that, you only have to point at the board, and read what's next to your finger."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Fish is",
+            {
+             "fr": "le poisson"
+            },
+            "Say: I'll have the fish."
+           ],
+           "fr": "Je vais prendre le poisson."
+          },
+          {
+           "en": [
+            "Now the short way. Soup is",
+            {
+             "fr": "la soupe"
+            },
+            "I'll have the soup."
+           ],
+           "fr": "Je prends la soupe."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Set menu is",
+           {
+            "fr": "le menu"
+           },
+           "Say: I'll have the set menu."
+          ],
+          "fr": "Je vais prendre le menu."
+         }
+        },
+        {
+         "id": "it-was",
+         "before": "l2i",
+         "say": [
+          "Here's a little word that'll make you sound much more fluent than you are.",
+          {
+           "fr": "C'était"
+          },
+          "it was. The food, the film, the weekend, the wedding, it does for them all. Just put your describing word after it.",
+          {
+           "fr": "C'était délicieux"
+          },
+          {
+           "fr": "c'était super"
+          },
+          {
+           "fr": "c'était long"
+          },
+          "One word, and you can talk about the past all evening."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Perfect is",
+            {
+             "fr": "parfait"
+            },
+            "Say: it was perfect."
+           ],
+           "fr": "C'était parfait."
+          },
+          {
+           "en": "Now be honest. Say: it was a bit expensive.",
+           "fr": "C'était un peu cher."
+          }
+         ],
+         "check": {
+          "en": "Rule check. She's asking about the wine. Say: it was very good.",
+          "fr": "C'était très bon."
+         }
+        }
+       ],
+       "bridges": {
+        "l2f": [
+         "She's written that down. She's still standing there. You need something to drink."
+        ],
+        "l2h": [
+         "Half past two. It's all gone."
+        ]
+       },
        "combos": [
         {
-         "after": 4,
-         "cue": "Vous avez choisi ?",
-         "setup": "The waitress asks if you've chosen.",
-         "prompt": "Say you'll have the steak and chips.",
-         "fr": "Je vais prendre le steak-frites."
+         "after": 2,
+         "setup": "A waitress is leaning on the counter, with the menu under her arm.",
+         "cue": "Bonsoir. Vous avez réservé ?",
+         "prompt": "No. A table for two, please. And ask what she recommends.",
+         "fr": "Non. Une table pour deux, s'il vous plaît. Qu'est-ce que vous me conseillez ?",
+         "also": [
+          "Non, une table pour deux, s'il vous plaît. Et qu'est-ce que vous me conseillez ?"
+         ]
         },
         {
          "after": 5,
-         "cue": "Quelle cuisson pour la viande ?",
-         "setup": "She asks how you'd like the meat cooked.",
-         "prompt": "Say medium, please.",
-         "fr": "À point, s'il vous plaît."
+         "setup": "She's got her pencil out, and she's talking very fast.",
+         "cue": "Alors, le steak-frites. Saignant, à point, bien cuit ?",
+         "prompt": "Medium, please. And a glass of red wine.",
+         "fr": "À point, s'il vous plaît. Et un verre de vin rouge.",
+         "cheer": "And the chef's happy with you.",
+         "also": [
+          "À point, s'il vous plaît, et un verre de vin rouge.",
+          "À point. Et un verre de vin rouge, s'il vous plaît."
+         ]
         },
         {
          "after": 7,
-         "cue": "Et comme boisson ?",
-         "setup": "She asks what you'd like to drink.",
-         "prompt": "Order a glass of red wine and a jug of water.",
-         "fr": "Un verre de vin rouge et une carafe d'eau, s'il vous plaît."
+         "setup": "You've ordered your food, and she's about to close her notebook.",
+         "cue": "Et comme boisson, monsieur ?",
+         "prompt": "A jug of tap water, please.",
+         "fr": "Une carafe d'eau, s'il vous plaît.",
+         "also": [
+          "Une carafe d'eau, merci."
+         ]
         },
         {
          "after": 9,
-         "prompt": "Tell the waitress it was delicious, and ask for the bill.",
-         "fr": "C'était délicieux. L'addition, s'il vous plaît."
+         "setup": "The chef herself has come out, in a very tall hat.",
+         "cue": "Alors ? Ça vous a plu ?",
+         "prompt": "Yes. It was delicious! And say that's very kind.",
+         "fr": "Oui, c'était délicieux ! C'est très gentil.",
+         "also": [
+          "Oui ! C'était délicieux. C'est très gentil.",
+          "C'était délicieux ! C'est très gentil."
+         ]
         },
         {
          "after": 10,
-         "prompt": "Ask for the bill, and ask if you can pay by card.",
-         "fr": "L'addition, s'il vous plaît. Je peux payer par carte ?"
+         "setup": "The waitress is walking past with six plates.",
+         "cue": "Vous désirez autre chose ?",
+         "prompt": "No thank you. The bill, please. And ask if you can pay by card.",
+         "fr": "Non merci. L'addition, s'il vous plaît. Je peux payer par carte ?",
+         "cheer": "Fed, watered and paid. Off you go.",
+         "also": [
+          "Non, merci. L'addition, s'il vous plaît. Et je peux payer par carte ?"
+         ]
         }
+       ],
+       "roleplay": [
+        "Now, back to the door of that restaurant. It's ten past two, and you're very, very hungry. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well done. You got the last two steaks in Lyon. Two rules from lunch. One: in a restaurant, you don't have it, you take it.",
+        {
+         "fr": "Je vais prendre"
+        },
+        "And two: for how it was, use",
+        {
+         "fr": "c'était"
+        },
+        "And do remember, two o'clock means two o'clock."
        ]
       },
       {
@@ -20217,6 +20531,99 @@
    ]
   },
   {
+   "id": "have-it",
+   "unit": "A2.2",
+   "title": "Ordering: je vais prendre",
+   "text": "I'll have is je vais prendre, or just je prends. Not je vais avoir.",
+   "ex": [
+    [
+     "je vais prendre le poisson",
+     "I'll have the fish"
+    ],
+    [
+     "je prends le menu",
+     "I'll have the set menu"
+    ],
+    [
+     "l'addition, s'il vous plaît",
+     "the bill, please"
+    ]
+   ],
+   "watch": "For the bill, the salt or some bread, name it and add s'il vous plaît.",
+   "quick": [
+    {
+     "q": "I'll have the fish.",
+     "opts": [
+      "Je vais prendre le poisson.",
+      "Je vais avoir le poisson.",
+      "Je suis le poisson."
+     ],
+     "why": "In French you take what's on the menu."
+    },
+    {
+     "q": "Je ___ la soupe.",
+     "en": "I'll have the soup.",
+     "opts": [
+      "prends",
+      "prend",
+      "prenez"
+     ],
+     "why": "Je goes with prends."
+    },
+    {
+     "q": "And for you?",
+     "en": "(the waiter, to you)",
+     "opts": [
+      "Et pour vous ?",
+      "Et à vous ?"
+     ],
+     "why": "Pour vous: for you."
+    }
+   ]
+  },
+  {
+   "id": "it-was",
+   "unit": "A2.2",
+   "title": "It was: c'était",
+   "text": "C'était délicieux. For how something was, c'était does it all: food, films, holidays.",
+   "ex": [
+    [
+     "c'était délicieux",
+     "it was delicious"
+    ],
+    [
+     "c'était super",
+     "it was great"
+    ],
+    [
+     "c'était un peu cher",
+     "it was a bit expensive"
+    ]
+   ],
+   "watch": "You'll meet the rest of this past later. For now, learn the one word.",
+   "quick": [
+    {
+     "q": "It was delicious.",
+     "opts": [
+      "C'était délicieux.",
+      "C'est délicieux.",
+      "C'étais délicieux."
+     ],
+     "why": "It was is c'était."
+    },
+    {
+     "q": "C'était ___ ?",
+     "en": "How was it?",
+     "opts": [
+      "comment",
+      "combien",
+      "quand"
+     ],
+     "why": "Comment is how."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -20428,7 +20835,10 @@
    "dessert": "dessert",
    "dîner": "dinner",
    "plombier": "plumber",
-   "appareil": "phone"
+   "appareil": "phone",
+   "menu": "set menu",
+   "poulet": "chicken",
+   "pichet": "jug"
   },
   "f": {
    "baguette": "baguette",
@@ -20557,7 +20967,10 @@
    "soirée": "evening",
    "fleur": "flower",
    "fuite": "leak",
-   "lettre": "letter"
+   "lettre": "letter",
+   "entrée": "starter",
+   "salade": "salad",
+   "mousse": "mousse"
   }
  }
 }
