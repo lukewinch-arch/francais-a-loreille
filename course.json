@@ -65,7 +65,8 @@
    "Mâcon": "Mackon",
    "Nîmes": "Neem",
    "Clermont-Ferrand": "Clairmon Ferron",
-   "Véro": "Vay-roe"
+   "Véro": "Vay-roe",
+   "Vosges": "Vohj"
   }
  },
  "levels": [
@@ -25380,8 +25381,561 @@
        ]
       },
       {
+       "id": "a25-3",
+       "fr": "Courir dehors",
        "en": "Running and the outdoors",
-       "planned": true
+       "place": "the Vosges",
+       "scene": "You're running in the Vosges with Camille, your client from the red coat. She said it'd be a gentle one.",
+       "story": [
+        "She's not even wearing a red coat today. She's wearing proper kit, and she's got legs like a mountain goat. She told you it was fifteen kilometres. She didn't mention that nearly all of it was upwards. You haven't had enough breath to say so until now. Listen for the word gentle, and see if anybody uses it."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Ça va ? C'est une belle montée, non ?",
+         "You all right? It's quite a climb, isn't it?"
+        ],
+        [
+         "you",
+         "Oui... Il y a combien de dénivelé ?",
+         "Yes... How much climbing is there?"
+        ],
+        [
+         "them",
+         "Mille deux cents mètres. Attention, ça glisse !",
+         "One thousand two hundred metres. Careful, it's slippery!"
+        ],
+        [
+         "you",
+         "Mille deux cents ? On fait une pause ?",
+         "One thousand two hundred? Shall we take a break?"
+        ],
+        [
+         "them",
+         "Au sommet ! C'est le plus dur, ici.",
+         "At the top! This is the hardest bit."
+        ],
+        [
+         "you",
+         "J'ai mal aux jambes.",
+         "My legs hurt."
+        ],
+        [
+         "them",
+         "Regarde. La vue est magnifique !",
+         "Look. The view's beautiful!"
+        ],
+        [
+         "you",
+         "Oui. Je peux m'asseoir ?",
+         "Yes. Can I sit down?"
+        ],
+        [
+         "them",
+         "Non ! Il reste cinq kilomètres.",
+         "No! There are five kilometres left."
+        ],
+        [
+         "you",
+         "Ça descend ? C'est par où ?",
+         "Is it downhill? Which way is it?"
+        ],
+        [
+         "them",
+         "Là-haut !",
+         "Up there!"
+        ]
+       ],
+       "opening": [
+        "Up there. You're looking at it now. There's snow on it. By the end of this lesson, you'll be able to talk your way through a whole run, including the parts where you can't really talk. Camille's jogging on the spot while she waits. Don't let her see that you're holding on to a tree."
+       ],
+       "items": [
+        {
+         "id": "a25-3a",
+         "fr": "C'est une belle montée.",
+         "en": "It's quite a climb.",
+         "build": [
+          "belle montée",
+          "une belle montée"
+         ],
+         "intro": "Say something brave. It's quite a climb.",
+         "note": [
+          "A beautiful climb. The French say",
+          {
+           "fr": "belle"
+          },
+          "for anything impressive. A big bill, a bad cold, a very steep hill."
+         ],
+         "rule": "adj-agree",
+         "ask": "Tell her it's quite a climb.",
+         "prompts": [
+          "Look up. Keep smiling. It's quite a climb.",
+          null,
+          "How do you say: it's quite a climb?",
+          "You've cycled up to a friend's house, and he's come out with a glass of water. It's quite a climb."
+         ]
+        },
+        {
+         "id": "a25-3b",
+         "fr": "Il y a combien de dénivelé ?",
+         "en": "How much climbing is there?",
+         "build": [
+          "de dénivelé ?",
+          "combien de dénivelé ?"
+         ],
+         "intro": "Then ask the question that you should've asked in the car park. How much climbing is there?",
+         "note": [
+          {
+           "fr": "Le dénivelé"
+          },
+          "is the height you gain. Every French runner knows theirs, to the metre, and they'll tell you whether you ask or not."
+         ],
+         "rule": "quantities",
+         "ask": "Ask how much climbing there is.",
+         "prompts": [
+          "You need to know. Ask how much climbing there is.",
+          null,
+          "How do you ask, about a run: how much climbing is there?",
+          "Someone's signing you up for a race in the Alps, and the website's only got pictures of sheep. Ask how much climbing there is."
+         ]
+        },
+        {
+         "id": "a25-3c",
+         "fr": "On fait une pause ?",
+         "en": "Shall we take a break?",
+         "build": [
+          "une pause ?"
+         ],
+         "intro": "There's a nice flat rock over there. Shall we take a break?",
+         "note": [
+          "You don't take it, this time. You make it.",
+          {
+           "fr": "Faire une pause"
+          },
+          "It works in meetings, too."
+         ],
+         "rule": "soon-present",
+         "ask": "Suggest a break.",
+         "prompts": [
+          "Look, a rock! Shall we take a break?",
+          null,
+          "How do you ask: shall we take a break?",
+          "You've been painting a ceiling since breakfast. Shall we take a break?"
+         ]
+        },
+        {
+         "id": "a25-3d",
+         "fr": "J'ai mal aux jambes.",
+         "en": "My legs hurt.",
+         "build": [
+          "aux jambes",
+          "mal aux jambes"
+         ],
+         "intro": "If the rock doesn't work, tell her the truth. My legs hurt.",
+         "note": [
+          "I have pain at the legs. You had",
+          {
+           "fr": "ça fait mal"
+          },
+          "it hurts. This one says where."
+         ],
+         "rule": "hurts",
+         "ask": "Tell her your legs hurt.",
+         "prompts": [
+          "She's off again. Tell her your legs hurt.",
+          null,
+          "How do you say: my legs hurt?",
+          "It's the day after the marathon, and your office is on the third floor. Your legs hurt."
+         ]
+        },
+        {
+         "id": "a25-3e",
+         "fr": "Attention, ça glisse !",
+         "en": "Careful, it's slippery!",
+         "build": [
+          "ça glisse !"
+         ],
+         "intro": "There's a stream across the path, and some very shiny stones. Careful, it's slippery!",
+         "note": [
+          "It slides.",
+          {
+           "fr": "Attention"
+          },
+          "is careful, or look out. You'll hear it shouted at children, at cyclists, and at you."
+         ],
+         "prompts": [
+          "She's right behind you. Warn her. Careful, it's slippery!",
+          "Shout: careful, it's slippery!",
+          "How do you say: careful, it's slippery?",
+          "Somebody's just mopped the floor at the station, and here comes a man with a tray. Careful, it's slippery!"
+         ],
+         "orders": [
+          "ça glisse attention"
+         ]
+        },
+        {
+         "id": "a25-3f",
+         "fr": "La vue est magnifique.",
+         "en": "The view's beautiful.",
+         "build": [
+          "est magnifique"
+         ],
+         "intro": "You come out of the trees. And for a moment, you forget about your legs. The view's beautiful.",
+         "note": [
+          "You said",
+          {
+           "fr": "c'était magnifique"
+          },
+          "about Corsica. This one's right in front of you."
+         ],
+         "ask": "Tell her the view's beautiful.",
+         "prompts": [
+          "Stop, and look. The view's beautiful.",
+          null,
+          "How do you say: the view's beautiful?",
+          "The hotel's given you the room with the balcony, at last. The view's beautiful."
+         ]
+        },
+        {
+         "id": "a25-3g",
+         "fr": "C'est par où ?",
+         "en": "Which way is it?",
+         "build": [
+          "par où ?"
+         ],
+         "intro": "There are three paths, and one signpost, and it's fallen over. Which way is it?",
+         "note": [
+          "It's by where?",
+          {
+           "fr": "Par"
+          },
+          "is by, or through. The answer's usually",
+          {
+           "fr": "par ici"
+          },
+          "this way, or",
+          {
+           "fr": "par là"
+          },
+          "that way."
+         ],
+         "rule": "question-words",
+         "ask": "Ask which way it is.",
+         "prompts": [
+          "Three paths. Ask Camille which way it is.",
+          null,
+          "How do you ask: which way is it?",
+          "You're in a very big hospital, with a very small map. Ask which way it is."
+         ],
+         "orders": []
+        },
+        {
+         "id": "a25-3h",
+         "fr": "C'est le plus dur.",
+         "en": "It's the hardest bit.",
+         "build": [
+          "le plus dur"
+         ],
+         "intro": "She points. It's the one that goes straight up. It's the hardest bit.",
+         "note": [
+          {
+           "fr": "Dur"
+          },
+          "is hard.",
+          {
+           "fr": "Plus dur"
+          },
+          "is harder. And",
+          {
+           "fr": "le plus dur"
+          },
+          "the hardest, or the hardest bit."
+         ],
+         "rule": "the-most",
+         "ask": "Tell her it's the hardest bit.",
+         "prompts": [
+          "Hands on knees, and push. It's the hardest bit.",
+          null,
+          "How do you say: it's the hardest bit?",
+          "You're helping a friend with a jigsaw, and there's only sky left. It's the hardest bit."
+         ]
+        },
+        {
+         "id": "a25-3i",
+         "fr": "Il reste cinq kilomètres.",
+         "en": "There are five kilometres left.",
+         "build": [
+          "cinq kilomètres",
+          "reste cinq kilomètres"
+         ],
+         "intro": "You check your watch, twice, in case it's wrong. There are five kilometres left.",
+         "note": [
+          {
+           "fr": "Il reste"
+          },
+          "again. It's the runner's best friend, and the runner's worst enemy."
+         ],
+         "ask": "Say that there are five kilometres left.",
+         "prompts": [
+          "How far? There are five kilometres left.",
+          null,
+          "How do you say: there are five kilometres left?",
+          "The children are asking, from the back seat. Again. There are five kilometres left."
+         ]
+        },
+        {
+         "id": "a25-3j",
+         "fr": "Je suis crevé.",
+         "en": "I'm shattered.",
+         "intro": "And at last, there's the car park, and a bench, and a bag of crisps. I'm shattered.",
+         "note": [
+          "I'm burst. It was for the tyre, and now it's for you. It's for friends. To your boss, you'd say",
+          {
+           "fr": "je suis fatigué"
+          }
+         ],
+         "rule": "be-have",
+         "prompts": [
+          "Lie down on the grass. You're shattered.",
+          "Tell her you're shattered.",
+          "How do you say, to a friend: I'm shattered?",
+          "You've moved house, you've built two wardrobes, and there's no kettle. You're shattered."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "hurts",
+         "before": "a25-3e",
+         "say": [
+          "When something hurts, French says you have pain there.",
+          {
+           "fr": "J'ai mal"
+          },
+          "I have pain, and then where. You've already done to the:",
+          {
+           "fr": "au"
+          },
+          {
+           "fr": "à la"
+          },
+          {
+           "fr": "aux"
+          },
+          "It's exactly the same.",
+          {
+           "fr": "J'ai mal au genou"
+          },
+          "my knee hurts.",
+          {
+           "fr": "J'ai mal à la tête"
+          },
+          "my head hurts. And notice, there's no my. Whose knee would it be?"
+         ],
+         "tries": [
+          {
+           "en": [
+            "Back is masculine,",
+            {
+             "fr": "le dos"
+            },
+            "Say: my back hurts."
+           ],
+           "fr": "J'ai mal au dos."
+          },
+          {
+           "en": [
+            "Feet are",
+            {
+             "fr": "les pieds"
+            },
+            "Say: my feet hurt."
+           ],
+           "fr": "J'ai mal aux pieds."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Head is feminine,",
+           {
+            "fr": "la tête"
+           },
+           "It was a good party. Say: my head hurts."
+          ],
+          "fr": "J'ai mal à la tête."
+         }
+        },
+        {
+         "id": "the-most",
+         "before": "a25-3i",
+         "say": [
+          "You've got more, with",
+          {
+           "fr": "plus"
+          },
+          "Now put",
+          {
+           "fr": "le"
+          },
+          "or",
+          {
+           "fr": "la"
+          },
+          "in front, and it's the most.",
+          {
+           "fr": "Dur"
+          },
+          "hard,",
+          {
+           "fr": "plus dur"
+          },
+          "harder,",
+          {
+           "fr": "le plus dur"
+          },
+          "the hardest.",
+          {
+           "fr": "Grand"
+          },
+          {
+           "fr": "plus grand"
+          },
+          {
+           "fr": "le plus grand"
+          },
+          "And the best has a word of its own,",
+          {
+           "fr": "le meilleur"
+          },
+          "You'll never hear",
+          {
+           "fr": "le plus bon"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Long is",
+            {
+             "fr": "long"
+            },
+            "There's one path left. Say: it's the longest."
+           ],
+           "fr": "C'est le plus long."
+          },
+          {
+           "en": [
+            "The view's feminine. Say: it's the best view. The best, for feminine, is",
+            {
+             "fr": "la meilleure"
+            }
+           ],
+           "fr": "C'est la meilleure vue."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Expensive is",
+           {
+            "fr": "cher"
+           },
+           "Your shoes. Admit it. Say: it's the most expensive."
+          ],
+          "fr": "C'est le plus cher."
+         }
+        }
+       ],
+       "bridges": {
+        "a25-3f": [
+         "Up you go. It can't be far, now. Can it?"
+        ],
+        "a25-3j": [
+         "You didn't stop. You wanted to. But you didn't."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Camille's waiting for you at a bend, eating a dried apricot.",
+         "cue": "Alors, ça va, derrière ?",
+         "prompt": "It's quite a climb! Shall we take a break?",
+         "fr": "C'est une belle montée ! On fait une pause ?",
+         "also": [
+          "Oui, mais c'est une belle montée. On fait une pause ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "The physio's got her thumbs ready.",
+         "cue": "Alors, vous avez mal où ?",
+         "prompt": "Your legs hurt. It was quite a climb.",
+         "fr": "J'ai mal aux jambes. C'était une belle montée.",
+         "cheer": "She's found the spot. Breathe out.",
+         "also": [
+          "Aux jambes. C'était une belle montée."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A family's coming up the other way, in sandals.",
+         "cue": "Bonjour ! C'est beau, là-haut ?",
+         "prompt": "Yes, the view's beautiful. But careful, it's slippery!",
+         "fr": "Oui, la vue est magnifique. Mais attention, ça glisse !",
+         "also": [
+          "Oui, la vue est magnifique, mais attention, ça glisse !"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "A runner's sitting on a stone, with her head in her hands.",
+         "cue": "Je n'en peux plus. C'est encore loin ?",
+         "prompt": "There are five kilometres left. But this is the hardest bit. Keep going!",
+         "fr": "Il reste cinq kilomètres. Mais c'est le plus dur. Bon courage !",
+         "also": [
+          "Il reste cinq kilomètres, mais c'est le plus dur. Bon courage !"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Camille's taking off her shoes. She's looking very fresh.",
+         "cue": "On fait la même chose demain ?",
+         "prompt": "No! You're shattered. Tomorrow, you're going to rest.",
+         "fr": "Non ! Je suis crevé. Demain, je vais me reposer.",
+         "cheer": "Sensible. She'll be back up there at six.",
+         "also": [
+          "Non, je suis crevé. Demain, je vais me reposer."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, back up that hill. You're Luke, you've got no breath, and you're trying to hide it. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well run. Fifteen kilometres, one thousand two hundred metres, and you talked the whole way. Two rules from the hills. One:",
+        {
+         "fr": "j'ai mal"
+        },
+        "and then",
+        {
+         "fr": "au"
+        },
+        {
+         "fr": "à la"
+        },
+        "or",
+        {
+         "fr": "aux"
+        },
+        "with no word for my. And two:",
+        {
+         "fr": "plus dur"
+        },
+        "harder,",
+        {
+         "fr": "le plus dur"
+        },
+        "the hardest. Now eat something."
+       ]
       },
       {
        "en": "Food and cooking",
@@ -29981,6 +30535,111 @@
      "why": "No word for a."
     }
    ]
+  },
+  {
+   "id": "hurts",
+   "unit": "A2.5",
+   "title": "It hurts: j'ai mal au genou",
+   "text": "I have pain at the knee: avoir mal à. Au genou, à la tête, aux jambes.",
+   "ex": [
+    [
+     "j'ai mal au genou",
+     "my knee hurts"
+    ],
+    [
+     "j'ai mal à la tête",
+     "I have a headache"
+    ],
+    [
+     "j'ai mal aux pieds",
+     "my feet hurt"
+    ]
+   ],
+   "watch": "No word for my. The French assume that it's yours.",
+   "quick": [
+    {
+     "q": "J'ai mal ___ jambes.",
+     "en": "My legs hurt.",
+     "opts": [
+      "aux",
+      "à mes",
+      "les"
+     ],
+     "why": "À and les make aux."
+    },
+    {
+     "q": "J'ai mal ___ tête.",
+     "en": "I have a headache.",
+     "opts": [
+      "à la",
+      "au",
+      "de la"
+     ],
+     "why": "Tête is feminine: à la."
+    },
+    {
+     "q": "J'ai mal ___ dos.",
+     "en": "My back hurts.",
+     "opts": [
+      "au",
+      "à la",
+      "à mon"
+     ],
+     "why": "Dos is masculine: au dos."
+    }
+   ]
+  },
+  {
+   "id": "the-most",
+   "unit": "A2.5",
+   "title": "The most: le plus",
+   "text": "Le plus dur: the hardest. La plus belle vue: the finest view.",
+   "ex": [
+    [
+     "c'est le plus dur",
+     "it's the hardest"
+    ],
+    [
+     "la plus belle vue",
+     "the finest view"
+    ],
+    [
+     "le meilleur moment",
+     "the best moment"
+    ]
+   ],
+   "watch": "The best is le meilleur, la meilleure.",
+   "quick": [
+    {
+     "q": "C'est ___ dur.",
+     "en": "It's the hardest bit.",
+     "opts": [
+      "le plus",
+      "plus",
+      "très"
+     ],
+     "why": "The -est is le plus."
+    },
+    {
+     "q": "the best restaurant",
+     "opts": [
+      "le meilleur restaurant",
+      "le plus bon restaurant",
+      "le mieux restaurant"
+     ],
+     "why": "Best is le meilleur."
+    },
+    {
+     "q": "la montée ___ longue",
+     "en": "the longest climb",
+     "opts": [
+      "la plus",
+      "le plus",
+      "plus"
+     ],
+     "why": "Montée is feminine: la plus longue."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -30220,7 +30879,12 @@
    "essai": "try",
    "arbitre": "referee",
    "joueur": "player",
-   "maillot": "shirt"
+   "maillot": "shirt",
+   "sentier": "path",
+   "dénivelé": "climb",
+   "dos": "back",
+   "bâton": "pole",
+   "chemin": "path"
   },
   "f": {
    "baguette": "baguette",
@@ -30408,7 +31072,14 @@
    "question": "question",
    "mi-temps": "half-time",
    "mêlée": "scrum",
-   "passe": "pass"
+   "passe": "pass",
+   "montée": "climb",
+   "descente": "descent",
+   "jambe": "leg",
+   "pause": "break",
+   "tête": "head",
+   "boue": "mud",
+   "cheville": "ankle"
   }
  }
 }
