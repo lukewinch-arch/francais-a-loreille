@@ -29,7 +29,8 @@
    "la": "lah",
    "Denise": "Deneez",
    "Troyes": "Trwah",
-   "andouillette": "ondoo-yet"
+   "andouillette": "ondoo-yet",
+   "Auvergne": "Ohvairn"
   }
  },
  "levels": [
@@ -5008,8 +5009,532 @@
        ]
       },
       {
+       "id": "a13-3",
+       "fr": "Manger et boire",
        "en": "Food and drink",
-       "planned": true
+       "place": "the Auvergne",
+       "scene": "You're halfway up an old volcano in the Auvergne with your friend Lucie, and it's time for the picnic.",
+       "story": [
+        "You've each packed half of it. That was the plan. You've carried your half for three hours, and you've been thinking about that ham since breakfast. Now the bags are open, and something important is missing. In fact, quite a few things are. See if you can work out what Lucie forgot."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "J'ai faim ! On mange ?",
+         "I'm hungry! Shall we eat?"
+        ],
+        [
+         "them",
+         "Oui ! Il y a du pain et du fromage.",
+         "Yes! There's bread and cheese."
+        ],
+        [
+         "you",
+         "Super. Et le couteau ?",
+         "Great. And the knife?"
+        ],
+        [
+         "them",
+         "Ah. Il n'y a pas de couteau.",
+         "Ah. There's no knife."
+        ],
+        [
+         "you",
+         "Ce n'est pas grave. Et l'eau ?",
+         "It doesn't matter. And the water?"
+        ],
+        [
+         "them",
+         "Euh... Tu veux une pomme ?",
+         "Er... Do you want an apple?"
+        ],
+        [
+         "you",
+         "Il n'y a pas d'eau ?",
+         "There's no water?"
+        ],
+        [
+         "them",
+         "Non. Mais il y a du vin !",
+         "No. But there's wine!"
+        ],
+        [
+         "you",
+         "Lucie ! Qu'est-ce qu'il y a dans ton sac ?",
+         "Lucie! What's in your bag?"
+        ],
+        [
+         "them",
+         "Des chips, et un gros gâteau au chocolat.",
+         "Crisps, and a big chocolate cake."
+        ]
+       ],
+       "opening": [
+        "So that's what she's been carrying. To be fair, it was a very good cake. By the end of this lesson, you'll be able to share out a picnic, say what's missing, and say when you've had enough. Find yourself a flat rock, and let's unpack."
+       ],
+       "items": [
+        {
+         "id": "a13-3a",
+         "fr": "On mange ?",
+         "en": "Shall we eat?",
+         "intro": "Somebody has to say it. Shall we eat?",
+         "note": [
+          {
+           "fr": "On"
+          },
+          "means we, in everyday French. And if you make it a question, it turns into a suggestion. Two words, and lunch is served."
+         ],
+         "ask": "Suggest that you eat.",
+         "prompts": [
+          "You've found a good rock. Suggest it: shall we eat?",
+          null,
+          "How do you say: shall we eat?",
+          "Everyone's been talking for an hour, and dinner's getting cold. Shall we eat?"
+         ]
+        },
+        {
+         "id": "a13-3b",
+         "fr": "Il y a du pain et du fromage.",
+         "en": "There's bread and cheese.",
+         "build": [
+          "et du fromage",
+          "du pain et du fromage"
+         ],
+         "intro": "Lucie opens the first bag. So far, so good. There's bread and cheese.",
+         "note": [
+          "French won't let bread stand on its own. It needs",
+          {
+           "fr": "du"
+          },
+          "which means some."
+         ],
+         "ask": "Say that there's bread and cheese.",
+         "prompts": [
+          "What have we got? There's bread and cheese.",
+          null,
+          "How do you say: there's bread and cheese?",
+          "A friend's turned up hungry, and the shops are shut. Tell him there's bread and cheese."
+         ],
+         "orders": [
+          "il y a du fromage et du pain"
+         ]
+        },
+        {
+         "id": "a13-3c",
+         "fr": "Il n'y a pas de couteau.",
+         "en": "There's no knife.",
+         "build": [
+          "pas de couteau",
+          "n'y a pas de couteau"
+         ],
+         "intro": "You look for something to cut it with. And you keep looking. There's no knife.",
+         "note": [
+          "In normal speech, that all runs together. You'll hear something like",
+          {
+           "fr": "y a pas de couteau"
+          }
+         ],
+         "rule": "no-any",
+         "ask": "Say that there's no knife.",
+         "prompts": [
+          "Bad news. There's no knife.",
+          null,
+          "How do you say: there's no knife?",
+          "You've sat down in a restaurant, and there's a steak in front of you. Tell the waiter there's no knife."
+         ]
+        },
+        {
+         "id": "a13-3d",
+         "fr": "Tu veux une pomme ?",
+         "en": "Do you want an apple?",
+         "build": [
+          "une pomme ?"
+         ],
+         "intro": "Lucie changes the subject. She's good at that. Do you want an apple?",
+         "note": [
+          "You know",
+          {
+           "fr": "vous voulez"
+          },
+          "from the guest house. With a friend, it's",
+          {
+           "fr": "tu veux"
+          }
+         ],
+         "rule": "tu-vous",
+         "ask": "Ask her if she wants an apple.",
+         "prompts": [
+          "Offer something back. Does she want an apple?",
+          null,
+          "How do you ask a friend: do you want an apple?",
+          "You've got a bowl of fruit, and your friend's looking sad. Ask if he wants an apple."
+         ]
+        },
+        {
+         "id": "a13-3e",
+         "fr": "Je ne mange pas de viande.",
+         "en": "I don't eat meat.",
+         "build": [
+          "de viande",
+          "pas de viande"
+         ],
+         "intro": "There was ham, too. But Lucie's gone off it. She says: I don't eat meat.",
+         "note": [
+          "Two parts again,",
+          {
+           "fr": "ne"
+          },
+          "and",
+          {
+           "fr": "pas"
+          },
+          "And then",
+          {
+           "fr": "de"
+          },
+          "because it's not any meat."
+         ],
+         "rule": "no-any",
+         "ask": "Say that you don't eat meat.",
+         "prompts": [
+          "Someone offers you a sausage. Say you don't eat meat.",
+          null,
+          "How do you say: I don't eat meat?",
+          "You're ordering for a friend who's a vegetarian, and he's asked you for the French. Teach him: I don't eat meat."
+         ]
+        },
+        {
+         "id": "a13-3f",
+         "fr": "Je bois de l'eau.",
+         "en": "I drink water.",
+         "build": [
+          "de l'eau"
+         ],
+         "intro": "And with lunch? Well, one of you has to find the way down. I drink water.",
+         "note": [
+          {
+           "fr": "Je bois"
+          },
+          "is I drink, or I'm drinking. And water needs its some as well:",
+          {
+           "fr": "de l'eau"
+          }
+         ],
+         "ask": "Say you're drinking water.",
+         "prompts": [
+          "Wine, at two thousand metres? No. You're drinking water.",
+          null,
+          "How do you say: I'm drinking water?",
+          "You're driving tonight. Tell the waiter you're drinking water."
+         ]
+        },
+        {
+         "id": "a13-3g",
+         "fr": "C'est trop sucré.",
+         "en": "It's too sweet.",
+         "build": [
+          "trop sucré"
+         ],
+         "intro": "Then the cake comes out. You try some. Goodness. It's too sweet.",
+         "note": [
+          {
+           "fr": "Trop"
+          },
+          "is too, or too much. You don't hear the P. And",
+          {
+           "fr": "sucré"
+          },
+          "is just sugared."
+         ],
+         "ask": "Say that it's too sweet.",
+         "prompts": [
+          "What's wrong with the cake? It's too sweet.",
+          null,
+          "How do you say: it's too sweet?",
+          "You've tried a blue cocktail with a small umbrella in it. It's too sweet."
+         ]
+        },
+        {
+         "id": "a13-3h",
+         "fr": "Encore un peu ?",
+         "en": "A bit more?",
+         "intro": "That doesn't stop Lucie. She's already cutting. Well, tearing. A bit more?",
+         "note": [
+          {
+           "fr": "Encore"
+          },
+          "is a word with a lot of jobs: again, still, more. Hold out the plate, and it's perfectly clear."
+         ],
+         "ask": "Offer her a bit more.",
+         "prompts": [
+          "Be generous. Offer her a bit more.",
+          null,
+          "How do you say: a bit more?",
+          "You're pouring the coffee, and there's plenty left. Offer some: a bit more?"
+         ],
+         "decoys": [
+          [
+           "peur",
+           "Peur is fear. A little is peu."
+          ]
+         ]
+        },
+        {
+         "id": "a13-3i",
+         "fr": "Ça suffit, merci.",
+         "en": "That's enough, thanks.",
+         "build": [
+          "suffit, merci"
+         ],
+         "intro": "And here's the brake pedal. That's enough, thanks.",
+         "note": [
+          "Keep the thank you on the end. Without it,",
+          {
+           "fr": "ça suffit"
+          },
+          "is what you say to a naughty dog."
+         ],
+         "prompts": [
+          "She's still piling it on. That's enough, thanks.",
+          "Tell her that's enough, thanks.",
+          "How do you say: that's enough, thanks?",
+          "The waiter's pouring, and he isn't watching the glass. That's enough, thanks."
+         ],
+         "orders": [
+          "merci ça suffit"
+         ],
+         "decoys": [
+          [
+           "sa",
+           "Sa is his or her. Ça is that."
+          ]
+         ]
+        },
+        {
+         "id": "a13-3j",
+         "fr": "On mange à midi.",
+         "en": "We eat at noon.",
+         "build": [
+          "à midi"
+         ],
+         "intro": "Next time, you'll be organised. You'll make a plan. We eat at noon.",
+         "note": [
+          {
+           "fr": "Midi"
+          },
+          "is twelve o'clock, and it's sacred. Try ringing a French office at ten past."
+         ],
+         "ask": "Tell her you eat at noon.",
+         "prompts": [
+          "Make it a rule. We eat at noon.",
+          null,
+          "How do you say: we eat at noon?",
+          "Friends want to know when to come for lunch. Tell them you eat at noon."
+         ],
+         "orders": [
+          "à midi on mange"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "no-any",
+         "before": "a13-3d",
+         "say": [
+          "Here's a rule you'll need on every picnic. When there isn't any of something, all the little words like",
+          {
+           "fr": "un"
+          },
+          {
+           "fr": "une"
+          },
+          "and",
+          {
+           "fr": "du"
+          },
+          "turn into one:",
+          {
+           "fr": "de"
+          },
+          "So there's a knife,",
+          {
+           "fr": "il y a un couteau"
+          },
+          "becomes there's no knife,",
+          {
+           "fr": "il n'y a pas de couteau"
+          },
+          "It's not any, and then the thing. Before a vowel, it's just a D:",
+          {
+           "fr": "pas d'eau"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Salt is",
+            {
+             "fr": "le sel"
+            },
+            "Say: there's no salt."
+           ],
+           "fr": "Il n'y a pas de sel."
+          },
+          {
+           "en": [
+            "Now think of having.",
+            {
+             "fr": "J'ai une voiture"
+            },
+            "Say: I don't have a car."
+           ],
+           "fr": "Je n'ai pas de voiture."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Mustard is",
+           {
+            "fr": "la moutarde"
+           },
+           "Say: there's no mustard."
+          ],
+          "fr": "Il n'y a pas de moutarde."
+         }
+        },
+        {
+         "id": "false-friends",
+         "before": "a13-3g",
+         "say": [
+          "A quick warning, because lunch is full of traps. Some French words look English, but mean something else.",
+          {
+           "fr": "Le raisin"
+          },
+          "means grapes.",
+          {
+           "fr": "Une prune"
+          },
+          "is a plum. And",
+          {
+           "fr": "des chips"
+          },
+          "are crisps. The chips you're thinking of are",
+          {
+           "fr": "des frites"
+          },
+          "So if you order",
+          {
+           "fr": "des chips"
+          },
+          "with your steak, don't be surprised by what turns up."
+         ],
+         "tries": [
+          {
+           "en": "So, ask for this properly: I'd like some chips. The hot kind.",
+           "fr": "Je voudrais des frites."
+          },
+          {
+           "en": [
+            "Now offer your friend some grapes. That's",
+            {
+             "fr": "du raisin"
+            },
+            "Do you want some grapes?"
+           ],
+           "fr": "Tu veux du raisin ?"
+          }
+         ],
+         "check": {
+          "en": "Rule check. Crisps this time, in a bag. Say: there are crisps.",
+          "fr": "Il y a des chips."
+         }
+        }
+       ],
+       "bridges": {
+        "a13-3d": [
+         "Right. You'll have to tear the bread, then. While you do that..."
+        ],
+        "a13-3g": [
+         "There's only one thing left in the bag."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "You've arrived at a holiday cottage, and a friend's looking in the cupboards.",
+         "cue": "Alors, qu'est-ce qu'il y a dans la cuisine ?",
+         "prompt": "Tell her there's bread and cheese. But there's no knife.",
+         "fr": "Il y a du pain et du fromage. Mais il n'y a pas de couteau.",
+         "cheer": "That's a proper report. Not good news, but a proper report.",
+         "also": [
+          "Il y a du pain et du fromage, mais il n'y a pas de couteau."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Your friend's sister is in charge of the barbecue.",
+         "cue": "Et pour toi, une saucisse ?",
+         "prompt": "Say no thank you. You don't eat meat.",
+         "fr": "Non merci, je ne mange pas de viande.",
+         "also": [
+          "Non, merci. Je ne mange pas de viande."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Someone hands you a glass of something bright orange.",
+         "cue": "Alors, c'est bon ?",
+         "prompt": "It's too sweet. You're drinking water.",
+         "fr": "C'est trop sucré. Je bois de l'eau.",
+         "also": [
+          "Non, c'est trop sucré. Je bois de l'eau."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Your friend's grandmother has a very large spoon.",
+         "cue": "Allez, encore un peu de purée !",
+         "prompt": "Say that's enough, thanks. It's very good.",
+         "fr": "Ça suffit, merci. C'est très bon.",
+         "also": [
+          "Merci, ça suffit. C'est très bon.",
+          "Ça suffit, merci. C'est bon."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "It's five to twelve, and your walking group is looking at you hopefully.",
+         "cue": "On fait une pause ?",
+         "prompt": "Of course. We eat at noon. Then offer your friend an apple.",
+         "fr": "Bien sûr, on mange à midi. Tu veux une pomme ?",
+         "cheer": "You're a natural leader.",
+         "also": [
+          "Oui, on mange à midi. Tu veux une pomme ?",
+          "Bien sûr. On mange à midi. Tu veux une pomme ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, zip the bags back up. We're going to do that picnic again, and this time you're Luke. Try to sound surprised about the knife. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Good work. You've had bread, cheese, and rather a lot of cake. Remember these two. One: when there isn't any, it's",
+        {
+         "fr": "pas de"
+        },
+        "So it's",
+        {
+         "fr": "pas de couteau"
+        },
+        "and",
+        {
+         "fr": "pas d'eau"
+        },
+        "And two: watch out for false friends. If you want hot chips, ask for",
+        {
+         "fr": "des frites"
+        }
+       ]
       },
       {
        "en": "Months and dates",
@@ -7448,36 +7973,28 @@
    ],
    "quick": [
     {
-     "q": "la librairie",
+     "q": "le raisin",
      "opts": [
-      "the bookshop",
-      "the library"
+      "grapes",
+      "raisins"
      ],
-     "why": "The library is la bibliothèque."
+     "why": "Raisins are des raisins secs, dry grapes."
     },
     {
-     "q": "actuellement",
+     "q": "des chips",
      "opts": [
-      "at the moment",
-      "actually"
+      "crisps",
+      "chips"
      ],
-     "why": "Actually is en fait."
+     "why": "Chips are des frites."
     },
     {
-     "q": "rester",
+     "q": "une prune",
      "opts": [
-      "to stay",
-      "to rest"
+      "a plum",
+      "a prune"
      ],
-     "why": "To rest is se reposer."
-    },
-    {
-     "q": "assister à",
-     "opts": [
-      "to attend",
-      "to assist"
-     ],
-     "why": "To assist is aider."
+     "why": "A prune is un pruneau."
     }
    ]
   },
@@ -7666,6 +8183,59 @@
       "J'adore café."
      ],
      "why": "French keeps the little word: le café."
+    }
+   ]
+  },
+  {
+   "id": "no-any",
+   "unit": "A1.3",
+   "title": "Not any: pas de",
+   "text": "After a not, un, une, du, de la and des all turn into de.",
+   "ex": [
+    [
+     "il n'y a pas de pain",
+     "there's no bread"
+    ],
+    [
+     "je n'ai pas de voiture",
+     "I don't have a car"
+    ],
+    [
+     "je ne bois pas d'eau",
+     "I don't drink water"
+    ]
+   ],
+   "watch": "With être nothing changes: ce n'est pas un problème.",
+   "quick": [
+    {
+     "q": "Je n'ai pas ___ voiture.",
+     "en": "I don't have a car.",
+     "opts": [
+      "de",
+      "une",
+      "la"
+     ],
+     "why": "After pas, une turns into de."
+    },
+    {
+     "q": "Il n'y a pas ___ wifi.",
+     "en": "There's no wifi.",
+     "opts": [
+      "de",
+      "un",
+      "du"
+     ],
+     "why": "After pas, it's just de."
+    },
+    {
+     "q": "Je ne mange pas ___ viande.",
+     "en": "I don't eat meat.",
+     "opts": [
+      "de",
+      "de la",
+      "la"
+     ],
+     "why": "After pas, de la turns into de."
     }
    ]
   },
@@ -7953,7 +8523,16 @@
    "déjeuner": "lunch",
    "soir": "evening",
    "champignon": "mushroom",
-   "chocolat": "chocolate"
+   "chocolat": "chocolate",
+   "pain": "bread",
+   "couteau": "knife",
+   "jambon": "ham",
+   "sel": "salt",
+   "raisin": "grapes",
+   "rocher": "rock",
+   "pique-nique": "picnic",
+   "œuf": "egg",
+   "sandwich": "sandwich"
   },
   "f": {
    "baguette": "baguette",
@@ -8017,7 +8596,11 @@
    "ferme": "farm",
    "nuit": "night",
    "bière": "beer",
-   "saucisse": "sausage"
+   "saucisse": "sausage",
+   "bouteille": "bottle",
+   "prune": "plum",
+   "moutarde": "mustard",
+   "frite": "chip"
   }
  }
 }
