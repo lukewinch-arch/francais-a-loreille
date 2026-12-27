@@ -40,7 +40,10 @@
    "Creuse": "Cruhz",
    "Rennes": "Ren",
    "Mathilde": "Mateeld",
-   "Morvan": "Morvon"
+   "Morvan": "Morvon",
+   "Pau": "Poe",
+   "Isabelle": "Izzabel",
+   "Jurançon": "Joorah-son"
   }
  },
  "levels": [
@@ -10911,8 +10914,557 @@
        ]
       },
       {
+       "id": "a15-4",
+       "fr": "Demain, je vais...",
        "en": "What I'm going to do",
-       "planned": true
+       "place": "Pau",
+       "scene": "It's your last evening in Pau, and your friend Isabelle has asked what the two of you should do tomorrow.",
+       "story": [
+        "You've got big plans. You're going to be up at six. You're going to run along the river, go to the market, catch a train into the mountains, and be back for dinner. It's a beautiful list. Then Isabelle opens a bottle of the local wine, which is called Jurançon, and it's very good. Listen to the list getting shorter."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Alors, qu'est-ce que tu vas faire demain ?",
+         "So, what are you going to do tomorrow?"
+        ],
+        [
+         "you",
+         "D'abord, je vais courir à six heures !",
+         "First, I'm going to run at six!"
+        ],
+        [
+         "them",
+         "À six heures ! Et après ?",
+         "At six! And then?"
+        ],
+        [
+         "you",
+         "Je vais faire les courses, et on va prendre le train.",
+         "I'm going to do the shopping, and we're going to take the train."
+        ],
+        [
+         "them",
+         "Super. Encore un verre ?",
+         "Great. Another glass?"
+        ],
+        [
+         "you",
+         "Avec plaisir. Bon, je ne vais pas courir demain.",
+         "I'd love one. Right, I'm not going to run tomorrow."
+        ],
+        [
+         "them",
+         "Et le train ? Paul va arriver en retard...",
+         "And the train? Paul's going to be late..."
+        ],
+        [
+         "you",
+         "Alors, on va manger ici. Je vais appeler Paul.",
+         "Then we're going to eat here. I'm going to call Paul."
+        ],
+        [
+         "them",
+         "Et les courses ?",
+         "And the shopping?"
+        ],
+        [
+         "you",
+         "On verra. Demain, je vais me reposer.",
+         "We'll see. Tomorrow, I'm going to rest."
+        ],
+        [
+         "them",
+         "C'est un très bon projet !",
+         "That's a very good plan!"
+        ]
+       ],
+       "opening": [
+        "Six o'clock, the river, the mountains. All gone, in three glasses. By the end of this lesson, you'll be able to say what you're going to do, and what you're definitely not going to do. It's early in the evening still. Isabelle hasn't found the corkscrew yet."
+       ],
+       "items": [
+        {
+         "id": "a15-4a",
+         "fr": "Qu'est-ce que tu vas faire demain ?",
+         "en": "What are you going to do tomorrow?",
+         "build": [
+          "faire demain ?",
+          "tu vas faire demain ?"
+         ],
+         "intro": "So she asks you. What are you going to do tomorrow?",
+         "note": [
+          "It's",
+          {
+           "fr": "qu'est-ce que"
+          },
+          "on the front of an ordinary sentence. And",
+          {
+           "fr": "tu vas faire"
+          },
+          "you're going to do."
+         ],
+         "rule": "ask-what",
+         "ask": "Ask Isabelle what she's going to do tomorrow.",
+         "prompts": [
+          "Ask her first. What's she going to do tomorrow?",
+          null,
+          "How do you ask a friend: what are you going to do tomorrow?",
+          "Your friend's just handed in his notice. Ask what he's going to do tomorrow."
+         ],
+         "orders": [
+          "demain qu'est-ce que tu vas faire"
+         ]
+        },
+        {
+         "id": "a15-4b",
+         "fr": "D'abord, je vais courir.",
+         "en": "First, I'm going to run.",
+         "build": [
+          "je vais courir"
+         ],
+         "intro": "You start off full of energy. First, I'm going to run.",
+         "note": [
+          {
+           "fr": "D'abord"
+          },
+          "is first, when you're making a list. And",
+          {
+           "fr": "je vais"
+          },
+          "works just like I'm going to."
+         ],
+         "rule": "going-to",
+         "prompts": [
+          "Item one on the list. First, you're going to run.",
+          "Tell her: first, I'm going to run.",
+          "How do you say: first, I'm going to run?",
+          "Breakfast? Not yet. First, you're going to run."
+         ],
+         "orders": [
+          "je vais courir d'abord"
+         ]
+        },
+        {
+         "id": "a15-4c",
+         "fr": "Je vais faire les courses.",
+         "en": "I'm going to do the shopping.",
+         "build": [
+          "les courses",
+          "faire les courses"
+         ],
+         "intro": "Item two, and it's a practical one. I'm going to do the shopping.",
+         "note": [
+          "A bit sneaky, this.",
+          {
+           "fr": "Une course"
+          },
+          "is a race, but",
+          {
+           "fr": "les courses"
+          },
+          "is the shopping. On a Saturday morning, it's both."
+         ],
+         "rule": "going-to",
+         "ask": "Tell her you're going to do the shopping.",
+         "prompts": [
+          "The fridge is empty. You're going to do the shopping.",
+          null,
+          "How do you say: I'm going to do the shopping?",
+          "Friends are coming for dinner, and you've got one egg. You're going to do the shopping."
+         ]
+        },
+        {
+         "id": "a15-4d",
+         "fr": "On va prendre le train.",
+         "en": "We're going to take the train.",
+         "build": [
+          "le train",
+          "prendre le train"
+         ],
+         "intro": "And then, the mountains. We're going to take the train.",
+         "note": [
+          {
+           "fr": "On va"
+          },
+          "for we. And there's",
+          {
+           "fr": "prendre"
+          },
+          "again, for the train."
+         ],
+         "rule": "going-to",
+         "ask": "Tell her we're going to take the train.",
+         "prompts": [
+          "How are we getting to the mountains? We're going to take the train.",
+          null,
+          "How do you say: we're going to take the train?",
+          "Someone's offered you all a lift, but he drives like a lunatic. We're going to take the train."
+         ]
+        },
+        {
+         "id": "a15-4e",
+         "fr": "Paul va arriver en retard.",
+         "en": "Paul's going to be late.",
+         "build": [
+          "en retard",
+          "arriver en retard"
+         ],
+         "intro": "Her friend Paul's coming along. And she knows Paul. Paul's going to be late.",
+         "note": [
+          "He's going to arrive late. You'd use the same",
+          {
+           "fr": "va"
+          },
+          "for he, for she, and for",
+          {
+           "fr": "on"
+          }
+         ],
+         "rule": "going-to",
+         "ask": "Say that Paul's going to be late.",
+         "prompts": [
+          "Paul's still at home. He's going to be late.",
+          null,
+          "How do you say: Paul's going to be late?",
+          "The match starts at three, and Paul's just texted. He's going to be late."
+         ],
+         "decoys": [
+          [
+           "arrivé",
+           "After va, use the whole verb: arriver."
+          ],
+          [
+           "vas",
+           "Vas goes with tu. Paul goes with va."
+          ]
+         ]
+        },
+        {
+         "id": "a15-4f",
+         "fr": "Je vais appeler l'hôtel.",
+         "en": "I'm going to call the hotel.",
+         "build": [
+          "l'hôtel",
+          "appeler l'hôtel"
+         ],
+         "intro": "That reminds you. You were supposed to check out tomorrow. I'm going to call the hotel.",
+         "note": [
+          {
+           "fr": "Appeler"
+          },
+          "is the same verb as in",
+          {
+           "fr": "je m'appelle"
+          },
+          "Here, you're calling somebody else."
+         ],
+         "rule": "going-to",
+         "ask": "Tell her you're going to call the hotel.",
+         "prompts": [
+          "One quick phone call. You're going to call the hotel.",
+          null,
+          "How do you say: I'm going to call the hotel?",
+          "You've left your charger in room twelve. You're going to call the hotel."
+         ]
+        },
+        {
+         "id": "a15-4g",
+         "fr": "Je ne vais pas courir demain.",
+         "en": "I'm not going to run tomorrow.",
+         "build": [
+          "courir demain",
+          "pas courir demain"
+         ],
+         "intro": "Then she finds the corkscrew. An hour later, item one's in trouble. I'm not going to run tomorrow.",
+         "note": [
+          "Listen to where the two halves of not have gone. Round",
+          {
+           "fr": "vais"
+          },
+          "and nowhere near",
+          {
+           "fr": "courir"
+          }
+         ],
+         "rule": "not-first",
+         "ask": "Tell her you're not going to run tomorrow.",
+         "prompts": [
+          "Cross it off the list. You're not going to run tomorrow.",
+          null,
+          "How do you say: I'm not going to run tomorrow?",
+          "Your knee's the size of a melon. You're not going to run tomorrow."
+         ],
+         "orders": [
+          "demain je ne vais pas courir"
+         ]
+        },
+        {
+         "id": "a15-4h",
+         "fr": "Ce soir, on va manger dehors.",
+         "en": "This evening, we're going to eat outside.",
+         "build": [
+          "manger dehors",
+          "on va manger dehors"
+         ],
+         "intro": "It's still warm, and the stars are out. This evening, we're going to eat outside.",
+         "note": [
+          {
+           "fr": "Dehors"
+          },
+          "is outside.",
+          {
+           "fr": "Ce soir"
+          },
+          "is this evening, just like",
+          {
+           "fr": "ce matin"
+          },
+          "from the mountains."
+         ],
+         "rule": "going-to",
+         "prompts": [
+          "It's a lovely night. This evening, we're going to eat outside.",
+          "Say: this evening, we're going to eat outside.",
+          "How do you say: this evening, we're going to eat outside?",
+          "The kitchen's thirty degrees. This evening, we're going to eat outside."
+         ],
+         "orders": [
+          "on va manger dehors ce soir"
+         ]
+        },
+        {
+         "id": "a15-4i",
+         "fr": "Demain, je vais me reposer.",
+         "en": "Tomorrow, I'm going to rest.",
+         "build": [
+          "me reposer",
+          "je vais me reposer"
+         ],
+         "intro": "And the new plan's starting to take shape. Tomorrow, I'm going to rest.",
+         "note": [
+          "It's one of those verbs with a mirror,",
+          {
+           "fr": "se reposer"
+          },
+          "The me goes in front of the verb it belongs to."
+         ],
+         "rule": "me-verbs",
+         "prompts": [
+          "What's left on the list? Tomorrow, you're going to rest.",
+          "Tell her: tomorrow, I'm going to rest.",
+          "How do you say: tomorrow, I'm going to rest?",
+          "You've just finished a very long race. Tomorrow, you're going to rest."
+         ],
+         "orders": [
+          "je vais me reposer demain"
+         ]
+        },
+        {
+         "id": "a15-4j",
+         "fr": "On verra.",
+         "en": "We'll see.",
+         "intro": "And for everything else on that beautiful list, there's this. We'll see.",
+         "note": [
+          "A whole philosophy, in three syllables. Parents use it as well, and it means exactly the same thing."
+         ],
+         "prompts": [
+          "And the shopping? We'll see.",
+          "Say: we'll see.",
+          "How do you say: we'll see?",
+          "Someone wants to know if you'll sign up for the marathon again. We'll see."
+         ],
+         "decoys": [
+          [
+           "voir",
+           "Voir is the whole verb, to see. On verra is ready-made: we'll see."
+          ]
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "going-to",
+         "before": "a15-4d",
+         "say": [
+          "Good news. To talk about tomorrow, French does exactly what English does. I'm going to, and then the verb.",
+          {
+           "fr": "Je vais courir"
+          },
+          {
+           "fr": "tu vas voir"
+          },
+          {
+           "fr": "on va manger"
+          },
+          "It's the same",
+          {
+           "fr": "je vais"
+          },
+          "you used for the market and the beach. Only now, you're going to do something, instead of going somewhere."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To sleep is",
+            {
+             "fr": "dormir"
+            },
+            "Say: I'm going to sleep."
+           ],
+           "fr": "Je vais dormir."
+          },
+          {
+           "en": [
+            "To win is",
+            {
+             "fr": "gagner"
+            },
+            "It's the last five minutes of the match. Say: we're going to win!"
+           ],
+           "fr": "On va gagner !"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To pay is",
+           {
+            "fr": "payer"
+           },
+           "Say: I'm going to pay."
+          ],
+          "fr": "Je vais payer."
+         }
+        },
+        {
+         "id": "not-first",
+         "before": "a15-4h",
+         "say": [
+          "So what happens to not, when there are two verbs? It goes round the first one, and leaves the second one in peace.",
+          {
+           "fr": "Je vais courir"
+          },
+          {
+           "fr": "Je ne vais pas courir"
+          },
+          "And it's the same with want, and can, and have to.",
+          {
+           "fr": "Je ne veux pas partir"
+          },
+          "It's always the first one."
+         ],
+         "tries": [
+          {
+           "en": "Now, honestly. Say: I'm not going to win.",
+           "fr": "Je ne vais pas gagner."
+          },
+          {
+           "en": [
+            "Take",
+            {
+             "fr": "je peux dormir"
+            },
+            "I can sleep. The music's too loud. Say: I can't sleep."
+           ],
+           "fr": "Je ne peux pas dormir."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Take",
+           {
+            "fr": "je veux partir"
+           },
+           "I want to leave. It's a lovely evening. Say: I don't want to leave."
+          ],
+          "fr": "Je ne veux pas partir."
+         }
+        }
+       ],
+       "bridges": {
+        "a15-4f": [
+         "So that's the list. It's all looking very organised."
+        ],
+        "a15-4i": [
+         "She's filling the glasses again."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your colleague's packing up her desk for the weekend.",
+         "cue": "Alors, demain, grasse matinée ?",
+         "prompt": "No. First, you're going to run. Then you're going to do the shopping.",
+         "fr": "Non. D'abord, je vais courir. Je vais faire les courses.",
+         "also": [
+          "Non, d'abord, je vais courir. Et je vais faire les courses.",
+          "Non ! D'abord, je vais courir, et je vais faire les courses."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "The guide's counting heads outside the station.",
+         "cue": "Il manque quelqu'un, non ?",
+         "prompt": "Yes. Paul's going to be late.",
+         "fr": "Oui, Paul va arriver en retard.",
+         "cheer": "There's always a Paul.",
+         "also": [
+          "Oui. Paul va arriver en retard.",
+          "Paul va arriver en retard."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your running partner's at the window, at six in the morning. She's throwing small stones.",
+         "cue": "Allez, debout !",
+         "prompt": "Oh dear. Tell her you're not going to run. You're going to sleep.",
+         "fr": "Je ne vais pas courir. Je vais dormir.",
+         "also": [
+          "Non ! Je ne vais pas courir. Je vais dormir.",
+          "Non, je ne vais pas courir, je vais dormir."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "Your host's standing between two tables, one in the kitchen, one in the garden.",
+         "cue": "On s'installe où ?",
+         "prompt": "It's very warm. This evening, we're going to eat outside.",
+         "fr": "Ce soir, on va manger dehors.",
+         "also": [
+          "On va manger dehors ce soir.",
+          "On va manger dehors."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Your boss rings, just as you've sat down in a deckchair.",
+         "cue": "Vous serez au bureau demain ?",
+         "prompt": "We'll see. Tomorrow, you're going to rest.",
+         "fr": "On verra. Demain, je vais me reposer.",
+         "cheer": "Brave. Very brave.",
+         "also": [
+          "On verra. Je vais me reposer demain."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, back to the garden. The list's on the table, and so is the bottle. Start strong. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. You've planned everything, and you've cancelled nearly all of it. Two rules for tomorrow. One:",
+        {
+         "fr": "je vais"
+        },
+        {
+         "fr": "tu vas"
+        },
+        {
+         "fr": "on va"
+        },
+        "and then the whole verb. And two: when there are two verbs, not goes round the first one.",
+        {
+         "fr": "Je ne vais pas courir"
+        }
+       ]
       },
       {
        "en": "Putting it together",
@@ -14345,6 +14897,99 @@
    ]
   },
   {
+   "id": "going-to",
+   "unit": "A1.5",
+   "title": "Going to: aller + the whole verb",
+   "text": "Je vais, tu vas, on va, vous allez, then the whole verb. It works just like English.",
+   "ex": [
+    [
+     "je vais dormir",
+     "I'm going to sleep"
+    ],
+    [
+     "on va manger",
+     "we're going to eat"
+    ],
+    [
+     "vous allez voir",
+     "you're going to see"
+    ]
+   ],
+   "watch": "One future is plenty for now. This is the one people use most in speech.",
+   "quick": [
+    {
+     "q": "Je vais ___.",
+     "en": "I'm going to sleep.",
+     "opts": [
+      "dormir",
+      "dors",
+      "dormez"
+     ],
+     "why": "After je vais, use the whole verb."
+    },
+    {
+     "q": "On ___ prendre le train.",
+     "en": "We're going to take the train.",
+     "opts": [
+      "va",
+      "vais",
+      "allons"
+     ],
+     "why": "On goes with va."
+    },
+    {
+     "q": "Il va ___ en retard.",
+     "en": "He's going to be late.",
+     "opts": [
+      "être",
+      "est",
+      "suis"
+     ],
+     "why": "The whole verb for is: être."
+    }
+   ]
+  },
+  {
+   "id": "not-first",
+   "unit": "A1.5",
+   "title": "Two verbs: not goes round the first",
+   "text": "Je ne vais pas courir. Ne and pas hug the first verb and leave the second alone.",
+   "ex": [
+    [
+     "je ne vais pas courir",
+     "I'm not going to run"
+    ],
+    [
+     "je ne veux pas partir",
+     "I don't want to leave"
+    ],
+    [
+     "on ne peut pas entrer",
+     "we can't go in"
+    ]
+   ],
+   "watch": "The same for can, want and must: je ne peux pas venir.",
+   "quick": [
+    {
+     "q": "I'm not going to eat.",
+     "opts": [
+      "Je ne vais pas manger.",
+      "Je vais ne manger pas.",
+      "Je ne vais manger pas."
+     ],
+     "why": "Ne and pas go round vais."
+    },
+    {
+     "q": "We can't come.",
+     "opts": [
+      "On ne peut pas venir.",
+      "On peut ne venir pas."
+     ],
+     "why": "Ne and pas go round peut."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -14549,7 +15194,10 @@
    "accent": "accent",
    "journal": "newspaper",
    "film": "film",
-   "orchestre": "band"
+   "orchestre": "band",
+   "projet": "plan",
+   "ménage": "housework",
+   "repos": "rest"
   },
   "f": {
    "baguette": "baguette",
@@ -14653,7 +15301,9 @@
    "région": "area",
    "raison": "reason",
    "équipe": "team",
-   "danse": "dance"
+   "danse": "dance",
+   "sieste": "nap",
+   "vaisselle": "washing up"
   }
  }
 }
