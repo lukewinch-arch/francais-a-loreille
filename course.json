@@ -59,7 +59,8 @@
    "Chamonix": "Shammo-nee",
    "Élodie": "Ellodee",
    "Strasbourg": "Strazz-boorg",
-   "Mulhouse": "Muh-looze"
+   "Mulhouse": "Muh-looze",
+   "Grenoble": "Gronobel"
   }
  },
  "levels": [
@@ -19780,8 +19781,556 @@
        ]
       },
       {
+       "id": "a23-3",
+       "fr": "Le bus et le taxi",
        "en": "Bus and taxi",
-       "planned": true
+       "place": "Grenoble",
+       "scene": "You're on a bus in Grenoble. You have to be at a meeting in twenty minutes, and nothing outside the window looks right.",
+       "story": [
+        "You were very careful. You checked the number, you checked the stop, and you got on the right bus. In the wrong direction. The driver breaks the news to you gently, somewhere near a cow. So now you need a taxi, and you need it fast. Listen for what the taxi driver decides to do with her afternoon."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Pardon, ce bus va au centre-ville ?",
+         "Excuse me, does this bus go to the town centre?"
+        ],
+        [
+         "them",
+         "Ah non, monsieur. L'autre côté !",
+         "Oh no, sir. The other way!"
+        ],
+        [
+         "you",
+         "Oh non. Je descends ici, s'il vous plaît !",
+         "Oh no. I'm getting off here, please!"
+        ],
+        [
+         "them",
+         "Bonjour ! Vous allez où ?",
+         "Hello! Where are you going?"
+        ],
+        [
+         "you",
+         "À cette adresse, s'il vous plaît. Je suis pressé.",
+         "To this address, please. I'm in a hurry."
+        ],
+        [
+         "them",
+         "Pas de problème. Accrochez-vous !",
+         "No problem. Hold on tight!"
+        ],
+        [
+         "you",
+         "Ça prend combien de temps ?",
+         "How long does it take?"
+        ],
+        [
+         "them",
+         "Dix minutes. Cinq, si vous voulez !",
+         "Ten minutes. Five, if you like!"
+        ],
+        [
+         "you",
+         "Non, dix, c'est parfait. Vous pouvez vous arrêter là ?",
+         "No, ten's perfect. Can you stop there?"
+        ],
+        [
+         "them",
+         "Voilà. Treize euros.",
+         "Here we are. Thirteen euros."
+        ],
+        [
+         "you",
+         "Merci. Gardez la monnaie !",
+         "Thanks. Keep the change!"
+        ]
+       ],
+       "opening": [
+        "Ten minutes. She did it in six. Your hair may never be the same. By the end of this lesson, you'll be able to use any bus or taxi in France, and get out of it where you meant to. The doors are closing, so you'd better ask that driver a question."
+       ],
+       "items": [
+        {
+         "id": "a23-3a",
+         "fr": "Ce bus va au centre-ville ?",
+         "en": "Does this bus go to the town centre?",
+         "build": [
+          "au centre-ville ?",
+          "va au centre-ville ?"
+         ],
+         "intro": "This is a question for before you sit down. Does this bus go to the town centre?",
+         "note": [
+          "This bus goes to the town centre, with your voice up.",
+          {
+           "fr": "Au"
+          },
+          "because",
+          {
+           "fr": "centre"
+          },
+          "is masculine."
+         ],
+         "rule": "to-the",
+         "ask": "Ask if this bus goes to the town centre.",
+         "prompts": [
+          "One foot on the step. Ask if this bus goes to the town centre.",
+          null,
+          "How do you ask: does this bus go to the town centre?",
+          "It's the last one tonight, and the sign on the front's broken. Ask if this bus goes to the town centre."
+         ]
+        },
+        {
+         "id": "a23-3b",
+         "fr": "C'est le prochain arrêt ?",
+         "en": "Is it the next stop?",
+         "build": [
+          "prochain arrêt ?",
+          "le prochain arrêt ?"
+         ],
+         "intro": "You think you recognise that church. Is it the next stop?",
+         "note": [
+          "Next in a line, so",
+          {
+           "fr": "prochain"
+          },
+          "goes in front. And hear how it joins on to the vowel:",
+          {
+           "fr": "prochain arrêt"
+          }
+         ],
+         "rule": "next-last",
+         "ask": "Ask if it's the next stop.",
+         "prompts": [
+          "You can see the station roof. Ask if it's the next stop.",
+          null,
+          "How do you ask: is it the next stop?",
+          "You're on the metro, it's packed, and you can't see the sign. Ask the woman beside you if it's the next stop."
+         ]
+        },
+        {
+         "id": "a23-3c",
+         "fr": "Je descends ici.",
+         "en": "I'm getting off here.",
+         "build": [
+          "descends ici"
+         ],
+         "intro": "Everybody's in your way. Say it loudly, and start moving. I'm getting off here.",
+         "note": [
+          {
+           "fr": "Descendre"
+          },
+          "is to go down. Going down off a bus is getting off. Getting on is",
+          {
+           "fr": "monter"
+          },
+          "to go up."
+         ],
+         "rule": "one-present",
+         "ask": "Say that you're getting off here.",
+         "prompts": [
+          "That's your stop! You're getting off here.",
+          null,
+          "How do you say: I'm getting off here?",
+          "Your friend's giving you a lift, and you've seen your street. You're getting off here."
+         ]
+        },
+        {
+         "id": "a23-3d",
+         "fr": "Il passe toutes les dix minutes.",
+         "en": "It comes every ten minutes.",
+         "build": [
+          "dix minutes",
+          "toutes les dix minutes"
+         ],
+         "intro": "At the stop on the other side, there's a timetable. It comes every ten minutes.",
+         "note": [
+          {
+           "fr": "Il passe"
+          },
+          "he goes by. And",
+          {
+           "fr": "toutes les"
+          },
+          "is every, for something feminine, like",
+          {
+           "fr": "une minute"
+          }
+         ],
+         "rule": "every-all",
+         "ask": "Say that it comes every ten minutes.",
+         "prompts": [
+          "Don't run. It comes every ten minutes.",
+          null,
+          "How do you say, about the bus: it comes every ten minutes?",
+          "A tourist's panicking about the tram. Tell him it comes every ten minutes."
+         ],
+         "orders": [
+          "toutes les dix minutes il passe"
+         ]
+        },
+        {
+         "id": "a23-3e",
+         "fr": "Vous pouvez m'appeler un taxi ?",
+         "en": "Can you call me a taxi?",
+         "build": [
+          "un taxi ?",
+          "m'appeler un taxi ?"
+         ],
+         "intro": "Ten minutes is too long. There's a hotel on the corner. Go in, and be nice. Can you call me a taxi?",
+         "note": [
+          "You've had",
+          {
+           "fr": "m'appeler"
+          },
+          "before. You can call me Luke. You can call me a taxi. Same words, and nobody mixes them up, except in jokes."
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask them to call you a taxi.",
+         "prompts": [
+          "You're at the desk of a hotel that you're not staying in. Ask if they can call you a taxi.",
+          null,
+          "How do you ask, politely: can you call me a taxi?",
+          "It's one in the morning, and the last bus has gone. Ask the waiter if he can call you a taxi."
+         ]
+        },
+        {
+         "id": "a23-3f",
+         "fr": "À cette adresse, s'il vous plaît.",
+         "en": "To this address, please.",
+         "build": [
+          "s'il vous plaît",
+          "cette adresse, s'il vous plaît"
+         ],
+         "intro": "In you get. Don't try to pronounce the street. Just show her your phone. To this address, please.",
+         "note": [
+          {
+           "fr": "Une adresse"
+          },
+          "is feminine, so it's",
+          {
+           "fr": "cette"
+          },
+          "One D in the French, and two in the English. That's caught out better people than us."
+         ],
+         "rule": "this",
+         "ask": "Show her the address. To this address, please.",
+         "prompts": [
+          "Hold up your phone. To this address, please.",
+          null,
+          "How do you say: to this address, please?",
+          "You're sending a parcel, and the woman at the post office has her pen ready. To this address, please."
+         ]
+        },
+        {
+         "id": "a23-3g",
+         "fr": "Je suis pressé.",
+         "en": "I'm in a hurry.",
+         "intro": "She's putting on her seat belt, and she's not rushing. I'm in a hurry.",
+         "note": [
+          "Pressed, for time. It sounds just like it. For a woman, it's written with an extra E."
+         ],
+         "rule": "job-no-a",
+         "ask": "Tell her you're in a hurry.",
+         "prompts": [
+          "Look at the time! You're in a hurry.",
+          null,
+          "How do you say: I'm in a hurry?",
+          "Your neighbour's telling you about his knee operation, and your train's in ten minutes. You're in a hurry."
+         ]
+        },
+        {
+         "id": "a23-3h",
+         "fr": "Ça prend combien de temps ?",
+         "en": "How long does it take?",
+         "build": [
+          "de temps ?",
+          "combien de temps ?"
+         ],
+         "intro": "You're not really a nervous passenger. You'd just like to know. How long does it take?",
+         "note": [
+          "It takes how much time? English takes time as well, so you can just translate it."
+         ],
+         "rule": "quantities",
+         "ask": "Ask how long it takes.",
+         "prompts": [
+          "There's a mountain in the way. Ask how long it takes.",
+          null,
+          "How do you ask: how long does it take?",
+          "Someone's explaining a recipe with nineteen steps. Ask how long it takes."
+         ],
+         "orders": [
+          "combien de temps ça prend"
+         ]
+        },
+        {
+         "id": "a23-3i",
+         "fr": "Vous pouvez vous arrêter là ?",
+         "en": "Can you stop there?",
+         "build": [
+          "vous arrêter là ?",
+          "pouvez vous arrêter là ?"
+         ],
+         "intro": "That's it, that's the building. Can you stop there?",
+         "note": [
+          {
+           "fr": "S'arrêter"
+          },
+          "is to stop yourself. So you get two in a row again.",
+          {
+           "fr": "Vous pouvez vous arrêter"
+          },
+          "can you stop yourself?"
+         ],
+         "rule": "me-verbs",
+         "ask": "Ask her to stop there.",
+         "prompts": [
+          "Quick, she's going past it. Ask if she can stop there.",
+          null,
+          "How do you ask, politely: can you stop there?",
+          "You're in a taxi, and you've just seen an open bakery. Ask if she can stop there."
+         ]
+        },
+        {
+         "id": "a23-3j",
+         "fr": "Gardez la monnaie.",
+         "en": "Keep the change.",
+         "build": [
+          "la monnaie"
+         ],
+         "intro": "You're alive, and you're early. Be generous. Keep the change.",
+         "note": [
+          "Another false friend.",
+          {
+           "fr": "La monnaie"
+          },
+          "isn't money, it's change. Money is",
+          {
+           "fr": "l'argent"
+          }
+         ],
+         "rule": "tell-to",
+         "ask": "Tell her to keep the change.",
+         "prompts": [
+          "Give her a twenty. Tell her to keep the change.",
+          null,
+          "How do you say, politely: keep the change?",
+          "It was a very good haircut, and he's only charged you eighteen euros. Tell him to keep the change."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "every-all",
+         "before": "a23-3f",
+         "say": [
+          "You've seen two ways to say every, and they've both got",
+          {
+           "fr": "tous"
+          },
+          "in them. For masculine things, it's",
+          {
+           "fr": "tous les"
+          },
+          "as in",
+          {
+           "fr": "tous les jours"
+          },
+          "every day. For feminine things, it's",
+          {
+           "fr": "toutes les"
+          },
+          "as in",
+          {
+           "fr": "toutes les semaines"
+          },
+          "every week. It's all the days, and all the weeks. The one thing to listen for is that T, in",
+          {
+           "fr": "toutes"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Month is masculine,",
+            {
+             "fr": "le mois"
+            },
+            "Say: every month."
+           ],
+           "fr": "tous les mois"
+          },
+          {
+           "en": [
+            "Hour is feminine,",
+            {
+             "fr": "une heure"
+            },
+            "The train comes every hour. Say: it comes every hour."
+           ],
+           "fr": "Il passe toutes les heures."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Evening's masculine,",
+           {
+            "fr": "le soir"
+           },
+           "Say: I run every evening."
+          ],
+          "fr": "Je cours tous les soirs."
+         }
+        },
+        {
+         "id": "tell-to",
+         "before": "a23-3i",
+         "say": [
+          "You know how to give an order. Take the",
+          {
+           "fr": "vous"
+          },
+          "form, and drop the",
+          {
+           "fr": "vous"
+          },
+          {
+           "fr": "Tournez"
+          },
+          {
+           "fr": "prenez"
+          },
+          "And now",
+          {
+           "fr": "gardez"
+          },
+          "is coming, which is keep. To tell someone not to do it, just put the sandwich round:",
+          {
+           "fr": "ne tournez pas"
+          },
+          "don't turn."
+         ],
+         "tries": [
+          {
+           "en": [
+            "You go quickly is",
+            {
+             "fr": "vous allez vite"
+            },
+            "You're really very late. Tell her: go quickly!"
+           ],
+           "fr": "Allez vite !"
+          },
+          {
+           "en": [
+            "Now you've seen her drive. Tell her: don't go too fast. That's",
+            {
+             "fr": "trop vite"
+            }
+           ],
+           "fr": "N'allez pas trop vite."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. You wait is",
+           {
+            "fr": "vous attendez"
+           },
+           "Ask her nicely: wait here, please."
+          ],
+          "fr": "Attendez ici, s'il vous plaît."
+         }
+        }
+       ],
+       "bridges": {
+        "a23-3d": [
+         "So you're on the wrong side of town, and the bus has gone."
+        ],
+        "a23-3h": [
+         "She's pulled out into the traffic. Hold on to something."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "You've squeezed on to a tram, next to a woman with a very large plant.",
+         "cue": "Vous descendez où ?",
+         "prompt": "At the town centre. Ask if it's the next stop.",
+         "fr": "Au centre-ville. C'est le prochain arrêt ?",
+         "also": [
+          "Je descends au centre-ville. C'est le prochain arrêt ?"
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "A woman's been standing at the stop for a while. She sighs.",
+         "cue": "Mais il est où, ce bus ?",
+         "prompt": "It doesn't matter. It comes every ten minutes.",
+         "fr": "Ce n'est pas grave. Il passe toutes les dix minutes.",
+         "cheer": "It doesn't. But she feels better.",
+         "also": [
+          "Ce n'est pas grave, il passe toutes les dix minutes.",
+          "C'est pas grave. Il passe toutes les dix minutes."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "You've jumped into the back of a cab. The driver looks at you in the mirror.",
+         "cue": "Bonsoir. On va où ?",
+         "prompt": "To this address, please. And you're in a hurry.",
+         "fr": "À cette adresse, s'il vous plaît. Je suis pressé.",
+         "also": [
+          "Bonsoir. À cette adresse, s'il vous plaît. Je suis pressé."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "The hotel porter's got the phone in her hand.",
+         "cue": "Je vous appelle un taxi pour l'aéroport ?",
+         "prompt": "Yes please. And ask how long it takes.",
+         "fr": "Oui, s'il vous plaît. Ça prend combien de temps ?",
+         "also": [
+          "Oui, merci. Ça prend combien de temps ?",
+          "Je veux bien, merci. Ça prend combien de temps ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "You're nearly home. She's slowing down.",
+         "cue": "C'est ici, votre rue ?",
+         "prompt": "Yes. Ask if she can stop there. And tell her to keep the change.",
+         "fr": "Oui. Vous pouvez vous arrêter là ? Gardez la monnaie.",
+         "cheer": "Very smart. You're somebody she'd pick up again.",
+         "also": [
+          "Oui, vous pouvez vous arrêter là ? Et gardez la monnaie."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, back on to that bus. The right number, and the wrong direction. You don't know it yet. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. You got to the meeting, and you were the only one there. It's tomorrow. Two rules from Grenoble. One: every is",
+        {
+         "fr": "tous les"
+        },
+        "or",
+        {
+         "fr": "toutes les"
+        },
+        "And two: to give an order, drop the",
+        {
+         "fr": "vous"
+        },
+        "and for don't, wrap it in",
+        {
+         "fr": "ne"
+        },
+        "and",
+        {
+         "fr": "pas"
+        }
+       ]
       },
       {
        "en": "Car hire and fuel",
@@ -24211,6 +24760,59 @@
    ]
   },
   {
+   "id": "every-all",
+   "unit": "A2.3",
+   "title": "Every: tous les, toutes les",
+   "text": "Tous les jours, toutes les dix minutes. Tous for masculine, toutes for feminine.",
+   "ex": [
+    [
+     "tous les jours",
+     "every day"
+    ],
+    [
+     "toutes les dix minutes",
+     "every ten minutes"
+    ],
+    [
+     "toute la journée",
+     "all day"
+    ]
+   ],
+   "watch": "You don't hear the s in tous les.",
+   "quick": [
+    {
+     "q": "___ jours",
+     "en": "every day",
+     "opts": [
+      "tous les",
+      "toutes les",
+      "chaque les"
+     ],
+     "why": "Jour is masculine: tous les jours."
+    },
+    {
+     "q": "___ dix minutes",
+     "en": "every ten minutes",
+     "opts": [
+      "toutes les",
+      "tous les",
+      "tout les"
+     ],
+     "why": "Minute is feminine: toutes les."
+    },
+    {
+     "q": "___ semaines",
+     "en": "every week",
+     "opts": [
+      "toutes les",
+      "tous les",
+      "toute la"
+     ],
+     "why": "Semaine is feminine: toutes les semaines."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -24451,7 +25053,10 @@
    "siège": "seat",
    "contrôleur": "ticket inspector",
    "couloir": "aisle",
-   "retard": "delay"
+   "retard": "delay",
+   "taxi": "taxi",
+   "centre-ville": "town centre",
+   "chauffeur": "driver"
   },
   "f": {
    "baguette": "baguette",
@@ -24607,7 +25212,9 @@
    "direction": "direction",
    "voie": "track",
    "valise": "suitcase",
-   "correspondance": "connection"
+   "correspondance": "connection",
+   "adresse": "address",
+   "monnaie": "change"
   }
  }
 }
