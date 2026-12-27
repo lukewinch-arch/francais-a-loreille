@@ -69,12 +69,13 @@ VERBS.push(...[["prend", "prenons", "prenez", "prennent"], ["comprend", "", "", 
   ["met", "mettons", "mettez", "mettent"], ["perd", "perdons", "perdez", "perdent"], ["dit", "disons", "dites", "disent"], ["lit", "lisons", "lisez", "lisent"]]
   .filter(v => v[1]).map(v => { const me = v[0] === "met" ? "mets" : /d$/.test(v[0]) ? v[0] + "s" : v[0].slice(0, -1) + "s"; return [me, me, ...v]; }));
 const NEAR = [[2, 4], [2, 0], [0, 1], [4, 5], [2, 3], [2, 4]];            // the forms most easily confused, by person
-const OBJ = new Set(["me", "te", "se", "le", "la", "ne", "y"]);
+const OBJ = new Set(["me", "te", "se", "le", "la", "ne", "y", "en"]);
 const BEFORE_INF = /^(peux|peut|pouvez|pouvons|vais|vas|va|allons|allez|veux|veut|voulez|dois|doit|devez|faut|voudrais|de|aller|allé)$/;
 const INF = { attendre: "attends", entendre: "entends", descendre: "descends", mettre: "mets", dire: "dis", boire: "bois", savoir: "sais", finir: "finis", sortir: "sors", dormir: "dors", conduire: "conduis", apprendre: "apprends", comprendre: "comprends", rendre: "rends", choisir: "choisis", refaire: "refais", revenir: "reviens", faire: "fais", venir: "viens", prendre: "prends", courir: "cours", réduire: "réduis", voir: "vois", partir: "pars" };
 const AUX = /^(j'ai|ai|as|a|avons|avez|ont|suis|es|est|êtes)$/;
 const OTHER_EZ = /(ven|pren|cour|part|voy|ten|sav|construis|réduis|dev|buv|mett|dorm|sort|fin|choisiss)ez$/;   // vous forms of verbs that don't end in -er
 const SHIFTS = /(é[^aeiouy]+|[^aeiou]e[ltvmn])ez$/;           // répétez, appelez: the stem changes elsewhere, so don't guess
+const TOWN = /^(Nottingham|Londres|Paris|Toulouse|Lyon|Lille|Nantes|Bordeaux|Dijon|Nice|Rennes|Marseille|Grenoble|Annecy|Montpellier|Arles|Strasbourg|Biarritz|Pau|Troyes|Avignon)$/;
 const YOU = { vous: /(ez|êtes|faites)$/, tu: /(peux|veux|es|as|vas|fais|dois)$/ };
 
 // Every wrong word that could stand in for one word of the sentence:
@@ -85,7 +86,7 @@ export function swaps(ix, toks) {
   const nounAfter = i => { for (let k = i + 1; k < w.length && !toks[k - 1].end; k++) { const n = nounOf(ix, w[k]); if (n) return { ...n, shown: w[k] }; if (!PASS.has(w[k])) return null; } return null; };
   const subject = i => {                                    // the person a verb at position i must match
     let k = i - 1;
-    while (k >= 0 && !toks[k].end && OBJ.has(w[k])) k--;
+    while (k >= 0 && !toks[k].end && (OBJ.has(w[k]) || (/^(vous|nous)$/.test(w[k]) && k > 0 && !toks[k - 1].end && w[k - 1] in PERSON && w[k - 1] !== w[k]))) k--;   // je vous entends
     return k >= 0 && !toks[k].end && w[k] in PERSON ? { p: PERSON[w[k]], w: w[k] === "s'il" ? "il" : w[k] } : null;
   };
   w.forEach((x, i) => {
@@ -149,7 +150,7 @@ export function swaps(ix, toks) {
     if (x === "beaucoup" && !next && prev !== "merci") add(i, "très", "With a verb, a lot is beaucoup. Très goes with words like bon.", "very");
     if (x === "de" && /^(beaucoup|combien|pas|peu|assez|trop)$/.test(prev)) add(i, "des", `After ${prev} it's always de.`, "of");
     if (x === "me" && next) add(i, "moi", "Before the verb, me is me. Moi comes after words like avec.", "me");
-    if (x === "à" && ix.names.has(next)) add(i, "en", "À for a town. En is for most countries.", "place");
+    if (x === "à" && TOWN.test(next)) add(i, "en", "À for a town. En is for most countries.", "place");
     if (x === "en" && next === "vacances") add(i, "sur", "On holiday is a set phrase: en vacances.", "place");
   });
   return out;

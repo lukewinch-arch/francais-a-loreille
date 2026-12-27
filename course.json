@@ -20,7 +20,9 @@
    "je": "zhuh",
    "tu": "tew",
    "vous": "voo",
-   "Cévennes": "Say-venn"
+   "Cévennes": "Say-venn",
+   "Odile": "Ohdeel",
+   "Dordogne": "Dordoyn"
   }
  },
  "levels": [
@@ -1913,8 +1915,511 @@
        ]
       },
       {
+       "id": "a12-2",
+       "fr": "Ma famille",
        "en": "My family",
-       "planned": true
+       "place": "the Dordogne",
+       "scene": "You're at a long table outside a farmhouse in the Dordogne, and your host, Odile, would like to see some family photos.",
+       "story": [
+        "This should be easy. You've got a phone, and it's full of photos. The trouble is, about four hundred of them are pictures of concrete. So you're swiping, quite fast, past a lot of bridges, looking for anyone with a face. See if you can catch who's in the best photo of all."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Vous avez des frères et sœurs ?",
+         "Do you have any brothers and sisters?"
+        ],
+        [
+         "you",
+         "Oui, j'ai un frère et une sœur. Voici une photo.",
+         "Yes, I have a brother and a sister. Here's a photo."
+        ],
+        [
+         "them",
+         "C'est... un pont ?",
+         "Is it... a bridge?"
+        ],
+        [
+         "you",
+         "Pardon ! Voilà. C'est ma sœur. Elle est infirmière.",
+         "Sorry! There we are. This is my sister. She's a nurse."
+        ],
+        [
+         "them",
+         "Elle a des enfants ?",
+         "Does she have children?"
+        ],
+        [
+         "you",
+         "Oui, elle a deux enfants. Mon frère habite à Londres.",
+         "Yes, she has two children. My brother lives in London."
+        ],
+        [
+         "them",
+         "Et là, ce sont vos parents ?",
+         "And here, are these your parents?"
+        ],
+        [
+         "you",
+         "Oui. Mes parents sont à la retraite.",
+         "Yes. My parents are retired."
+        ],
+        [
+         "them",
+         "Et lui, c'est qui ? Il est très beau !",
+         "And who's he? He's very handsome!"
+        ],
+        [
+         "you",
+         "C'est le chien de mes parents. Il s'appelle Biscuit.",
+         "That's my parents' dog. He's called Biscuit."
+        ]
+       ],
+       "opening": [
+        "So the dog wins, as usual. By the end of this lesson, you'll be able to introduce the whole family, with or without the bridges. Odile's pulled up a chair. Let's begin with her favourite question."
+       ],
+       "items": [
+        {
+         "id": "a12-2a",
+         "fr": "Vous avez des enfants ?",
+         "en": "Do you have any children?",
+         "build": [
+          "des enfants ?",
+          "avez des enfants ?"
+         ],
+         "intro": "It's the question everyone asks at a long table. Do you have any children?",
+         "note": [
+          "English says any. French says",
+          {
+           "fr": "des"
+          },
+          "and you can't leave it out."
+         ],
+         "ask": "Ask Odile if she has any children.",
+         "prompts": [
+          "Ask Odile first, before she asks you. Does she have any children?",
+          null,
+          "How do you ask, politely: do you have any children?",
+          "You're chatting to a couple on a train. Ask if they have any children."
+         ]
+        },
+        {
+         "id": "a12-2b",
+         "fr": "J'ai un frère et une sœur.",
+         "en": "I have a brother and a sister.",
+         "build": [
+          "et une sœur",
+          "un frère et une sœur"
+         ],
+         "intro": "Now she wants to know about your side. I have a brother and a sister.",
+         "note": [
+          "One of them's",
+          {
+           "fr": "un"
+          },
+          "and the other's",
+          {
+           "fr": "une"
+          },
+          "which is about as clear as French ever gets."
+         ],
+         "ask": "Tell her you have a brother and a sister.",
+         "prompts": [
+          "She's asking about your family. You have a brother and a sister.",
+          null,
+          "How do you say: I have a brother and a sister?",
+          "Someone asks if you're an only child. Tell them you have a brother and a sister."
+         ],
+         "orders": [
+          "j'ai une sœur et un frère"
+         ]
+        },
+        {
+         "id": "a12-2c",
+         "fr": "Voici une photo.",
+         "en": "Here's a photo.",
+         "build": [
+          "une photo"
+         ],
+         "intro": "You've got your phone out. Before you turn it round, you say: here's a photo.",
+         "note": [
+          "You had",
+          {
+           "fr": "voici les clés"
+          },
+          "with the flat in Nantes. It's the same word. You're handing something over."
+         ],
+         "ask": "Show her a photo.",
+         "prompts": [
+          "Hold out your phone and tell her: here's a photo.",
+          null,
+          "How do you say: here's a photo?",
+          "A client wants to see the bridge. You've got one on your phone. Here's a photo."
+         ]
+        },
+        {
+         "id": "a12-2d",
+         "fr": "C'est ma sœur.",
+         "en": "This is my sister.",
+         "build": [
+          "ma sœur"
+         ],
+         "intro": "That one was a bridge. Swipe again. There she is. This is my sister.",
+         "note": [
+          {
+           "fr": "C'est"
+          },
+          "does the job of this is, that is, and it is. One word, three jobs."
+         ],
+         "rule": "my-your",
+         "ask": "Tell her this is your sister.",
+         "prompts": [
+          "Who's in the photo? Tell her: this is my sister.",
+          null,
+          "How do you say: this is my sister?",
+          "You're at the station with your sister when you meet a friend. Introduce her."
+         ]
+        },
+        {
+         "id": "a12-2e",
+         "fr": "Elle est infirmière.",
+         "en": "She's a nurse.",
+         "build": [
+          "est infirmière"
+         ],
+         "intro": "And what does she do? She's a nurse.",
+         "note": [
+          "Look what's missing. There's no word for a. With jobs, French says: she is nurse."
+         ],
+         "ask": "Tell her your sister's a nurse.",
+         "prompts": [
+          "Odile asks what your sister does. She's a nurse.",
+          null,
+          "How do you say: she's a nurse?",
+          "Someone asks about the woman in the blue uniform. She's a nurse."
+         ]
+        },
+        {
+         "id": "a12-2f",
+         "fr": "Elle a deux enfants.",
+         "en": "She has two children.",
+         "build": [
+          "deux enfants"
+         ],
+         "intro": "There are two small faces next to her, both covered in jam. She has two children.",
+         "note": [
+          "Watch the difference.",
+          {
+           "fr": "Elle est"
+          },
+          "she is.",
+          {
+           "fr": "Elle a"
+          },
+          "she has."
+         ],
+         "ask": "Say that she has two children.",
+         "prompts": [
+          "Explain the jam. Your sister has two children.",
+          null,
+          "How do you say: she has two children?",
+          "You're describing a colleague. She has two children."
+         ]
+        },
+        {
+         "id": "a12-2g",
+         "fr": "Mon frère habite à Londres.",
+         "en": "My brother lives in London.",
+         "build": [
+          "à Londres",
+          "habite à Londres"
+         ],
+         "intro": "Next photo. A man, looking very cross, on the Tube. My brother lives in London.",
+         "note": [
+          "The French name for London is",
+          {
+           "fr": "Londres"
+          },
+          "and you don't hear the S at the end."
+         ],
+         "rule": "my-your",
+         "ask": "Tell her your brother lives in London.",
+         "prompts": [
+          "Now your brother. Tell her he lives in London.",
+          null,
+          "How do you say: my brother lives in London?",
+          "Someone's looking for a cheap bed in London. Tell them your brother lives there."
+         ]
+        },
+        {
+         "id": "a12-2h",
+         "fr": "Mes parents sont à la retraite.",
+         "en": "My parents are retired.",
+         "build": [
+          "à la retraite",
+          "sont à la retraite"
+         ],
+         "intro": "And here are two people with a caravan and all the time in the world. My parents are retired.",
+         "note": [
+          "Don't be put off by",
+          {
+           "fr": "retraite"
+          },
+          "It looks like retreat, and that's more or less what it is."
+         ],
+         "rule": "my-your",
+         "ask": "Tell her your parents are retired.",
+         "prompts": [
+          "Explain the caravan. Your parents are retired.",
+          null,
+          "How do you say: my parents are retired?",
+          "Someone asks what your parents do. They're retired."
+         ]
+        },
+        {
+         "id": "a12-2i",
+         "fr": "C'est le chien de mes parents.",
+         "en": "That's my parents' dog.",
+         "build": [
+          "de mes parents",
+          "le chien de mes parents"
+         ],
+         "intro": "Then Odile stops you. Who's that handsome fellow? That's my parents' dog.",
+         "note": [
+          "There's no apostrophe S in French. You say: the dog of my parents."
+         ],
+         "prompts": [
+          "Who's the handsome one? It's your parents' dog.",
+          "Tell her: that's my parents' dog.",
+          "How do you say: that's my parents' dog?",
+          "Something's just eaten a guest's sandwich. Admit it. That's your parents' dog."
+         ]
+        },
+        {
+         "id": "a12-2j",
+         "fr": "Il s'appelle Biscuit.",
+         "en": "He's called Biscuit.",
+         "build": [
+          "s'appelle Biscuit"
+         ],
+         "intro": "And of course she wants to know his name. He's called Biscuit.",
+         "note": [
+          "It's the same verb you use for your own name.",
+          {
+           "fr": "Il s'appelle"
+          },
+          "he calls himself. Clever dog."
+         ],
+         "ask": "Tell her what the dog's called.",
+         "prompts": [
+          "What's his name? Tell her he's called Biscuit.",
+          null,
+          "How do you say: he's called Biscuit?",
+          "There's a lost dog in the village, and you know him. Tell them he's called Biscuit."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "my-your",
+         "before": "a12-2e",
+         "say": [
+          "Here's a rule you can hear in that photo. The word for my changes, and it has nothing to do with who you are. It matches the thing. If the thing's masculine, it's",
+          {
+           "fr": "mon"
+          },
+          "as in",
+          {
+           "fr": "mon frère"
+          },
+          "If it's feminine, it's",
+          {
+           "fr": "ma"
+          },
+          "as in",
+          {
+           "fr": "ma sœur"
+          },
+          "And if there's more than one, it's",
+          {
+           "fr": "mes"
+          },
+          "The word for your works the same way:",
+          {
+           "fr": "ton"
+          },
+          {
+           "fr": "ta"
+          },
+          {
+           "fr": "tes"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Mother is",
+            {
+             "fr": "la mère"
+            },
+            "So how would you say: this is my mother?"
+           ],
+           "fr": "C'est ma mère."
+          },
+          {
+           "en": [
+            "Bike is",
+            {
+             "fr": "le vélo"
+            },
+            "Tell someone: this is my bike."
+           ],
+           "fr": "C'est mon vélo."
+          },
+          {
+           "en": [
+            "Now more than one. Friends are",
+            {
+             "fr": "les amis"
+            },
+            "Say: these are my friends. Start with",
+            {
+             "fr": "ce sont"
+            }
+           ],
+           "fr": "Ce sont mes amis."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Car is",
+           {
+            "fr": "la voiture"
+           },
+           "Is it mon, or ma? Tell someone: this is my car."
+          ],
+          "fr": "C'est ma voiture."
+         }
+        },
+        {
+         "id": "f-to-p",
+         "before": "a12-2i",
+         "say": [
+          "A little memory trick now. Some very old words started out the same in both languages, then drifted apart. Where English has an F, French often has a P. So a father is",
+          {
+           "fr": "un père"
+          },
+          "a foot is",
+          {
+           "fr": "un pied"
+          },
+          "and a fish is",
+          {
+           "fr": "un poisson"
+          },
+          "It won't always work. But if a word starts with P and you're stuck, try an F."
+         ],
+         "tries": [
+          {
+           "en": "So, using that trick, say: this is my father.",
+           "fr": "C'est mon père."
+          },
+          {
+           "en": [
+            "And in a restaurant: I like fish. That's",
+            {
+             "fr": "le poisson"
+            }
+           ],
+           "fr": "J'aime le poisson."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Father, foot, fish. Which French letter do they start with? Say: my father likes fish.",
+          "fr": "Mon père aime le poisson."
+         }
+        }
+       ],
+       "bridges": {
+        "a12-2e": [
+         "She's leaning in now, so you'd better give her some details."
+        ],
+        "a12-2i": [
+         "Nearly there. Just one photo left, and it's the good one."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your host pours the coffee, and asks:",
+         "cue": "Et vous, vous avez des frères et sœurs ?",
+         "prompt": "Tell her you have a brother and a sister. Then show her a photo.",
+         "fr": "J'ai un frère et une sœur. Voici une photo.",
+         "cheer": "Very good. And no bridges this time.",
+         "also": [
+          "Oui, j'ai un frère et une sœur. Voici une photo."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A friend looks over your shoulder at a photo on your phone.",
+         "cue": "C'est qui, elle ?",
+         "prompt": "Tell him it's your sister, and that she's a nurse.",
+         "fr": "C'est ma sœur. Elle est infirmière.",
+         "also": [
+          "C'est ma sœur, elle est infirmière."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Odile's trying to keep up with the family tree.",
+         "cue": "Votre sœur, elle a des enfants ?",
+         "prompt": "Yes. She has two children. And your brother lives in London.",
+         "fr": "Oui, elle a deux enfants. Mon frère habite à Londres.",
+         "also": [
+          "Elle a deux enfants. Mon frère habite à Londres.",
+          "Oui, elle a deux enfants. Et mon frère habite à Londres."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "A man at the next table points at a photo of a caravan.",
+         "cue": "Ils sont toujours en vacances, vos parents ?",
+         "prompt": "Tell him your parents are retired. Then ask if he has any children.",
+         "fr": "Mes parents sont à la retraite. Vous avez des enfants ?",
+         "also": [
+          "Oui, mes parents sont à la retraite. Vous avez des enfants ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "There's a very muddy dog on Odile's sofa. She isn't pleased.",
+         "cue": "Mais... c'est qui, ce chien ?",
+         "prompt": "Tell her it's your parents' dog, and he's called Biscuit.",
+         "fr": "C'est le chien de mes parents. Il s'appelle Biscuit.",
+         "cheer": "And with a name like that, how could she stay cross?",
+         "also": [
+          "C'est le chien de mes parents, il s'appelle Biscuit."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now you're back at Odile's table, phone in hand, and this time you're doing the talking. Mind the bridges. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Nicely done. That's your whole family, plus one dog. Two things to take away. One: my and your match the thing, so it's",
+        {
+         "fr": "mon frère"
+        },
+        {
+         "fr": "ma sœur"
+        },
+        "and",
+        {
+         "fr": "mes parents"
+        },
+        "And two: when a French word starts with P, try an F. They're both in the app, under this unit."
+       ]
       },
       {
        "en": "Age and bigger numbers",
@@ -3881,7 +4386,36 @@
      ""
     ]
    ],
-   "watch": "It helps you remember words. Don't use it to invent them."
+   "watch": "It helps you remember words. Don't use it to invent them.",
+   "quick": [
+    {
+     "q": "pied",
+     "opts": [
+      "foot",
+      "pie",
+      "pad"
+     ],
+     "why": "An English f is often a French p: foot, pied."
+    },
+    {
+     "q": "poisson",
+     "opts": [
+      "fish",
+      "poison",
+      "person"
+     ],
+     "why": "Fish, poisson. Poison has only one s, so mind your spelling."
+    },
+    {
+     "q": "père",
+     "opts": [
+      "father",
+      "pair",
+      "pear"
+     ],
+     "why": "Father, père. The f turned into a p."
+    }
+   ]
   },
   {
    "id": "er-verbs",
@@ -4344,7 +4878,14 @@
    "fromage": "cheese",
    "voyage": "journey",
    "hôpital": "hospital",
-   "camping": "campsite"
+   "camping": "campsite",
+   "frère": "brother",
+   "parc": "park",
+   "père": "father",
+   "poisson": "fish",
+   "chien": "dog",
+   "enfant": "child",
+   "fils": "son"
   },
   "f": {
    "baguette": "baguette",
@@ -4389,7 +4930,12 @@
    "école": "school",
    "librairie": "bookshop",
    "montagne": "mountain",
-   "ville": "town"
+   "ville": "town",
+   "femme": "wife",
+   "sœur": "sister",
+   "mère": "mother",
+   "photo": "photo",
+   "retraite": "retirement"
   }
  }
 }

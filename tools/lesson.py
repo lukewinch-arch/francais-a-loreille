@@ -121,7 +121,7 @@ def check(L, course):
     for c in L["combos"]: texts += [c.get("setup", ""), c["prompt"], c.get("cheer", "")]
     for t in texts:
         say("{" not in t, "brackets aren't allowed here: " + t)
-        w = [x for x in re.findall(r"[\w'’]+", t) if (re.search(r"[À-ÿ]", x) or x.lower() in {"je", "le", "la", "les", "est", "vous", "tu", "une", "du", "des", "avec", "pas", "ne"}) and x.lower() not in {k.lower() for k in course["pronounce"]["en"]}]
+        w = [x for x in re.findall(r"[\w'’]+", t) if (re.search(r"[À-ÿ]", x) or x.lower() in {"je", "le", "la", "les", "est", "vous", "tu", "une", "du", "des", "avec", "pas", "ne"}) and re.sub(r"'s$", "", x.lower()) not in {k.lower() for k in course["pronounce"]["en"]}]
         say(not w, f"French in an English line {w}: {t}")
     return bad
 
@@ -149,5 +149,8 @@ def main():
         for b in bad: print(f"  {L['id']}: {b}")
         failed |= bool(bad)
     if failed: raise SystemExit("nothing written")
+    for r in course["rules"]:                         # the line with the gap is the question, the other is its English
+        for q in r.get("quick", []):
+            if "___" in q.get("en", "") and "___" not in q["q"]: q["q"], q["en"] = q["en"], q["q"]
     P.write_text(json.dumps(course, ensure_ascii=False, indent=1))
 if __name__ == "__main__": main()
