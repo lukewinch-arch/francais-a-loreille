@@ -26508,8 +26508,578 @@
        ]
       },
       {
+       "id": "a25-5",
+       "fr": "Une journée de chantier",
        "en": "A day on site",
-       "planned": true
+       "place": "Rennes",
+       "scene": "You're back on the bridge site near Rennes. Mathilde's got your pink jacket ready, and today's the day they pour your concrete.",
+       "story": [
+        "It's your mix. There's a lot less cement in it than usual, and a good deal of something greyer and kinder instead. You've done the sums, you've done the tests, and you've told everybody that it'll work. Now it's six degrees, the lorry's late, and forty people are looking at you. Listen for the one question that Mathilde's been saving up."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour Mathilde ! On coule le béton à quelle heure ?",
+         "Hello Mathilde! What time are we pouring the concrete?"
+        ],
+        [
+         "them",
+         "À huit heures. Mais le camion est en retard.",
+         "At eight. But the lorry's late."
+        ],
+        [
+         "you",
+         "Encore ? Il faut appeler le fournisseur.",
+         "Again? We have to call the supplier."
+        ],
+        [
+         "them",
+         "C'est fait. Alors, votre béton, il est comment ?",
+         "It's done. So, what's your concrete like?"
+        ],
+        [
+         "you",
+         "On utilise moins de ciment. Il durcit moins vite.",
+         "We're using less cement. It hardens more slowly."
+        ],
+        [
+         "them",
+         "Moins vite ? Il faut attendre combien de temps ?",
+         "More slowly? How long do we have to wait?"
+        ],
+        [
+         "you",
+         "Trois jours. Ça dépend de la température.",
+         "Three days. It depends on the temperature."
+        ],
+        [
+         "them",
+         "Et ça coûte plus cher ?",
+         "And does it cost more?"
+        ],
+        [
+         "you",
+         "Non, pas du tout. Attention à la pelleteuse !",
+         "No, not at all. Watch out for the digger!"
+        ],
+        [
+         "them",
+         "Merci ! Trois jours... Et le week-end, qui va le surveiller ?",
+         "Thanks! Three days... And at the weekend, who's going to keep an eye on it?"
+        ],
+        [
+         "you",
+         "Euh... moi ?",
+         "Er... me?"
+        ]
+       ],
+       "opening": [
+        "There it is. You've just got yourself a weekend by a bridge, with a thermometer. This is the last lesson of A two, and it's all yours: your job, your words, in French. By the end of it, you could run a site meeting. So, boots on, pink jacket on, and find Mathilde."
+       ],
+       "items": [
+        {
+         "id": "a25-5a",
+         "fr": "On coule le béton à huit heures.",
+         "en": "We're pouring the concrete at eight.",
+         "build": [
+          "à huit heures",
+          "le béton à huit heures"
+         ],
+         "intro": "Everybody wants to know the same thing. We're pouring the concrete at eight.",
+         "note": [
+          {
+           "fr": "Couler"
+          },
+          "is to pour, or to flow. It's also what a ship does when it sinks. But let's not think about that."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell them we're pouring the concrete at eight.",
+         "prompts": [
+          "When does it all start? We're pouring the concrete at eight.",
+          null,
+          "How do you say: we're pouring the concrete at eight?",
+          "The crane driver's just arrived, and he's looking for a coffee. No time. We're pouring the concrete at eight."
+         ],
+         "orders": [
+          "à huit heures on coule le béton"
+         ]
+        },
+        {
+         "id": "a25-5b",
+         "fr": "Le camion est en retard.",
+         "en": "The lorry's late.",
+         "build": [
+          "est en retard",
+          "camion est en retard"
+         ],
+         "intro": "It's ten past. You listen. You can't hear a lorry. The lorry's late.",
+         "note": [
+          {
+           "fr": "Camion"
+          },
+          "is one of those rare I O N words that's masculine.",
+          {
+           "fr": "Le camion"
+          },
+          "You'll find it on the list of exceptions."
+         ],
+         "rule": "fem-endings",
+         "ask": "Tell her the lorry's late.",
+         "prompts": [
+          "Look at your watch again. The lorry's late.",
+          null,
+          "How do you say: the lorry's late?",
+          "You're moving house, and you're sitting on a box in an empty room. The lorry's late."
+         ]
+        },
+        {
+         "id": "a25-5c",
+         "fr": "Il faut appeler le fournisseur.",
+         "en": "We have to call the supplier.",
+         "build": [
+          "le fournisseur",
+          "appeler le fournisseur"
+         ],
+         "intro": "Somebody's got to do something. We have to call the supplier.",
+         "note": [
+          {
+           "fr": "Un fournisseur"
+          },
+          "is a supplier. He furnishes you with things. And",
+          {
+           "fr": "il faut"
+          },
+          "means you don't have to say who's ringing."
+         ],
+         "rule": "must-do",
+         "ask": "Say that we have to call the supplier.",
+         "prompts": [
+          "Half past eight, and still nothing. We have to call the supplier.",
+          null,
+          "How do you say: we have to call the supplier?",
+          "You've opened the box, and there are nine left boots in it. We have to call the supplier."
+         ]
+        },
+        {
+         "id": "a25-5d",
+         "fr": "On utilise moins de ciment.",
+         "en": "We're using less cement.",
+         "build": [
+          "moins de ciment",
+          "utilise moins de ciment"
+         ],
+         "intro": "While you're waiting, Mathilde wants to know what's so special about it. We're using less cement.",
+         "note": [
+          {
+           "fr": "Moins de"
+          },
+          "less of. It's",
+          {
+           "fr": "de"
+          },
+          "because there's a thing after it.",
+          {
+           "fr": "Utiliser"
+          },
+          "is to use, and it looks like utilise."
+         ],
+         "rule": "less-of",
+         "ask": "Tell her we're using less cement.",
+         "prompts": [
+          "What's different about this one? We're using less cement.",
+          null,
+          "How do you say: we're using less cement?",
+          "You're at a school, with a lump of concrete and thirty children. Tell them the secret. We're using less cement."
+         ]
+        },
+        {
+         "id": "a25-5e",
+         "fr": "Il durcit moins vite.",
+         "en": "It hardens more slowly.",
+         "build": [
+          "moins vite",
+          "durcit moins vite"
+         ],
+         "intro": "And there's always a but. It hardens more slowly.",
+         "note": [
+          {
+           "fr": "Durcir"
+          },
+          "to harden, from",
+          {
+           "fr": "dur"
+          },
+          "hard, that you met on the hill.",
+          {
+           "fr": "Moins vite"
+          },
+          "less fast. In French, people would rather say less fast than more slow."
+         ],
+         "rule": "more-than",
+         "ask": "Tell her it hardens more slowly.",
+         "prompts": [
+          "So what's the catch? It hardens more slowly.",
+          null,
+          "How do you say, about the concrete: it hardens more slowly?",
+          "The foreman wants to take the moulds off on Tuesday. Stop him. It hardens more slowly."
+         ],
+         "decoys": [
+          [
+           "rapide",
+           "Rapide describes a thing. With a verb, it's vite."
+          ],
+          [
+           "de",
+           "De goes before a thing. Vite isn't a thing."
+          ]
+         ]
+        },
+        {
+         "id": "a25-5f",
+         "fr": "Il faut attendre trois jours.",
+         "en": "We have to wait three days.",
+         "build": [
+          "trois jours",
+          "attendre trois jours"
+         ],
+         "intro": "She's got her diary out. We have to wait three days.",
+         "note": [
+          "You've had both halves of this.",
+          {
+           "fr": "Il faut attendre"
+          },
+          "at the gate, and now with a number on the end. No word for for."
+         ],
+         "rule": "must-do",
+         "ask": "Tell her we have to wait three days.",
+         "prompts": [
+          "How long? We have to wait three days.",
+          null,
+          "How do you say: we have to wait three days?",
+          "The paint's still wet, and your friend's holding a ladder. We have to wait three days."
+         ]
+        },
+        {
+         "id": "a25-5g",
+         "fr": "Ça dépend de la température.",
+         "en": "It depends on the temperature.",
+         "build": [
+          "de la température",
+          "dépend de la température"
+         ],
+         "intro": "But is it always three? Well, now you sound like an engineer. It depends on the temperature.",
+         "note": [
+          "You had",
+          {
+           "fr": "ça dépend de la météo"
+          },
+          "with Julie. Swap the last word, and you've got an answer to nearly any question at work."
+         ],
+         "rule": "ion-words",
+         "ask": "Tell her it depends on the temperature.",
+         "prompts": [
+          "Three days, in winter? It depends on the temperature.",
+          null,
+          "How do you say: it depends on the temperature?",
+          "Someone's asking how long the butter needs to stay out of the fridge. It depends on the temperature."
+         ]
+        },
+        {
+         "id": "a25-5h",
+         "fr": "Ça coûte plus cher ?",
+         "en": "Does it cost more?",
+         "build": [
+          "plus cher ?"
+         ],
+         "intro": "And here it comes. The question that everybody asks in the end. Does it cost more?",
+         "note": [
+          "It costs more expensive? That's how they say it.",
+          {
+           "fr": "Coûter"
+          },
+          "has a hat, and we've got cost. There's your missing S."
+         ],
+         "rule": "lost-s",
+         "ask": "Ask if it costs more.",
+         "prompts": [
+          "You're the client now. Put on a serious face. Ask if it costs more.",
+          null,
+          "How do you ask: does it cost more?",
+          "The garage is offering you the better tyres. Ask if it costs more."
+         ]
+        },
+        {
+         "id": "a25-5i",
+         "fr": "Attention à la pelleteuse !",
+         "en": "Watch out for the digger!",
+         "build": [
+          "la pelleteuse !"
+         ],
+         "intro": "She's walking backwards, with her phone. Watch out for the digger!",
+         "note": [
+          {
+           "fr": "Attention à"
+          },
+          "watch out for.",
+          {
+           "fr": "Une pelleteuse"
+          },
+          "is a digger, from",
+          {
+           "fr": "une pelle"
+          },
+          "a shovel. It's a big, noisy, feminine shovel."
+         ],
+         "rule": "to-the",
+         "ask": "Tell her to watch out for the digger.",
+         "prompts": [
+          "It's reversing! Watch out for the digger!",
+          null,
+          "How do you say: watch out for the digger?",
+          "A visitor's stopped to take a photo, in just the wrong place. Watch out for the digger!"
+         ]
+        },
+        {
+         "id": "a25-5j",
+         "fr": "C'est du bon travail.",
+         "en": "That's good work.",
+         "build": [
+          "bon travail",
+          "du bon travail"
+         ],
+         "intro": "Two o'clock. It's in, it's level, and it's the colour of a dove. That's good work.",
+         "note": [
+          "Some good work.",
+          {
+           "fr": "Du"
+          },
+          "because you can't count it. Say it to the crew, and mean it. They'll remember you."
+         ],
+         "rule": "some",
+         "ask": "Tell them that's good work.",
+         "prompts": [
+          "Everyone's covered in grey. Tell them: that's good work.",
+          null,
+          "How do you say: that's good work?",
+          "The plasterer's packing up, and your ceiling's like glass. That's good work."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "less-of",
+         "before": "a25-5f",
+         "say": [
+          "Now, less and more, but with things you can pour, or count. You need",
+          {
+           "fr": "de"
+          },
+          {
+           "fr": "Moins de ciment"
+          },
+          "less cement.",
+          {
+           "fr": "Plus de temps"
+          },
+          "more time. It's an amount, and amounts always take",
+          {
+           "fr": "de"
+          },
+          "But if it's a describing word, you leave it out.",
+          {
+           "fr": "Moins cher"
+          },
+          "less expensive.",
+          {
+           "fr": "Plus vite"
+          },
+          "faster."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Water is",
+            {
+             "fr": "l'eau"
+            },
+            "Mind the vowel. Say: we're using less water."
+           ],
+           "fr": "On utilise moins d'eau."
+          },
+          {
+           "en": [
+            "Time is",
+            {
+             "fr": "le temps"
+            },
+            "Say: we need more time."
+           ],
+           "fr": "Il faut plus de temps."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. A thing, or a describing word? Steel is",
+           {
+            "fr": "l'acier"
+           },
+           "Say: we're using less steel."
+          ],
+          "fr": "On utilise moins d'acier."
+         }
+        },
+        {
+         "id": "must-do",
+         "before": "a25-5h",
+         "say": [
+          "One last look at",
+          {
+           "fr": "il faut"
+          },
+          "because on a site, you'll say it all day.",
+          {
+           "fr": "Il faut appeler"
+          },
+          {
+           "fr": "il faut attendre"
+          },
+          {
+           "fr": "il faut signer"
+          },
+          "And there's the other side, for the things you mustn't do. The sandwich goes round",
+          {
+           "fr": "faut"
+          },
+          {
+           "fr": "Il ne faut pas"
+          },
+          "You mustn't."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To touch is",
+            {
+             "fr": "toucher"
+            },
+            "There's a finger coming towards your wet concrete. Say: you mustn't touch!"
+           ],
+           "fr": "Il ne faut pas toucher !"
+          },
+          {
+           "en": [
+            "To check is",
+            {
+             "fr": "vérifier"
+            },
+            "Say: we have to check the temperature."
+           ],
+           "fr": "Il faut vérifier la température."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To walk is",
+           {
+            "fr": "marcher"
+           },
+           "and here's",
+           {
+            "fr": "ici"
+           },
+           "Say: you mustn't walk here."
+          ],
+          "fr": "Il ne faut pas marcher ici."
+         }
+        }
+       ],
+       "bridges": {
+        "a25-5d": [
+         "You can hear something in the distance. No. It's a tractor."
+        ],
+        "a25-5i": [
+         "And there's the lorry! At last. Everybody's moving."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "The crew are standing about with their hands in their pockets.",
+         "cue": "Alors, chef, on attend quoi ?",
+         "prompt": "The lorry's late. We have to call the supplier.",
+         "fr": "Le camion est en retard. Il faut appeler le fournisseur.",
+         "also": [
+          "Le camion est en retard, il faut appeler le fournisseur."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "The mayor's come to look at her bridge. She's wearing very clean shoes.",
+         "cue": "Il paraît que c'est un béton spécial ?",
+         "prompt": "Yes, we're using less cement. But it hardens more slowly.",
+         "fr": "Oui, on utilise moins de ciment. Mais il durcit moins vite.",
+         "cheer": "She's nodding. She's going to say that in a speech.",
+         "also": [
+          "Oui, on utilise moins de ciment, mais il durcit moins vite."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "The programme manager's got a chart with a lot of red on it.",
+         "cue": "Trois jours ? Toujours trois jours ?",
+         "prompt": "It depends on the temperature. But we have to wait.",
+         "fr": "Ça dépend de la température. Mais il faut attendre.",
+         "also": [
+          "Ça dépend de la température, mais il faut attendre."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "A sales rep's opened a shiny brochure on the bonnet of his car.",
+         "cue": "Et avec ce produit, vous réduisez les émissions de moitié !",
+         "prompt": "That's interesting. But ask if it costs more.",
+         "fr": "C'est intéressant. Mais ça coûte plus cher ?",
+         "also": [
+          "C'est intéressant, mais ça coûte plus cher ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "It's the end of the day. The last of the crew's rinsing her boots.",
+         "cue": "Voilà, c'est fini. Vous êtes content ?",
+         "prompt": "Yes! That's good work. Thank them for their help.",
+         "fr": "Oui ! C'est du bon travail. Merci de votre aide.",
+         "cheer": "Now, that's how you finish a course.",
+         "also": [
+          "Oui, c'est du bon travail. Merci pour votre aide."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, one last time. Boots on, jacket on, six degrees, and no lorry. This is your job, and you know what you're talking about. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well. That's the end of A two. You started this course by asking for two croissants, and you've just run a building site in French. Two rules to finish. One: with things, it's",
+        {
+         "fr": "moins de"
+        },
+        "and",
+        {
+         "fr": "plus de"
+        },
+        "And two:",
+        {
+         "fr": "il faut"
+        },
+        "for what has to be done, and",
+        {
+         "fr": "il ne faut pas"
+        },
+        "for what mustn't. That's good work.",
+        {
+         "fr": "C'est du bon travail"
+        }
+       ]
       }
      ]
     }
@@ -31311,6 +31881,59 @@
      "why": "After besoin, just de."
     }
    ]
+  },
+  {
+   "id": "less-of",
+   "unit": "A2.5",
+   "title": "Less, more, as much: moins de, plus de",
+   "text": "With things, add de: moins de ciment, plus de temps, autant de travail.",
+   "ex": [
+    [
+     "moins de ciment",
+     "less cement"
+    ],
+    [
+     "plus de temps",
+     "more time"
+    ],
+    [
+     "autant de travail",
+     "as much work"
+    ]
+   ],
+   "watch": "With describing words there's no de: moins cher, plus lent.",
+   "quick": [
+    {
+     "q": "On utilise moins ___ ciment.",
+     "en": "We use less cement.",
+     "opts": [
+      "de",
+      "du",
+      "que"
+     ],
+     "why": "With a thing, moins de."
+    },
+    {
+     "q": "Ça coûte moins ___ .",
+     "en": "It costs less.",
+     "opts": [
+      "cher",
+      "de cher",
+      "du cher"
+     ],
+     "why": "With a describing word, no de."
+    },
+    {
+     "q": "Il faut plus ___ temps.",
+     "en": "We need more time.",
+     "opts": [
+      "de",
+      "du",
+      "que"
+     ],
+     "why": "With a thing, plus de."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -31547,7 +32170,7 @@
    "lieu": "place",
    "ciment": "cement",
    "métier": "trade",
-   "essai": "try",
+   "essai": "test",
    "arbitre": "referee",
    "joueur": "player",
    "maillot": "shirt",
@@ -31558,7 +32181,12 @@
    "chemin": "path",
    "oignon": "onion",
    "ail": "garlic",
-   "poivre": "pepper"
+   "poivre": "pepper",
+   "acier": "steel",
+   "fournisseur": "supplier",
+   "grutier": "crane driver",
+   "laitier": "slag",
+   "dessin": "drawing"
   },
   "f": {
    "baguette": "baguette",
@@ -31759,7 +32387,13 @@
    "cuillère": "spoon",
    "sauce": "sauce",
    "carotte": "carrot",
-   "farine": "flour"
+   "farine": "flour",
+   "grue": "crane",
+   "pelleteuse": "digger",
+   "dalle": "slab",
+   "température": "temperature",
+   "résistance": "strength",
+   "livraison": "delivery"
   }
  }
 }
