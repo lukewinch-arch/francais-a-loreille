@@ -36,7 +36,8 @@
    "café": "cafe",
    "Ardèche": "Ardesh",
    "Besançon": "Bezzonson",
-   "Arles": "Arl"
+   "Arles": "Arl",
+   "Creuse": "Cruhz"
   }
  },
  "levels": [
@@ -8765,8 +8766,517 @@
        ]
       },
       {
+       "id": "a14-5",
+       "fr": "Demander de l'aide",
        "en": "Asking for help",
-       "planned": true
+       "place": "the Creuse",
+       "scene": "It's ten at night in a tiny village in the Creuse, it's raining, and you can't get into your holiday cottage.",
+       "story": [
+        "You've got the key. You've got the right house. You've turned the key left, you've turned it right, and the door won't move. So you've knocked on the neighbour's window. She's come out in her dressing gown, with a torch. Listen for the word she reads out at the end. It'll explain everything."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonsoir madame. Vous pouvez m'aider ? J'ai un problème.",
+         "Good evening. Can you help me? I have a problem."
+        ],
+        [
+         "them",
+         "Oui, qu'est-ce qui se passe ?",
+         "Yes, what's going on?"
+        ],
+        [
+         "you",
+         "La porte ne s'ouvre pas.",
+         "The door won't open."
+        ],
+        [
+         "them",
+         "Vous avez la clé ?",
+         "Do you have the key?"
+        ],
+        [
+         "you",
+         "Oui, mais ça ne marche pas.",
+         "Yes, but it doesn't work."
+        ],
+        [
+         "them",
+         "Attendez. Vous avez lu le petit mot, là ?",
+         "Wait. Have you read the little note, there?"
+        ],
+        [
+         "you",
+         "« Tirez ». Qu'est-ce que ça veut dire ?",
+         "\"Tirez\". What does that mean?"
+        ],
+        [
+         "them",
+         "Ça veut dire : comme ça !",
+         "It means: like this!"
+        ],
+        [
+         "you",
+         "Oh ! C'est bon, ça marche !",
+         "Oh! It's fine, it works!"
+        ],
+        [
+         "them",
+         "Voilà. Bonne nuit, monsieur.",
+         "There we are. Good night."
+        ],
+        [
+         "you",
+         "Merci de votre aide. Je suis désolé !",
+         "Thanks for your help. I'm sorry!"
+        ]
+       ],
+       "opening": [
+        "It said pull. You'd been pushing it for half an hour. By the end of this lesson, you'll be able to ask for help, explain what's wrong, and find out what a word means before you break the door down. It's raining, so let's be quick. Knock on the window."
+       ],
+       "items": [
+        {
+         "id": "a14-5a",
+         "fr": "Vous pouvez m'aider ?",
+         "en": "Can you help me?",
+         "build": [
+          "m'aider ?",
+          "pouvez m'aider ?"
+         ],
+         "intro": "There's a light on. Good. Can you help me?",
+         "note": [
+          "Listen for the me. It's in front of the verb, just like",
+          {
+           "fr": "m'appeler"
+          }
+         ],
+         "rule": "can",
+         "ask": "Ask if she can help you.",
+         "prompts": [
+          "She's at the window. Ask if she can help you.",
+          null,
+          "How do you ask, politely: can you help me?",
+          "You've got a pushchair, two bags, and a flight of stairs. Ask someone to help you."
+         ]
+        },
+        {
+         "id": "a14-5b",
+         "fr": "J'ai un problème.",
+         "en": "I have a problem.",
+         "build": [
+          "un problème"
+         ],
+         "intro": "She needs to know that you're not selling anything. I have a problem.",
+         "note": [
+          "It ends in an E, but it's masculine.",
+          {
+           "fr": "Un problème"
+          },
+          "It's one of the famous exceptions."
+         ],
+         "rule": "e-ending",
+         "ask": "Tell her you have a problem.",
+         "prompts": [
+          "Break the news. You have a problem.",
+          null,
+          "How do you say: I have a problem?",
+          "You're at reception, and there's water coming through the ceiling. Start gently. You have a problem."
+         ]
+        },
+        {
+         "id": "a14-5c",
+         "fr": "Je ne trouve pas ma clé.",
+         "en": "I can't find my key.",
+         "build": [
+          "ma clé",
+          "ne trouve pas ma clé"
+         ],
+         "intro": "For a moment there, you'd lost it. It was in your other pocket. I can't find my key.",
+         "note": [
+          "There's no can't here. In French, you just say: I don't find my key."
+         ],
+         "rule": "not",
+         "ask": "Tell her you can't find your key.",
+         "prompts": [
+          "You've checked every pocket. You can't find your key.",
+          null,
+          "How do you say: I can't find my key?",
+          "Everyone's waiting by the car in the rain. Admit it. You can't find your key."
+         ]
+        },
+        {
+         "id": "a14-5d",
+         "fr": "La porte ne s'ouvre pas.",
+         "en": "The door won't open.",
+         "build": [
+          "ne s'ouvre pas"
+         ],
+         "intro": "Right, you've found the key. That's not the problem any more. The door won't open.",
+         "note": [
+          "Doors have their own little mirror word. The door doesn't open itself.",
+          {
+           "fr": "Ne s'ouvre pas"
+          }
+         ],
+         "rule": "not",
+         "ask": "Tell her the door won't open.",
+         "prompts": [
+          "Explain what's wrong. The door won't open.",
+          null,
+          "How do you say: the door won't open?",
+          "You're on a train, it's your station, and you're pressing the button. The door won't open."
+         ]
+        },
+        {
+         "id": "a14-5e",
+         "fr": "Ça ne marche pas.",
+         "en": "It doesn't work.",
+         "build": [
+          "marche pas",
+          "ne marche pas"
+         ],
+         "intro": "And here's the most useful complaint in the language. It works for keys, phones, showers, and coffee machines. It doesn't work.",
+         "note": [
+          {
+           "fr": "Marcher"
+          },
+          "is to walk, and it's also to work. So your phone isn't walking. People drop the",
+          {
+           "fr": "ne"
+          },
+          "and just say",
+          {
+           "fr": "ça marche pas"
+          }
+         ],
+         "rule": "not",
+         "ask": "Tell her it doesn't work.",
+         "prompts": [
+          "You're turning the key. Nothing. It doesn't work.",
+          null,
+          "How do you say: it doesn't work?",
+          "You've put two euros in the machine, and there's no coffee. It doesn't work."
+         ]
+        },
+        {
+         "id": "a14-5f",
+         "fr": "Qu'est-ce que ça veut dire ?",
+         "en": "What does that mean?",
+         "build": [
+          "ça veut dire ?",
+          "que ça veut dire ?"
+         ],
+         "intro": "Then she shines her torch on a small sign. It's got one word on it. What does that mean?",
+         "note": [
+          "Word for word: what does it want to say? Which is rather charming, for a door."
+         ],
+         "rule": "ask-what",
+         "ask": "Ask what that means.",
+         "prompts": [
+          "There's a word you don't know. Ask what it means.",
+          null,
+          "How do you ask: what does that mean?",
+          "There's a red sign on the beach, with a lot of exclamation marks. Ask what it means."
+         ]
+        },
+        {
+         "id": "a14-5g",
+         "fr": "Comment on dit ça en français ?",
+         "en": "How do you say that in French?",
+         "build": [
+          "en français ?",
+          "on dit ça en français ?"
+         ],
+         "intro": "You'd like to say pull, so that you know it next time. How do you say that in French?",
+         "note": [
+          {
+           "fr": "On"
+          },
+          "again. How does one say that? Point at anything, and use this. People love being asked."
+         ],
+         "ask": "Ask how you say that in French.",
+         "prompts": [
+          "Point at the handle. Ask how you say that in French.",
+          null,
+          "How do you ask: how do you say that in French?",
+          "You're in a hardware shop, holding up a drawing pin. Ask how you say that in French."
+         ],
+         "orders": [
+          "on dit ça comment en français"
+         ]
+        },
+        {
+         "id": "a14-5h",
+         "fr": "Ça s'écrit comment ?",
+         "en": "How's that spelled?",
+         "build": [
+          "s'écrit comment ?"
+         ],
+         "intro": "She tells you the word. You're keen now. You've got your phone out to write it down. How's that spelled?",
+         "note": [
+          {
+           "fr": "Écrire"
+          },
+          "is to write. How does it write itself? It's handy for names and street names, too."
+         ],
+         "ask": "Ask how that's spelled.",
+         "prompts": [
+          "Get it right. Ask how that's spelled.",
+          null,
+          "How do you ask: how's that spelled?",
+          "Someone's giving you a street name over the phone, and it sounds like a sneeze. Ask how it's spelled."
+         ],
+         "orders": [
+          "comment ça s'écrit"
+         ]
+        },
+        {
+         "id": "a14-5i",
+         "fr": "C'est bon, ça marche !",
+         "en": "It's fine, it works!",
+         "build": [
+          "ça marche !"
+         ],
+         "intro": "One small pull, and you're in. It's fine, it works!",
+         "note": [
+          {
+           "fr": "C'est bon"
+          },
+          "was for cheese. It's also for: that's sorted. And",
+          {
+           "fr": "ça marche"
+          },
+          "on its own means okay, or that works for me."
+         ],
+         "prompts": [
+          "The door's open! Tell her: it's fine, it works!",
+          "Say it: it's fine, it works!",
+          "How do you say: it's fine, it works?",
+          "The wifi's come back after an hour. Shout it up the stairs: it's fine, it works!"
+         ],
+         "orders": [
+          "ça marche c'est bon"
+         ]
+        },
+        {
+         "id": "a14-5j",
+         "fr": "Merci de votre aide.",
+         "en": "Thanks for your help.",
+         "build": [
+          "de votre aide",
+          "votre aide"
+         ],
+         "intro": "She's standing in the rain in her slippers. Say something nice. Thanks for your help.",
+         "note": [
+          "It's",
+          {
+           "fr": "merci de"
+          },
+          "here, or",
+          {
+           "fr": "merci pour"
+          },
+          "You'll hear both, and nobody minds."
+         ],
+         "ask": "Thank her for her help.",
+         "prompts": [
+          "She's going back in. Thank her for her help.",
+          null,
+          "How do you say: thanks for your help?",
+          "Two farmers have just pulled your car out of a ditch. Thanks for your help."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "ask-what",
+         "before": "a14-5g",
+         "say": [
+          "That question looks like a mouthful, but there's a trick to it.",
+          {
+           "fr": "Qu'est-ce que"
+          },
+          "just means what. You stick it on the front of an ordinary sentence, and you don't move anything else.",
+          {
+           "fr": "Vous cherchez"
+          },
+          "you're looking for.",
+          {
+           "fr": "Qu'est-ce que vous cherchez ?"
+          },
+          "What are you looking for? It's the same idea as",
+          {
+           "fr": "est-ce que"
+          },
+          "with a what on the front."
+         ],
+         "tries": [
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "vous faites"
+            },
+            "you do. Ask: what are you doing?"
+           ],
+           "fr": "Qu'est-ce que vous faites ?"
+          },
+          {
+           "en": [
+            "And with a friend:",
+            {
+             "fr": "tu veux"
+            },
+            "you want. Ask: what do you want?"
+           ],
+           "fr": "Qu'est-ce que tu veux ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check.",
+           {
+            "fr": "Vous mangez"
+           },
+           "you're eating. Put what on the front, and ask: what are you eating?"
+          ],
+          "fr": "Qu'est-ce que vous mangez ?"
+         }
+        },
+        {
+         "id": "not",
+         "before": "a14-5i",
+         "say": [
+          "You've had three sentences with not in them tonight, so you deserve a bit of practice. It's the bread round the sandwich:",
+          {
+           "fr": "ne"
+          },
+          "verb,",
+          {
+           "fr": "pas"
+          },
+          "And there's a bonus. In French, I can't see, and I can't hear, are often just: I don't see, I don't hear."
+         ],
+         "tries": [
+          {
+           "en": [
+            "I see is",
+            {
+             "fr": "je vois"
+            },
+            "Now you're looking for the keyhole. Say: I can't see."
+           ],
+           "fr": "Je ne vois pas."
+          },
+          {
+           "en": [
+            "I hear is",
+            {
+             "fr": "j'entends"
+            },
+            "The first half of not will join on. Say: I can't hear."
+           ],
+           "fr": "Je n'entends pas."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check.",
+           {
+            "fr": "La lumière marche"
+           },
+           "the light works. Say: the light doesn't work."
+          ],
+          "fr": "La lumière ne marche pas."
+         }
+        }
+       ],
+       "bridges": {
+        "a14-5f": [
+         "She's having a think. Now she's pointing at something."
+        ],
+        "a14-5j": [
+         "And you'd better let her go back to bed."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "The hotel receptionist sees you emptying your bag on to the floor.",
+         "cue": "Tout va bien, monsieur ?",
+         "prompt": "You have a problem. You can't find your key.",
+         "fr": "J'ai un problème. Je ne trouve pas ma clé.",
+         "also": [
+          "Non, j'ai un problème. Je ne trouve pas ma clé."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "You're in the toilet on a train, and someone's knocking.",
+         "cue": "Vous sortez, oui ou non ?",
+         "prompt": "The door won't open! Ask if she can help you.",
+         "fr": "La porte ne s'ouvre pas ! Vous pouvez m'aider ?",
+         "cheer": "Always worth asking the person who's shouting at you.",
+         "also": [
+          "La porte ne s'ouvre pas. Vous pouvez m'aider, s'il vous plaît ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "There's a loudspeaker on the platform. Everyone groans.",
+         "cue": "En raison d'un mouvement social, le trafic est fortement perturbé.",
+         "prompt": "Turn to the woman next to you. Excuse me, what does that mean?",
+         "fr": "Excusez-moi, qu'est-ce que ça veut dire ?",
+         "also": [
+          "Pardon, qu'est-ce que ça veut dire ?",
+          "Pardon madame, qu'est-ce que ça veut dire ?",
+          "Qu'est-ce que ça veut dire ?"
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "Your friend holds up a strange green vegetable.",
+         "cue": "Tiens, tu connais ça ?",
+         "prompt": "No. Ask how you say that in French. And how it's spelled.",
+         "fr": "Non. Comment on dit ça en français ? Ça s'écrit comment ?",
+         "also": [
+          "Non, comment on dit ça en français ? Et ça s'écrit comment ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The woman at the campsite's been lying under your car for twenty minutes.",
+         "cue": "Essayez, maintenant !",
+         "prompt": "It's fine, it works! Thank her for her help.",
+         "fr": "C'est bon, ça marche ! Merci de votre aide.",
+         "cheer": "And you got home before the rain.",
+         "also": [
+          "Ça marche ! Merci de votre aide.",
+          "C'est bon, ça marche ! Merci pour votre aide."
+         ]
+        }
+       ],
+       "roleplay": [
+        "One more time. It's dark, it's wet, and you've still got the key. Try to look surprised when it opens. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. That's the end of this unit. You can order, shop, find your way, and ask for help when it all goes wrong. Two rules from tonight. One:",
+        {
+         "fr": "qu'est-ce que"
+        },
+        "goes on the front, and nothing else moves. And two:",
+        {
+         "fr": "ne"
+        },
+        "and",
+        {
+         "fr": "pas"
+        },
+        "go either side of the verb. And if a door won't open, look for",
+        {
+         "fr": "tirez"
+        }
+       ]
       }
      ]
     },
@@ -11918,6 +12428,59 @@
    ]
   },
   {
+   "id": "ask-what",
+   "unit": "A1.4",
+   "title": "What: qu'est-ce que",
+   "text": "Put qu'est-ce que in front of an ordinary sentence. Qu'est-ce que vous faites ?",
+   "ex": [
+    [
+     "Qu'est-ce que vous cherchez ?",
+     "What are you looking for?"
+    ],
+    [
+     "Qu'est-ce que ça veut dire ?",
+     "What does that mean?"
+    ],
+    [
+     "Qu'est-ce que c'est ?",
+     "What is it?"
+    ]
+   ],
+   "watch": "What's this called and how do you say take comment, not qu'est-ce que.",
+   "quick": [
+    {
+     "q": "___ vous cherchez ?",
+     "en": "What are you looking for?",
+     "opts": [
+      "Qu'est-ce que",
+      "Est-ce que",
+      "Où"
+     ],
+     "why": "Qu'est-ce que asks what."
+    },
+    {
+     "q": "___ on dit ça en français ?",
+     "en": "How do you say that in French?",
+     "opts": [
+      "Comment",
+      "Qu'est-ce que",
+      "Où"
+     ],
+     "why": "How is comment."
+    },
+    {
+     "q": "___ tu veux ?",
+     "en": "What do you want?",
+     "opts": [
+      "Qu'est-ce que",
+      "Comment",
+      "Est-ce que"
+     ],
+     "why": "Then the ordinary sentence: tu veux."
+    }
+   ]
+  },
+  {
    "id": "must",
    "unit": "A1.5",
    "title": "Must + the whole verb",
@@ -12196,7 +12759,10 @@
    "médecin": "doctor",
    "coiffeur": "hairdresser",
    "aéroport": "airport",
-   "bureau": "office"
+   "bureau": "office",
+   "voisin": "neighbour",
+   "mot": "word",
+   "nom": "name"
   },
   "f": {
    "baguette": "baguette",
@@ -12288,7 +12854,10 @@
    "île": "island",
    "toilette": "toilets",
    "exposition": "exhibition",
-   "glace": "ice cream"
+   "glace": "ice cream",
+   "aide": "help",
+   "voisine": "neighbour",
+   "lumière": "light"
   }
  }
 }
