@@ -39,7 +39,8 @@
    "Arles": "Arl",
    "Creuse": "Cruhz",
    "Rennes": "Ren",
-   "Mathilde": "Mateeld"
+   "Mathilde": "Mateeld",
+   "Morvan": "Morvon"
   }
  },
  "levels": [
@@ -10360,8 +10361,554 @@
        ]
       },
       {
+       "id": "a15-3",
+       "fr": "Les questions",
        "en": "Question words",
-       "planned": true
+       "place": "the Morvan",
+       "scene": "It's the summer fair in a village in the Morvan. A journalist from the local paper, Sophie, has just heard your accent.",
+       "story": [
+        "It's a very small village, and it's a very quiet week for news. There was going to be a story about a missing goat, but they've found the goat. So when Sophie hears an Englishman ordering a sausage, she's got her notebook out before you've paid. By Thursday, you'll be on the front page. Listen for the question that she really wants to ask."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! C'est pour le journal. Comment vous vous appelez ?",
+         "Hello! It's for the newspaper. What's your name?"
+        ],
+        [
+         "you",
+         "Luke. Mais... pourquoi moi ?",
+         "Luke. But... why me?"
+        ],
+        [
+         "them",
+         "Vous êtes anglais ! Pourquoi vous êtes ici ?",
+         "You're English! Why are you here?"
+        ],
+        [
+         "you",
+         "Parce que j'aime la région.",
+         "Because I like the area."
+        ],
+        [
+         "them",
+         "Vous venez souvent ? Vous partez quand ?",
+         "Do you come often? When are you leaving?"
+        ],
+        [
+         "you",
+         "Je pars samedi.",
+         "I'm leaving on Saturday."
+        ],
+        [
+         "them",
+         "Quel est votre plat préféré ?",
+         "What's your favourite dish?"
+        ],
+        [
+         "you",
+         "Euh... la saucisse ! Et lui, qui est-ce ?",
+         "Er... sausage! And him, who's that?"
+        ],
+        [
+         "them",
+         "C'est le maire. Dernière question...",
+         "That's the mayor. Last question..."
+        ],
+        [
+         "you",
+         "Oui ?",
+         "Yes?"
+        ],
+        [
+         "them",
+         "La chèvre, c'était vous ?",
+         "The goat, was that you?"
+        ]
+       ],
+       "opening": [
+        "You've never met the goat. But it won't look good in print. By the end of this lesson, you'll be able to answer questions, and better still, you'll be able to ask them. Sophie's pen is ready, so let's take them one at a time."
+       ],
+       "items": [
+        {
+         "id": "a15-3a",
+         "fr": "Comment vous vous appelez ?",
+         "en": "What's your name?",
+         "build": [
+          "vous appelez ?",
+          "vous vous appelez ?"
+         ],
+         "intro": "She starts with the easy one. What's your name?",
+         "note": [
+          "How do you call yourself? And yes, it's two in a row again.",
+          {
+           "fr": "Vous vous"
+          },
+          "Say it twice and don't stop to think."
+         ],
+         "rule": "me-verbs",
+         "ask": "Ask Sophie what her name is.",
+         "prompts": [
+          "You didn't catch hers. Ask Sophie her name.",
+          null,
+          "How do you ask, politely: what's your name?",
+          "A man you've met six times is waving at you. It's time to be honest. Ask his name."
+         ],
+         "orders": [
+          "vous vous appelez comment"
+         ]
+        },
+        {
+         "id": "a15-3b",
+         "fr": "Pourquoi vous êtes ici ?",
+         "en": "Why are you here?",
+         "build": [
+          "vous êtes ici ?",
+          "êtes ici ?"
+         ],
+         "intro": "She's got your name. Now for the big one. Why are you here?",
+         "note": [
+          {
+           "fr": "Pourquoi"
+          },
+          "is for what, all in one word. This is the one question word that likes to go first."
+         ],
+         "rule": "question-words",
+         "ask": "Ask someone why they're here.",
+         "prompts": [
+          "There's a man in a suit, eating candyfloss. Ask him why he's here.",
+          null,
+          "How do you ask, politely: why are you here?",
+          "It's a conference on cement, and you're sitting next to a violinist. Ask why she's here."
+         ],
+         "orders": [
+          "vous êtes ici pourquoi",
+          "pourquoi êtes vous ici"
+         ]
+        },
+        {
+         "id": "a15-3c",
+         "fr": "Parce que j'aime la région.",
+         "en": "Because I like the area.",
+         "build": [
+          "la région",
+          "j'aime la région",
+          "que j'aime la région"
+         ],
+         "intro": "And there's your answer. It has the advantage of being true. Because I like the area.",
+         "note": [
+          {
+           "fr": "Pourquoi"
+          },
+          "asks, and",
+          {
+           "fr": "parce que"
+          },
+          "answers. They don't look related, so you just have to learn them as a pair."
+         ],
+         "rule": "like-verb",
+         "ask": "Tell her why. Because you like the area.",
+         "prompts": [
+          "Why the Morvan? Because you like the area.",
+          null,
+          "How do you say: because I like the area?",
+          "Your boss wants to know why you've booked the same village again. Because you like the area."
+         ]
+        },
+        {
+         "id": "a15-3d",
+         "fr": "Vous venez souvent ici ?",
+         "en": "Do you come here often?",
+         "build": [
+          "souvent ici ?",
+          "venez souvent ici ?"
+         ],
+         "intro": "Here's a line that's been used at fairs since the Middle Ages. Do you come here often?",
+         "note": [
+          {
+           "fr": "Venez"
+          },
+          "is from",
+          {
+           "fr": "venir"
+          },
+          "You heard",
+          {
+           "fr": "je viens"
+          },
+          "at the campsite. It's the same verb."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if she comes here often.",
+         "prompts": [
+          "Make some conversation. Ask Sophie if she comes here often.",
+          null,
+          "How do you ask, politely: do you come here often?",
+          "You keep seeing the same runner on the same hill. Ask if he comes here often."
+         ]
+        },
+        {
+         "id": "a15-3e",
+         "fr": "Vous partez quand ?",
+         "en": "When are you leaving?",
+         "build": [
+          "partez quand ?"
+         ],
+         "intro": "She needs to know if there's time for a photo. When are you leaving?",
+         "note": [
+          {
+           "fr": "Quand"
+          },
+          "is when. In everyday French, you just stick it on the end."
+         ],
+         "rule": "question-words",
+         "ask": "Ask when they're leaving.",
+         "prompts": [
+          "Ask Sophie when she's leaving.",
+          null,
+          "How do you ask, politely: when are you leaving?",
+          "Your guests have been on the sofa since Tuesday. Smile, and ask when they're leaving."
+         ],
+         "orders": [
+          "quand vous partez",
+          "quand partez vous"
+         ]
+        },
+        {
+         "id": "a15-3f",
+         "fr": "Qui est-ce ?",
+         "en": "Who's that?",
+         "build": [
+          "est-ce ?"
+         ],
+         "intro": "Now you've got a question of your own. There's a man in a sash, and he's coming this way. Who's that?",
+         "note": [
+          {
+           "fr": "Qui"
+          },
+          "is who. You had it in",
+          {
+           "fr": "c'est moi qui paie"
+          },
+          "In fast French, you'll also hear",
+          {
+           "fr": "c'est qui ?"
+          }
+         ],
+         "ask": "Ask who that is.",
+         "prompts": [
+          "Who's the man in the sash? Ask Sophie.",
+          null,
+          "How do you ask: who's that?",
+          "Someone in the photo has your nose. Ask who that is."
+         ],
+         "decoys": [
+          [
+           "que",
+           "Que is what. Who is qui."
+          ]
+         ]
+        },
+        {
+         "id": "a15-3g",
+         "fr": "Quel est votre plat préféré ?",
+         "en": "What's your favourite dish?",
+         "build": [
+          "plat préféré ?",
+          "votre plat préféré ?"
+         ],
+         "intro": "Sophie's readers need to know this. What's your favourite dish?",
+         "note": [
+          {
+           "fr": "Quel"
+          },
+          "is which, or what. Swap the last bit, and you can ask about anything: a film, a town, a cheese."
+         ],
+         "rule": "which",
+         "ask": "Ask what her favourite dish is.",
+         "prompts": [
+          "Turn the tables. What's her favourite dish?",
+          null,
+          "How do you ask, politely: what's your favourite dish?",
+          "You're cooking for a French friend's mother. Ask what her favourite dish is."
+         ]
+        },
+        {
+         "id": "a15-3h",
+         "fr": "Où sont les toilettes ?",
+         "en": "Where are the toilets?",
+         "build": [
+          "les toilettes ?",
+          "sont les toilettes ?"
+         ],
+         "intro": "It was a big sausage, and there was some cider. Where are the toilets?",
+         "note": [
+          {
+           "fr": "Où est"
+          },
+          "for one thing,",
+          {
+           "fr": "où sont"
+          },
+          "for more. And you know that the toilets are always more than one."
+         ],
+         "ask": "Ask where the toilets are.",
+         "prompts": [
+          "Urgent. Ask Sophie where the toilets are.",
+          null,
+          "How do you ask: where are the toilets?",
+          "You've been in the car for four hours. Run into the services, and ask where the toilets are."
+         ],
+         "orders": [
+          "les toilettes sont où"
+         ]
+        },
+        {
+         "id": "a15-3i",
+         "fr": "Vous êtes combien ?",
+         "en": "How many of you are there?",
+         "build": [
+          "êtes combien ?"
+         ],
+         "intro": "The sausage man wants to know how many to put on. How many of you are there?",
+         "note": [
+          "You are how many? You'll hear it at the door of every restaurant.",
+          {
+           "fr": "On est quatre"
+          },
+          "there are four of us."
+         ],
+         "rule": "question-words",
+         "ask": "Ask how many of them there are.",
+         "prompts": [
+          "A whole coach party's just arrived. Ask how many of them there are.",
+          null,
+          "How do you ask: how many of you are there?",
+          "Friends are coming round for supper, and the list keeps getting longer. Ask how many of them there are."
+         ],
+         "orders": [
+          "combien vous êtes",
+          "combien êtes vous"
+         ]
+        },
+        {
+         "id": "a15-3j",
+         "fr": "Je ne sais pas.",
+         "en": "I don't know.",
+         "build": [
+          "sais pas",
+          "ne sais pas"
+         ],
+         "intro": "And for goats, and anything else you'd rather not discuss. I don't know.",
+         "note": [
+          "When French people say this fast, there's hardly anything left. It's something like",
+          {
+           "fr": "chais pas"
+          },
+          "But say it properly, and you'll be fine."
+         ],
+         "rule": "not",
+         "ask": "Tell her you don't know.",
+         "prompts": [
+          "Whose goat is it? You don't know.",
+          null,
+          "How do you say: I don't know?",
+          "Your car's making a noise, and the mechanic's asking since when. You don't know."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "question-words",
+         "before": "a15-3g",
+         "say": [
+          "Here's the easiest way to ask a question in French. Say a normal sentence, then drop the question word on the end.",
+          {
+           "fr": "Vous partez quand ?"
+          },
+          "You're leaving when?",
+          {
+           "fr": "Vous habitez où ?"
+          },
+          "You live where? So",
+          {
+           "fr": "où"
+          },
+          {
+           "fr": "quand"
+          },
+          {
+           "fr": "comment"
+          },
+          "and",
+          {
+           "fr": "combien"
+          },
+          "can all go last. Only",
+          {
+           "fr": "pourquoi"
+          },
+          "prefers to go first."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To arrive is",
+            {
+             "fr": "arriver"
+            },
+            "Ask politely: when are you arriving?"
+           ],
+           "fr": "Vous arrivez quand ?"
+          },
+          {
+           "en": [
+            "To go home is",
+            {
+             "fr": "rentrer"
+            },
+            "How is",
+            {
+             "fr": "comment"
+            },
+            "Ask politely: how are you getting home?"
+           ],
+           "fr": "Vous rentrez comment ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To eat is",
+           {
+            "fr": "manger"
+           },
+           "Ask a friend: where are you eating?"
+          ],
+          "fr": "Tu manges où ?"
+         }
+        },
+        {
+         "id": "which",
+         "before": "a15-3i",
+         "say": [
+          "Now,",
+          {
+           "fr": "quel"
+          },
+          "It means which, but we often say what. What time, what day, what's your favourite dish. If you're asking someone to pick one, that's your word. It gets a different spelling for feminine words, but it sounds the same, so when you're talking, you can't get it wrong."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Film is",
+            {
+             "fr": "le film"
+            },
+            "Ask politely: what's your favourite film?"
+           ],
+           "fr": "Quel est votre film préféré ?"
+          },
+          {
+           "en": [
+            "Which town? That's",
+            {
+             "fr": "la ville"
+            },
+            "Just the two words."
+           ],
+           "fr": "Quelle ville ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Team is",
+           {
+            "fr": "l'équipe"
+           },
+           "Ask politely: what's your favourite team?"
+          ],
+          "fr": "Quelle est votre équipe préférée ?"
+         }
+        }
+       ],
+       "bridges": {
+        "a15-3f": [
+         "You're getting the hang of this. Your turn to be the journalist."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "A waitress is taking names for the queue. It's very loud.",
+         "cue": "Votre nom, monsieur ?",
+         "prompt": "Tell her you're Luke. Then ask what her name is.",
+         "fr": "Moi, c'est Luke. Comment vous vous appelez ?",
+         "also": [
+          "C'est Luke. Comment vous vous appelez ?",
+          "Moi, c'est Luke. Et vous, comment vous vous appelez ?"
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "The woman at the campsite shop recognises you.",
+         "cue": "Ah, encore vous ! Vous adorez le Morvan, non ?",
+         "prompt": "Yes, because you like the area. Ask if she comes here often.",
+         "fr": "Oui, parce que j'aime la région. Vous venez souvent ici ?",
+         "cheer": "She lives here. But it was a nice thought.",
+         "also": [
+          "Oui ! Parce que j'aime la région. Vous venez souvent ici ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Three cyclists are looking at your guest house.",
+         "cue": "Il y a encore de la place, ici ?",
+         "prompt": "You don't know. Ask how many of them there are.",
+         "fr": "Je ne sais pas. Vous êtes combien ?",
+         "also": [
+          "Je ne sais pas, vous êtes combien ?"
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "A tall man's just walked past, and everybody's gone quiet.",
+         "cue": "Chut ! C'est lui !",
+         "prompt": "Ask who that is. And why he's here.",
+         "fr": "Qui est-ce ? Pourquoi il est ici ?",
+         "also": [
+          "C'est qui ? Pourquoi il est ici ?",
+          "Qui est-ce ? Et pourquoi il est ici ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "You've sat down at a long table, next to a very serious chef.",
+         "cue": "Alors, vous mangez quoi, en Angleterre ?",
+         "prompt": "That's a trap. Ask her what her favourite dish is.",
+         "fr": "Quel est votre plat préféré ?",
+         "cheer": "Beautifully dodged. She'll talk for an hour.",
+         "also": [
+          "Et vous, quel est votre plat préféré ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to the fair, then. You've got a sausage in one hand, and Sophie's got her pen out. Deny everything. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. You'll be on page one, just under the goat. Two rules to file away. One: question words can go last.",
+        {
+         "fr": "Vous partez quand ?"
+        },
+        "Only",
+        {
+         "fr": "pourquoi"
+        },
+        "likes to go first. And two: when you're asking someone to pick one, say",
+        {
+         "fr": "quel"
+        }
+       ]
       },
       {
        "en": "What I'm going to do",
@@ -13702,6 +14249,102 @@
    ]
   },
   {
+   "id": "question-words",
+   "unit": "A1.5",
+   "title": "Question words can go last",
+   "text": "Vous partez quand ? In speech, put the word at the end and don't move anything.",
+   "ex": [
+    [
+     "vous partez quand ?",
+     "when are you leaving?"
+    ],
+    [
+     "vous habitez où ?",
+     "where do you live?"
+    ],
+    [
+     "pourquoi vous riez ?",
+     "why are you laughing?"
+    ]
+   ],
+   "watch": "Pourquoi goes first: pourquoi vous partez ? With est-ce que, any of them can go first.",
+   "quick": [
+    {
+     "q": "Vous arrivez ___ ?",
+     "en": "When do you arrive?",
+     "opts": [
+      "quand",
+      "où",
+      "comment"
+     ],
+     "why": "Quand is when."
+    },
+    {
+     "q": "Vous rentrez ___ ?",
+     "en": "How are you getting home?",
+     "opts": [
+      "comment",
+      "quand",
+      "combien"
+     ],
+     "why": "Comment is how."
+    },
+    {
+     "q": "___ vous courez ?",
+     "en": "Why do you run?",
+     "opts": [
+      "Pourquoi",
+      "Parce que",
+      "Comment"
+     ],
+     "why": "Pourquoi asks, parce que answers."
+    }
+   ]
+  },
+  {
+   "id": "which",
+   "unit": "A1.5",
+   "title": "What's your favourite...? quel",
+   "text": "Quel matches the thing: quel plat, quelle ville. They all sound the same.",
+   "ex": [
+    [
+     "quel plat ?",
+     "which dish?"
+    ],
+    [
+     "quelle ville ?",
+     "which town?"
+    ],
+    [
+     "quel est votre nom ?",
+     "what's your name?"
+    ]
+   ],
+   "watch": "Use quel for picking one: what name, what time, what day.",
+   "quick": [
+    {
+     "q": "___ est votre plat préféré ?",
+     "en": "What's your favourite dish?",
+     "opts": [
+      "Quel",
+      "Quelle",
+      "Qu'est-ce que"
+     ],
+     "why": "Plat is masculine: quel."
+    },
+    {
+     "q": "___ est votre ville préférée ?",
+     "en": "What's your favourite town?",
+     "opts": [
+      "Quelle",
+      "Quel",
+      "Comment"
+     ],
+     "why": "Ville is feminine: quelle."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -13902,7 +14545,11 @@
    "chantier": "building site",
    "gant": "glove",
    "pantalon": "trousers",
-   "ascenseur": "lift"
+   "ascenseur": "lift",
+   "accent": "accent",
+   "journal": "newspaper",
+   "film": "film",
+   "orchestre": "band"
   },
   "f": {
    "baguette": "baguette",
@@ -14002,7 +14649,11 @@
    "leçon": "lesson",
    "botte": "boot",
    "sécurité": "safety",
-   "signature": "signature"
+   "signature": "signature",
+   "région": "area",
+   "raison": "reason",
+   "équipe": "team",
+   "danse": "dance"
   }
  }
 }
