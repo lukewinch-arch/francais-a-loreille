@@ -52,7 +52,9 @@
    "pelota": "pell-ota",
    "Biarritz": "Beeritz",
    "Maïté": "My-tay",
-   "Montpellier": "Mom-pellyay"
+   "Montpellier": "Mom-pellyay",
+   "éclair": "ay-clair",
+   "éclairs": "ay-clairs"
   }
  },
  "levels": [
@@ -16525,8 +16527,522 @@
        ]
       },
       {
+       "id": "a22-2",
+       "fr": "Au café et à la boulangerie",
        "en": "Café and bakery",
-       "planned": true
+       "place": "Colmar",
+       "scene": "It's Sunday morning in Colmar. You're in the bakery, and there's exactly one lemon tart left in the window.",
+       "story": [
+        "There are eleven people in front of you. You've been watching that tart since the back of the queue. Every time somebody points, your heart stops. It's got your name on it. All that stands between you and the tart is a woman with a very small dog and a very long list. Listen for what happens when you get to the front."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "C'est à qui ?",
+         "Whose turn is it?"
+        ],
+        [
+         "you",
+         "C'est à moi ! Bonjour.",
+         "It's my turn! Hello."
+        ],
+        [
+         "them",
+         "Bonjour. Vous désirez ?",
+         "Hello. What would you like?"
+        ],
+        [
+         "you",
+         "Une baguette bien cuite, s'il vous plaît. Et la tarte, là, c'est une tarte au citron ?",
+         "A well-baked baguette, please. And the tart, there, is it a lemon tart?"
+        ],
+        [
+         "them",
+         "Non, celle-là, c'est à la rhubarbe.",
+         "No, that one's rhubarb."
+        ],
+        [
+         "you",
+         "Oh. Et qu'est-ce qu'il y a dans les éclairs ?",
+         "Oh. And what's in the éclairs?"
+        ],
+        [
+         "them",
+         "Du chocolat, ou du café. Vous en voulez combien ?",
+         "Chocolate, or coffee. How many do you want?"
+        ],
+        [
+         "you",
+         "J'en voudrais deux, au chocolat.",
+         "I'd like two, chocolate ones."
+        ],
+        [
+         "them",
+         "C'est pour manger ici ?",
+         "Is it to eat here?"
+        ],
+        [
+         "you",
+         "Non, c'est pour emporter.",
+         "No, it's to take away."
+        ],
+        [
+         "them",
+         "Et avec ça ? Il me reste une tarte au citron, derrière...",
+         "Anything else? I've got one lemon tart left, in the back..."
+        ]
+       ],
+       "opening": [
+        "There was one in the back all along. Eleven people, and you suffered for nothing. By the end of this lesson, you'll be able to hold your place in a queue, point at things, and say how many. The door's just gone ding. In you go, and find the end of the line."
+       ],
+       "items": [
+        {
+         "id": "a22-2a",
+         "fr": "C'est à qui ?",
+         "en": "Whose turn is it?",
+         "intro": "There's a crowd, and nobody's sure who's next. So the baker calls out: whose turn is it?",
+         "note": [
+          "It's to whom? You'll hear it at every counter. If you're not ready, somebody else will be."
+         ],
+         "ask": "Ask whose turn it is.",
+         "prompts": [
+          "Two people have stepped forward, and they're both glaring. Ask whose turn it is.",
+          null,
+          "How do you ask: whose turn is it?",
+          "You're playing cards, and everyone's gone quiet. Ask whose turn it is."
+         ]
+        },
+        {
+         "id": "a22-2b",
+         "fr": "C'est à moi.",
+         "en": "It's my turn.",
+         "intro": "And don't be shy. It's my turn.",
+         "note": [
+          "It's to me. It also means it's mine, so you can use it for a turn, or for the last éclair."
+         ],
+         "ask": "Say it's your turn.",
+         "prompts": [
+          "She's asking who's next. It's your turn.",
+          null,
+          "How do you say: it's my turn?",
+          "A man with a trolley's trying to slip past you at the till. Politely, it's your turn."
+         ]
+        },
+        {
+         "id": "a22-2c",
+         "fr": "Une baguette bien cuite, s'il vous plaît.",
+         "en": "A well-baked baguette, please.",
+         "build": [
+          "s'il vous plaît",
+          "bien cuite, s'il vous plaît"
+         ],
+         "intro": "Now, every French person has a view about this one. Some like it pale. You like it crunchy. A well-baked baguette, please.",
+         "note": [
+          {
+           "fr": "Bien cuite"
+          },
+          "well cooked. It's the same as for a steak. If you'd like it pale and soft, say",
+          {
+           "fr": "pas trop cuite"
+          }
+         ],
+         "rule": "adj-agree",
+         "ask": "Ask for a well-baked baguette.",
+         "prompts": [
+          "Look at them all, lined up. Ask for a well-baked baguette.",
+          null,
+          "How do you say: a well-baked baguette, please?",
+          "Yesterday's was like a sponge. Today, ask for a well-baked baguette."
+         ]
+        },
+        {
+         "id": "a22-2d",
+         "fr": "Je vais prendre celle-là.",
+         "en": "I'll have that one.",
+         "build": [
+          "celle-là",
+          "prendre celle-là"
+         ],
+         "intro": "You don't know what half of these are called. It doesn't matter. You've got a finger. I'll have that one.",
+         "note": [
+          {
+           "fr": "Celle-là"
+          },
+          "is that one, for something feminine, like",
+          {
+           "fr": "une tarte"
+          },
+          "For a masculine cake, it's",
+          {
+           "fr": "celui-là"
+          }
+         ],
+         "rule": "that-one",
+         "ask": "Point at the tart. You'll have that one.",
+         "prompts": [
+          "There it is, on the bottom shelf. A tart. You'll have that one.",
+          null,
+          "How do you say, about a tart: I'll have that one?",
+          "You're at a market, and there's one quiche that looks better than the rest. Quiche is feminine. You'll have that one."
+         ]
+        },
+        {
+         "id": "a22-2e",
+         "fr": "Qu'est-ce qu'il y a dedans ?",
+         "en": "What's in it?",
+         "build": [
+          "y a dedans ?",
+          "qu'il y a dedans ?"
+         ],
+         "intro": "But hang on. It's a bit pink. What's in it?",
+         "note": [
+          {
+           "fr": "Dedans"
+          },
+          "is inside. It's the partner of",
+          {
+           "fr": "dehors"
+          },
+          "outside. What is there inside?"
+         ],
+         "rule": "ask-what",
+         "ask": "Ask what's in it.",
+         "prompts": [
+          "That's not lemon. Ask what's in it.",
+          null,
+          "How do you ask: what's in it?",
+          "Someone's handed you a pie, with a big smile. Ask what's in it."
+         ]
+        },
+        {
+         "id": "a22-2f",
+         "fr": "Vous en voulez combien ?",
+         "en": "How many do you want?",
+         "build": [
+          "voulez combien ?",
+          "en voulez combien ?"
+         ],
+         "intro": "You've gone for the éclairs. So she wants to know: how many do you want?",
+         "note": [
+          {
+           "fr": "En"
+          },
+          "is of them. How many of them do you want? In English, you'd leave it out. In French, you can't."
+         ],
+         "rule": "en-some",
+         "ask": "Ask how many she wants.",
+         "prompts": [
+          "Swap places. You're the baker now. Ask the customer how many she wants.",
+          null,
+          "How do you ask, politely: how many do you want?",
+          "You're handing out pancakes, and there's a queue. Ask how many he wants."
+         ]
+        },
+        {
+         "id": "a22-2g",
+         "fr": "J'en voudrais deux.",
+         "en": "I'd like two.",
+         "build": [
+          "voudrais deux",
+          "en voudrais deux"
+         ],
+         "intro": "One for now, and one for the train. I'd like two.",
+         "note": [
+          "There's",
+          {
+           "fr": "en"
+          },
+          "again.",
+          {
+           "fr": "J'en voudrais deux"
+          },
+          "I'd like two of them. If you just say",
+          {
+           "fr": "je voudrais deux"
+          },
+          "it sounds as though you've stopped halfway."
+         ],
+         "rule": "en-some",
+         "ask": "Tell her you'd like two.",
+         "prompts": [
+          "How many? You'd like two.",
+          null,
+          "How do you say: I'd like two?",
+          "The man on the market's holding up a peach. You'd like two."
+         ]
+        },
+        {
+         "id": "a22-2h",
+         "fr": "C'est pour emporter.",
+         "en": "It's to take away.",
+         "intro": "Then there's this question, and it's about a box. It's to take away.",
+         "note": [
+          {
+           "fr": "Emporter"
+          },
+          "is to take away with you. If you're staying, it's",
+          {
+           "fr": "sur place"
+          },
+          "on the spot."
+         ],
+         "prompts": [
+          "Eat in, or take away? It's to take away.",
+          "Tell her it's to take away.",
+          "How do you say: it's to take away?",
+          "You've ordered a coffee, and your bus leaves in four minutes. It's to take away."
+         ],
+         "decoys": [
+          [
+           "importer",
+           "Importer is to import, or to matter. To take away is emporter."
+          ]
+         ]
+        },
+        {
+         "id": "a22-2i",
+         "fr": "Il vous reste du pain ?",
+         "en": "Do you have any bread left?",
+         "build": [
+          "du pain ?",
+          "reste du pain ?"
+         ],
+         "intro": "Now suppose it's five to one, and the shelves are bare. Do you have any bread left?",
+         "note": [
+          "Does there remain to you some bread?",
+          {
+           "fr": "Il reste"
+          },
+          "is from the feed station. Add",
+          {
+           "fr": "vous"
+          },
+          "and it's: do you have any left?"
+         ],
+         "rule": "some",
+         "ask": "Ask if she has any bread left.",
+         "prompts": [
+          "You overslept. Look at those empty baskets. Ask if she has any bread left.",
+          null,
+          "How do you ask: do you have any bread left?",
+          "You've cycled eight kilometres to the only shop in the valley. Ask if they have any bread left."
+         ]
+        },
+        {
+         "id": "a22-2j",
+         "fr": "C'est le dernier ?",
+         "en": "Is it the last one?",
+         "build": [
+          "le dernier ?"
+         ],
+         "intro": "There's one éclair, all alone on a tray. Is it the last one?",
+         "note": [
+          {
+           "fr": "Le dernier"
+          },
+          "is the last one. For something feminine, like that tart, it's",
+          {
+           "fr": "la dernière"
+          }
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if it's the last one.",
+         "prompts": [
+          "One lonely croissant. Ask if it's the last one.",
+          null,
+          "How do you ask: is it the last one?",
+          "You've got your eye on a jumper, and there's only one on the shelf. Ask if it's the last one."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "that-one",
+         "before": "a22-2e",
+         "say": [
+          "Pointing is a perfectly good way to shop. But you need a word to go with the finger. For a masculine thing, it's",
+          {
+           "fr": "celui-là"
+          },
+          "that one. For a feminine thing, it's",
+          {
+           "fr": "celle-là"
+          },
+          "And you'll need to remember which it is.",
+          {
+           "fr": "Un gâteau"
+          },
+          "so",
+          {
+           "fr": "celui-là"
+          },
+          {
+           "fr": "Une tarte"
+          },
+          "so",
+          {
+           "fr": "celle-là"
+          },
+          "If there's more than one, it's",
+          {
+           "fr": "ceux-là"
+          },
+          "those ones."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Loaf is masculine,",
+            {
+             "fr": "le pain"
+            },
+            "Point at it. Say: I'll have that one."
+           ],
+           "fr": "Je vais prendre celui-là."
+          },
+          {
+           "en": [
+            "Jacket is feminine,",
+            {
+             "fr": "la veste"
+            },
+            "There's a nice one in the window. Say: I prefer that one."
+           ],
+           "fr": "Je préfère celle-là."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Bike is masculine,",
+           {
+            "fr": "le vélo"
+           },
+           "You're at the hire shop. Say: I'd like that one."
+          ],
+          "fr": "Je voudrais celui-là."
+         }
+        },
+        {
+         "id": "en-some",
+         "before": "a22-2h",
+         "say": [
+          "Now, the smallest word in the bakery.",
+          {
+           "fr": "En"
+          },
+          "If somebody asks how many, you can't just say I'd like two. French wants you to finish the thought. Two of what? Two of them. So you pop",
+          {
+           "fr": "en"
+          },
+          "in front of the verb.",
+          {
+           "fr": "J'en voudrais deux"
+          },
+          {
+           "fr": "Il en reste un"
+          },
+          "there's one left. It feels odd for about a week, and after that you can't stop."
+         ],
+         "tries": [
+          {
+           "en": "So, change your mind. Say: I'd like three.",
+           "fr": "J'en voudrais trois."
+          },
+          {
+           "en": "You've got sisters? Brothers? Bikes? Say: I have two. Two of them.",
+           "fr": "J'en ai deux."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Someone's asking about the apples. How many do you want? Say: I'd like six.",
+          "fr": "J'en voudrais six."
+         }
+        }
+       ],
+       "bridges": {
+        "a22-2d": [
+         "Good. You've got her attention. Now for that window."
+        ],
+        "a22-2i": [
+         "And that's you served. But it isn't always so easy."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "It's all gone quiet. Everyone's looking at everyone else.",
+         "cue": "Alors ? C'est à qui, maintenant ?",
+         "prompt": "It's your turn. And a well-baked baguette, please.",
+         "fr": "C'est à moi. Une baguette bien cuite, s'il vous plaît.",
+         "also": [
+          "C'est à moi ! Bonjour. Une baguette bien cuite, s'il vous plaît."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A woman at the fair is cutting up something large and golden.",
+         "cue": "Allez, goûtez, c'est une spécialité !",
+         "prompt": "Ask her what's in it.",
+         "fr": "Qu'est-ce qu'il y a dedans ?",
+         "cheer": "Prunes. It's nearly always prunes.",
+         "also": [
+          "Ah ! Qu'est-ce qu'il y a dedans ?",
+          "Qu'est-ce que c'est ? Qu'est-ce qu'il y a dedans ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "The woman behind the counter's holding a croissant in her tongs.",
+         "cue": "Vous en voulez combien, monsieur ?",
+         "prompt": "You'd like two. And say that's all, thanks.",
+         "fr": "J'en voudrais deux. C'est tout, merci.",
+         "also": [
+          "J'en voudrais deux, et c'est tout, merci.",
+          "Deux. C'est tout, merci."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "The girl at the till's got a paper bag in one hand, and a plate in the other.",
+         "cue": "C'est pour manger sur place ?",
+         "prompt": "No, it's to take away. Then ask if she has any bread left.",
+         "fr": "Non, c'est pour emporter. Il vous reste du pain ?",
+         "also": [
+          "Non, c'est pour emporter. Et il vous reste du pain ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "You're second in line. The woman in front's pointing at your tart.",
+         "cue": "Et je vais prendre cette petite tarte, aussi.",
+         "prompt": "Oh no. A tart's feminine, remember. Ask if it's the last one.",
+         "fr": "C'est la dernière ?",
+         "also": [
+          "Pardon, c'est la dernière ?"
+         ],
+         "cheer": "Breathe. There's another one in the back."
+        }
+       ],
+       "roleplay": [
+        "Right, back to the end of the queue. Eleven people, one tart. Try not to stare at it. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. You've got your bread, two éclairs, and a lemon tart. That's lunch. Two rules from the bakery. One: point, and say",
+        {
+         "fr": "celui-là"
+        },
+        "or",
+        {
+         "fr": "celle-là"
+        },
+        "And two: when you say how many, add",
+        {
+         "fr": "en"
+        },
+        {
+         "fr": "J'en voudrais deux"
+        }
+       ]
       },
       {
        "en": "Market",
@@ -20624,6 +21140,107 @@
    ]
   },
   {
+   "id": "that-one",
+   "unit": "A2.2",
+   "title": "This one, that one: celui-là, celle-là",
+   "text": "Celui-là for a masculine thing, celle-là for a feminine one. Point as you say it.",
+   "ex": [
+    [
+     "celui-là",
+     "that one (un gâteau)"
+    ],
+    [
+     "celle-là",
+     "that one (une tarte)"
+    ],
+    [
+     "ceux-là",
+     "those ones"
+    ]
+   ],
+   "watch": "For several: ceux-là, celles-là.",
+   "quick": [
+    {
+     "q": "Je prends ___.",
+     "en": "la tarte: I'll have that one.",
+     "opts": [
+      "celle-là",
+      "celui-là",
+      "ceux-là"
+     ],
+     "why": "Tarte is feminine: celle-là."
+    },
+    {
+     "q": "Je prends ___.",
+     "en": "le pain: I'll have that one.",
+     "opts": [
+      "celui-là",
+      "celle-là",
+      "celles-là"
+     ],
+     "why": "Pain is masculine: celui-là."
+    },
+    {
+     "q": "les croissants: those ones",
+     "opts": [
+      "ceux-là",
+      "celles-là",
+      "celui-là"
+     ],
+     "why": "Several, and masculine: ceux-là."
+    }
+   ]
+  },
+  {
+   "id": "en-some",
+   "unit": "A2.2",
+   "title": "Of it, of them: en",
+   "text": "When you give a number, French wants en: j'en voudrais deux.",
+   "ex": [
+    [
+     "j'en voudrais deux",
+     "I'd like two (of them)"
+    ],
+    [
+     "il en reste un",
+     "there's one left"
+    ],
+    [
+     "vous en voulez ?",
+     "do you want some?"
+    ]
+   ],
+   "watch": "It goes in front of the verb, like me and le.",
+   "quick": [
+    {
+     "q": "I'd like two. (croissants)",
+     "opts": [
+      "J'en voudrais deux.",
+      "Je voudrais deux."
+     ],
+     "why": "Two of them: j'en voudrais deux."
+    },
+    {
+     "q": "Il ___ reste un.",
+     "en": "There's one left.",
+     "opts": [
+      "en",
+      "y",
+      "le"
+     ],
+     "why": "One of them: il en reste un."
+    },
+    {
+     "q": "Do you want some?",
+     "opts": [
+      "Vous en voulez ?",
+      "Vous voulez en ?"
+     ],
+     "why": "En goes in front of the verb."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -20838,7 +21455,12 @@
    "appareil": "phone",
    "menu": "set menu",
    "poulet": "chicken",
-   "pichet": "jug"
+   "pichet": "jug",
+   "éclair": "éclair",
+   "chausson": "turnover",
+   "citron": "lemon",
+   "noix": "walnut",
+   "client": "customer"
   },
   "f": {
    "baguette": "baguette",
@@ -20970,7 +21592,13 @@
    "lettre": "letter",
    "entrée": "starter",
    "salade": "salad",
-   "mousse": "mousse"
+   "mousse": "mousse",
+   "tartelette": "tartlet",
+   "boulangère": "baker",
+   "file": "queue",
+   "tranche": "slice",
+   "fraise": "strawberry",
+   "pâtisserie": "cake shop"
   }
  }
 }
