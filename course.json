@@ -18127,8 +18127,512 @@
        ]
       },
       {
+       "id": "a22-5",
+       "fr": "À l'hôtel",
        "en": "Hotel",
-       "planned": true
+       "place": "Marseille",
+       "scene": "It's nine in the evening. You've just arrived at a hotel in Marseille, and you're looking forward to a quiet night.",
+       "story": [
+        "You chose this place for the view. The website said lively area, and you thought, how nice, a few bars. The receptionist, Nadia, is charming. She gives you a key, and a look that you don't understand until about eleven o'clock. Listen for what's on the ground floor."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonsoir. J'ai une réservation au nom de Luke.",
+         "Good evening. I have a booking in the name of Luke."
+        ],
+        [
+         "them",
+         "Oui, pour deux nuits. Chambre deux cent douze.",
+         "Yes, for two nights. Room two hundred and twelve."
+        ],
+        [
+         "you",
+         "C'est à quel étage ?",
+         "Which floor is it on?"
+        ],
+        [
+         "them",
+         "Au deuxième. L'ascenseur est en panne.",
+         "On the second. The lift's out of order."
+        ],
+        [
+         "you",
+         "Ah. Le petit déjeuner est compris ?",
+         "Ah. Is breakfast included?"
+        ],
+        [
+         "them",
+         "Oui, à partir de sept heures.",
+         "Yes, from seven o'clock."
+        ],
+        [
+         "you",
+         "C'est moi, encore ! Il n'y a pas d'eau chaude.",
+         "It's me again! There's no hot water."
+        ],
+        [
+         "them",
+         "Ah, il faut attendre un peu.",
+         "Ah, you have to wait a bit."
+        ],
+        [
+         "you",
+         "Et la chambre est très bruyante !",
+         "And the room's very noisy!"
+        ],
+        [
+         "them",
+         "C'est normal. La discothèque est au rez-de-chaussée.",
+         "That's normal. The nightclub's on the ground floor."
+        ],
+        [
+         "you",
+         "Je voudrais changer de chambre, s'il vous plaît !",
+         "I'd like to change rooms, please!"
+        ]
+       ],
+       "opening": [
+        "Lively area. They did warn you. By the end of this lesson, you'll be able to check in, find your room, complain nicely, and get some sleep. Well, three out of four. Nadia's looking up from her screen, so put your bag down."
+       ],
+       "items": [
+        {
+         "id": "a22-5a",
+         "fr": "J'ai une réservation au nom de Luke.",
+         "en": "I have a booking in the name of Luke.",
+         "build": [
+          "au nom de Luke",
+          "une réservation au nom de Luke"
+         ],
+         "intro": "You walk up to the desk. Look confident. I have a booking in the name of Luke.",
+         "note": [
+          {
+           "fr": "Au nom de"
+          },
+          "in the name of. If she can't find it, spell it. You'll get plenty of practice."
+         ],
+         "rule": "ion-words",
+         "ask": "Tell her you have a booking in the name of Luke.",
+         "prompts": [
+          "Bag down, big smile. You have a booking in the name of Luke.",
+          null,
+          "How do you say: I have a booking in the name of Luke?",
+          "The restaurant's packed, and the waiter's got a list. You have a booking in the name of Luke."
+         ]
+        },
+        {
+         "id": "a22-5b",
+         "fr": "C'est pour deux nuits.",
+         "en": "It's for two nights.",
+         "build": [
+          "deux nuits"
+         ],
+         "intro": "She's checking the dates. It's for two nights.",
+         "note": [
+          {
+           "fr": "Une nuit"
+          },
+          "is a night. Hotels count in nights, not days, and so do you when you're paying."
+         ],
+         "prompts": [
+          "How long are you staying? It's for two nights.",
+          "Tell her it's for two nights.",
+          "How do you say: it's for two nights?",
+          "You're ringing a campsite about a pitch. It's for two nights."
+         ]
+        },
+        {
+         "id": "a22-5c",
+         "fr": "Une chambre avec vue, si possible.",
+         "en": "A room with a view, if possible.",
+         "build": [
+          "si possible",
+          "avec vue, si possible"
+         ],
+         "intro": "You've got nothing to lose by asking. A room with a view, if possible.",
+         "note": [
+          {
+           "fr": "Si possible"
+          },
+          "if possible. It's a lovely thing to hang on the end of any request, and it costs nothing."
+         ],
+         "ask": "Ask for a room with a view, if possible.",
+         "prompts": [
+          "Try your luck. A room with a view, if possible.",
+          null,
+          "How do you say: a room with a view, if possible?",
+          "It's your birthday, and you're booking somewhere by the sea. You'd like a room with a view, if possible."
+         ],
+         "orders": [
+          "si possible une chambre avec vue"
+         ]
+        },
+        {
+         "id": "a22-5d",
+         "fr": "C'est à quel étage ?",
+         "en": "Which floor is it on?",
+         "build": [
+          "quel étage ?"
+         ],
+         "intro": "She slides the key across. Which floor is it on?",
+         "note": [
+          "It's at which floor?",
+          {
+           "fr": "Un étage"
+          },
+          "ends in A G E, so it's masculine. Think of a stage, stacked up."
+         ],
+         "rule": "floors",
+         "ask": "Ask which floor it's on.",
+         "prompts": [
+          "You've got the key. Ask which floor it's on.",
+          null,
+          "How do you ask: which floor is it on?",
+          "You're visiting a friend in a big block of flats. She's buzzed you in. Ask which floor it's on."
+         ],
+         "orders": [
+          "à quel étage c'est"
+         ]
+        },
+        {
+         "id": "a22-5e",
+         "fr": "Le petit déjeuner est compris ?",
+         "en": "Is breakfast included?",
+         "build": [
+          "est compris ?"
+         ],
+         "intro": "And more important than the view. Is breakfast included?",
+         "note": [
+          {
+           "fr": "Compris"
+          },
+          "is included. It's also understood, so you might hear a teacher shout it."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if breakfast's included.",
+         "prompts": [
+          "Croissants. Ask if breakfast's included.",
+          null,
+          "How do you ask: is breakfast included?",
+          "You're comparing two guest houses, and one's ten euros cheaper. Ring them up, and ask about breakfast."
+         ]
+        },
+        {
+         "id": "a22-5f",
+         "fr": "Il n'y a pas d'eau chaude.",
+         "en": "There's no hot water.",
+         "build": [
+          "d'eau chaude",
+          "pas d'eau chaude"
+         ],
+         "intro": "Two floors up, you turn on the shower. It's not warm, as the French would say. There's no hot water.",
+         "note": [
+          {
+           "fr": "Pas d'eau"
+          },
+          "no water, from the picnic.",
+          {
+           "fr": "Chaude"
+          },
+          "is hot, with a D that you can hear, because water's feminine."
+         ],
+         "rule": "no-any",
+         "ask": "Tell her there's no hot water.",
+         "prompts": [
+          "You're wearing a towel, and you're ringing reception. There's no hot water.",
+          null,
+          "How do you say: there's no hot water?",
+          "Your landlord's asking if everything's all right. Not quite. There's no hot water."
+         ]
+        },
+        {
+         "id": "a22-5g",
+         "fr": "La chambre est trop bruyante.",
+         "en": "The room is too noisy.",
+         "build": [
+          "trop bruyante"
+         ],
+         "intro": "Then, at eleven o'clock, the floor starts to shake. The room is too noisy.",
+         "note": [
+          {
+           "fr": "Bruyante"
+          },
+          "is noisy, from",
+          {
+           "fr": "le bruit"
+          },
+          "noise. It's the sort of word that you hope you won't need."
+         ],
+         "rule": "adj-agree",
+         "ask": "Tell her the room's too noisy.",
+         "prompts": [
+          "Boom, boom, boom. The room is too noisy.",
+          null,
+          "How do you say: the room is too noisy?",
+          "Your colleague slept with a pillow over his head. He wants you to explain at the desk. The room is too noisy."
+         ]
+        },
+        {
+         "id": "a22-5h",
+         "fr": "Je voudrais changer de chambre.",
+         "en": "I'd like to change rooms.",
+         "build": [
+          "de chambre",
+          "changer de chambre"
+         ],
+         "intro": "Down you go again. All two floors. I'd like to change rooms.",
+         "note": [
+          {
+           "fr": "Changer de"
+          },
+          "is to swap one for another. It works for trains, for shoes, and for jobs."
+         ],
+         "rule": "would-like",
+         "ask": "Tell her you'd like to change rooms.",
+         "prompts": [
+          "Be polite, but don't move from that desk. You'd like to change rooms.",
+          null,
+          "How do you say: I'd like to change rooms?",
+          "There's a man snoring next door, and the walls are made of paper. You'd like to change rooms."
+         ]
+        },
+        {
+         "id": "a22-5i",
+         "fr": "Vous pouvez me réveiller à six heures ?",
+         "en": "Can you wake me up at six?",
+         "build": [
+          "à six heures ?",
+          "me réveiller à six heures ?"
+         ],
+         "intro": "You've got an early train. If you ever get to sleep. Can you wake me up at six?",
+         "note": [
+          {
+           "fr": "Réveiller"
+          },
+          "is to wake somebody. And look who's in front of it:",
+          {
+           "fr": "me"
+          }
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask if she can wake you up at six.",
+         "prompts": [
+          "Your phone's flat, and your train's at seven. Ask if she can wake you up at six.",
+          null,
+          "How do you ask, politely: can you wake me up at six?",
+          "You're sharing a hut with an early riser. You want to see the sunrise. Ask him to wake you up at six."
+         ]
+        },
+        {
+         "id": "a22-5j",
+         "fr": "On doit partir à quelle heure ?",
+         "en": "What time do we have to leave?",
+         "build": [
+          "à quelle heure ?",
+          "partir à quelle heure ?"
+         ],
+         "intro": "Last question. It's about the morning, and how long you can lie there. What time do we have to leave?",
+         "note": [
+          "You could have made this one yourself.",
+          {
+           "fr": "On doit"
+          },
+          "we have to, the whole verb, and the question at the end."
+         ],
+         "rule": "must",
+         "ask": "Ask what time we have to leave.",
+         "prompts": [
+          "Check-out. Ask what time we have to leave.",
+          null,
+          "How do you ask: what time do we have to leave?",
+          "The museum's enormous, and you've only seen the Romans. Ask the guard what time we have to leave."
+         ],
+         "orders": [
+          "à quelle heure on doit partir"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "floors",
+         "before": "a22-5f",
+         "say": [
+          "A word about stairs. In France, the ground floor has its own name,",
+          {
+           "fr": "le rez-de-chaussée"
+          },
+          "and it's as strange as it looks. Then you climb one flight, and you're on",
+          {
+           "fr": "le premier étage"
+          },
+          "the first floor. After that, you take the number, and add a tail:",
+          {
+           "fr": "deuxième"
+          },
+          {
+           "fr": "troisième"
+          },
+          {
+           "fr": "quatrième"
+          },
+          "It's the same as ours, with T H on the end."
+         ],
+         "tries": [
+          {
+           "en": [
+            "So. Five is",
+            {
+             "fr": "cinq"
+            },
+            "fifth is",
+            {
+             "fr": "cinquième"
+            },
+            "Say: it's on the fifth floor. That's",
+            {
+             "fr": "au"
+            }
+           ],
+           "fr": "C'est au cinquième étage."
+          },
+          {
+           "en": [
+            "Now make one yourself. Three, third. Say: the third street. That's",
+            {
+             "fr": "la rue"
+            }
+           ],
+           "fr": "la troisième rue"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Ten is",
+           {
+            "fr": "dix"
+           },
+           "Put the tail on it. Say: it's on the tenth floor."
+          ],
+          "fr": "C'est au dixième étage."
+         }
+        },
+        {
+         "id": "hundreds",
+         "before": "a22-5i",
+         "say": [
+          "You'll need big numbers for hotels, for room keys and for bills. The good news is that there's nothing new to learn. A hundred is",
+          {
+           "fr": "cent"
+          },
+          "two hundred is",
+          {
+           "fr": "deux cents"
+          },
+          "and then you just carry on.",
+          {
+           "fr": "Deux cent douze"
+          },
+          "two hundred, twelve. There's no and in the middle. A thousand is",
+          {
+           "fr": "mille"
+          },
+          "and that's all it ever is."
+         ],
+         "tries": [
+          {
+           "en": "Say: a hundred and twenty euros. Remember, no a, and no and.",
+           "fr": "cent vingt euros"
+          },
+          {
+           "en": "Your new room number. Say: three hundred and fifteen.",
+           "fr": "trois cent quinze"
+          }
+         ],
+         "check": {
+          "en": "Rule check. No and in the middle. Say: two hundred and fifty euros.",
+          "fr": "deux cent cinquante euros"
+         }
+        }
+       ],
+       "bridges": {
+        "a22-5f": [
+         "So far, it's going beautifully. Then you go up to the room."
+        ],
+        "a22-5i": [
+         "She's found you another one. It's further away from the drums."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "The woman at the guest house has a very large diary.",
+         "cue": "Bonsoir. Vous avez réservé ?",
+         "prompt": "Yes. You have a booking in the name of Luke. It's for two nights.",
+         "fr": "Oui, j'ai une réservation au nom de Luke. C'est pour deux nuits.",
+         "also": [
+          "Oui. J'ai une réservation au nom de Luke, pour deux nuits.",
+          "Oui, j'ai une réservation au nom de Luke, c'est pour deux nuits."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "She's handing you a key on a wooden fish.",
+         "cue": "Voilà. Chambre trois cent quatre.",
+         "prompt": "Ask which floor it's on. And ask if breakfast's included.",
+         "fr": "C'est à quel étage ? Le petit déjeuner est compris ?",
+         "cheer": "You've got your priorities right.",
+         "also": [
+          "C'est à quel étage ? Et le petit déjeuner est compris ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "You're ringing down, for the second time.",
+         "cue": "Réception, bonsoir ?",
+         "prompt": "There's no hot water. And the room's too noisy.",
+         "fr": "Il n'y a pas d'eau chaude, et la chambre est trop bruyante.",
+         "also": [
+          "Il n'y a pas d'eau chaude. Et la chambre est trop bruyante.",
+          "Bonsoir. Il n'y a pas d'eau chaude, et la chambre est trop bruyante."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "The night porter's doing a crossword.",
+         "cue": "Je peux faire quelque chose pour vous ?",
+         "prompt": "Yes. Ask if she can wake you up at six.",
+         "fr": "Oui. Vous pouvez me réveiller à six heures ?",
+         "also": [
+          "Oui, vous pouvez me réveiller à six heures, s'il vous plaît ?",
+          "Vous pouvez me réveiller à six heures ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Nadia's holding your passport, and she looks truly sorry.",
+         "cue": "Je suis désolée, la discothèque ferme à cinq heures du matin.",
+         "prompt": "Oh dear. You'd like to change rooms. A room with a view, if possible.",
+         "fr": "Je voudrais changer de chambre. Une chambre avec vue, si possible.",
+         "cheer": "A view, and some silence. You never know.",
+         "also": [
+          "Je voudrais changer de chambre, avec vue, si possible."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, down with the bags, and back to the desk. It's nine o'clock, it's quiet, and you don't suspect a thing. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. That's food, shopping and hotels, and that's the end of the unit. Two rules from tonight. One: the first floor's one flight up, and after that, add a tail to the number, as in",
+        {
+         "fr": "deuxième"
+        },
+        "And two: big numbers just keep going, with no and in the middle.",
+        {
+         "fr": "Deux cent douze"
+        },
+        "Sleep well."
+       ]
       }
      ]
     },
@@ -22458,6 +22962,108 @@
    ]
   },
   {
+   "id": "floors",
+   "unit": "A2.2",
+   "title": "Floors: the first floor is one up",
+   "text": "Le rez-de-chaussée is the ground floor, le premier étage is one flight up.",
+   "ex": [
+    [
+     "le rez-de-chaussée",
+     "the ground floor"
+    ],
+    [
+     "le premier étage",
+     "the first floor"
+    ],
+    [
+     "le troisième étage",
+     "the third floor"
+    ]
+   ],
+   "watch": "After first, add -ième: deuxième, troisième, quatrième.",
+   "quick": [
+    {
+     "q": "au deuxième étage",
+     "en": "How many flights of stairs?",
+     "opts": [
+      "two",
+      "one",
+      "three"
+     ],
+     "why": "Same as in Britain: the ground floor, then one, then two."
+    },
+    {
+     "q": "third",
+     "opts": [
+      "troisième",
+      "trois",
+      "tiers"
+     ],
+     "why": "Add -ième to the number: troisième."
+    },
+    {
+     "q": "the ground floor",
+     "opts": [
+      "le rez-de-chaussée",
+      "le premier étage",
+      "en bas étage"
+     ],
+     "why": "Rez-de-chaussée: level with the road."
+    }
+   ]
+  },
+  {
+   "id": "hundreds",
+   "unit": "A2.2",
+   "title": "Hundreds: just keep adding",
+   "text": "100 cent, 200 deux cents, 250 deux cent cinquante, 1,000 mille.",
+   "ex": [
+    [
+     "cent dix",
+     "110"
+    ],
+    [
+     "deux cent cinquante",
+     "250"
+    ],
+    [
+     "mille",
+     "1,000"
+    ]
+   ],
+   "watch": "No and, and no a: cent dix is a hundred and ten.",
+   "quick": [
+    {
+     "q": "cent vingt",
+     "opts": [
+      "120",
+      "100 and 20 cents",
+      "420"
+     ],
+     "why": "A hundred, twenty."
+    },
+    {
+     "q": "trois cent quarante",
+     "opts": [
+      "340",
+      "3,140",
+      "304"
+     ],
+     "why": "Three hundreds, forty."
+    },
+    {
+     "q": "Chambre ___",
+     "en": "212",
+     "opts": [
+      "deux cent douze",
+      "deux cent et douze",
+      "douze cent deux"
+     ],
+     "why": "No and: deux cent douze."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -22686,7 +23292,11 @@
    "ticket": "ticket",
    "orteil": "toe",
    "lacet": "lace",
-   "modèle": "model"
+   "modèle": "model",
+   "étage": "floor",
+   "oreiller": "pillow",
+   "bruit": "noise",
+   "petit-déjeuner": "breakfast"
   },
   "f": {
    "baguette": "baguette",
@@ -22834,7 +23444,11 @@
    "taille": "size",
    "caisse": "till",
    "semelle": "sole",
-   "chaussette": "sock"
+   "chaussette": "sock",
+   "vue": "view",
+   "réception": "reception",
+   "boîte": "nightclub",
+   "discothèque": "nightclub"
   }
  }
 }
