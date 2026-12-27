@@ -18652,12 +18652,15 @@
        "fr": "En ville",
        "en": "Finding your way",
        "place": "Bordeaux",
-       "scene": "You've just arrived in Bordeaux and you need the railway station.",
+       "scene": "You've just got off the airport bus in Bordeaux, your train leaves in half an hour, and you're nowhere near the station.",
+       "story": [
+        "Your phone's flat. Of course it is. So you're going to have to ask a real person. The first one you find is a very nice woman called Martine, who gives directions as fast as she can say them, with both arms. You nod. You always nod. Listen for the moment when you admit that you didn't get a word."
+       ],
        "dialogue": [
         [
          "you",
-         "Excusez-moi, madame. Je cherche la gare.",
-         "Excuse me, madam. I'm looking for the station."
+         "Excusez-moi, je cherche la gare.",
+         "Excuse me, I'm looking for the station."
         ],
         [
          "them",
@@ -18666,29 +18669,52 @@
         ],
         [
          "you",
-         "C'est loin d'ici ?",
-         "Is it far from here?"
+         "D'accord... C'est loin d'ici ?",
+         "Okay... Is it far from here?"
         ],
         [
          "them",
-         "Non, c'est à dix minutes à pied. C'est juste après le pont.",
-         "No, it's ten minutes on foot. It's just after the bridge."
+         "Non ! Après, c'est la deuxième à droite, juste après le pont.",
+         "No! Then it's the second on the right, just after the bridge."
         ],
         [
          "you",
-         "Pardon, je ne comprends pas. Vous pouvez répéter plus lentement, s'il vous plaît ?",
-         "Sorry, I don't understand. Can you repeat that more slowly, please?"
+         "Pardon, je ne comprends pas.",
+         "Sorry, I don't understand."
         ],
         [
          "them",
-         "Tout droit. Au feu rouge, à gauche. Et après le pont, c'est la gare.",
-         "Straight on. At the lights, left. And after the bridge, it's the station."
+         "Tout droit. À gauche. Le pont. La gare !",
+         "Straight on. Left. The bridge. The station!"
         ],
         [
          "you",
-         "Merci beaucoup !",
-         "Thank you very much!"
+         "Vous pouvez répéter plus lentement, s'il vous plaît ?",
+         "Can you repeat that more slowly, please?"
+        ],
+        [
+         "them",
+         "Tout... droit.",
+         "Straight... on."
+        ],
+        [
+         "you",
+         "C'est à combien de minutes à pied ?",
+         "How many minutes is it on foot?"
+        ],
+        [
+         "them",
+         "Quarante. Prenez le bus !",
+         "Forty. Take the bus!"
+        ],
+        [
+         "you",
+         "Ah. Où est l'arrêt de bus ?",
+         "Ah. Where's the bus stop?"
         ]
+       ],
+       "opening": [
+        "Forty minutes, and your train's in thirty. She could have started with that. By the end of this lesson, you'll be able to ask the way, follow the answer, and stop someone who's talking too fast. Martine's looking friendly. You'd better start."
        ],
        "items": [
         {
@@ -18699,6 +18725,20 @@
           "la gare",
           "je cherche la gare"
          ],
+         "intro": "Here's how you stop a stranger, without frightening her. Excuse me, I'm looking for the station.",
+         "note": [
+          {
+           "fr": "Excusez-moi"
+          },
+          "gets her attention. Then just say what you're after. It's much easier than building a question."
+         ],
+         "rule": "one-present",
+         "prompts": [
+          "Catch Martine's eye. You're looking for the station.",
+          "Excuse me, you're looking for the station.",
+          "How do you say: excuse me, I'm looking for the station?",
+          "It's raining in Rouen, and there's a policeman under a tree. You're looking for the station."
+         ],
          "orders": [
           "je cherche la gare excusez-moi"
          ]
@@ -18707,7 +18747,35 @@
          "id": "l4b",
          "fr": "C'est loin d'ici ?",
          "en": "Is it far from here?",
+         "build": [
+          "d'ici ?"
+         ],
+         "intro": "She's waving at the horizon. That's a bit worrying. Is it far from here?",
+         "note": [
+          {
+           "fr": "Loin"
+          },
+          "is far, and",
+          {
+           "fr": "près"
+          },
+          "is near. They both take",
+          {
+           "fr": "de"
+          },
+          "so it's",
+          {
+           "fr": "loin d'ici"
+          }
+         ],
+         "rule": "ask-voice",
          "ask": "Ask if it's far from here.",
+         "prompts": [
+          "Look at the size of that arm movement. Ask if it's far from here.",
+          null,
+          "How do you ask: is it far from here?",
+          "Someone's recommending a beach. You've only got sandals on. Ask if it's far from here."
+         ],
          "orders": [
           "d'ici c'est loin"
          ]
@@ -18716,10 +18784,26 @@
          "id": "l4c",
          "fr": "C'est à combien de minutes à pied ?",
          "en": "How many minutes is it on foot?",
-         "ask": "Ask how many minutes it is on foot.",
          "build": [
           "à pied ?",
           "de minutes à pied ?"
+         ],
+         "intro": "Far doesn't mean the same thing to everyone. So get a number. How many minutes is it on foot?",
+         "note": [
+          "It's at how many minutes? French measures how far away something is with",
+          {
+           "fr": "à"
+          },
+          {
+           "fr": "C'est à dix minutes"
+          }
+         ],
+         "ask": "Ask how many minutes it is on foot.",
+         "prompts": [
+          "Pin her down. Ask how many minutes it is on foot.",
+          null,
+          "How do you ask: how many minutes is it on foot?",
+          "The hotel says it's close to the beach. Ring them up, and ask how many minutes it is on foot."
          ],
          "orders": [
           "à combien de minutes à pied c'est",
@@ -18732,16 +18816,28 @@
          "id": "l4d",
          "fr": "Allez tout droit.",
          "en": "Go straight on.",
+         "intro": "Now, let's get you ready for the answers. Go straight on.",
          "note": [
-          "Careful:",
+          "Careful.",
           {
-           "fr": "tout droit"
+           "fr": "Tout droit"
           },
           "is straight on, and",
           {
            "fr": "à droite"
           },
-          "is on the right."
+          "is to the right. There's one little T in it. If you hear",
+          {
+           "fr": "tout"
+          },
+          "don't turn."
+         ],
+         "rule": "tell-to",
+         "prompts": [
+          "Now you're the local. Tell the tourist to go straight on.",
+          "Tell her to go straight on.",
+          "How do you say, politely: go straight on?",
+          "You're reading the map, and there isn't a corner for ten kilometres. Go straight on."
          ],
          "decoys": [
           [
@@ -18753,12 +18849,55 @@
         {
          "id": "l4e",
          "fr": "Tournez à gauche.",
-         "en": "Turn left."
+         "en": "Turn left.",
+         "build": [
+          "à gauche"
+         ],
+         "intro": "You met left in that flat in Nantes. Turn left.",
+         "note": [
+          "It's just",
+          {
+           "fr": "vous tournez"
+          },
+          "with the",
+          {
+           "fr": "vous"
+          },
+          "taken off. That's how you give an order in French."
+         ],
+         "rule": "tell-to",
+         "prompts": [
+          "Send her the right way. Tell her to turn left.",
+          "Tell the driver to turn left.",
+          "How do you say, politely: turn left?",
+          "The taxi's about to miss your street. Turn left!"
+         ]
         },
         {
          "id": "l4f",
          "fr": "Tournez à droite.",
-         "en": "Turn right."
+         "en": "Turn right.",
+         "build": [
+          "à droite"
+         ],
+         "intro": "And the other hand. Turn right.",
+         "note": [
+          "You can hear the T in",
+          {
+           "fr": "droite"
+          },
+          "There isn't one in",
+          {
+           "fr": "tout droit"
+          }
+         ],
+         "rule": "tell-to",
+         "prompts": [
+          "No, the other way. Tell her to turn right.",
+          "Tell the driver to turn right.",
+          "How do you say, politely: turn right?",
+          "You're guiding somebody backwards out of a car park. Turn right."
+         ]
         },
         {
          "id": "l4g",
@@ -18766,6 +18905,20 @@
          "en": "At the traffic lights, turn left.",
          "build": [
           "tournez à gauche"
+         ],
+         "intro": "Now put a place in front, and it starts to sound like the real thing. At the traffic lights, turn left.",
+         "note": [
+          {
+           "fr": "Un feu rouge"
+          },
+          "is a red fire. It's called that whatever colour it is."
+         ],
+         "rule": "next-corner",
+         "prompts": [
+          "Where do I turn? At the traffic lights, turn left.",
+          "Tell her: at the traffic lights, turn left.",
+          "How do you say: at the traffic lights, turn left?",
+          "You're giving your address to a pizza delivery man. At the traffic lights, turn left."
          ],
          "orders": [
           "tournez à gauche au feu rouge"
@@ -18776,65 +18929,311 @@
          "fr": "C'est juste après le pont.",
          "en": "It's just after the bridge.",
          "build": [
-          "après le pont"
+          "après le pont",
+          "juste après le pont"
+         ],
+         "intro": "Then she gives you something to look out for. It's just after the bridge.",
+         "note": [
+          {
+           "fr": "Après"
+          },
+          "is after,",
+          {
+           "fr": "avant"
+          },
+          "is before.",
+          {
+           "fr": "Juste après"
+          },
+          "just after. They can't resist telling you when you've gone too far, either."
+         ],
+         "rule": "next-corner",
+         "prompts": [
+          "Where's the station? It's just after the bridge.",
+          "Say it's just after the bridge.",
+          "How do you say: it's just after the bridge?",
+          "Friends are driving over, and they've missed your house twice. It's just after the bridge."
          ]
         },
         {
          "id": "l4i",
          "fr": "Je ne comprends pas.",
-         "en": "I don't understand."
+         "en": "I don't understand.",
+         "build": [
+          "comprends pas"
+         ],
+         "intro": "You've been nodding for a whole minute. It's time to come clean. I don't understand.",
+         "note": [
+          {
+           "fr": "Je comprends"
+          },
+          "I understand. Put the sandwich round it, and you've got the most honest sentence in French."
+         ],
+         "rule": "not",
+         "prompts": [
+          "She's still talking. Stop nodding. You don't understand.",
+          "Tell her you don't understand.",
+          "How do you say: I don't understand?",
+          "There's a man at the station counter, he's behind thick glass, and he's mumbling. You don't understand."
+         ]
         },
         {
          "id": "l4j",
          "fr": "Vous pouvez répéter plus lentement, s'il vous plaît ?",
          "en": "Can you repeat that more slowly, please?",
-         "ask": "Ask her to repeat it more slowly.",
          "build": [
-          "plus lentement",
-          "répéter plus lentement",
-          "Vous pouvez répéter plus lentement"
+          "s'il vous plaît ?",
+          "plus lentement, s'il vous plaît ?",
+          "répéter plus lentement, s'il vous plaît ?"
+         ],
+         "intro": "And then give her a way to help. Can you repeat that more slowly, please?",
+         "note": [
+          "You had the first half in the Cévennes.",
+          {
+           "fr": "Plus lentement"
+          },
+          "is more slowly. People go slower for about six words, so listen hard to the beginning."
+         ],
+         "rule": "can",
+         "ask": "Ask her to repeat it more slowly.",
+         "prompts": [
+          "That was all one word. Ask her to repeat it more slowly, please.",
+          null,
+          "How do you ask, politely: can you repeat that more slowly, please?",
+          "The plumber's explaining what's wrong with your boiler. Ask him to repeat that more slowly."
          ]
         },
         {
          "id": "l4k",
          "fr": "Où est l'arrêt de bus ?",
          "en": "Where's the bus stop?",
+         "build": [
+          "de bus ?",
+          "l'arrêt de bus ?"
+         ],
+         "intro": "Forty minutes. So that's the end of walking. Where's the bus stop?",
+         "note": [
+          {
+           "fr": "Un arrêt"
+          },
+          "is a stop. It's got a hat on, so look for the missing S. Arrest. It's where the bus is arrested."
+         ],
+         "rule": "lost-s",
          "ask": "Ask where the bus stop is.",
+         "prompts": [
+          "Your train won't wait. Ask Martine where the bus stop is.",
+          null,
+          "How do you ask: where's the bus stop?",
+          "It's midnight, you've missed the last metro, and there's a night bus. Ask where the bus stop is."
+         ],
          "orders": [
           "l'arrêt de bus est où"
          ]
         }
        ],
+       "rules": [
+        {
+         "id": "tell-to",
+         "before": "l4g",
+         "say": [
+          "Giving orders in French is easy, because you take something away.",
+          {
+           "fr": "Vous tournez"
+          },
+          "you're turning. Drop the",
+          {
+           "fr": "vous"
+          },
+          "and it's an order:",
+          {
+           "fr": "tournez !"
+          },
+          "turn!",
+          {
+           "fr": "Vous attendez"
+          },
+          {
+           "fr": "attendez !"
+          },
+          "That's the polite way, for strangers. So when you ask for directions, listen for that sound at the end. It's telling you what to do."
+         ],
+         "tries": [
+          {
+           "en": [
+            "You take is",
+            {
+             "fr": "vous prenez"
+            },
+            "So tell someone, politely: take the bus."
+           ],
+           "fr": "Prenez le bus."
+          },
+          {
+           "en": [
+            "You wait is",
+            {
+             "fr": "vous attendez"
+            },
+            "Tell her: wait here."
+           ],
+           "fr": "Attendez ici."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. You continue is",
+           {
+            "fr": "vous continuez"
+           },
+           "Tell the driver: continue straight on."
+          ],
+          "fr": "Continuez tout droit."
+         }
+        },
+        {
+         "id": "next-corner",
+         "before": "l4i",
+         "say": [
+          "When French people give directions, they always hang them on something you can see. The lights, the church, the bridge. So there are three little words to catch.",
+          {
+           "fr": "Au"
+          },
+          "at the.",
+          {
+           "fr": "Avant"
+          },
+          "before.",
+          {
+           "fr": "Après"
+          },
+          "after.",
+          {
+           "fr": "Au feu rouge"
+          },
+          "at the lights.",
+          {
+           "fr": "Avant le pont"
+          },
+          "before the bridge. Get those, and it doesn't matter if you miss the rest."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Roundabout is",
+            {
+             "fr": "le rond-point"
+            },
+            "Say: at the roundabout, turn right."
+           ],
+           "fr": "Au rond-point, tournez à droite."
+          },
+          {
+           "en": [
+            "Church is",
+            {
+             "fr": "l'église"
+            },
+            "Say: it's just before the church."
+           ],
+           "fr": "C'est juste avant l'église."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Say: after the station, turn left.",
+          "fr": "Après la gare, tournez à gauche."
+         }
+        }
+       ],
+       "bridges": {
+        "l4d": [
+         "So. What's she going to say to you?"
+        ]
+       },
        "combos": [
         {
          "after": 3,
-         "prompt": "Ask if it's far, and how many minutes it is on foot.",
-         "fr": "C'est loin d'ici ? C'est à combien de minutes à pied ?"
+         "setup": "You've found a woman with a dog. She looks as if she knows where she is.",
+         "cue": "Oui, je peux vous aider ?",
+         "prompt": "You're looking for the station. Ask if it's far from here.",
+         "fr": "Je cherche la gare. C'est loin d'ici ?",
+         "also": [
+          "Oui, je cherche la gare. C'est loin d'ici ?",
+          "Excusez-moi, je cherche la gare. C'est loin d'ici ?"
+         ]
         },
         {
-         "after": 7,
-         "cue": "Allez tout droit, puis au feu rouge, tournez à droite.",
-         "setup": "A woman gives you directions.",
-         "prompt": "Check them back: straight on, then right at the lights?",
-         "fr": "Tout droit, puis à droite au feu rouge ?"
+         "after": 6,
+         "setup": "You're in a taxi, near your hotel, and the driver's slowing down.",
+         "cue": "Alors, c'est par où, maintenant ?",
+         "prompt": "Tell her to go straight on. Then at the traffic lights, turn left.",
+         "fr": "Allez tout droit. Au feu rouge, tournez à gauche.",
+         "cheer": "And she got you to the door.",
+         "also": [
+          "Allez tout droit, et au feu rouge, tournez à gauche.",
+          "Tout droit. Au feu rouge, tournez à gauche."
+         ]
         },
         {
          "after": 8,
-         "prompt": "Tell someone to go straight on, then turn right after the bridge.",
-         "fr": "Allez tout droit, puis tournez à droite après le pont."
+         "setup": "A cyclist's pulled up next to you.",
+         "cue": "Pardon, la gare, c'est où ?",
+         "prompt": "You know this one! It's just after the bridge. Turn right.",
+         "fr": "C'est juste après le pont. Tournez à droite.",
+         "also": [
+          "Tournez à droite. C'est juste après le pont."
+         ]
         },
         {
          "after": 10,
-         "cue": "C'est à dix minutes, après le pont, à gauche, puis tout droit.",
-         "setup": "Someone answers very fast.",
-         "prompt": "Say you don't understand, and ask her to repeat more slowly.",
-         "fr": "Je ne comprends pas. Vous pouvez répéter plus lentement, s'il vous plaît ?"
+         "setup": "The woman at the tourist office takes a deep breath.",
+         "cue": "Alors vous sortez, vous prenez la deuxième à gauche, vous traversez la place et c'est au fond de la cour.",
+         "prompt": "You don't understand. Ask her to repeat it more slowly, please.",
+         "fr": "Je ne comprends pas. Vous pouvez répéter plus lentement, s'il vous plaît ?",
+         "cheer": "No nodding. I'm proud of you.",
+         "also": [
+          "Pardon, je ne comprends pas. Vous pouvez répéter plus lentement, s'il vous plaît ?"
+         ]
         },
         {
          "after": 11,
-         "prompt": "Excuse yourself, and ask where the bus stop is.",
-         "fr": "Excusez-moi, où est l'arrêt de bus ?"
+         "setup": "Somebody on the pavement's looking at your suitcase, and then at your shoes.",
+         "cue": "La gare ? Oh là là, c'est loin !",
+         "prompt": "Ask how many minutes it is on foot. And ask where the bus stop is.",
+         "fr": "C'est à combien de minutes à pied ? Où est l'arrêt de bus ?",
+         "also": [
+          "C'est à combien de minutes à pied ? Et où est l'arrêt de bus ?"
+         ]
         }
+       ],
+       "roleplay": [
+        "Right, off the bus again. Your phone's flat, your train's in half an hour, and there's Martine. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "You made it. Just. Two rules from Bordeaux. One: to tell someone what to do, take off the",
+        {
+         "fr": "vous"
+        },
+        "So",
+        {
+         "fr": "vous tournez"
+        },
+        "becomes",
+        {
+         "fr": "tournez"
+        },
+        "And two: listen for the landmark, and for",
+        {
+         "fr": "avant"
+        },
+        "or",
+        {
+         "fr": "après"
+        },
+        "And if you hear",
+        {
+         "fr": "tout droit"
+        },
+        "whatever you do, don't turn right."
        ]
       },
       {
@@ -23064,6 +23463,107 @@
    ]
   },
   {
+   "id": "tell-to",
+   "unit": "A2.3",
+   "title": "Telling someone what to do: drop the vous",
+   "text": "Tournez, prenez, attendez: the vous form without the vous. For a friend, the tu form without the tu.",
+   "ex": [
+    [
+     "tournez à gauche",
+     "turn left"
+    ],
+    [
+     "prenez la première rue",
+     "take the first street"
+    ],
+    [
+     "attendez ici",
+     "wait here"
+    ]
+   ],
+   "watch": "With a friend, -er verbs lose their s: regarde !",
+   "quick": [
+    {
+     "q": "Turn left. (to a stranger)",
+     "opts": [
+      "Tournez à gauche.",
+      "Vous tournez à gauche.",
+      "Tourner à gauche."
+     ],
+     "why": "Take the vous form, and drop the vous."
+    },
+    {
+     "q": "___ ici, s'il vous plaît.",
+     "en": "Wait here, please.",
+     "opts": [
+      "Attendez",
+      "Attends",
+      "Attendre"
+     ],
+     "why": "Politely, so the vous form: attendez."
+    },
+    {
+     "q": "Look! (to a friend)",
+     "opts": [
+      "Regarde !",
+      "Regardes !",
+      "Regardez !"
+     ],
+     "why": "To a friend, regarde, without the s."
+    }
+   ]
+  },
+  {
+   "id": "next-corner",
+   "unit": "A2.3",
+   "title": "Where to turn: au, à la, après",
+   "text": "Au feu rouge, à la gare, après le pont. À with a place is at.",
+   "ex": [
+    [
+     "au feu rouge",
+     "at the traffic lights"
+    ],
+    [
+     "après le pont",
+     "after the bridge"
+    ],
+    [
+     "tout droit",
+     "straight on"
+    ]
+   ],
+   "watch": "À droite is right. Tout droit is straight on. They sound almost the same, so listen for tout.",
+   "quick": [
+    {
+     "q": "straight on",
+     "opts": [
+      "tout droit",
+      "à droite",
+      "tout droite"
+     ],
+     "why": "Tout droit goes straight on. À droite turns right."
+    },
+    {
+     "q": "At the lights, turn right.",
+     "opts": [
+      "Au feu rouge, tournez à droite.",
+      "Au feu rouge, tournez tout droit."
+     ],
+     "why": "Right is à droite."
+    },
+    {
+     "q": "___ le pont",
+     "en": "after the bridge",
+     "opts": [
+      "après",
+      "avant",
+      "sur"
+     ],
+     "why": "After is après. Avant is before."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -23296,7 +23796,9 @@
    "étage": "floor",
    "oreiller": "pillow",
    "bruit": "noise",
-   "petit-déjeuner": "breakfast"
+   "petit-déjeuner": "breakfast",
+   "rond-point": "roundabout",
+   "tram": "tram"
   },
   "f": {
    "baguette": "baguette",
@@ -23448,7 +23950,8 @@
    "vue": "view",
    "réception": "reception",
    "boîte": "nightclub",
-   "discothèque": "nightclub"
+   "discothèque": "nightclub",
+   "direction": "direction"
   }
  }
 }
