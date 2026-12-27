@@ -51,7 +51,8 @@
    "Marie-Jo": "Marie Joe",
    "pelota": "pell-ota",
    "Biarritz": "Beeritz",
-   "Maïté": "My-tay"
+   "Maïté": "My-tay",
+   "Montpellier": "Mom-pellyay"
   }
  },
  "levels": [
@@ -15470,8 +15471,551 @@
        ]
       },
       {
+       "id": "a21-5",
+       "fr": "Les chiffres et le téléphone",
        "en": "Numbers, dates and the phone",
-       "planned": true
+       "place": "Montpellier",
+       "scene": "You're looking after a friend's flat in Montpellier. There's water coming through the bathroom ceiling, and you need a plumber.",
+       "story": [
+        "You've found a number on the fridge. It's in pencil, it's got wet, and one of the figures might be a seven, or it might be a one. So you're ringing round. First you get a dentist. Then you get someone's granny. By the third go, the water's up to the bath mat. Listen for how you finally explain it."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Allô, bonjour. C'est Luke à l'appareil.",
+         "Hello. It's Luke speaking."
+        ],
+        [
+         "them",
+         "Bonjour. Je vous entends mal.",
+         "Hello. I can't hear you very well."
+        ],
+        [
+         "you",
+         "Je peux parler au plombier ?",
+         "Can I speak to the plumber?"
+        ],
+        [
+         "them",
+         "Ah non, vous vous êtes trompé de numéro. C'est le dentiste.",
+         "Oh no, you've got the wrong number. This is the dentist."
+        ],
+        [
+         "you",
+         "Pardon ! C'est bien le zéro six, quinze, quatre-vingts ?",
+         "Sorry! Is that zero six, fifteen, eighty?"
+        ],
+        [
+         "them",
+         "Non, quatre-vingt-dix !",
+         "No, ninety!"
+        ],
+        [
+         "you",
+         "Merci. Je rappelle... non ! Vous connaissez un plombier ?",
+         "Thanks. I'll call back... no! Do you know a plumber?"
+        ],
+        [
+         "them",
+         "Oui, mon mari. Ne quittez pas !",
+         "Yes, my husband. Hold the line!"
+        ],
+        [
+         "you",
+         "Il est libre quand ? C'est urgent !",
+         "When is he free? It's urgent!"
+        ],
+        [
+         "them",
+         "Le vingt et un juin.",
+         "The twenty-first of June."
+        ],
+        [
+         "you",
+         "On est en mars !",
+         "It's March!"
+        ]
+       ],
+       "opening": [
+        "Three months. You'll need a bigger bucket. The phone's the hardest place to speak French, because you can't see anybody's face, or point at anything. But it's the same twenty or so phrases every time. So let's learn them, and get that ceiling fixed. It's ringing."
+       ],
+       "items": [
+        {
+         "id": "a21-5a",
+         "fr": "C'est Luke à l'appareil.",
+         "en": "It's Luke speaking.",
+         "build": [
+          "à l'appareil",
+          "Luke à l'appareil"
+         ],
+         "intro": "Somebody's picked up. Say who you are. It's Luke speaking.",
+         "note": [
+          {
+           "fr": "Un appareil"
+          },
+          "is a machine. So it's: it's Luke, at the machine. Very nineteen twenty, but people still say it every day."
+         ],
+         "ask": "Say it's Luke speaking.",
+         "prompts": [
+          "They've picked up. Say it's Luke speaking.",
+          null,
+          "How do you say, on the phone: it's Luke speaking?",
+          "You're ringing a hotel in Nantes. Start with your name."
+         ]
+        },
+        {
+         "id": "a21-5b",
+         "fr": "Je peux parler à Claire ?",
+         "en": "Can I speak to Claire?",
+         "build": [
+          "à Claire ?",
+          "parler à Claire ?"
+         ],
+         "intro": "And who are you after? Can I speak to Claire?",
+         "note": [
+          {
+           "fr": "Parler à"
+          },
+          "to speak to. If it's a job, not a name, you'll need",
+          {
+           "fr": "au"
+          },
+          "as in",
+          {
+           "fr": "parler au plombier"
+          }
+         ],
+         "rule": "can",
+         "ask": "Ask if you can speak to Claire.",
+         "prompts": [
+          "You've got through to an office. Ask to speak to Claire.",
+          null,
+          "How do you ask: can I speak to Claire?",
+          "A child's answered the phone, and she's just breathing at you. Ask if you can speak to Claire."
+         ]
+        },
+        {
+         "id": "a21-5c",
+         "fr": "Ne quittez pas.",
+         "en": "Hold the line, please.",
+         "build": [
+          "quittez pas"
+         ],
+         "intro": "And then they say this, and leave you with some pan pipes. Hold the line, please.",
+         "note": [
+          {
+           "fr": "Quitter"
+          },
+          "is to leave. Don't leave! It sounds more dramatic than it is."
+         ],
+         "rule": "not",
+         "prompts": [
+          "You're the one answering, for once. You need to find a pen. Ask them to hold the line.",
+          "Say: hold the line, please.",
+          "How do you say: hold the line, please?",
+          "It's for your colleague, and he's in the kitchen. Ask the caller to hold."
+         ],
+         "decoys": [
+          [
+           "quitter",
+           "Quitter is the whole verb. When you're asking someone politely, it's quittez."
+          ]
+         ]
+        },
+        {
+         "id": "a21-5d",
+         "fr": "Je vous entends mal.",
+         "en": "I can't hear you very well.",
+         "build": [
+          "entends mal",
+          "vous entends mal"
+         ],
+         "intro": "The line's crackling, or perhaps it's the water. I can't hear you very well.",
+         "note": [
+          "I hear you badly.",
+          {
+           "fr": "Vous"
+          },
+          "has jumped in front of the verb, just like",
+          {
+           "fr": "me"
+          },
+          "always does."
+         ],
+         "rule": "you-first",
+         "ask": "Tell them you can't hear them very well.",
+         "prompts": [
+          "Crackle, crackle. You can't hear them very well.",
+          null,
+          "How do you say: I can't hear you very well?",
+          "Your boss is ringing you from a train, in a tunnel. You can't hear her very well."
+         ]
+        },
+        {
+         "id": "a21-5e",
+         "fr": "Vous vous êtes trompé de numéro.",
+         "en": "You've got the wrong number.",
+         "build": [
+          "de numéro",
+          "trompé de numéro",
+          "êtes trompé de numéro"
+         ],
+         "intro": "You'll hear this one a lot today. You've got the wrong number.",
+         "note": [
+          "It's long, but it all comes out in one go. You've mistaken yourself of number. When it's your fault, just say",
+          {
+           "fr": "pardon"
+          },
+          "and hang up."
+         ],
+         "prompts": [
+          "Now somebody's ringing you, and he wants a pizza. He's got the wrong number.",
+          "Tell him he's got the wrong number.",
+          "How do you say, politely: you've got the wrong number?",
+          "It's three in the morning, and a man's asking for Bernard. Tell him he's got the wrong number."
+         ]
+        },
+        {
+         "id": "a21-5f",
+         "fr": "Quel est votre numéro ?",
+         "en": "What's your number?",
+         "build": [
+          "votre numéro ?",
+          "est votre numéro ?"
+         ],
+         "intro": "She's going to ask her husband to ring you. So she asks: what's your number?",
+         "note": [
+          "It's",
+          {
+           "fr": "quel"
+          },
+          "because you're picking one out of all the numbers in the world."
+         ],
+         "rule": "which",
+         "ask": "Ask her what her number is.",
+         "prompts": [
+          "Get a pen. Ask the dentist what her number is.",
+          null,
+          "How do you ask, politely: what's your number?",
+          "You've met somebody who knows a very good roofer. Ask for her number."
+         ]
+        },
+        {
+         "id": "a21-5g",
+         "fr": "C'est le zéro six, quinze, quatre-vingts.",
+         "en": "It's zero six, fifteen, eighty.",
+         "build": [
+          "quinze, quatre-vingts",
+          "zéro six, quinze, quatre-vingts"
+         ],
+         "intro": "And this is how a French number sounds. This is only the first half. It's zero six, fifteen, eighty.",
+         "note": [
+          "They don't go one figure at a time. They go in pairs.",
+          {
+           "fr": "Zéro six"
+          },
+          "means it's a mobile."
+         ],
+         "rule": "phone-pairs",
+         "prompts": [
+          "Read it back to be sure. It's zero six, fifteen, eighty.",
+          "Say the number: it's zero six, fifteen, eighty.",
+          "How do you say: it's zero six, fifteen, eighty?",
+          "You're giving a friend's number to a taxi firm. It's zero six, fifteen, eighty."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "seize",
+           "Seize is sixteen. Fifteen is quinze."
+          ],
+          [
+           "cent",
+           "Cent is a hundred. Eighty is quatre-vingts."
+          ]
+         ]
+        },
+        {
+         "id": "a21-5h",
+         "fr": "Je peux laisser un message ?",
+         "en": "Can I leave a message?",
+         "build": [
+          "un message ?",
+          "laisser un message ?"
+         ],
+         "intro": "Her husband isn't there, of course. Can I leave a message?",
+         "note": [
+          {
+           "fr": "Laisser"
+          },
+          "is to leave a thing somewhere. Sylvie used it, about your shoes. And",
+          {
+           "fr": "message"
+          },
+          "ends in A G E, so it's",
+          {
+           "fr": "un"
+          }
+         ],
+         "rule": "can",
+         "ask": "Ask if you can leave a message.",
+         "prompts": [
+          "He's out. Ask if you can leave a message.",
+          null,
+          "How do you ask: can I leave a message?",
+          "Claire's in a meeting, and she'll be there all day. Ask if you can leave a message."
+         ]
+        },
+        {
+         "id": "a21-5i",
+         "fr": "Je rappelle plus tard.",
+         "en": "I'll call back later.",
+         "build": [
+          "plus tard"
+         ],
+         "intro": "Or you could try your luck again. I'll call back later.",
+         "note": [
+          {
+           "fr": "Appeler"
+          },
+          "to call,",
+          {
+           "fr": "rappeler"
+          },
+          "to call back. That little R on the front means again.",
+          {
+           "fr": "Plus tard"
+          },
+          "is more late."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell them you'll call back later.",
+         "prompts": [
+          "Never mind. You'll call back later.",
+          null,
+          "How do you say: I'll call back later?",
+          "There's a vacuum cleaner going, a dog barking, and somebody crying. You'll call back later."
+         ],
+         "orders": [
+          "plus tard je rappelle"
+         ]
+        },
+        {
+         "id": "a21-5j",
+         "fr": "C'est pour le vingt et un juin.",
+         "en": "It's for the twenty-first of June.",
+         "build": [
+          "vingt et un juin",
+          "le vingt et un juin"
+         ],
+         "intro": "Then he rings, and he's got his diary out. You take what you can get. It's for the twenty-first of June.",
+         "note": [
+          {
+           "fr": "Vingt et un"
+          },
+          "is twenty and one. It's the same with thirty-one, forty-one, and so on. After that, no more",
+          {
+           "fr": "et"
+          },
+          "just",
+          {
+           "fr": "vingt-deux"
+          }
+         ],
+         "rule": "dates",
+         "ask": "Say it's for the twenty-first of June.",
+         "prompts": [
+          "When's the booking for? It's for the twenty-first of June.",
+          null,
+          "How do you say: it's for the twenty-first of June?",
+          "You're ordering a birthday cake. It's for the twenty-first of June."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "you-first",
+         "before": "a21-5f",
+         "say": [
+          "That",
+          {
+           "fr": "vous"
+          },
+          "did something interesting there.",
+          {
+           "fr": "Je vous entends mal"
+          },
+          "You'd think it'd go after the verb, as it does in English. But you've seen",
+          {
+           "fr": "me"
+          },
+          "jump in front, and they all do it.",
+          {
+           "fr": "Je vous appelle"
+          },
+          "I'm calling you.",
+          {
+           "fr": "Je t'appelle"
+          },
+          "the same, to a friend.",
+          {
+           "fr": "Je la connais"
+          },
+          "I know her. It's little words first, then the verb."
+         ],
+         "tries": [
+          {
+           "en": [
+            "I see is",
+            {
+             "fr": "je vois"
+            },
+            "The video's working at last. Be polite. Say: I can see you."
+           ],
+           "fr": "Je vous vois."
+          },
+          {
+           "en": [
+            "To wait for is",
+            {
+             "fr": "attendre"
+            },
+            "and I wait is",
+            {
+             "fr": "j'attends"
+            },
+            "Tell a friend: I'm waiting for you. Watch that vowel."
+           ],
+           "fr": "Je t'attends."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. I'm listening is",
+           {
+            "fr": "j'écoute"
+           },
+           "Be polite. Say: I'm listening to you."
+          ],
+          "fr": "Je vous écoute."
+         }
+        },
+        {
+         "id": "phone-pairs",
+         "before": "a21-5i",
+         "say": [
+          "Now, how to survive a phone number. We say oh, seven, seven, nine, one figure after another. The French say it in pairs, ten figures, five pairs. So",
+          {
+           "fr": "zéro six"
+          },
+          "then",
+          {
+           "fr": "quinze"
+          },
+          "then",
+          {
+           "fr": "quatre-vingts"
+          },
+          "Wait for each pair, and write it down before you think about it. The nineties are the worst. You hear",
+          {
+           "fr": "quatre-vingt"
+          },
+          "and you write an eight, and then they say",
+          {
+           "fr": "douze"
+          }
+         ],
+         "tries": [
+          {
+           "en": "So let's do some. Say: zero six, twenty, thirty.",
+           "fr": "zéro six, vingt, trente"
+          },
+          {
+           "en": "Now a nasty one. Ninety-two is four twenties, twelve. Say: ninety-two.",
+           "fr": "quatre-vingt-douze"
+          }
+         ],
+         "check": {
+          "en": "Rule check. Two pairs. Say: zero one, seventy-five. That's sixty, fifteen.",
+          "fr": "zéro un, soixante-quinze"
+         }
+        }
+       ],
+       "bridges": {
+        "a21-5e": [
+         "Well, somebody's answered. That's something."
+        ],
+        "a21-5h": [
+         "The husband. Of course. He's never there when it rains."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "The switchboard at a big company picks up.",
+         "cue": "Société Dubois, bonjour ?",
+         "prompt": "Say hello, it's Luke speaking. Ask if you can speak to Claire.",
+         "fr": "Bonjour, c'est Luke à l'appareil. Je peux parler à Claire ?",
+         "also": [
+          "Bonjour. C'est Luke à l'appareil. Je peux parler à Claire, s'il vous plaît ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Your phone rings in the bath.",
+         "cue": "Allô, c'est la pharmacie ?",
+         "prompt": "No. She's got the wrong number.",
+         "fr": "Non, vous vous êtes trompée de numéro.",
+         "cheer": "Said with great dignity, for a man in a bath.",
+         "also": [
+          "Non. Vous vous êtes trompée de numéro.",
+          "Vous vous êtes trompée de numéro."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "Claire's assistant sounds very tired.",
+         "cue": "Elle est en réunion. Je suis désolée.",
+         "prompt": "It doesn't matter. Ask if you can leave a message.",
+         "fr": "Ce n'est pas grave. Je peux laisser un message ?",
+         "also": [
+          "Pas de problème. Je peux laisser un message ?",
+          "C'est pas grave. Je peux laisser un message ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "It's a very bad line. All you can hear is somebody saying your name, over and over.",
+         "cue": "Luke ? Allô ? Luke ? Vous êtes là ?",
+         "prompt": "You can't hear her very well. You'll call back later.",
+         "fr": "Je vous entends mal. Je rappelle plus tard.",
+         "also": [
+          "Je vous entends mal, je rappelle plus tard."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The restaurant's got its book open.",
+         "cue": "Oui, c'est pour quand, votre réservation ?",
+         "prompt": "It's for the twenty-first of June. At eight o'clock.",
+         "fr": "C'est pour le vingt et un juin, à huit heures.",
+         "cheer": "Eight o'clock. And you got the date right, too.",
+         "also": [
+          "Pour le vingt et un juin, à huit heures.",
+          "C'est pour le vingt et un juin. À huit heures."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, pick up the phone. The ceiling's still dripping, and you've got a wet piece of paper in your hand. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Excellent. You can meet people, talk about your family and your sport, say yes, say no, and get through a phone call. That's the end of this unit. Two rules from today. One: little words go in front, so it's",
+        {
+         "fr": "je vous entends"
+        },
+        "And two: phone numbers come in pairs. Oh, and put a bucket under that."
+       ]
       }
      ]
     },
@@ -19539,6 +20083,106 @@
    ]
   },
   {
+   "id": "you-first",
+   "unit": "A2.1",
+   "title": "You, him and her go in front too",
+   "text": "Je vous appelle, je le vois, je la connais. The little word always goes before its verb.",
+   "ex": [
+    [
+     "je vous appelle",
+     "I'm calling you"
+    ],
+    [
+     "je t'entends",
+     "I can hear you"
+    ],
+    [
+     "je la connais",
+     "I know her"
+    ]
+   ],
+   "watch": "To him or to her is lui: je lui parle.",
+   "quick": [
+    {
+     "q": "I'm calling you. (politely)",
+     "opts": [
+      "Je vous appelle.",
+      "J'appelle vous."
+     ],
+     "why": "Vous goes in front of the verb."
+    },
+    {
+     "q": "I can hear you. (to a friend)",
+     "opts": [
+      "Je t'entends.",
+      "J'entends te.",
+      "Je te entends."
+     ],
+     "why": "Te goes in front, and joins on to the vowel."
+    },
+    {
+     "q": "I know her.",
+     "opts": [
+      "Je la connais.",
+      "Je connais la.",
+      "Je connais elle."
+     ],
+     "why": "Her is la, and it goes in front."
+    }
+   ]
+  },
+  {
+   "id": "phone-pairs",
+   "unit": "A2.1",
+   "title": "Phone numbers go in pairs",
+   "text": "06 15 80 is zéro six, quinze, quatre-vingts. Say each pair as one number.",
+   "ex": [
+    [
+     "06",
+     "zéro six"
+    ],
+    [
+     "15",
+     "quinze"
+    ],
+    [
+     "92",
+     "quatre-vingt-douze"
+    ]
+   ],
+   "watch": "Ask for it slowly: plus lentement, s'il vous plaît.",
+   "quick": [
+    {
+     "q": "06 20",
+     "en": "How do you say it?",
+     "opts": [
+      "zéro six, vingt",
+      "zéro, six, deux, zéro",
+      "six cent vingt"
+     ],
+     "why": "Two pairs: 06, then 20."
+    },
+    {
+     "q": "quatre-vingt-dix-sept",
+     "opts": [
+      "97",
+      "87",
+      "417"
+     ],
+     "why": "Four twenties, plus seventeen."
+    },
+    {
+     "q": "soixante-quatorze",
+     "opts": [
+      "74",
+      "64",
+      "6014"
+     ],
+     "why": "Sixty plus fourteen."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -19782,7 +20426,9 @@
    "score": "score",
    "mur": "wall",
    "dessert": "dessert",
-   "dîner": "dinner"
+   "dîner": "dinner",
+   "plombier": "plumber",
+   "appareil": "phone"
   },
   "f": {
    "baguette": "baguette",
@@ -19909,7 +20555,9 @@
    "invitation": "invitation",
    "excuse": "excuse",
    "soirée": "evening",
-   "fleur": "flower"
+   "fleur": "flower",
+   "fuite": "leak",
+   "lettre": "letter"
   }
  }
 }
