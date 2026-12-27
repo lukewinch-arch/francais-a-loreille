@@ -27,7 +27,9 @@
    "Lyon": "Lee-on",
    "le": "luh",
    "la": "lah",
-   "Denise": "Deneez"
+   "Denise": "Deneez",
+   "Troyes": "Trwah",
+   "andouillette": "ondoo-yet"
   }
  },
  "levels": [
@@ -4488,8 +4490,522 @@
        ]
       },
       {
+       "id": "a13-2",
+       "fr": "J'aime, je n'aime pas",
        "en": "Likes and dislikes",
-       "planned": true
+       "place": "Troyes",
+       "scene": "You've been invited to dinner in Troyes, a town that's very proud of its sausage.",
+       "story": [
+        "The sausage is called an andouillette, and it's made of, well, let's say the inside of a pig. All of it. The smell arrives before the plate does. Your host is called Martine, she made it herself, and she's watching your face. See if you can spot the most polite word in the whole conversation."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Voilà ! Vous aimez les andouillettes ?",
+         "Here we are! Do you like andouillettes?"
+        ],
+        [
+         "you",
+         "Qu'est-ce que c'est ?",
+         "What is it?"
+        ],
+        [
+         "them",
+         "C'est une saucisse. C'est très bon !",
+         "It's a sausage. It's very good!"
+        ],
+        [
+         "you",
+         "Ah. C'est un peu spécial.",
+         "Ah. It's a bit unusual."
+        ],
+        [
+         "them",
+         "Vous n'aimez pas ?",
+         "Don't you like it?"
+        ],
+        [
+         "you",
+         "Si, si ! J'adore la cuisine française.",
+         "Oh, I do! I love French food."
+        ],
+        [
+         "them",
+         "Alors, encore une ?",
+         "So, another one?"
+        ],
+        [
+         "you",
+         "Non merci, je n'ai pas très faim. J'aime beaucoup le fromage !",
+         "No thank you, I'm not very hungry. I really like cheese!"
+        ],
+        [
+         "them",
+         "Ah, bien sûr. Vous préférez le vin ou la bière ?",
+         "Ah, of course. Do you prefer wine or beer?"
+        ],
+        [
+         "you",
+         "Je préfère la bière. Une grande, s'il vous plaît.",
+         "I prefer beer. A large one, please."
+        ]
+       ],
+       "opening": [
+        "A bit unusual. That's one way to put it. By the end of this lesson, you'll be able to say what you love, what you like, and what you'd rather hide in a napkin. So, Martine's put the plate in front of you."
+       ],
+       "items": [
+        {
+         "id": "a13-2a",
+         "fr": "Qu'est-ce que c'est ?",
+         "en": "What is it?",
+         "build": [
+          "que c'est ?"
+         ],
+         "intro": "First, you need some facts. What is it?",
+         "note": [
+          "It looks frightening written down, but it's only four sounds. Say it as one word:",
+          {
+           "fr": "qu'est-ce que c'est"
+          }
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask what it is.",
+         "prompts": [
+          "There's something on your plate, and it's looking back. Ask what it is.",
+          null,
+          "How do you say: what is it?",
+          "The mechanic's holding up a piece of your car. Ask what it is."
+         ]
+        },
+        {
+         "id": "a13-2b",
+         "fr": "C'est un peu spécial.",
+         "en": "It's a bit unusual.",
+         "build": [
+          "un peu spécial"
+         ],
+         "intro": "You've had a mouthful. She's waiting. You need to be honest, but not that honest. It's a bit unusual.",
+         "note": [
+          "This is a gem.",
+          {
+           "fr": "Spécial"
+          },
+          "sounds like praise. Every French person knows that it isn't."
+         ],
+         "ask": "Tell her it's a bit unusual.",
+         "prompts": [
+          "How is it? Be diplomatic. It's a bit unusual.",
+          null,
+          "How do you say: it's a bit unusual?",
+          "Your friend's painted his kitchen purple. Tell him it's a bit unusual."
+         ]
+        },
+        {
+         "id": "a13-2c",
+         "fr": "J'adore la cuisine française.",
+         "en": "I love French food.",
+         "build": [
+          "cuisine française",
+          "la cuisine française"
+         ],
+         "intro": "Now make it up to her, quickly. I love French food.",
+         "note": [
+          {
+           "fr": "La cuisine"
+          },
+          "is the kitchen, and it's also the cooking.",
+          {
+           "fr": "J'adore"
+          },
+          "is stronger than like, and people use it all the time."
+         ],
+         "rule": "like-verb",
+         "ask": "Tell her you love French food.",
+         "prompts": [
+          "Repair the damage. You love French food.",
+          null,
+          "How do you say: I love French food?",
+          "A chef's come out to say hello. Tell him you love French food."
+         ]
+        },
+        {
+         "id": "a13-2d",
+         "fr": "J'aime beaucoup le fromage.",
+         "en": "I really like cheese.",
+         "build": [
+          "le fromage",
+          "beaucoup le fromage"
+         ],
+         "intro": "Then steer the evening somewhere safer. I really like cheese.",
+         "note": [
+          {
+           "fr": "Beaucoup"
+          },
+          "is a lot. I like a lot the cheese. And don't leave out",
+          {
+           "fr": "le"
+          }
+         ],
+         "rule": "like-verb",
+         "ask": "Tell her you really like cheese.",
+         "prompts": [
+          "Change the subject. You really like cheese.",
+          null,
+          "How do you say: I really like cheese?",
+          "There's a trolley coming towards you, and it smells wonderful. Say you really like cheese."
+         ]
+        },
+        {
+         "id": "a13-2e",
+         "fr": "Je n'aime pas les champignons.",
+         "en": "I don't like mushrooms.",
+         "build": [
+          "les champignons",
+          "pas les champignons"
+         ],
+         "intro": "She offers you something else. Sadly, it's covered in mushrooms. I don't like mushrooms.",
+         "note": [
+          "Listen for the two halves of not, either side of the verb.",
+          {
+           "fr": "n'aime pas"
+          }
+         ],
+         "rule": "not",
+         "ask": "Tell her you don't like mushrooms.",
+         "prompts": [
+          "Oh dear. More trouble. Tell her you don't like mushrooms.",
+          null,
+          "How do you say: I don't like mushrooms?",
+          "You're ordering a pizza, and it comes with everything. Say you don't like mushrooms."
+         ]
+        },
+        {
+         "id": "a13-2f",
+         "fr": "Je n'ai pas faim.",
+         "en": "I'm not hungry.",
+         "build": [
+          "pas faim",
+          "n'ai pas faim"
+         ],
+         "intro": "And if it all gets too much, there's always this. I'm not hungry.",
+         "note": [
+          "You know",
+          {
+           "fr": "j'ai faim"
+          },
+          "Now wrap",
+          {
+           "fr": "ne"
+          },
+          "and",
+          {
+           "fr": "pas"
+          },
+          "round the verb."
+         ],
+         "rule": "not",
+         "ask": "Tell her you're not hungry.",
+         "prompts": [
+          "Second helping? Tell her you're not hungry.",
+          null,
+          "How do you say: I'm not hungry?",
+          "It's eleven in the morning, and someone's opened a tin of duck. Say you're not hungry."
+         ]
+        },
+        {
+         "id": "a13-2g",
+         "fr": "Vous aimez le vin ?",
+         "en": "Do you like wine?",
+         "build": [
+          "le vin ?"
+         ],
+         "intro": "Let's ask her something, for a change. Do you like wine?",
+         "note": [
+          "In this part of France, it's a rather silly question. But it's good practice."
+         ],
+         "rule": "like-verb",
+         "ask": "Ask Martine if she likes wine.",
+         "prompts": [
+          "Keep her talking. Does she like wine?",
+          null,
+          "How do you ask, politely: do you like wine?",
+          "You're choosing a present for your host. Ask if she likes wine."
+         ]
+        },
+        {
+         "id": "a13-2h",
+         "fr": "Je préfère la bière.",
+         "en": "I prefer beer.",
+         "build": [
+          "la bière"
+         ],
+         "intro": "And your own answer. I prefer beer.",
+         "note": [
+          "Two accents in",
+          {
+           "fr": "préfère"
+          },
+          "and they sound different. The first is like the ay in day. The second is like the e in bed."
+         ],
+         "ask": "Tell her you prefer beer.",
+         "prompts": [
+          "Wine, or beer? You prefer beer.",
+          null,
+          "How do you say: I prefer beer?",
+          "Your friends are buying a round of champagne. You prefer beer."
+         ]
+        },
+        {
+         "id": "a13-2i",
+         "fr": "J'aime bien cuisiner.",
+         "en": "I quite like cooking.",
+         "build": [
+          "bien cuisiner"
+         ],
+         "intro": "She asks if you cook at home. I quite like cooking.",
+         "note": [
+          "A strange one.",
+          {
+           "fr": "J'aime bien"
+          },
+          "is weaker than",
+          {
+           "fr": "j'aime"
+          },
+          "It means I quite like. Useful, if you're talking about a person."
+         ],
+         "rule": "like-verb",
+         "prompts": [
+          "Do you cook? You quite like cooking.",
+          "Tell her you quite like cooking.",
+          "How do you say: I quite like cooking?",
+          "Someone's admiring your barbecue. Say you quite like cooking."
+         ]
+        },
+        {
+         "id": "a13-2j",
+         "fr": "C'est bon !",
+         "en": "It's good!",
+         "intro": "Then the cheese arrives, and at last you can say what you really think. It's good!",
+         "note": [
+          "For food, it's",
+          {
+           "fr": "bon"
+          },
+          "For a film or an idea, people say",
+          {
+           "fr": "c'est bien"
+          }
+         ],
+         "ask": "Tell her it's good.",
+         "prompts": [
+          "And the cheese? It's good!",
+          null,
+          "How do you say, about food: it's good?",
+          "You've just tried a cake at the market. Tell the baker it's good."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "not",
+         "before": "a13-2g",
+         "say": [
+          "We'd better have a rule here, because tonight you need the word not. In French, it comes in two parts, and they go either side of the verb, like bread round a sandwich.",
+          {
+           "fr": "Ne"
+          },
+          "goes before, and",
+          {
+           "fr": "pas"
+          },
+          "goes after.",
+          {
+           "fr": "Je mange"
+          },
+          {
+           "fr": "je ne mange pas"
+          },
+          "If the verb starts with a vowel,",
+          {
+           "fr": "ne"
+          },
+          "drops its E:",
+          {
+           "fr": "je n'aime pas"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To smoke is",
+            {
+             "fr": "fumer"
+            },
+            "Say: I don't smoke."
+           ],
+           "fr": "Je ne fume pas."
+          },
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "je parle anglais"
+            },
+            "So say: I don't speak German. That's",
+            {
+             "fr": "allemand"
+            }
+           ],
+           "fr": "Je ne parle pas allemand."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Put not round the verb. You know",
+           {
+            "fr": "je travaille"
+           },
+           "Say: I'm not working."
+          ],
+          "fr": "Je ne travaille pas."
+         }
+        },
+        {
+         "id": "like-verb",
+         "before": "a13-2i",
+         "say": [
+          "Now, two things about liking. When you like a thing, French keeps its little word. So you don't like cheese, you like the cheese:",
+          {
+           "fr": "j'aime le fromage"
+          },
+          "And when you like doing something, use the whole verb, just as you do after can.",
+          {
+           "fr": "J'aime courir"
+          },
+          "I like running."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To travel is",
+            {
+             "fr": "voyager"
+            },
+            "Say: I like travelling."
+           ],
+           "fr": "J'aime voyager."
+          },
+          {
+           "en": [
+            "Chocolate is",
+            {
+             "fr": "le chocolat"
+            },
+            "Say: I love chocolate."
+           ],
+           "fr": "J'adore le chocolat."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To dance is",
+           {
+            "fr": "danser"
+           },
+           "Say: I don't like dancing."
+          ],
+          "fr": "Je n'aime pas danser."
+         }
+        }
+       ],
+       "bridges": {
+        "a13-2g": [
+         "She's taken the mushrooms away. I think you've got away with it."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "A waitress puts down something small, grey and shiny.",
+         "cue": "Et voilà, la spécialité de la maison !",
+         "prompt": "Ask her what it is. And tell her you love French food.",
+         "fr": "Qu'est-ce que c'est ? J'adore la cuisine française.",
+         "also": [
+          "Qu'est-ce que c'est ? J'adore la cuisine française !"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Your friend's mother has been cooking since this morning.",
+         "cue": "Encore un peu d'omelette aux champignons ?",
+         "prompt": "Say sorry. You don't like mushrooms.",
+         "fr": "Je suis désolé, je n'aime pas les champignons.",
+         "cheer": "Difficult, but you said it kindly.",
+         "also": [
+          "Désolé, je n'aime pas les champignons.",
+          "Pardon, je n'aime pas les champignons.",
+          "Je suis désolé. Je n'aime pas les champignons."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A host is coming round with the plates, and doesn't stop.",
+         "cue": "Allez, mangez, mangez !",
+         "prompt": "It's very good, but you're not hungry.",
+         "fr": "C'est très bon, mais je n'ai pas faim.",
+         "also": [
+          "C'est bon, mais je n'ai pas faim.",
+          "C'est très bon. Mais je n'ai pas faim."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "At a barbecue, someone hands you a glass.",
+         "cue": "Un petit rosé ?",
+         "prompt": "Say no thank you, you prefer beer.",
+         "fr": "Non merci, je préfère la bière.",
+         "also": [
+          "Non, merci. Je préfère la bière.",
+          "Merci, mais je préfère la bière."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Martine lifts the lid off the cheese board.",
+         "cue": "Alors, qu'est-ce que vous en pensez ?",
+         "prompt": "It's good! You really like cheese.",
+         "fr": "C'est bon ! J'aime beaucoup le fromage.",
+         "cheer": "She's smiling again. The evening's saved.",
+         "also": [
+          "C'est très bon ! J'aime beaucoup le fromage."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to the table, then. The andouillette is on its way, and you know what's in it this time. Be brave. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well handled. You were honest, you were polite, and you got to the cheese. Two rules to take home. One:",
+        {
+         "fr": "ne"
+        },
+        "and",
+        {
+         "fr": "pas"
+        },
+        "go either side of the verb.",
+        {
+         "fr": "Je n'aime pas"
+        },
+        "And two: like the cheese, and like to run.",
+        {
+         "fr": "J'aime le fromage"
+        },
+        {
+         "fr": "j'aime courir"
+        }
+       ]
       },
       {
        "en": "Food and drink",
@@ -6865,7 +7381,27 @@
      "comfortable"
     ]
    ],
-   "watch": "It doesn't always work: responsable and capable have no such verb."
+   "watch": "It doesn't always work: responsable and capable have no such verb.",
+   "quick": [
+    {
+     "q": "adorable. So to love is:",
+     "opts": [
+      "adorer",
+      "adorir",
+      "adoreur"
+     ],
+     "why": "Swap -able for -er."
+    },
+    {
+     "q": "acceptable. So to accept is:",
+     "opts": [
+      "accepter",
+      "acceptre",
+      "acceptir"
+     ],
+     "why": "Swap -able for -er."
+    }
+   ]
   },
   {
    "id": "ion-words",
@@ -7038,6 +7574,98 @@
       "êtes"
      ],
      "why": "Vous goes with prenez."
+    }
+   ]
+  },
+  {
+   "id": "not",
+   "unit": "A1.3",
+   "title": "Not: wrap it round the verb",
+   "text": "Ne before the verb, pas after it: je ne mange pas.",
+   "ex": [
+    [
+     "je ne mange pas",
+     "I don't eat"
+    ],
+    [
+     "je n'aime pas",
+     "I don't like"
+    ],
+    [
+     "ce n'est pas loin",
+     "it's not far"
+    ]
+   ],
+   "watch": "In speech the ne often vanishes: j'aime pas. Say it, but don't expect to hear it.",
+   "quick": [
+    {
+     "q": "I don't smoke.",
+     "opts": [
+      "Je ne fume pas.",
+      "Je fume ne pas.",
+      "Je pas fume."
+     ],
+     "why": "Ne and pas go either side of the verb."
+    },
+    {
+     "q": "I don't like the wine.",
+     "opts": [
+      "Je n'aime pas le vin.",
+      "Je ne aime pas le vin."
+     ],
+     "why": "Before a vowel, ne becomes n'."
+    },
+    {
+     "q": "It's not serious.",
+     "opts": [
+      "Ce n'est pas grave.",
+      "Ce est ne pas grave."
+     ],
+     "why": "Ne and pas go round est."
+    }
+   ]
+  },
+  {
+   "id": "like-verb",
+   "unit": "A1.3",
+   "title": "Like + the thing, like + the verb",
+   "text": "J'aime le fromage, with le. J'aime cuisiner, with the whole verb.",
+   "ex": [
+    [
+     "j'aime le vin",
+     "I like wine"
+    ],
+    [
+     "j'aime cuisiner",
+     "I like cooking"
+    ]
+   ],
+   "watch": "English says I like cheese. French says I like the cheese.",
+   "quick": [
+    {
+     "q": "I like cheese.",
+     "opts": [
+      "J'aime le fromage.",
+      "J'aime fromage."
+     ],
+     "why": "French keeps the little word: le fromage."
+    },
+    {
+     "q": "I like running.",
+     "opts": [
+      "J'aime courir.",
+      "J'aime cours.",
+      "J'aime je cours."
+     ],
+     "why": "After j'aime, use the whole verb."
+    },
+    {
+     "q": "I love coffee.",
+     "opts": [
+      "J'adore le café.",
+      "J'adore café."
+     ],
+     "why": "French keeps the little word: le café."
     }
    ]
   },
@@ -7323,7 +7951,9 @@
    "bâtiment": "building",
    "tracteur": "tractor",
    "déjeuner": "lunch",
-   "soir": "evening"
+   "soir": "evening",
+   "champignon": "mushroom",
+   "chocolat": "chocolate"
   },
   "f": {
    "baguette": "baguette",
@@ -7385,7 +8015,9 @@
    "serviette": "towel",
    "douche": "shower",
    "ferme": "farm",
-   "nuit": "night"
+   "nuit": "night",
+   "bière": "beer",
+   "saucisse": "sausage"
   }
  }
 }
