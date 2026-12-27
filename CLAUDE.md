@@ -15,7 +15,7 @@ Do the first unticked row, one unit per chat unless Luke says otherwise. Tick it
 - [x] A1.5 Getting things done: 5 new
 - [x] A1.1 The basics: rewrite `f1`–`f4` in the story format
 - [x] A2.1 Meeting people: rewrite `l1`, 4 new
-- [ ] A2.2 Food, shops and services: rewrite `l2`, 4 new
+- [x] A2.2 Food, shops and services: rewrite `l2`, 4 new
 - [ ] A2.3 Getting around: rewrite `l4`, 4 new
 - [ ] A2.4 Then and next: rewrite `l3` and `l5`, 3 new
 - [ ] A2.5 Work and interests: rewrite `l6`, 4 new

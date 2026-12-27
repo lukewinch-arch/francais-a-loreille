@@ -57,7 +57,9 @@
    "éclairs": "ay-clairs",
    "Uzès": "Ooz-ess",
    "Chamonix": "Shammo-nee",
-   "Élodie": "Ellodee"
+   "Élodie": "Ellodee",
+   "Strasbourg": "Strazz-boorg",
+   "Mulhouse": "Muh-looze"
   }
  },
  "levels": [
@@ -19237,8 +19239,545 @@
        ]
       },
       {
+       "id": "a23-2",
+       "fr": "Les billets de train",
        "en": "Train tickets",
-       "planned": true
+       "place": "Strasbourg",
+       "scene": "You're at the ticket office in Strasbourg, with a bike, a very big sandwich, and a wish to go to Dijon.",
+       "story": [
+        "There's a machine, but it doesn't like you. So you've gone to the counter, where there's a woman called Nathalie, and a queue. It should be a two-minute job. A ticket to Dijon, a seat by the window, and somewhere to put the bike. Listen for the good news about the delay. It's not often that there is any."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour. Un aller-retour pour Dijon, s'il vous plaît.",
+         "Hello. A return to Dijon, please."
+        ],
+        [
+         "them",
+         "Pour aujourd'hui ?",
+         "For today?"
+        ],
+        [
+         "you",
+         "Oui. Le prochain train part à quelle heure ?",
+         "Yes. What time does the next train leave?"
+        ],
+        [
+         "them",
+         "À dix heures vingt. Dans deux minutes !",
+         "At ten twenty. In two minutes!"
+        ],
+        [
+         "you",
+         "Oh non ! C'est direct ?",
+         "Oh no! Is it direct?"
+        ],
+        [
+         "them",
+         "Non, il faut changer à Mulhouse.",
+         "No, you have to change at Mulhouse."
+        ],
+        [
+         "you",
+         "Je peux prendre mon vélo ?",
+         "Can I take my bike?"
+        ],
+        [
+         "them",
+         "Oui. Et vous avez de la chance. Le train a vingt minutes de retard.",
+         "Yes. And you're lucky. The train's twenty minutes late."
+        ],
+        [
+         "you",
+         "Super ! Je voudrais une place côté fenêtre.",
+         "Great! I'd like a window seat."
+        ],
+        [
+         "them",
+         "Voilà. Bon voyage !",
+         "Here you are. Have a good trip!"
+        ],
+        [
+         "you",
+         "Merci ! C'est quel quai ?",
+         "Thanks! Which platform is it?"
+        ]
+       ],
+       "opening": [
+        "The only man in France who's ever cheered for a late train. By the end of this lesson, you'll be able to buy a ticket, find the platform, and defend your seat. Nathalie's calling the next person. That's you. Mind the bike."
+       ],
+       "items": [
+        {
+         "id": "a23-2a",
+         "fr": "Un aller-retour pour Dijon, s'il vous plaît.",
+         "en": "A return to Dijon, please.",
+         "build": [
+          "s'il vous plaît",
+          "pour Dijon, s'il vous plaît"
+         ],
+         "intro": "Start with what you want, and where to. A return to Dijon, please.",
+         "note": [
+          {
+           "fr": "Un aller-retour"
+          },
+          "a go and return. It couldn't be clearer. And it's",
+          {
+           "fr": "pour"
+          },
+          "for Dijon, not",
+          {
+           "fr": "à"
+          }
+         ],
+         "ask": "Ask for a return to Dijon.",
+         "prompts": [
+          "You're at the front of the queue. A return to Dijon, please.",
+          null,
+          "How do you say: a return to Dijon, please?",
+          "You're off to see a match in Dijon, and you'd quite like to come home again. Ask for your ticket."
+         ]
+        },
+        {
+         "id": "a23-2b",
+         "fr": "Un aller simple.",
+         "en": "A single.",
+         "intro": "And if you're not coming back? A single.",
+         "note": [
+          "A simple go. It sounds like the start of an adventure."
+         ],
+         "prompts": [
+          "Going to the coast, and somebody's driving you home. You only need a single.",
+          "Ask for a single.",
+          "How do you say, for a train ticket: a single?",
+          "You've bought a bike in Lyon, and you're riding it home. All you need is a single."
+         ],
+         "decoys": [
+          [
+           "seul",
+           "Seul is alone, or only. A single ticket is un aller simple."
+          ]
+         ]
+        },
+        {
+         "id": "a23-2c",
+         "fr": "Le prochain train part à quelle heure ?",
+         "en": "What time does the next train leave?",
+         "build": [
+          "à quelle heure ?",
+          "part à quelle heure ?",
+          "train part à quelle heure ?"
+         ],
+         "intro": "She's looking at her screen. What time does the next train leave?",
+         "note": [
+          {
+           "fr": "Le prochain"
+          },
+          "the next.",
+          {
+           "fr": "Part"
+          },
+          "leaves. It's the same verb as",
+          {
+           "fr": "je pars"
+          },
+          "with a T on the end that you can't hear."
+         ],
+         "rule": "next-last",
+         "ask": "Ask what time the next train leaves.",
+         "prompts": [
+          "You want to get going. Ask what time the next train leaves.",
+          null,
+          "How do you ask: what time does the next train leave?",
+          "You've just watched your train go. Without you. Ask when the next one leaves: the next train."
+         ],
+         "orders": [
+          "à quelle heure le prochain train part",
+          "à quelle heure part le prochain train"
+         ]
+        },
+        {
+         "id": "a23-2d",
+         "fr": "C'est direct ?",
+         "en": "Is it direct?",
+         "intro": "Think of that bike. You don't want to carry it over a bridge. Is it direct?",
+         "note": [
+          "You don't hear the C or the T in some words, but here you hear them both.",
+          {
+           "fr": "Direct"
+          }
+         ],
+         "rule": "ask-voice",
+         "prompts": [
+          "You've got a lot of luggage. Ask if it's direct.",
+          "Ask Nathalie: is it direct?",
+          "How do you ask: is it direct?",
+          "You're booking a flight for your mother. She hates changing planes. Ask if it's direct."
+         ]
+        },
+        {
+         "id": "a23-2e",
+         "fr": "Il faut changer à Lyon.",
+         "en": "You have to change at Lyon.",
+         "build": [
+          "changer à Lyon",
+          "faut changer à Lyon"
+         ],
+         "intro": "Half the trains in France go through the same place. You have to change at Lyon.",
+         "note": [
+          {
+           "fr": "Il faut"
+          },
+          "it's necessary. You had it on the building site, in",
+          {
+           "fr": "il faut attendre"
+          }
+         ],
+         "rule": "must",
+         "prompts": [
+          "Your friend's going to Nice. It isn't direct. She has to change at Lyon.",
+          "Tell her: you have to change at Lyon.",
+          "How do you say: you have to change at Lyon?",
+          "An old man's settling in with his newspaper, and he'll miss his stop. Tell him he has to change at Lyon."
+         ]
+        },
+        {
+         "id": "a23-2f",
+         "fr": "Je peux prendre mon vélo ?",
+         "en": "Can I take my bike?",
+         "build": [
+          "mon vélo ?",
+          "prendre mon vélo ?"
+         ],
+         "intro": "It's leaning on the glass, and Nathalie's looking at it. Can I take my bike?",
+         "note": [
+          "On a local train, it's usually fine. On the fast ones, you'll need a ticket for it, and the bike won't get a seat by the window."
+         ],
+         "rule": "can",
+         "ask": "Ask if you can take your bike.",
+         "prompts": [
+          "Point at it, and look hopeful. Ask if you can take your bike.",
+          null,
+          "How do you ask: can I take my bike?",
+          "You're at the ferry, and you're not sure about the ramp. Ask if you can take your bike."
+         ]
+        },
+        {
+         "id": "a23-2g",
+         "fr": "Le train a vingt minutes de retard.",
+         "en": "The train's twenty minutes late.",
+         "build": [
+          "de retard",
+          "vingt minutes de retard"
+         ],
+         "intro": "Then she tells you the best news of the day. The train's twenty minutes late.",
+         "note": [
+          "The train has twenty minutes of late. You hear it on every loudspeaker in France, so it's a good one to recognise."
+         ],
+         "rule": "have-age",
+         "ask": "Say that the train's twenty minutes late.",
+         "prompts": [
+          "Everyone else is groaning. Not you. The train's twenty minutes late.",
+          null,
+          "How do you say: the train's twenty minutes late?",
+          "Somebody's meeting you at the station. Send them a message. The train's twenty minutes late."
+         ]
+        },
+        {
+         "id": "a23-2h",
+         "fr": "Je voudrais une place côté fenêtre.",
+         "en": "I'd like a window seat.",
+         "build": [
+          "côté fenêtre",
+          "une place côté fenêtre"
+         ],
+         "intro": "You've got a sandwich, and the Vosges mountains to look at. I'd like a window seat.",
+         "note": [
+          {
+           "fr": "Côté"
+          },
+          "is side.",
+          {
+           "fr": "Côté fenêtre"
+          },
+          "window side,",
+          {
+           "fr": "côté couloir"
+          },
+          "corridor side. You had it in",
+          {
+           "fr": "à côté de"
+          },
+          "next to."
+         ],
+         "rule": "would-like",
+         "ask": "Ask for a window seat.",
+         "prompts": [
+          "There are mountains on this line. You'd like a window seat.",
+          null,
+          "How do you say: I'd like a window seat?",
+          "You're checking in for a flight over the Alps. You'd like a window seat."
+         ]
+        },
+        {
+         "id": "a23-2i",
+         "fr": "C'est quel quai ?",
+         "en": "Which platform is it?",
+         "build": [
+          "quel quai ?"
+         ],
+         "intro": "And run. No, wait. Run where? Which platform is it?",
+         "note": [
+          {
+           "fr": "Un quai"
+          },
+          "is a platform. Boats have quays, and in France, trains do too. You might also hear",
+          {
+           "fr": "quelle voie ?"
+          },
+          "which track?"
+         ],
+         "rule": "which",
+         "ask": "Ask which platform it is.",
+         "prompts": [
+          "Eighteen minutes to go. Ask which platform it is.",
+          null,
+          "How do you ask: which platform is it?",
+          "You're running through the station in Lyon, with a coffee in each hand. Ask which platform it is."
+         ],
+         "orders": [
+          "quel quai c'est"
+         ]
+        },
+        {
+         "id": "a23-2j",
+         "fr": "C'est ma place, je crois.",
+         "en": "That's my seat, I think.",
+         "build": [
+          "je crois"
+         ],
+         "intro": "You find your seat. There's a woman in it. She's asleep. That's my seat, I think.",
+         "note": [
+          {
+           "fr": "Je crois"
+          },
+          "I believe, or I think. Hang it on the end, and it takes the edge off."
+         ],
+         "prompts": [
+          "She's got her feet up on your bag. That's your seat, you think.",
+          "Tell her: that's my seat, I think.",
+          "How do you say: that's my seat, I think?",
+          "At the theatre, there's a large hat where you ought to be sitting. That's your seat, you think."
+         ],
+         "orders": [
+          "je crois c'est ma place"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "next-last",
+         "before": "a23-2e",
+         "say": [
+          "Next and last have a little trick to them. If it's the next one in a line, it goes in front:",
+          {
+           "fr": "le prochain train"
+          },
+          "the next train,",
+          {
+           "fr": "la prochaine rue"
+          },
+          "the next street. But if you're counting from today, it goes behind:",
+          {
+           "fr": "la semaine prochaine"
+          },
+          "next week. And",
+          {
+           "fr": "dernier"
+          },
+          "last, does just the same."
+         ],
+         "tries": [
+          {
+           "en": "So, there's a line of buses. Say: the last bus.",
+           "fr": "le dernier bus"
+          },
+          {
+           "en": "Now count from today. Say: next Saturday.",
+           "fr": "samedi prochain"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. In a line, or from today? The month is",
+           {
+            "fr": "le mois"
+           },
+           "Say: next month."
+          ],
+          "fr": "le mois prochain"
+         }
+        },
+        {
+         "id": "by-transport",
+         "before": "a23-2h",
+         "say": [
+          "How are you travelling? There are two words for by. If you sit inside it, it's",
+          {
+           "fr": "en"
+          },
+          "so",
+          {
+           "fr": "en train"
+          },
+          {
+           "fr": "en voiture"
+          },
+          {
+           "fr": "en bus"
+          },
+          "If you sit on top of it, it's",
+          {
+           "fr": "à"
+          },
+          "so",
+          {
+           "fr": "à vélo"
+          },
+          "by bike. And feet count as something you're on top of:",
+          {
+           "fr": "à pied"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Plane is",
+            {
+             "fr": "avion"
+            },
+            "You're inside it, with any luck. Say: I'm going by plane. Start with",
+            {
+             "fr": "j'y vais"
+            }
+           ],
+           "fr": "J'y vais en avion."
+          },
+          {
+           "en": [
+            "Say: we're going by bike. Start with",
+            {
+             "fr": "on y va"
+            }
+           ],
+           "fr": "On y va à vélo."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Inside, or on top? Start with",
+           {
+            "fr": "je viens"
+           },
+           "and say: I'm coming by car."
+          ],
+          "fr": "Je viens en voiture."
+         }
+        }
+       ],
+       "bridges": {
+        "a23-2f": [
+         "One more thing. Well, it's quite a big thing. It's got two wheels."
+        ],
+        "a23-2i": [
+         "You've got your ticket, you've got your window. Off you go."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "There's one window open, and the woman behind it's eating an apple.",
+         "cue": "Oui, bonjour ?",
+         "prompt": "A return to Dijon, please. And ask what time the next train leaves.",
+         "fr": "Un aller-retour pour Dijon, s'il vous plaît. Le prochain train part à quelle heure ?",
+         "also": [
+          "Bonjour. Un aller-retour pour Dijon, s'il vous plaît. Et le prochain train part à quelle heure ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A woman with three children and a cello stops you on the platform.",
+         "cue": "Pardon, pour Nice, c'est direct ?",
+         "prompt": "No, sorry. She has to change at Lyon.",
+         "fr": "Non, désolé, il faut changer à Lyon.",
+         "cheer": "Poor woman. Poor cello.",
+         "also": [
+          "Non, il faut changer à Lyon.",
+          "Non, je suis désolé, il faut changer à Lyon."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your friend rings. She's at the other end, and she's cold.",
+         "cue": "Alors, tu arrives ?",
+         "prompt": "Not yet. The train's twenty minutes late.",
+         "fr": "Pas encore. Le train a vingt minutes de retard.",
+         "also": [
+          "Non, le train a vingt minutes de retard.",
+          "Le train a vingt minutes de retard."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Nathalie's found you a seat on the ten twenty.",
+         "cue": "Côté couloir, ou côté fenêtre ?",
+         "prompt": "You'd like a window seat. And ask which platform it is.",
+         "fr": "Je voudrais une place côté fenêtre. C'est quel quai ?",
+         "also": [
+          "Côté fenêtre, s'il vous plaît. C'est quel quai ?",
+          "Je voudrais une place côté fenêtre. Et c'est quel quai ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The woman's opened one eye.",
+         "cue": "Hein ? Quoi ? Il y a un problème ?",
+         "prompt": "That's your seat, you think. Then say it doesn't matter. You've got a sandwich.",
+         "fr": "C'est ma place, je crois. Mais ce n'est pas grave.",
+         "cheer": "Kindness, and ham. That's how to travel.",
+         "also": [
+          "C'est ma place, je crois. Ce n'est pas grave."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, back to the counter. You've got a bike in one hand and lunch in the other. Nathalie's ready for you. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. You're on the train, you're by the window, and Dijon's on its way. Two rules for the journey. One: next in a line goes in front.",
+        {
+         "fr": "Le prochain train"
+        },
+        "Next from today goes behind.",
+        {
+         "fr": "La semaine prochaine"
+        },
+        "And two:",
+        {
+         "fr": "en train"
+        },
+        {
+         "fr": "en voiture"
+        },
+        "but",
+        {
+         "fr": "à vélo"
+        },
+        "and",
+        {
+         "fr": "à pied"
+        }
+       ]
       },
       {
        "en": "Bus and taxi",
@@ -23564,6 +24103,114 @@
    ]
   },
   {
+   "id": "by-transport",
+   "unit": "A2.3",
+   "title": "By train, on foot: en or à",
+   "text": "En for things you sit inside: en train, en voiture. À for things you sit on, and for feet: à vélo, à pied.",
+   "ex": [
+    [
+     "en train",
+     "by train"
+    ],
+    [
+     "en voiture",
+     "by car"
+    ],
+    [
+     "à vélo",
+     "by bike"
+    ],
+    [
+     "à pied",
+     "on foot"
+    ]
+   ],
+   "watch": "With a definite one, use dans: dans le train de dix heures.",
+   "quick": [
+    {
+     "q": "On y va ___ train.",
+     "en": "We're going by train.",
+     "opts": [
+      "en",
+      "à",
+      "par le"
+     ],
+     "why": "You sit inside a train: en train."
+    },
+    {
+     "q": "Je viens ___ vélo.",
+     "en": "I'm coming by bike.",
+     "opts": [
+      "à",
+      "en",
+      "dans"
+     ],
+     "why": "You sit on a bike: à vélo."
+    },
+    {
+     "q": "Ils arrivent ___ voiture.",
+     "en": "They're coming by car.",
+     "opts": [
+      "en",
+      "à",
+      "sur"
+     ],
+     "why": "You sit inside a car: en voiture."
+    }
+   ]
+  },
+  {
+   "id": "next-last",
+   "unit": "A2.3",
+   "title": "Next and last: before or after?",
+   "text": "Le prochain train is the next one. La semaine prochaine is next week.",
+   "ex": [
+    [
+     "le prochain train",
+     "the next train"
+    ],
+    [
+     "la semaine prochaine",
+     "next week"
+    ],
+    [
+     "le dernier train",
+     "the last train"
+    ],
+    [
+     "samedi dernier",
+     "last Saturday"
+    ]
+   ],
+   "watch": "Same with last: le dernier train, but la semaine dernière.",
+   "quick": [
+    {
+     "q": "the next train",
+     "opts": [
+      "le prochain train",
+      "le train prochain"
+     ],
+     "why": "One in a line of them: in front."
+    },
+    {
+     "q": "next week",
+     "opts": [
+      "la semaine prochaine",
+      "la prochaine semaine"
+     ],
+     "why": "Counting from today: after."
+    },
+    {
+     "q": "last Saturday",
+     "opts": [
+      "samedi dernier",
+      "le dernier samedi"
+     ],
+     "why": "Counting from today: after."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -23704,7 +24351,7 @@
    "pansement": "plaster",
    "magasin": "shop",
    "prix": "price",
-   "billet": "note",
+   "billet": "ticket",
    "savon": "soap",
    "miel": "honey",
    "stylo": "pen",
@@ -23798,7 +24445,13 @@
    "bruit": "noise",
    "petit-déjeuner": "breakfast",
    "rond-point": "roundabout",
-   "tram": "tram"
+   "tram": "tram",
+   "aller-retour": "return ticket",
+   "guichet": "ticket office",
+   "siège": "seat",
+   "contrôleur": "ticket inspector",
+   "couloir": "aisle",
+   "retard": "delay"
   },
   "f": {
    "baguette": "baguette",
@@ -23951,7 +24604,10 @@
    "réception": "reception",
    "boîte": "nightclub",
    "discothèque": "nightclub",
-   "direction": "direction"
+   "direction": "direction",
+   "voie": "track",
+   "valise": "suitcase",
+   "correspondance": "connection"
   }
  }
 }
