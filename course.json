@@ -45,7 +45,8 @@
    "Isabelle": "Izzabel",
    "Jurançon": "Joorah-son",
    "Hélène": "Ellen",
-   "Luchon": "Loosh-on"
+   "Luchon": "Loosh-on",
+   "Jeanne": "Jhan"
   }
  },
  "levels": [
@@ -1058,7 +1059,10 @@
        "fr": "Être et avoir",
        "en": "Being and having",
        "place": "Sarlat",
-       "scene": "You've rented a house near Sarlat for a week. Your neighbour comes over to say hello.",
+       "scene": "You've rented a house near Sarlat for a week. You've been there twenty minutes when the neighbour comes over the wall.",
+       "story": [
+        "She doesn't come round it, she comes over it. She's about seventy, her name's Jeanne, and she's carrying something under a tea towel. You're tired, you've driven all day, and there's nothing in the house but half a packet of mints. Jeanne has some questions first, though. Listen for the one that changes everything."
+       ],
        "dialogue": [
         [
          "them",
@@ -1067,8 +1071,8 @@
         ],
         [
          "you",
-         "Oui, je suis en vacances pour une semaine.",
-         "Yes, I'm on holiday for a week."
+         "Bonjour ! Oui, je suis en vacances.",
+         "Hello! Yes, I'm on holiday."
         ],
         [
          "them",
@@ -1077,29 +1081,42 @@
         ],
         [
          "you",
-         "Non, je suis avec ma famille.",
-         "No, I'm with my family."
+         "Non, je suis avec ma famille. Nous sommes anglais.",
+         "No, I'm with my family. We're English."
         ],
         [
          "them",
-         "Vous avez une voiture ?",
-         "Do you have a car?"
+         "Ah ! Et vous avez une voiture ?",
+         "Ah! And do you have a car?"
         ],
         [
          "you",
-         "Oui, j'ai une voiture. Nous avons aussi des vélos.",
-         "Yes, I have a car. We also have bikes."
+         "Oui, j'ai une voiture, et nous avons des vélos.",
+         "Yes, I have a car, and we have bikes."
         ],
         [
          "them",
-         "Super. Vous avez faim ? J'ai une tarte aux pommes !",
-         "Great. Are you hungry? I have an apple tart!"
+         "Très bien. Le supermarché est fermé.",
+         "Very good. The supermarket's closed."
+        ],
+        [
+         "you",
+         "Oh non...",
+         "Oh no..."
+        ],
+        [
+         "them",
+         "Vous avez faim ? J'ai une tarte aux pommes !",
+         "Are you hungry? I have an apple tart!"
         ],
         [
          "you",
          "Oui, j'ai faim ! C'est très gentil.",
          "Yes, I'm hungry! That's very kind."
         ]
+       ],
+       "opening": [
+        "An apple tart. You'll be very happy here. This lesson's about two tiny verbs, to be and to have. Between them, they do about half the work in French. By the end, you'll be able to answer all of Jeanne's questions, and get your hands on that tart. She's still brushing the moss off her skirt, so let's begin."
        ],
        "items": [
         {
@@ -1109,24 +1126,44 @@
          "build": [
           "en vacances"
          ],
+         "intro": "She wants to know what you're doing in there. I'm on holiday.",
          "note": [
-          "The verb to be:",
           {
-           "fr": "je suis"
+           "fr": "Je suis"
           },
-          "I am."
+          "is I am. And it's in holidays, with an S, because one's never enough."
+         ],
+         "rule": "be-have",
+         "ask": "Tell her you're on holiday.",
+         "prompts": [
+          "Jeanne's looking at your suitcases. Tell her you're on holiday.",
+          null,
+          "How do you say: I'm on holiday?",
+          "Your office rings, on day two. Tell them you're on holiday."
          ]
         },
         {
          "id": "f3b",
          "fr": "Vous êtes en vacances ?",
          "en": "Are you on holiday?",
-         "ask": "Ask her if she's on holiday.",
+         "build": [
+          "en vacances ?",
+          "êtes en vacances ?"
+         ],
+         "intro": "And the question she asked. Are you on holiday?",
          "note": [
           {
            "fr": "Vous êtes"
           },
-          "you are."
+          "is you are. It's the same words either way. To make it a question, just let your voice go up."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask her if she's on holiday.",
+         "prompts": [
+          "Ask Jeanne the same thing. Is she on holiday?",
+          null,
+          "How do you ask, politely: are you on holiday?",
+          "The couple by the pool have been there since Monday. Ask if they're on holiday."
          ]
         },
         {
@@ -1136,38 +1173,99 @@
          "build": [
           "ma famille",
           "avec ma famille"
+         ],
+         "intro": "She's counting the bikes. She can see it isn't just you. I'm with my family.",
+         "note": [
+          {
+           "fr": "Avec"
+          },
+          "is with, and you do hear the C at the end."
+         ],
+         "rule": "be-have",
+         "ask": "Tell her you're with your family.",
+         "prompts": [
+          "Are you all alone? No. You're with your family.",
+          null,
+          "How do you say: I'm with my family?",
+          "A friend rings, and there's a lot of shouting behind you. Explain that you're with your family."
          ]
         },
         {
          "id": "f3d",
          "fr": "Nous sommes anglais.",
          "en": "We're English.",
+         "intro": "And she's trying to place that accent. We're English.",
          "note": [
           {
            "fr": "Nous sommes"
           },
-          "we are."
+          "is we are. In everyday French, people often use",
+          {
+           "fr": "on"
+          },
+          "instead, but you need to know both."
+         ],
+         "rule": "be-have",
+         "prompts": [
+          "Where's that accent from? Tell her: we're English.",
+          "Say: we're English.",
+          "How do you say: we're English?",
+          "The waiter's guessing. German? Danish? Put him out of his misery. We're English."
          ]
         },
         {
          "id": "f3e",
          "fr": "J'ai une voiture.",
          "en": "I have a car.",
+         "build": [
+          "une voiture"
+         ],
+         "intro": "Now the other verb. She's asking how you're going to get about. I have a car.",
          "note": [
-          "The verb to have:",
           {
-           "fr": "j'ai"
+           "fr": "J'ai"
           },
-          "I have."
+          "is I have. It's",
+          {
+           "fr": "je"
+          },
+          "and",
+          {
+           "fr": "ai"
+          },
+          "squeezed together, because French can't stand two vowels in a row."
+         ],
+         "rule": "contraction",
+         "ask": "Tell her you have a car.",
+         "prompts": [
+          "How did you get here? You have a car.",
+          null,
+          "How do you say: I have a car?",
+          "Some friends have missed the last bus. Good news. You have a car."
          ]
         },
         {
          "id": "f3f",
          "fr": "Vous avez une voiture ?",
          "en": "Do you have a car?",
-         "ask": "Ask her if she has a car.",
          "build": [
-          "une voiture ?"
+          "une voiture ?",
+          "avez une voiture ?"
+         ],
+         "intro": "Turn it round, and you can ask her. Do you have a car?",
+         "note": [
+          {
+           "fr": "Vous avez"
+          },
+          "is you have. There's no word for do. There never is."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask her if she has a car.",
+         "prompts": [
+          "Jeanne came over the wall. So, ask her if she has a car.",
+          null,
+          "How do you ask, politely: do you have a car?",
+          "You need a lift to the station. Ask the woman next door if she has a car."
          ]
         },
         {
@@ -1176,23 +1274,67 @@
          "en": "We have bikes.",
          "build": [
           "des vélos"
+         ],
+         "intro": "You're rather proud of this one. We have bikes.",
+         "note": [
+          {
+           "fr": "Nous avons"
+          },
+          "we have. You don't hear the S on",
+          {
+           "fr": "nous"
+          },
+          "before a consonant, but here it joins up and turns into a Z.",
+          {
+           "fr": "Nous avons"
+          }
+         ],
+         "rule": "be-have",
+         "ask": "Tell her we have bikes.",
+         "prompts": [
+          "And for the little lanes? We have bikes.",
+          null,
+          "How do you say: we have bikes?",
+          "The car's in the garage, and everyone wants to go to the lake. No problem. We have bikes."
          ]
         },
         {
          "id": "f3h",
          "fr": "J'ai faim.",
          "en": "I'm hungry.",
+         "intro": "She lifts the corner of the tea towel. You can smell apples. I'm hungry.",
          "note": [
-          "In French you have hunger:",
+          "Here's a surprise. You're not hungry in French. You have hunger.",
           {
-           "fr": "j'ai faim"
+           "fr": "J'ai faim"
           }
+         ],
+         "rule": "be-have",
+         "prompts": [
+          "The tart's still warm. You're hungry.",
+          "Say: I'm hungry.",
+          "How do you say: I'm hungry?",
+          "It's two o'clock, and breakfast was at six. You're hungry."
          ]
         },
         {
          "id": "f3i",
          "fr": "J'ai soif.",
-         "en": "I'm thirsty."
+         "en": "I'm thirsty.",
+         "intro": "Then her husband appears, with a bottle. I'm thirsty.",
+         "note": [
+          "Same again. You have thirst. And you do hear the F at the end.",
+          {
+           "fr": "Soif"
+          }
+         ],
+         "rule": "be-have",
+         "prompts": [
+          "Eight hours in the car. You're thirsty.",
+          "Say: I'm thirsty.",
+          "How do you say: I'm thirsty?",
+          "You've just run up a hill, in July. You're thirsty."
+         ]
         },
         {
          "id": "f3j",
@@ -1200,15 +1342,152 @@
          "en": "That's very kind.",
          "build": [
           "très gentil"
+         ],
+         "intro": "She's holding it out to you, with both hands. That's very kind.",
+         "note": [
+          {
+           "fr": "Gentil"
+          },
+          "is kind, or nice. The L at the end is silent.",
+          {
+           "fr": "Gentil"
+          }
+         ],
+         "ask": "Tell her that's very kind.",
+         "prompts": [
+          "A whole apple tart, from a stranger. That's very kind.",
+          null,
+          "How do you say: that's very kind?",
+          "Someone's found your wallet, and brought it back. That's very kind."
          ]
         }
        ],
+       "rules": [
+        {
+         "id": "be-have",
+         "before": "f3e",
+         "say": [
+          "Let's put those side by side. To be:",
+          {
+           "fr": "je suis"
+          },
+          "I am,",
+          {
+           "fr": "vous êtes"
+          },
+          "you are,",
+          {
+           "fr": "nous sommes"
+          },
+          "we are. They don't look much like each other. But neither do am and are. You just have to get to know them. And in a minute, you'll meet to have.",
+          {
+           "fr": "J'ai"
+          },
+          {
+           "fr": "vous avez"
+          },
+          {
+           "fr": "nous avons"
+          },
+          "Those ones look like a family, at least."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Tired is",
+            {
+             "fr": "fatigué"
+            },
+            "Say: I'm tired."
+           ],
+           "fr": "Je suis fatigué."
+          },
+          {
+           "en": [
+            "Now ask Jeanne: are you from here? From here is",
+            {
+             "fr": "d'ici"
+            }
+           ],
+           "fr": "Vous êtes d'ici ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Late is",
+           {
+            "fr": "en retard"
+           },
+           "Say: we're late."
+          ],
+          "fr": "Nous sommes en retard."
+         }
+        },
+        {
+         "id": "ask-voice",
+         "before": "f3g",
+         "say": [
+          "Now, asking questions. There are three ways to do it in French, and the first one's nearly free. Say an ordinary sentence, and let your voice go up.",
+          {
+           "fr": "Vous avez une voiture."
+          },
+          {
+           "fr": "Vous avez une voiture ?"
+          },
+          "That's all you need. If you'd like something a bit more careful, put",
+          {
+           "fr": "est-ce que"
+          },
+          "on the front:",
+          {
+           "fr": "Est-ce que vous avez une voiture ?"
+          },
+          "It doesn't mean anything. It's just a flag that says, here comes a question."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Dog is",
+            {
+             "fr": "un chien"
+            },
+            "Just use your voice. Ask Jeanne: do you have a dog?"
+           ],
+           "fr": "Vous avez un chien ?"
+          },
+          {
+           "en": [
+            "Now with the flag. Garden is",
+            {
+             "fr": "un jardin"
+            },
+            "Ask: do you have a garden?"
+           ],
+           "fr": "Est-ce que vous avez un jardin ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. No flag this time, only your voice. Ask her: are you French? She's a woman, so it's",
+           {
+            "fr": "française"
+           }
+          ],
+          "fr": "Vous êtes française ?"
+         }
+        }
+       ],
+       "bridges": {
+        "f3h": [
+         "Jeanne's nodding. You've passed. Now she's reaching for that tea towel."
+        ]
+       },
        "combos": [
         {
          "after": 2,
-         "cue": "Vous êtes en vacances ?",
-         "setup": "Your neighbour asks if you're on holiday.",
-         "prompt": "Say yes, you're on holiday.",
+         "setup": "A woman at the next campsite pitch looks up from her barbecue.",
+         "cue": "Bonsoir ! Vous êtes en vacances ?",
+         "prompt": "Tell her yes, you're on holiday.",
          "fr": "Oui, je suis en vacances.",
          "also": [
           "Je suis en vacances."
@@ -1216,16 +1495,17 @@
         },
         {
          "after": 4,
-         "prompt": "Say you're on holiday with your family. We're English.",
+         "prompt": "The police have stopped you for a chat, just outside the village. Say you're on holiday with your family. We're English.",
          "fr": "Je suis en vacances avec ma famille. Nous sommes anglais.",
+         "cheer": "They've wished you a nice stay.",
          "also": [
           "Je suis en vacances avec ma famille. On est anglais."
          ]
         },
         {
          "after": 7,
-         "cue": "Vous avez une voiture ?",
-         "setup": "She asks if you have a car.",
+         "setup": "The woman at the tourist office unfolds a map.",
+         "cue": "C'est un peu loin. Vous avez une voiture ?",
          "prompt": "Say yes, you have a car, and we have bikes.",
          "fr": "Oui, j'ai une voiture, et nous avons des vélos.",
          "also": [
@@ -1234,18 +1514,39 @@
         },
         {
          "after": 9,
-         "prompt": "Say you're hungry and thirsty.",
-         "fr": "J'ai faim et j'ai soif."
+         "prompt": "You've just walked twenty kilometres, and somebody asks if you need anything. You're hungry and thirsty. Say both.",
+         "fr": "J'ai faim et j'ai soif.",
+         "also": [
+          "J'ai faim et soif."
+         ]
         },
         {
          "after": 10,
+         "setup": "Jeanne's head has just come up over the wall again.",
          "cue": "Vous avez faim ? J'ai une tarte aux pommes !",
-         "setup": "She offers you some apple tart.",
          "prompt": "Say yes, you're hungry. That's very kind.",
          "fr": "Oui, j'ai faim ! C'est très gentil.",
+         "cheer": "That's two tarts in one day. Never move house.",
          "also": [
           "Oui, j'ai faim. Merci, c'est très gentil."
          ]
+        }
+       ],
+       "roleplay": [
+        "So, here she comes, over the wall. You're Luke, you've been driving since dawn, and you haven't eaten. Be charming. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well done. You've met the neighbour, and you've had pudding for supper. Two rules from today. One:",
+        {
+         "fr": "je suis"
+        },
+        "and",
+        {
+         "fr": "j'ai"
+        },
+        "are worth more than any other words you'll learn. And two: for a question, just let your voice go up. If you need a flag, use",
+        {
+         "fr": "est-ce que"
         }
        ]
       },
@@ -14485,6 +14786,73 @@
    ]
   },
   {
+   "id": "be-have",
+   "unit": "A1.1",
+   "title": "Two verbs to know cold: be and have",
+   "text": "Je suis, vous êtes, nous sommes. J'ai, vous avez, nous avons.",
+   "ex": [
+    [
+     "je suis",
+     "I am"
+    ],
+    [
+     "vous êtes",
+     "you are"
+    ],
+    [
+     "j'ai",
+     "I have"
+    ],
+    [
+     "vous avez",
+     "you have"
+    ]
+   ],
+   "watch": "They don't follow the usual patterns, so learn them in short sentences.",
+   "quick": [
+    {
+     "q": "Je ___ en vacances.",
+     "en": "I'm on holiday.",
+     "opts": [
+      "suis",
+      "ai",
+      "êtes"
+     ],
+     "why": "Je suis is I am."
+    },
+    {
+     "q": "Vous ___ une voiture ?",
+     "en": "Do you have a car?",
+     "opts": [
+      "avez",
+      "êtes",
+      "avons"
+     ],
+     "why": "Vous avez is you have."
+    },
+    {
+     "q": "Nous ___ anglais.",
+     "en": "We're English.",
+     "opts": [
+      "sommes",
+      "avons",
+      "êtes"
+     ],
+     "why": "Nous sommes is we are."
+    },
+    {
+     "q": "Vous ___ seul ?",
+     "en": "Are you on your own?",
+     "opts": [
+      "êtes",
+      "avez",
+      "sommes"
+     ],
+     "why": "Vous êtes is you are."
+    }
+   ]
+  },
+  {
    "id": "my-your",
    "unit": "A1.2",
    "title": "Mon and ton are my and your",
@@ -16588,7 +16956,8 @@
    "mardi": "Tuesday",
    "jeudi": "Thursday",
    "club": "club",
-   "lundi": "Monday"
+   "lundi": "Monday",
+   "gâteau": "cake"
   },
   "f": {
    "baguette": "baguette",
