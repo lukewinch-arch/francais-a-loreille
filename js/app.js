@@ -8,7 +8,7 @@ import { initCoach, openLadder, startSet } from "./coach.js";
 import { initRead, openRead } from "./read.js";
 import * as voice from "./voice.js";
 
-export const APP_VERSION = "2.5.4";
+export const APP_VERSION = "2.6.0";
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 

@@ -26,7 +26,8 @@
    "Vercors": "Vaircor",
    "Lyon": "Lee-on",
    "le": "luh",
-   "la": "lah"
+   "la": "lah",
+   "Denise": "Deneez"
   }
  },
  "levels": [
@@ -3969,8 +3970,522 @@
      "grammar": "Ne… pas, aimer + infinitive, je me lève, faire",
      "lessons": [
       {
+       "id": "a13-1",
+       "fr": "Ma journée",
        "en": "My day",
-       "planned": true
+       "place": "Normandy",
+       "scene": "You're staying on a dairy farm in Normandy, and over supper, Denise the farmer is asking about your normal day.",
+       "story": [
+        "You're quietly proud of your routine. You're up before the sun, you run, you work, you're in bed by ten. You're rather hoping that Denise will be impressed. The thing is, Denise has eighty cows. Listen out for what time she gets up."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Et chez vous, vous vous levez à quelle heure ?",
+         "And at home, what time do you get up?"
+        ],
+        [
+         "you",
+         "Je me lève à six heures.",
+         "I get up at six."
+        ],
+        [
+         "them",
+         "Six heures ! C'est tranquille. Et après ?",
+         "Six o'clock! That's relaxed. And then?"
+        ],
+        [
+         "you",
+         "Je prends une douche et je prends le petit déjeuner.",
+         "I have a shower and I have breakfast."
+        ],
+        [
+         "them",
+         "Et le travail ?",
+         "And work?"
+        ],
+        [
+         "you",
+         "Je commence à huit heures et je finis à cinq heures.",
+         "I start at eight and I finish at five."
+        ],
+        [
+         "them",
+         "Cinq heures ! Et le soir ?",
+         "Five! And in the evening?"
+        ],
+        [
+         "you",
+         "Le soir, je cours un peu. Et je me couche tôt.",
+         "In the evening, I run a bit. And I go to bed early."
+        ],
+        [
+         "them",
+         "Moi, je me lève à quatre heures. Pour les vaches.",
+         "I get up at four. For the cows."
+        ],
+        [
+         "you",
+         "Ah. Tous les jours ?",
+         "Ah. Every day?"
+        ],
+        [
+         "them",
+         "Tous les jours. Même à Noël !",
+         "Every day. Even at Christmas!"
+        ]
+       ],
+       "opening": [
+        "Four o'clock. Even at Christmas. So much for impressing Denise. But by the end of this lesson, you'll be able to talk her through your whole day, from the alarm clock to the pillow. So the alarm's gone off. Up you get."
+       ],
+       "items": [
+        {
+         "id": "a13-1a",
+         "fr": "Je me lève à six heures.",
+         "en": "I get up at six.",
+         "build": [
+          "à six heures",
+          "me lève à six heures"
+         ],
+         "intro": "We'll start with the bit that hurts. I get up at six.",
+         "note": [
+          "Word for word, it's: I lift myself.",
+          {
+           "fr": "Je me lève"
+          },
+          "You're the one doing the lifting."
+         ],
+         "rule": "me-verbs",
+         "ask": "Tell Denise you get up at six.",
+         "prompts": [
+          "Start your day. You get up at six.",
+          null,
+          "How do you say: I get up at six?",
+          "Someone wants to ring you early. Tell them you get up at six."
+         ]
+        },
+        {
+         "id": "a13-1b",
+         "fr": "Vous vous levez à quelle heure ?",
+         "en": "What time do you get up?",
+         "build": [
+          "à quelle heure ?",
+          "levez à quelle heure ?"
+         ],
+         "intro": "And you can turn that round, if you're feeling brave. What time do you get up?",
+         "note": [
+          "Yes, there really are two in a row.",
+          {
+           "fr": "Vous vous levez"
+          },
+          "You lift yourself. Just say it twice, and keep going."
+         ],
+         "rule": "me-verbs",
+         "ask": "Ask Denise what time she gets up.",
+         "prompts": [
+          "Go on, ask her. What time does she get up?",
+          null,
+          "How do you ask, politely: what time do you get up?",
+          "The baker looks exhausted. Ask what time he gets up."
+         ],
+         "orders": [
+          "à quelle heure vous vous levez"
+         ]
+        },
+        {
+         "id": "a13-1c",
+         "fr": "Je prends une douche.",
+         "en": "I have a shower.",
+         "build": [
+          "une douche",
+          "prends une douche"
+         ],
+         "intro": "You're up. You're not awake, but you're up. I have a shower.",
+         "note": [
+          "In French, you don't have a shower. You take one.",
+          {
+           "fr": "Je prends"
+          }
+         ],
+         "rule": "take",
+         "ask": "Tell her you have a shower.",
+         "prompts": [
+          "What's next, after getting up? You have a shower.",
+          null,
+          "How do you say: I have a shower?",
+          "Your friends are ringing from the car, and you're covered in mud. Tell them you're having a shower."
+         ]
+        },
+        {
+         "id": "a13-1d",
+         "fr": "Je prends le petit déjeuner.",
+         "en": "I have breakfast.",
+         "build": [
+          "petit déjeuner",
+          "le petit déjeuner"
+         ],
+         "intro": "Then, the best part of the morning. I have breakfast.",
+         "note": [
+          "Breakfast is the little lunch,",
+          {
+           "fr": "le petit déjeuner"
+          },
+          "And you take that too."
+         ],
+         "rule": "take",
+         "ask": "Tell her you have breakfast.",
+         "prompts": [
+          "You're clean, and you're hungry. You have breakfast.",
+          null,
+          "How do you say: I have breakfast?",
+          "Your boss rings at seven. Tell her you're having breakfast."
+         ]
+        },
+        {
+         "id": "a13-1e",
+         "fr": "Je pars au travail.",
+         "en": "I leave for work.",
+         "build": [
+          "au travail"
+         ],
+         "intro": "You've eaten, you've found your keys, and off you go. I leave for work.",
+         "note": [
+          {
+           "fr": "Je pars"
+          },
+          "covers I leave and I'm leaving. The S on the end is silent."
+         ],
+         "rule": "one-present",
+         "ask": "Tell her you leave for work.",
+         "prompts": [
+          "Keys, bag, helmet. You leave for work.",
+          null,
+          "How do you say: I leave for work?",
+          "A neighbour wants to chat on the doorstep. Tell her you're leaving for work."
+         ]
+        },
+        {
+         "id": "a13-1f",
+         "fr": "Je commence à huit heures.",
+         "en": "I start at eight.",
+         "build": [
+          "à huit heures",
+          "commence à huit heures"
+         ],
+         "intro": "Denise wants to know the hours. I start at eight.",
+         "note": [
+          "Good news, it's one of those easy E R verbs.",
+          {
+           "fr": "Commencer"
+          }
+         ],
+         "rule": "er-verbs",
+         "ask": "Tell her you start at eight.",
+         "prompts": [
+          "When does work start? You start at eight.",
+          null,
+          "How do you say: I start at eight?",
+          "Someone wants to meet you at half past eight. Tell him you start at eight."
+         ]
+        },
+        {
+         "id": "a13-1g",
+         "fr": "Je finis à cinq heures.",
+         "en": "I finish at five.",
+         "build": [
+          "à cinq heures",
+          "finis à cinq heures"
+         ],
+         "intro": "And the sentence that made her put down her fork. I finish at five.",
+         "note": [
+          {
+           "fr": "Je finis"
+          },
+          "comes from",
+          {
+           "fr": "finir"
+          },
+          "a different family. In that family, je ends in I S. You don't hear the S."
+         ],
+         "ask": "Tell her you finish at five.",
+         "prompts": [
+          "And when do you stop? You finish at five.",
+          null,
+          "How do you say: I finish at five?",
+          "A friend wants to know when you're free. Tell him you finish at five."
+         ]
+        },
+        {
+         "id": "a13-1h",
+         "fr": "Je rentre à la maison.",
+         "en": "I go home.",
+         "build": [
+          "à la maison"
+         ],
+         "intro": "Five o'clock comes, and you don't hang about. I go home.",
+         "note": [
+          {
+           "fr": "Je rentre"
+          },
+          "means I go back in. It's the verb for going home, wherever home is."
+         ],
+         "rule": "er-verbs",
+         "ask": "Tell her you go home.",
+         "prompts": [
+          "Work's done. You go home.",
+          null,
+          "How do you say: I go home?",
+          "It's late, and the party's getting loud. Tell them you're going home."
+         ]
+        },
+        {
+         "id": "a13-1i",
+         "fr": "Le soir, je cours un peu.",
+         "en": "In the evening, I run a bit.",
+         "build": [
+          "un peu",
+          "je cours un peu"
+         ],
+         "intro": "You can't resist mentioning this one. In the evening, I run a bit.",
+         "note": [
+          "No word for in.",
+          {
+           "fr": "Le soir"
+          },
+          "on its own means in the evening. The same goes for",
+          {
+           "fr": "le matin"
+          },
+          "in the morning."
+         ],
+         "prompts": [
+          "What do you do in the evening? You run a bit.",
+          "Say: in the evening, I run a bit.",
+          "How do you say: in the evening, I run a bit?",
+          "A doctor asks if you get any exercise. In the evening, you run a bit."
+         ],
+         "orders": [
+          "je cours un peu le soir"
+         ]
+        },
+        {
+         "id": "a13-1j",
+         "fr": "Je me couche tôt.",
+         "en": "I go to bed early.",
+         "build": [
+          "couche tôt",
+          "me couche tôt"
+         ],
+         "intro": "And that's the end of your day. I go to bed early.",
+         "note": [
+          "You had",
+          {
+           "fr": "je me lève"
+          },
+          "for getting up. This is its partner.",
+          {
+           "fr": "Je me couche"
+          },
+          "I put myself to bed."
+         ],
+         "rule": "me-verbs",
+         "ask": "Tell her you go to bed early.",
+         "prompts": [
+          "End of the day. You go to bed early.",
+          null,
+          "How do you say: I go to bed early?",
+          "Friends want to go out dancing at midnight. Tell them you go to bed early."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "me-verbs",
+         "before": "a13-1d",
+         "say": [
+          "Rule time. Some French verbs come with a little mirror. You don't just get up, you get yourself up:",
+          {
+           "fr": "je me lève"
+          },
+          "The little word in the middle matches the person. For I, it's",
+          {
+           "fr": "me"
+          },
+          "for a friend, it's",
+          {
+           "fr": "te"
+          },
+          "and for",
+          {
+           "fr": "vous"
+          },
+          "it's another",
+          {
+           "fr": "vous"
+          },
+          "You already know one of these.",
+          {
+           "fr": "Je m'appelle"
+          },
+          "I call myself."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To rest is",
+            {
+             "fr": "se reposer"
+            },
+            "So, you've done eighty cows. Say: I'm resting."
+           ],
+           "fr": "Je me repose."
+          },
+          {
+           "en": "Now ask a friend: do you get up early?",
+           "fr": "Tu te lèves tôt ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To wash is",
+           {
+            "fr": "se laver"
+           },
+           "Say: I'm having a wash."
+          ],
+          "fr": "Je me lave."
+         }
+        },
+        {
+         "id": "take",
+         "before": "a13-1f",
+         "say": [
+          "Here's something handy. In English, we have a shower, we have breakfast, and we have a coffee. The French take them all.",
+          {
+           "fr": "Je prends une douche"
+          },
+          {
+           "fr": "je prends un café"
+          },
+          "It's the same verb you'd use for taking a train. With a friend, it's",
+          {
+           "fr": "tu prends"
+          },
+          "which sounds the same. Politely, it's",
+          {
+           "fr": "vous prenez"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Train is",
+            {
+             "fr": "le train"
+            },
+            "Say: I'm taking the train."
+           ],
+           "fr": "Je prends le train."
+          },
+          {
+           "en": "Now ask Denise, politely: are you having a coffee?",
+           "fr": "Vous prenez un café ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Do you have a tea, or take one? Tea is",
+           {
+            "fr": "un thé"
+           },
+           "Say: I'm having a tea."
+          ],
+          "fr": "Je prends un thé."
+         }
+        }
+       ],
+       "bridges": {
+        "a13-1e": [
+         "That's better. Now, off to earn a living."
+        ],
+        "a13-1i": [
+         "Denise is nodding slowly. She's still thinking about that five o'clock."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "Denise is planning breakfast for the guests.",
+         "cue": "Vous vous levez à quelle heure, demain ?",
+         "prompt": "Tell her you get up at six.",
+         "fr": "Je me lève à six heures.",
+         "also": [
+          "À six heures.",
+          "Moi, je me lève à six heures."
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "Someone's knocking on the bathroom door.",
+         "cue": "Il y a quelqu'un ?",
+         "prompt": "Tell them you're having a shower.",
+         "fr": "Oui ! Je prends une douche.",
+         "cheer": "And they went away. Perfect.",
+         "also": [
+          "Je prends une douche."
+         ]
+        },
+        {
+         "after": 6,
+         "setup": "A new colleague's asking about the job.",
+         "cue": "Vous commencez tôt, le matin ?",
+         "prompt": "Yes. You get up at six, and you start at eight.",
+         "fr": "Oui, je me lève à six heures et je commence à huit heures.",
+         "also": [
+          "Oui. Je me lève à six heures, et je commence à huit heures.",
+          "Je me lève à six heures et je commence à huit heures."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "A friend rings, looking for company.",
+         "cue": "Tu fais quoi, après le travail ?",
+         "prompt": "You finish at five, and you go home.",
+         "fr": "Je finis à cinq heures et je rentre à la maison.",
+         "also": [
+          "Je finis à cinq heures. Je rentre à la maison."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "It's ten o'clock, and Denise's daughter has just found a bottle of calvados.",
+         "cue": "Un petit verre ?",
+         "prompt": "Say that's very kind. But you go to bed early.",
+         "fr": "C'est très gentil, mais je me couche tôt.",
+         "cheer": "A wise woman. Those cows won't wait.",
+         "also": [
+          "C'est gentil, mais je me couche tôt.",
+          "C'est très gentil. Mais je me couche tôt."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, back to the kitchen table. Denise has cut you some more cheese, and she's got questions. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Good work. You've got through the whole day, and it's not even four in the morning. Two rules to keep. One: some verbs come with a mirror, so",
+        {
+         "fr": "je me lève"
+        },
+        "and",
+        {
+         "fr": "je me couche"
+        },
+        "And two: the French take a shower, take breakfast, and take a coffee.",
+        {
+         "fr": "Je prends"
+        }
+       ]
       },
       {
        "en": "Likes and dislikes",
@@ -6431,6 +6946,102 @@
    ]
   },
   {
+   "id": "me-verbs",
+   "unit": "A1.3",
+   "title": "Things you do to yourself",
+   "text": "Je me lève: I get myself up. The little word matches the person: je me, tu te, vous vous.",
+   "ex": [
+    [
+     "je me lève",
+     "I get up"
+    ],
+    [
+     "tu te couches",
+     "you go to bed"
+    ],
+    [
+     "vous vous reposez",
+     "you're resting"
+    ]
+   ],
+   "watch": "Me and te drop their e before a vowel: je m'appelle.",
+   "quick": [
+    {
+     "q": "Je ___ lève.",
+     "en": "I get up.",
+     "opts": [
+      "me",
+      "te",
+      "vous"
+     ],
+     "why": "Je goes with me."
+    },
+    {
+     "q": "Vous ___ couchez tôt ?",
+     "en": "Do you go to bed early?",
+     "opts": [
+      "vous",
+      "me",
+      "te"
+     ],
+     "why": "Vous goes with a second vous."
+    },
+    {
+     "q": "Tu ___ lèves ?",
+     "en": "Are you getting up?",
+     "opts": [
+      "te",
+      "me",
+      "vous"
+     ],
+     "why": "Tu goes with te."
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "unit": "A1.3",
+   "title": "French takes, English has",
+   "text": "Prendre does a lot of jobs: a shower, breakfast, a coffee, the train.",
+   "ex": [
+    [
+     "je prends une douche",
+     "I have a shower"
+    ],
+    [
+     "je prends un café",
+     "I have a coffee"
+    ],
+    [
+     "je prends le train",
+     "I take the train"
+    ]
+   ],
+   "watch": "Je prends, tu prends, vous prenez.",
+   "quick": [
+    {
+     "q": "Je ___ une douche.",
+     "en": "I'm having a shower.",
+     "opts": [
+      "prends",
+      "ai",
+      "suis"
+     ],
+     "why": "You take a shower in French: je prends."
+    },
+    {
+     "q": "Vous ___ un café ?",
+     "en": "Are you having a coffee?",
+     "opts": [
+      "prenez",
+      "prends",
+      "êtes"
+     ],
+     "why": "Vous goes with prenez."
+    }
+   ]
+  },
+  {
    "id": "would-like",
    "unit": "A1.4",
    "title": "I want, I'd like",
@@ -6710,7 +7321,9 @@
    "hiver": "winter",
    "message": "message",
    "bâtiment": "building",
-   "tracteur": "tractor"
+   "tracteur": "tractor",
+   "déjeuner": "lunch",
+   "soir": "evening"
   },
   "f": {
    "baguette": "baguette",
@@ -6769,7 +7382,10 @@
    "chambre": "bedroom",
    "porte": "door",
    "fenêtre": "window",
-   "serviette": "towel"
+   "serviette": "towel",
+   "douche": "shower",
+   "ferme": "farm",
+   "nuit": "night"
   }
  }
 }
