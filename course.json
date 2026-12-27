@@ -24,7 +24,9 @@
    "Odile": "Ohdeel",
    "Dordogne": "Dordoyn",
    "Vercors": "Vaircor",
-   "Lyon": "Lee-on"
+   "Lyon": "Lee-on",
+   "le": "luh",
+   "la": "lah"
   }
  },
  "levels": [
@@ -3434,8 +3436,524 @@
        ]
       },
       {
+       "id": "a12-5",
+       "fr": "Ma maison",
        "en": "My home",
-       "planned": true
+       "place": "Nottingham",
+       "scene": "You're swapping houses for a week with a woman called Colette, who has a farmhouse near Bergerac. She's on the phone.",
+       "story": [
+        "Colette's place has a pool, a barn, and its own walnut trees. Yours is a very nice house in Nottingham. You haven't lied to her, exactly. You just haven't mentioned the size of the garden. She has a few questions, so listen out for the moment she asks about the tractor."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Alors, votre maison, elle est comment ?",
+         "So, what's your house like?"
+        ],
+        [
+         "you",
+         "C'est une petite maison. Il y a trois chambres.",
+         "It's a small house. There are three bedrooms."
+        ],
+        [
+         "them",
+         "Les chambres sont en haut ?",
+         "Are the bedrooms upstairs?"
+        ],
+        [
+         "you",
+         "Oui, les chambres sont en haut, et la cuisine est en bas.",
+         "Yes, the bedrooms are upstairs, and the kitchen is downstairs."
+        ],
+        [
+         "them",
+         "Et le jardin ? Pour mon petit tracteur...",
+         "And the garden? For my little tractor..."
+        ],
+        [
+         "you",
+         "Ah. Le jardin est tout petit.",
+         "Ah. The garden is tiny."
+        ],
+        [
+         "them",
+         "Ce n'est pas grave. Vous avez un garage ?",
+         "It doesn't matter. Do you have a garage?"
+        ],
+        [
+         "you",
+         "Non, mais c'est un quartier calme, à côté du parc.",
+         "No, but it's a quiet area, next to the park."
+        ],
+        [
+         "them",
+         "C'est parfait. Et la maison est vieille ?",
+         "That's perfect. And is the house old?"
+        ],
+        [
+         "you",
+         "Oui, la maison est vieille. Faites comme chez vous !",
+         "Yes, the house is old. Make yourself at home!"
+        ]
+       ],
+       "opening": [
+        "She's bringing a tractor. We'll have to talk to her about that. By the end of this lesson, you'll be able to walk anyone round your home, at least by phone. Colette's got a pen and paper ready, so let's give her the big picture."
+       ],
+       "items": [
+        {
+         "id": "a12-5a",
+         "fr": "C'est une petite maison.",
+         "en": "It's a small house.",
+         "build": [
+          "petite maison",
+          "une petite maison"
+         ],
+         "intro": "It's best to be honest from the start. It's a small house.",
+         "note": [
+          {
+           "fr": "Petite"
+          },
+          "is one of those few words that go in front. And it's got its E, because",
+          {
+           "fr": "maison"
+          },
+          "is feminine."
+         ],
+         "rule": "adj-agree",
+         "ask": "Tell Colette it's a small house.",
+         "prompts": [
+          "Break it to her gently. It's a small house.",
+          null,
+          "How do you say: it's a small house?",
+          "An estate agent in France is getting carried away. Point out that it's a small house."
+         ]
+        },
+        {
+         "id": "a12-5b",
+         "fr": "Il y a trois chambres.",
+         "en": "There are three bedrooms.",
+         "build": [
+          "trois chambres"
+         ],
+         "intro": "She's bringing her two sons, so she needs to know. There are three bedrooms.",
+         "note": [
+          {
+           "fr": "Une chambre"
+          },
+          "is always a room with a bed in it. For any other room, you say",
+          {
+           "fr": "une pièce"
+          }
+         ],
+         "ask": "Tell her there are three bedrooms.",
+         "prompts": [
+          "Will they all fit? Tell her there are three bedrooms.",
+          null,
+          "How do you say: there are three bedrooms?",
+          "A friend's looking at a cottage online. Tell him there are three bedrooms."
+         ]
+        },
+        {
+         "id": "a12-5c",
+         "fr": "La cuisine est en bas.",
+         "en": "The kitchen is downstairs.",
+         "build": [
+          "en bas",
+          "est en bas"
+         ],
+         "intro": "Now tell her where things are. The kitchen is downstairs.",
+         "note": [
+          {
+           "fr": "Bas"
+          },
+          "means low. The S is silent, so it's just",
+          {
+           "fr": "en bas"
+          }
+         ],
+         "ask": "Tell her the kitchen's downstairs.",
+         "prompts": [
+          "Where's the kitchen? It's downstairs. Say the whole thing.",
+          null,
+          "How do you say: the kitchen is downstairs?",
+          "A guest's wandering about at midnight, looking for a snack. Tell her the kitchen is downstairs."
+         ]
+        },
+        {
+         "id": "a12-5d",
+         "fr": "Les chambres sont en haut.",
+         "en": "The bedrooms are upstairs.",
+         "build": [
+          "en haut",
+          "sont en haut"
+         ],
+         "intro": "And the opposite of down is up. The bedrooms are upstairs.",
+         "note": [
+          {
+           "fr": "Haut"
+          },
+          "is high. Don't join it to",
+          {
+           "fr": "en"
+          },
+          "with an N. There's a tiny gap:",
+          {
+           "fr": "en haut"
+          }
+         ],
+         "ask": "Tell her the bedrooms are upstairs.",
+         "prompts": [
+          "And the bedrooms? They're upstairs.",
+          null,
+          "How do you say: the bedrooms are upstairs?",
+          "Someone's standing in your hall with four suitcases. Tell them the bedrooms are upstairs."
+         ]
+        },
+        {
+         "id": "a12-5e",
+         "fr": "Le jardin est tout petit.",
+         "en": "The garden is tiny.",
+         "build": [
+          "tout petit",
+          "est tout petit"
+         ],
+         "intro": "Deep breath. She's going to find out sooner or later. The garden is tiny.",
+         "note": [
+          {
+           "fr": "Tout petit"
+          },
+          "is a lovely phrase. All small. It makes it sound charming."
+         ],
+         "ask": "Tell her the garden is tiny.",
+         "prompts": [
+          "She's asking about the garden. It's tiny.",
+          null,
+          "How do you say: the garden is tiny?",
+          "Friends want to bring a football. Warn them that the garden is tiny."
+         ]
+        },
+        {
+         "id": "a12-5f",
+         "fr": "Vous avez un garage ?",
+         "en": "Do you have a garage?",
+         "build": [
+          "un garage ?"
+         ],
+         "intro": "She needs somewhere to put that tractor. So she asks: do you have a garage?",
+         "note": [
+          "You'll want this one yourself, when you've got bikes with you."
+         ],
+         "rule": "masc-endings",
+         "ask": "Ask her if she has a garage.",
+         "prompts": [
+          "You've got bikes. Ask Colette if she has a garage.",
+          null,
+          "How do you ask: do you have a garage?",
+          "You've booked a guest house, and you're arriving by motorbike. Ask if they have a garage."
+         ]
+        },
+        {
+         "id": "a12-5g",
+         "fr": "C'est un quartier calme.",
+         "en": "It's a quiet area.",
+         "build": [
+          "quartier calme",
+          "un quartier calme"
+         ],
+         "intro": "No garage, sadly. But there are other good things about the place. It's a quiet area.",
+         "note": [
+          {
+           "fr": "Un quartier"
+          },
+          "is a neighbourhood. The describing word goes after it this time."
+         ],
+         "rule": "colour-after",
+         "ask": "Tell her it's a quiet area.",
+         "prompts": [
+          "Will she sleep? Yes. It's a quiet area.",
+          null,
+          "How do you say: it's a quiet area?",
+          "Your sister's worried about the noise at your hotel. Tell her it's a quiet area."
+         ]
+        },
+        {
+         "id": "a12-5h",
+         "fr": "C'est à côté du parc.",
+         "en": "It's next to the park.",
+         "build": [
+          "du parc",
+          "à côté du parc"
+         ],
+         "intro": "And who needs a big garden, when somebody else mows one for you? It's next to the park.",
+         "note": [
+          {
+           "fr": "À côté de"
+          },
+          "means next to, or beside. With",
+          {
+           "fr": "le parc"
+          },
+          "the two little words squash together, into",
+          {
+           "fr": "du"
+          }
+         ],
+         "ask": "Tell her it's next to the park.",
+         "prompts": [
+          "Where is the house? It's next to the park.",
+          null,
+          "How do you say: it's next to the park?",
+          "Someone can't find the cafe. Tell them it's next to the park."
+         ]
+        },
+        {
+         "id": "a12-5i",
+         "fr": "La maison est vieille.",
+         "en": "The house is old.",
+         "build": [
+          "est vieille"
+         ],
+         "intro": "One last warning, because the stairs do creak. The house is old.",
+         "note": [
+          "For something masculine it's",
+          {
+           "fr": "vieux"
+          },
+          "and for something feminine it's",
+          {
+           "fr": "vieille"
+          }
+         ],
+         "rule": "adj-agree",
+         "ask": "Tell her the house is old.",
+         "prompts": [
+          "Explain the creaking. The house is old.",
+          null,
+          "How do you say: the house is old?",
+          "A friend can't get the window open. Tell him the house is old."
+         ]
+        },
+        {
+         "id": "a12-5j",
+         "fr": "Faites comme chez vous !",
+         "en": "Make yourself at home!",
+         "build": [
+          "chez vous !",
+          "comme chez vous !"
+         ],
+         "intro": "And finish like a proper host. Make yourself at home!",
+         "note": [
+          "Word for word: do as at your place.",
+          {
+           "fr": "Chez"
+          },
+          "is a little word for at somebody's home."
+         ],
+         "ask": "Tell her to make herself at home.",
+         "prompts": [
+          "Colette's nervous about using your things. Tell her to make herself at home.",
+          null,
+          "How do you say: make yourself at home?",
+          "Your guests are standing politely in the hall. Tell them to make themselves at home."
+         ],
+         "decoys": [
+          [
+           "comment",
+           "Comment is how, in a question. Like or as is comme."
+          ]
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "fem-endings",
+         "before": "a12-5d",
+         "say": [
+          "Here's a rule to help with the endless question of",
+          {
+           "fr": "le"
+          },
+          "or",
+          {
+           "fr": "la"
+          },
+          "You don't have to learn every word from scratch. Look at the ending. If it ends in I O N, or E T T E, or T, E with an accent, or U R E, it's nearly always feminine. So it's",
+          {
+           "fr": "la réservation"
+          },
+          {
+           "fr": "la baguette"
+          },
+          {
+           "fr": "la qualité"
+          },
+          {
+           "fr": "la voiture"
+          },
+          "When you meet a new one, trust the ending."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Decoration is",
+            {
+             "fr": "décoration"
+            },
+            "So say: the decoration is old."
+           ],
+           "fr": "La décoration est vieille."
+          },
+          {
+           "en": [
+            "A towel is",
+            {
+             "fr": "serviette"
+            },
+            "Le, or la? Ask: where is the towel?"
+           ],
+           "fr": "Où est la serviette ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. A fork is",
+           {
+            "fr": "fourchette"
+           },
+           "Listen to that ending. Say: the fork is on the table."
+          ],
+          "fr": "La fourchette est sur la table."
+         }
+        },
+        {
+         "id": "masc-endings",
+         "before": "a12-5g",
+         "say": [
+          "And now the other side. Two endings are nearly always masculine: A G E, and M E N T.",
+          {
+           "fr": "Le garage"
+          },
+          {
+           "fr": "le fromage"
+          },
+          {
+           "fr": "le village"
+          },
+          {
+           "fr": "le bâtiment"
+          },
+          "the building.",
+          {
+           "fr": "L'appartement"
+          },
+          "So if it ends in A G E, go for",
+          {
+           "fr": "le"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "A message is",
+            {
+             "fr": "message"
+            },
+            "Le, or la? Say: the message is on the table."
+           ],
+           "fr": "Le message est sur la table."
+          },
+          {
+           "en": [
+            "The village is",
+            {
+             "fr": "village"
+            },
+            "Say: it's a small village."
+           ],
+           "fr": "C'est un petit village."
+          }
+         ],
+         "check": {
+          "en": "Rule check. A garage. Is it le, or la? Say: the garage is on the left.",
+          "fr": "Le garage est à gauche."
+         }
+        }
+       ],
+       "bridges": {
+        "a12-5f": [
+         "She's gone quiet. I think she's looking at her tractor."
+        ],
+        "a12-5i": [
+         "Good. She's writing it all down."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Colette's daughter takes the phone. She's hungry already.",
+         "cue": "Allô ? La cuisine, elle est où ?",
+         "prompt": "Tell her the kitchen's downstairs, and there are three bedrooms.",
+         "fr": "La cuisine est en bas. Il y a trois chambres.",
+         "also": [
+          "La cuisine est en bas et il y a trois chambres.",
+          "Elle est en bas. Il y a trois chambres."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A friend is hoping to put up a very large tent.",
+         "cue": "Tu as un grand jardin, non ?",
+         "prompt": "Tell her no. The garden is tiny.",
+         "fr": "Non, le jardin est tout petit.",
+         "cheer": "Firm, but fair.",
+         "also": [
+          "Le jardin est tout petit.",
+          "Non, désolé, le jardin est tout petit."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A colleague is thinking of renting a flat near you.",
+         "cue": "C'est bien, comme quartier ?",
+         "prompt": "Tell her it's a quiet area. Then ask if she has a car.",
+         "fr": "C'est un quartier calme. Vous avez une voiture ?",
+         "also": [
+          "Oui, c'est un quartier calme. Vous avez une voiture ?"
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "The taxi driver can't find your street.",
+         "cue": "C'est où, exactement ?",
+         "prompt": "Tell her it's next to the park. It's a small house.",
+         "fr": "C'est à côté du parc. C'est une petite maison.",
+         "also": [
+          "C'est à côté du parc, c'est une petite maison."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The day has come. Colette's standing in your kitchen, looking at the ceiling.",
+         "cue": "La maison est vieille, non ?",
+         "prompt": "Yes, the house is old. Tell her to make herself at home.",
+         "fr": "Oui, la maison est vieille. Faites comme chez vous !",
+         "cheer": "She'll be fine. And the tractor's stayed in Bergerac."
+        }
+       ],
+       "roleplay": [
+        "So, one more time. The phone's ringing, it's Colette, and she's got her list. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. That's the whole house, and that's also the end of this unit. You can say who you are, how old you are, and who's in your family, and you can show people round. Today's rules were about endings.",
+        {
+         "fr": "La"
+        },
+        "for I O N, E T T E, T with an accented E, and U R E.",
+        {
+         "fr": "Le"
+        },
+        "for A G E and M E N T. They won't always be right, but they'll beat guessing."
+       ]
       }
      ]
     },
@@ -5327,7 +5845,36 @@
      "the car"
     ]
    ],
-   "watch": "Exceptions to know: le camion, un avion, le côté, l'été (m), le squelette."
+   "watch": "Exceptions to know: le camion, un avion, le côté, l'été (m), le squelette.",
+   "quick": [
+    {
+     "q": "___ solution",
+     "en": "the solution",
+     "opts": [
+      "la",
+      "le"
+     ],
+     "why": "Words ending in -ion are usually feminine."
+    },
+    {
+     "q": "___ cigarette",
+     "en": "the cigarette",
+     "opts": [
+      "la",
+      "le"
+     ],
+     "why": "Words ending in -ette are usually feminine."
+    },
+    {
+     "q": "___ liberté",
+     "en": "freedom",
+     "opts": [
+      "la",
+      "le"
+     ],
+     "why": "Words ending in -té are usually feminine."
+    }
+   ]
   },
   {
    "id": "masc-endings",
@@ -5352,7 +5899,36 @@
      "the flat"
     ]
    ],
-   "watch": "A few short -age words are feminine: la page, la plage, une image, la cage."
+   "watch": "A few short -age words are feminine: la page, la plage, une image, la cage.",
+   "quick": [
+    {
+     "q": "___ garage",
+     "en": "the garage",
+     "opts": [
+      "le",
+      "la"
+     ],
+     "why": "Words ending in -age are usually masculine."
+    },
+    {
+     "q": "___ fromage",
+     "en": "the cheese",
+     "opts": [
+      "le",
+      "la"
+     ],
+     "why": "Words ending in -age are usually masculine."
+    },
+    {
+     "q": "___ médicament",
+     "en": "the medicine",
+     "opts": [
+      "le",
+      "la"
+     ],
+     "why": "Words ending in -ment are usually masculine."
+    }
+   ]
   },
   {
    "id": "e-ending",
@@ -5369,7 +5945,27 @@
      "the road"
     ]
    ],
-   "watch": "Plenty are masculine: le livre, le verre, le problème, le groupe, and all the -age words."
+   "watch": "Plenty are masculine: le livre, le verre, le problème, le groupe, and all the -age words.",
+   "quick": [
+    {
+     "q": "You've never seen it before: ___ pelle",
+     "en": "shovel",
+     "opts": [
+      "la",
+      "le"
+     ],
+     "why": "It ends in -e, so guess feminine. This time you're right."
+    },
+    {
+     "q": "___ problème",
+     "en": "the problem",
+     "opts": [
+      "le",
+      "la"
+     ],
+     "why": "One of the famous exceptions: ends in -e, but masculine."
+    }
+   ]
   },
   {
    "id": "f-to-p",
@@ -6106,7 +6702,15 @@
    "cheveu": "hair",
    "chapeau": "hat",
    "quai": "platform",
-   "homme": "man"
+   "homme": "man",
+   "garage": "garage",
+   "jardin": "garden",
+   "parking": "car park",
+   "quartier": "area",
+   "hiver": "winter",
+   "message": "message",
+   "bâtiment": "building",
+   "tracteur": "tractor"
   },
   "f": {
    "baguette": "baguette",
@@ -6161,7 +6765,11 @@
    "erreur": "mistake",
    "barbe": "beard",
    "lunette": "glasses",
-   "robe": "dress"
+   "robe": "dress",
+   "chambre": "bedroom",
+   "porte": "door",
+   "fenêtre": "window",
+   "serviette": "towel"
   }
  }
 }
