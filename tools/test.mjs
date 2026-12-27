@@ -128,7 +128,8 @@ const ART = { le: "m", un: "m", mon: "m", ton: "m", du: "m", ce: "m", la: "f", u
 const missingNouns = new Set();
 ctx.lessons.forEach(L => [...L.items.map(i => i.fr), ...L.dialogue.map(d => d[1]), ...L.combos.flatMap(c => [c.fr, c.cue || ""])].forEach(t => tokens(t).forEach((k, i, all) => {
   const g = ART[(all[i - 1] || { w: "" }).w.toLowerCase()], n = ix.noun[k.w];
-  if (g && n && !all[i - 1].end) ok(g === n.g, `gender of ${k.w} in "${t}"`);
+  const monEcharpe = /^[mts]on$/i.test((all[i - 1] || { w: "" }).w) && /^[aeiouhéèêàâîôœ]/i.test(k.w);   // mon before a vowel, even for feminine
+  if (g && n && !monEcharpe && !all[i - 1].end) ok(g === n.g, `gender of ${k.w} in "${t}"`);
   const next = all[i + 1]; if (ART[k.w.toLowerCase()] && next && !k.end && /^(le|la|un|une)$/i.test(k.w) && !ix.noun[next.w] && !/^(petit|petite|bon|bonne|grand|grande|très|plus)$/.test(next.w) && !/^(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|deux|trois)$/.test(next.w)) if (!ix.noun[next.w.replace(/s$/, "")] && !ix.names.has(next.w)) missingNouns.add(next.w);
 })));
 if (missingNouns.size) console.log("not in nouns, add any that are nouns:", [...missingNouns].join(", "));

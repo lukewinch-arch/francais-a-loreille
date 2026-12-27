@@ -13260,7 +13260,10 @@
        "fr": "Se présenter",
        "en": "Meeting someone",
        "place": "Toulouse",
-       "scene": "You're in a bar in Toulouse before a rugby match, and a local starts chatting to you.",
+       "scene": "You're in a packed bar in Toulouse, an hour before a big rugby match, and you're wearing the wrong scarf.",
+       "story": [
+        "It's a sea of red and black in here, and your scarf's green. You didn't think it would matter. A woman's been looking at it for some time. Now she's coming over. Her name's Marie, and it turns out that she's perfectly friendly. She just wants to know who you are, and who told you that scarf was a good idea."
+       ],
        "dialogue": [
         [
          "them",
@@ -13280,7 +13283,7 @@
         [
          "you",
          "Ça va bien. Je m'appelle Luke. Je suis anglais.",
-         "I'm fine. My name's Luke. I'm English."
+         "I'm fine. My name is Luke. I'm English."
         ],
         [
          "them",
@@ -13301,14 +13304,48 @@
          "you",
          "Je suis ingénieur. Je construis des routes.",
          "I'm an engineer. I build roads."
+        ],
+        [
+         "them",
+         "Très bien. Et cette écharpe, c'est pour les routes ?",
+         "Very good. And that scarf, is that for the roads?"
+        ],
+        [
+         "you",
+         "Euh... c'est un cadeau.",
+         "Er... it was a present."
+        ],
+        [
+         "them",
+         "Tenez, prenez mon écharpe. C'est mieux !",
+         "Here, have my scarf. That's better!"
         ]
+       ],
+       "opening": [
+        "She gave you hers. That's what rugby people are like. Welcome to A two, where the sentences get a bit longer, and the conversations get a bit faster. By the end of this lesson, you'll be able to chat to anyone at a bar, from hello to what you do all day. Marie's got her elbow on the counter, so off you go."
        ],
        "items": [
         {
          "id": "l1a",
          "fr": "Bonjour, ça va ?",
          "en": "Hello, how are you?",
+         "build": [
+          "ça va ?"
+         ],
+         "intro": "You've got to shout a bit, but this always works. Hello, how are you?",
+         "note": [
+          {
+           "fr": "Ça va ?"
+          },
+          "it goes? It's the most common question in French, and most of the time nobody's listening to the answer."
+         ],
          "ask": "Say hello and ask how she is.",
+         "prompts": [
+          "Open with a smile. Say hello, and ask how she is.",
+          null,
+          "How do you say: hello, how are you?",
+          "You meet the woman from the flat downstairs, by the bins. Say hello, and ask how she is."
+         ],
          "orders": [
           "ça va bonjour"
          ]
@@ -13321,6 +13358,23 @@
           "Et vous ?",
           "merci. Et vous ?"
          ],
+         "intro": "She's asked you back, so here's your answer. I'm fine, thanks. And you?",
+         "note": [
+          "It's the question, turned into an answer.",
+          {
+           "fr": "Ça va ?"
+          },
+          {
+           "fr": "Ça va bien."
+          },
+          "And then you send it back."
+         ],
+         "prompts": [
+          "Someone asks how you are. You're fine. Thank them, and ask them back.",
+          "Say you're fine, thanks, and ask her how she is.",
+          "How do you say: I'm fine, thanks. And you?",
+          "Your boss rings and asks how you are. You've got flu. Say you're fine anyway."
+         ],
          "orders": [
           "merci ça va bien et vous",
           "et vous ça va bien merci"
@@ -13330,18 +13384,40 @@
          "id": "l1c",
          "fr": "Je m'appelle Luke.",
          "en": "My name is Luke.",
-         "ask": "Tell her your name.",
          "build": [
           "Luke",
           "m'appelle Luke"
+         ],
+         "intro": "Time for names. My name is Luke.",
+         "note": [
+          "You've said",
+          {
+           "fr": "moi, c'est Luke"
+          },
+          "already. This is the slightly smarter version. It's right for a match, and it's right for a meeting."
+         ],
+         "rule": "me-verbs",
+         "ask": "Tell her your name.",
+         "prompts": [
+          "Tell Marie your name.",
+          null,
+          "How do you say: my name is Luke?",
+          "You're at a hotel desk, and the woman's looking for your booking. Tell her your name."
          ]
         },
         {
          "id": "l1d",
          "fr": "Enchanté.",
          "en": "Pleased to meet you.",
+         "intro": "She tells you hers. And you say: pleased to meet you.",
          "note": [
-          "A woman says it the same way, but writes it with an extra e."
+          "It means enchanted, which is a bit much for a bar in Toulouse, but everyone says it. You can use it with a handshake, or with a kiss on each cheek."
+         ],
+         "prompts": [
+          "Marie's holding out her hand. What do you say?",
+          "You've just been introduced. Say you're pleased to meet her.",
+          "How do you say: pleased to meet you?",
+          "Your friend's introducing you to his grandmother. What do you say?"
          ],
          "decoys": [
           [
@@ -13353,7 +13429,18 @@
         {
          "id": "l1e",
          "fr": "Je suis anglais.",
-         "en": "I'm English."
+         "en": "I'm English.",
+         "intro": "She's noticed something about how you talk. I'm English.",
+         "note": [
+          "No capital letter in French, and no word for an, or a. Just: I am English."
+         ],
+         "rule": "job-no-a",
+         "prompts": [
+          "She can't place the accent. Tell her you're English.",
+          "Say: I'm English.",
+          "How do you say: I'm English?",
+          "It's thirty-five degrees, and you're bright pink. Someone asks if you're Spanish. You're English."
+         ]
         },
         {
          "id": "l1f",
@@ -13361,22 +13448,55 @@
          "en": "I live in Nottingham.",
          "build": [
           "à Nottingham"
+         ],
+         "intro": "And she'll want to know where you've come from tonight. I live in Nottingham.",
+         "note": [
+          "In a town is always",
+          {
+           "fr": "à"
+          },
+          "It's",
+          {
+           "fr": "à Nottingham"
+          },
+          {
+           "fr": "à Toulouse"
+          },
+          {
+           "fr": "à Paris"
+          }
+         ],
+         "rule": "contraction",
+         "prompts": [
+          "Where do you live? You live in Nottingham.",
+          "Tell her you live in Nottingham.",
+          "How do you say: I live in Nottingham?",
+          "A runner on the start line asks if you're local. You live in Nottingham."
          ]
         },
         {
          "id": "l1g",
          "fr": "Vous habitez où ?",
          "en": "Where do you live?",
-         "ask": "Ask her where she lives.",
          "build": [
           "où ?",
           "habitez où ?"
          ],
+         "intro": "Now send that one back. Where do you live?",
          "note": [
-          "Listen to the z sound linking the two words:",
+          "Question word on the end, voice up. You could also put",
           {
-           "fr": "vous habitez"
-          }
+           "fr": "où"
+          },
+          "at the front, but this is what people say."
+         ],
+         "rule": "question-words",
+         "ask": "Ask her where she lives.",
+         "prompts": [
+          "Your turn. Ask Marie where she lives.",
+          null,
+          "How do you ask, politely: where do you live?",
+          "The man in the next seat on the train has a surfboard. Ask where he lives."
          ],
          "orders": [
           "où vous habitez",
@@ -13387,8 +13507,16 @@
          "id": "l1h",
          "fr": "Je suis ingénieur.",
          "en": "I'm an engineer.",
+         "intro": "Then, the question about work. I'm an engineer.",
          "note": [
-          "There's no word for “an” before a job."
+          "Listen for the word that isn't there. I am engineer. With a job, French drops the a."
+         ],
+         "rule": "job-no-a",
+         "prompts": [
+          "What are you? You're an engineer.",
+          "Tell her you're an engineer.",
+          "How do you say: I'm an engineer?",
+          "Somebody's shelf has fallen down, and they're looking for help. Admit it. You're an engineer."
          ]
         },
         {
@@ -13398,58 +13526,250 @@
          "build": [
           "des routes",
           "construis des routes"
+         ],
+         "intro": "She'd like that in plain language. I build roads.",
+         "note": [
+          {
+           "fr": "Je construis"
+          },
+          "is from",
+          {
+           "fr": "construire"
+          },
+          "and you'll recognise construction in there. There's a silent S on the end."
+         ],
+         "prompts": [
+          "What kind of engineer? You build roads.",
+          "Tell her you build roads.",
+          "How do you say: I build roads?",
+          "A child asks what you do. Keep it simple. You build roads."
          ]
         },
         {
          "id": "l1j",
          "fr": "Qu'est-ce que vous faites dans la vie ?",
          "en": "What do you do for a living?",
-         "ask": "Ask her what she does for a living.",
          "build": [
           "dans la vie ?",
           "vous faites dans la vie ?"
          ],
+         "intro": "And of course, you ask her back. What do you do for a living?",
          "note": [
-          "Literally: what do you do in life?"
+          "What do you do in the life? If you leave out the end, it means: what are you doing? And that's a different conversation."
+         ],
+         "rule": "ask-what",
+         "ask": "Ask her what she does for a living.",
+         "prompts": [
+          "Ask Marie what she does for a living.",
+          null,
+          "How do you ask, politely: what do you do for a living?",
+          "You're sitting next to a stranger at a wedding, and it's a long lunch. Ask what she does for a living."
          ],
          "orders": [
           "dans la vie qu'est-ce que vous faites"
          ]
         }
        ],
-       "combos": [
+       "rules": [
         {
-         "after": 6,
-         "cue": "Vous êtes d'où ?",
-         "setup": "She asks where you're from.",
-         "prompt": "Say you're English, and you live in Nottingham.",
-         "fr": "Je suis anglais, et j'habite à Nottingham."
+         "id": "job-no-a",
+         "before": "l1i",
+         "say": [
+          "Did you spot the missing word? In English, I'm an engineer. In French,",
+          {
+           "fr": "je suis ingénieur"
+          },
+          "I am engineer. It's the same for every job, and it's the same for where you're from.",
+          {
+           "fr": "Je suis anglais"
+          },
+          {
+           "fr": "Je suis médecin"
+          },
+          "So when you're saying what you are, leave the",
+          {
+           "fr": "un"
+          },
+          "at home."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Accountant is",
+            {
+             "fr": "comptable"
+            },
+            "Tell her: I'm an accountant."
+           ],
+           "fr": "Je suis comptable."
+          },
+          {
+           "en": [
+            "Architect is",
+            {
+             "fr": "architecte"
+            },
+            "Ask Marie: are you an architect?"
+           ],
+           "fr": "Vous êtes architecte ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Teacher is",
+           {
+            "fr": "professeur"
+           },
+           "Say: I'm a teacher."
+          ],
+          "fr": "Je suis professeur."
+         }
         },
         {
-         "after": 8,
-         "prompt": "Tell her your name's Luke, and you're an engineer.",
-         "fr": "Je m'appelle Luke, et je suis ingénieur."
+         "id": "on-we",
+         "before": "l1j",
+         "say": [
+          "Next, a word you're going to hear every minute of every day in France.",
+          {
+           "fr": "On"
+          },
+          "At school, they taught you that we is",
+          {
+           "fr": "nous"
+          },
+          "That's true, but hardly anyone says it. They say",
+          {
+           "fr": "on"
+          },
+          "And it's easier, because",
+          {
+           "fr": "on"
+          },
+          "uses the same form as he and she.",
+          {
+           "fr": "Il habite"
+          },
+          {
+           "fr": "on habite"
+          },
+          {
+           "fr": "il est"
+          },
+          {
+           "fr": "on est"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To work is",
+            {
+             "fr": "travailler"
+            },
+            "Say: we work together. Together is",
+            {
+             "fr": "ensemble"
+            }
+           ],
+           "fr": "On travaille ensemble."
+          },
+          {
+           "en": "And with to be. Say: we're here for the match.",
+           "fr": "On est là pour le match."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Don't use",
+           {
+            "fr": "nous"
+           },
+           "To play is",
+           {
+            "fr": "jouer"
+           },
+           "Say: we're playing in Toulouse."
+          ],
+          "fr": "On joue à Toulouse."
+         }
+        }
+       ],
+       "bridges": {
+        "l1e": [
+         "Names done. Hands shaken. Now she wants the details."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "A woman in a red and black shirt slaps you on the back.",
+         "cue": "Salut ! Ça va ?",
+         "prompt": "Tell her you're fine, thanks. And ask her back.",
+         "fr": "Ça va bien, merci. Et vous ?",
+         "also": [
+          "Oui, ça va bien, merci. Et vous ?",
+          "Ça va, merci. Et vous ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "There's a table free, and a woman moves her coat for you.",
+         "cue": "Enchantée. Moi, c'est Claire.",
+         "prompt": "Say you're pleased to meet her. Your name's Luke, and you're English.",
+         "fr": "Enchanté. Je m'appelle Luke. Je suis anglais.",
+         "cheer": "Smooth. That was three sentences without a breath.",
+         "also": [
+          "Enchanté. Moi, c'est Luke. Je suis anglais."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "The barmaid's trying to work out your accent.",
+         "cue": "Vous n'êtes pas d'ici, vous !",
+         "prompt": "Tell her no, you live in Nottingham. Ask where she lives.",
+         "fr": "Non, j'habite à Nottingham. Et vous, vous habitez où ?",
+         "also": [
+          "Non, j'habite à Nottingham. Vous habitez où ?"
+         ]
         },
         {
          "after": 9,
-         "cue": "Et vous, vous faites quoi dans la vie ?",
-         "setup": "She asks what you do.",
-         "prompt": "Say you're an engineer. You build roads.",
-         "fr": "Je suis ingénieur. Je construis des routes."
+         "setup": "Marie's friend has to shout over the singing.",
+         "cue": "Et vous faites quoi, comme travail ?",
+         "prompt": "You're an engineer. You build roads.",
+         "fr": "Je suis ingénieur. Je construis des routes.",
+         "also": [
+          "Je suis ingénieur, je construis des routes."
+         ]
         },
         {
          "after": 10,
-         "cue": "Moi, c'est Marie.",
-         "setup": "She tells you her name.",
-         "prompt": "Say pleased to meet you, and ask her where she lives.",
-         "fr": "Enchanté. Vous habitez où ?"
-        },
+         "setup": "There are five minutes to go until kick-off, and the woman next to you turns round.",
+         "cue": "Je suis infirmière. À l'hôpital, là, en face.",
+         "prompt": "That's interesting! Tell her you're an engineer.",
+         "fr": "C'est intéressant ! Je suis ingénieur.",
+         "cheer": "Between the two of you, you could build a hospital.",
+         "also": [
+          "C'est intéressant. Moi, je suis ingénieur.",
+          "Ah, c'est intéressant ! Moi, je suis ingénieur."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, green scarf back on. She's coming over, she's looking at it, and this time you're ready for her. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well done. You've made a friend, and you're dressed properly at last. Two rules to keep. One: with a job, there's no word for a.",
         {
-         "after": 10,
-         "cue": "Ça va ?",
-         "setup": "She asks how you are.",
-         "prompt": "Say you're fine, thanks, and ask what she does for a living.",
-         "fr": "Ça va bien, merci. Qu'est-ce que vous faites dans la vie ?"
+         "fr": "Je suis ingénieur"
+        },
+        "And two: we is",
+        {
+         "fr": "on"
+        },
+        "You'll hear it all night, especially when they win.",
+        {
+         "fr": "On a gagné !"
         }
        ]
       },
@@ -17129,6 +17449,106 @@
    ]
   },
   {
+   "id": "job-no-a",
+   "unit": "A2.1",
+   "title": "Jobs and nationalities: no word for a",
+   "text": "Je suis ingénieur, not un ingénieur. Je suis anglais.",
+   "ex": [
+    [
+     "je suis ingénieur",
+     "I'm an engineer"
+    ],
+    [
+     "elle est professeure",
+     "she's a teacher"
+    ],
+    [
+     "il est français",
+     "he's French"
+    ]
+   ],
+   "watch": "With c'est, the un comes back: c'est un bon ingénieur.",
+   "quick": [
+    {
+     "q": "I'm an engineer.",
+     "opts": [
+      "Je suis ingénieur.",
+      "Je suis un ingénieur."
+     ],
+     "why": "With a job, French leaves out the a."
+    },
+    {
+     "q": "She's a nurse.",
+     "opts": [
+      "Elle est infirmière.",
+      "Elle est une infirmière."
+     ],
+     "why": "With a job, no word for a."
+    },
+    {
+     "q": "He's a good teacher.",
+     "opts": [
+      "C'est un bon prof.",
+      "Il est bon prof."
+     ],
+     "why": "With c'est, the un comes back."
+    }
+   ]
+  },
+  {
+   "id": "on-we",
+   "unit": "A2.1",
+   "title": "We is on",
+   "text": "In everyday French, we is on, not nous. It takes the same verb form as il and elle.",
+   "ex": [
+    [
+     "on habite à Nottingham",
+     "we live in Nottingham"
+    ],
+    [
+     "on est anglais",
+     "we're English"
+    ],
+    [
+     "on a gagné",
+     "we won"
+    ]
+   ],
+   "watch": "You'll hear nous in speeches, on the news, and after words like avec.",
+   "quick": [
+    {
+     "q": "On ___ à Nottingham.",
+     "en": "We live in Nottingham.",
+     "opts": [
+      "habite",
+      "habitons",
+      "habitent"
+     ],
+     "why": "On takes the il form: on habite."
+    },
+    {
+     "q": "On ___ en vacances.",
+     "en": "We're on holiday.",
+     "opts": [
+      "est",
+      "sommes",
+      "sont"
+     ],
+     "why": "On est, just like il est."
+    },
+    {
+     "q": "Vous venez avec ___ ?",
+     "en": "Are you coming with us?",
+     "opts": [
+      "nous",
+      "on",
+      "notre"
+     ],
+     "why": "After avec, it's nous."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -17354,7 +17774,12 @@
    "frigo": "fridge",
    "canapé": "sofa",
    "balcon": "balcony",
-   "escalier": "stairs"
+   "escalier": "stairs",
+   "ingénieur": "engineer",
+   "bar": "bar",
+   "stade": "stadium",
+   "comptable": "accountant",
+   "architecte": "architect"
   },
   "f": {
    "baguette": "baguette",
@@ -17466,7 +17891,9 @@
    "médaille": "medal",
    "ligne": "line",
    "télévision": "television",
-   "lampe": "lamp"
+   "lampe": "lamp",
+   "infirmière": "nurse",
+   "écharpe": "scarf"
   }
  }
 }
