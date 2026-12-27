@@ -47,7 +47,8 @@
    "Hélène": "Ellen",
    "Luchon": "Loosh-on",
    "Jeanne": "Jhan",
-   "Valérie": "Valaree"
+   "Valérie": "Valaree",
+   "Marie-Jo": "Marie Joe"
   }
  },
  "levels": [
@@ -13774,8 +13775,575 @@
        ]
       },
       {
+       "id": "a21-2",
+       "fr": "La famille et la maison",
        "en": "Family and home",
-       "planned": true
+       "place": "Toulouse",
+       "scene": "You've been invited to Sunday lunch at Marie's house, and you've been put next to her mother-in-law.",
+       "story": [
+        "Her name's Marie-Jo, she's eighty-one, and she's in charge. There are fourteen people round the table, and she's going to tell you who every one of them is. Then she's going to ask about you. All you have to do is keep up. Listen for what she thinks of Marie's cooking."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Alors, vous êtes marié ?",
+         "So, are you married?"
+        ],
+        [
+         "you",
+         "Oui, je suis marié. Vous avez une belle maison !",
+         "Yes, I'm married. You have a lovely house!"
+        ],
+        [
+         "them",
+         "Merci. On vient de déménager.",
+         "Thank you. We've just moved."
+        ],
+        [
+         "you",
+         "Et lui, là-bas, c'est qui ?",
+         "And who's that, over there?"
+        ],
+        [
+         "them",
+         "C'est le mari de Marie. Il est pompier.",
+         "That's Marie's husband. He's a firefighter."
+        ],
+        [
+         "you",
+         "Et les enfants ? Ils ont quel âge ?",
+         "And the children? How old are they?"
+        ],
+        [
+         "them",
+         "Six ans et neuf ans. Elle ressemble à sa mère !",
+         "Six and nine. She looks like her mother!"
+        ],
+        [
+         "you",
+         "Vous avez une grande famille.",
+         "You have a big family."
+        ],
+        [
+         "them",
+         "Oui, on a de la chance. Vous aimez le poulet ?",
+         "Yes, we're lucky. Do you like the chicken?"
+        ],
+        [
+         "you",
+         "Oui, c'est délicieux !",
+         "Yes, it's delicious!"
+        ],
+        [
+         "them",
+         "Il est un peu sec, non ?",
+         "It's a bit dry, isn't it?"
+        ]
+       ],
+       "opening": [
+        "Poor Marie. And she can hear every word. By the end of this lesson, you'll be able to follow a big family round a big table, and ask the right questions about the right people. Marie-Jo's filled your glass. She's going to start with you."
+       ],
+       "items": [
+        {
+         "id": "a21-2a",
+         "fr": "Vous êtes marié ?",
+         "en": "Are you married?",
+         "intro": "She doesn't waste any time. Are you married?",
+         "note": [
+          "It sounds the same for a man or a woman. In writing, she gets an extra E. If the answer's yes, it's",
+          {
+           "fr": "je suis marié"
+          }
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask a man if he's married.",
+         "prompts": [
+          "It's your turn to be nosy. Ask the uncle if he's married.",
+          null,
+          "How do you ask a man: are you married?",
+          "You're filling in a form for somebody at work. Ask him if he's married."
+         ]
+        },
+        {
+         "id": "a21-2b",
+         "fr": "Vous avez une belle maison.",
+         "en": "You have a lovely house.",
+         "build": [
+          "belle maison",
+          "une belle maison"
+         ],
+         "intro": "Get this in early, and you'll be invited back. You have a lovely house.",
+         "note": [
+          {
+           "fr": "Belle"
+          },
+          "goes in front. It's one of that little group of short words, with",
+          {
+           "fr": "petit"
+          },
+          {
+           "fr": "grand"
+          },
+          "and",
+          {
+           "fr": "bon"
+          },
+          "And for masculine, it's",
+          {
+           "fr": "beau"
+          }
+         ],
+         "rule": "colour-after",
+         "ask": "Tell her she has a lovely house.",
+         "prompts": [
+          "Look round, and be impressed. You have a lovely house.",
+          null,
+          "How do you say: you have a lovely house?",
+          "You're being shown round a very old farmhouse. Tell the owner she has a lovely house."
+         ]
+        },
+        {
+         "id": "a21-2c",
+         "fr": "On vient de déménager.",
+         "en": "We've just moved.",
+         "build": [
+          "de déménager",
+          "vient de déménager"
+         ],
+         "intro": "There are boxes in the hall. She explains. We've just moved.",
+         "note": [
+          "Two bits.",
+          {
+           "fr": "On vient de"
+          },
+          "we've just.",
+          {
+           "fr": "Déménager"
+          },
+          "is to move house. We come from moving."
+         ],
+         "rule": "just-done",
+         "ask": "Say that we've just moved.",
+         "prompts": [
+          "There's no furniture yet, and you've got visitors. We've just moved.",
+          null,
+          "How do you say: we've just moved?",
+          "The postman's asking who you are. We've just moved."
+         ]
+        },
+        {
+         "id": "a21-2d",
+         "fr": "Son mari est pompier.",
+         "en": "Her husband's a firefighter.",
+         "build": [
+          "est pompier",
+          "mari est pompier"
+         ],
+         "intro": "Marie's husband is a big man, eating very fast. Her husband's a firefighter.",
+         "note": [
+          "It's",
+          {
+           "fr": "son mari"
+          },
+          "her husband. Yes,",
+          {
+           "fr": "son"
+          },
+          "We'll get to that in a moment. And there's no word for a, because it's a job."
+         ],
+         "rule": "his-her",
+         "ask": "Say that her husband's a firefighter.",
+         "prompts": [
+          "Who's the man eating as if the alarm might go off? Her husband's a firefighter.",
+          null,
+          "How do you say: her husband's a firefighter?",
+          "There's smoke coming out of the oven, but your friend's very calm. Well, her husband's a firefighter."
+         ]
+        },
+        {
+         "id": "a21-2e",
+         "fr": "Ils ont quel âge ?",
+         "en": "How old are they?",
+         "build": [
+          "quel âge ?"
+         ],
+         "intro": "There are children under the table. How old are they?",
+         "note": [
+          "They have what age?",
+          {
+           "fr": "Ils ont"
+          },
+          "joins up with a Z in the middle. If you said",
+          {
+           "fr": "ils sont"
+          },
+          "with an S sound, it'd be they are. So keep it buzzing."
+         ],
+         "rule": "have-age",
+         "ask": "Ask how old they are.",
+         "prompts": [
+          "Two small people have just taken your shoelaces. Ask how old they are.",
+          null,
+          "How do you ask: how old are they?",
+          "A colleague's showing you photos of his twins. Ask how old they are."
+         ],
+         "orders": [
+          "quel âge ils ont"
+         ]
+        },
+        {
+         "id": "a21-2f",
+         "fr": "Elle ressemble à sa mère.",
+         "en": "She looks like her mother.",
+         "build": [
+          "à sa mère",
+          "ressemble à sa mère"
+         ],
+         "intro": "One of them's got a very familiar frown. She looks like her mother.",
+         "note": [
+          {
+           "fr": "Ressembler à"
+          },
+          "is to look like. You can hear resemble. And don't leave out the",
+          {
+           "fr": "à"
+          }
+         ],
+         "rule": "his-her",
+         "ask": "Say that she looks like her mother.",
+         "prompts": [
+          "That frown! She looks like her mother.",
+          null,
+          "How do you say: she looks like her mother?",
+          "A friend's holding up her new baby. It could be anyone, really. She looks like her mother."
+         ]
+        },
+        {
+         "id": "a21-2g",
+         "fr": "Ma cousine habite en France.",
+         "en": "My cousin lives in France.",
+         "build": [
+          "en France",
+          "habite en France"
+         ],
+         "intro": "It's your turn to contribute. My cousin lives in France.",
+         "note": [
+          "For a country, it's usually",
+          {
+           "fr": "en"
+          },
+          "So",
+          {
+           "fr": "à Toulouse"
+          },
+          "but",
+          {
+           "fr": "en France"
+          },
+          "And a girl cousin gets an E:",
+          {
+           "fr": "cousine"
+          }
+         ],
+         "rule": "my-your",
+         "ask": "Tell her your cousin lives in France.",
+         "prompts": [
+          "Do you know anyone here? Yes. Your cousin lives in France.",
+          null,
+          "How do you say: my cousin lives in France?",
+          "Someone asks why you're learning French. One reason is that your cousin lives in France."
+         ]
+        },
+        {
+         "id": "a21-2h",
+         "fr": "On a un chien et deux chats.",
+         "en": "We have a dog and two cats.",
+         "build": [
+          "et deux chats",
+          "un chien et deux chats"
+         ],
+         "intro": "She'd like to know who else you've got at home. We have a dog and two cats.",
+         "note": [
+          {
+           "fr": "Un chat"
+          },
+          "is a cat, and you don't hear the T. And be careful.",
+          {
+           "fr": "Un chien"
+          },
+          "is a dog, and it sounds nothing like chin."
+         ],
+         "rule": "on-we",
+         "ask": "Tell her we have a dog and two cats.",
+         "prompts": [
+          "Any pets? We have a dog and two cats.",
+          null,
+          "How do you say: we have a dog and two cats?",
+          "Your guest's sneezing. Perhaps you should have said. We have a dog and two cats."
+         ],
+         "orders": [
+          "on a deux chats et un chien"
+         ]
+        },
+        {
+         "id": "a21-2i",
+         "fr": "Nos voisins sont très gentils.",
+         "en": "Our neighbours are very kind.",
+         "build": [
+          "très gentils",
+          "sont très gentils"
+         ],
+         "intro": "She asks if you like where you live. Our neighbours are very kind.",
+         "note": [
+          {
+           "fr": "Notre"
+          },
+          "is our, for one.",
+          {
+           "fr": "Nos"
+          },
+          "is our, for more than one. And",
+          {
+           "fr": "gentils"
+          },
+          "has an S, because there are several of them, but you can't hear it."
+         ],
+         "ask": "Say that our neighbours are very kind.",
+         "prompts": [
+          "What's it like at home? Our neighbours are very kind.",
+          null,
+          "How do you say: our neighbours are very kind?",
+          "Somebody's put your bins out for you. Our neighbours are very kind."
+         ]
+        },
+        {
+         "id": "a21-2j",
+         "fr": "On a de la chance.",
+         "en": "We're lucky.",
+         "build": [
+          "de la chance"
+         ],
+         "intro": "And she looks round the table, at all fourteen of them. We're lucky.",
+         "note": [
+          "You're not lucky, in French. You have some luck.",
+          {
+           "fr": "De la chance"
+          },
+          "It's another one for the list, with",
+          {
+           "fr": "j'ai faim"
+          }
+         ],
+         "rule": "have-age",
+         "ask": "Say that we're lucky.",
+         "prompts": [
+          "Sun, family, and a second pudding. We're lucky.",
+          null,
+          "How do you say: we're lucky?",
+          "It's rained all week, and it's just stopped, on the morning of the race. We're lucky."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "his-her",
+         "before": "a21-2f",
+         "say": [
+          "Here's one that surprises people. In English, we say his or her, and it tells you who's the owner. French doesn't care about the owner. It looks at the thing. So her husband is",
+          {
+           "fr": "son mari"
+          },
+          "because",
+          {
+           "fr": "mari"
+          },
+          "is masculine. And",
+          {
+           "fr": "sa mère"
+          },
+          "is his mother, or her mother, because",
+          {
+           "fr": "mère"
+          },
+          "is feminine. More than one, and it's",
+          {
+           "fr": "ses"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Car is feminine,",
+            {
+             "fr": "la voiture"
+            },
+            "Marie's outside, polishing it. Say: it's her car."
+           ],
+           "fr": "C'est sa voiture."
+          },
+          {
+           "en": [
+            "Brother is masculine,",
+            {
+             "fr": "le frère"
+            },
+            "Now say, about Marie: it's her brother."
+           ],
+           "fr": "C'est son frère."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Look at the thing, not at the owner. Dog is",
+           {
+            "fr": "le chien"
+           },
+           "It belongs to Marie. Say: it's her dog."
+          ],
+          "fr": "C'est son chien."
+         }
+        },
+        {
+         "id": "just-done",
+         "before": "a21-2h",
+         "say": [
+          "Remember the boxes in the hall?",
+          {
+           "fr": "On vient de déménager"
+          },
+          "We've just moved. To say you've just done something, French says you're coming from it.",
+          {
+           "fr": "Je viens de"
+          },
+          {
+           "fr": "tu viens de"
+          },
+          {
+           "fr": "on vient de"
+          },
+          "and then the whole verb. You already know",
+          {
+           "fr": "je viens"
+          },
+          "from saying where you're from. This is the same idea. You come from doing it."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To eat is",
+            {
+             "fr": "manger"
+            },
+            "Someone's offering you a sandwich. Say: I've just eaten."
+           ],
+           "fr": "Je viens de manger."
+          },
+          {
+           "en": [
+            "To arrive is",
+            {
+             "fr": "arriver"
+            },
+            "It starts with a vowel. Say: we've just arrived."
+           ],
+           "fr": "On vient d'arriver."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To finish is",
+           {
+            "fr": "finir"
+           },
+           "Say: I've just finished."
+          ],
+          "fr": "Je viens de finir."
+         }
+        }
+       ],
+       "bridges": {
+        "a21-2g": [
+         "She's satisfied with the children. Now she's looking at you again."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "You're helping friends carry a wardrobe up the stairs. A woman opens her door.",
+         "cue": "Mais c'est quoi, tout ce bruit ?",
+         "prompt": "Say you're sorry. We've just moved.",
+         "fr": "Je suis désolé, on vient de déménager.",
+         "also": [
+          "Pardon, on vient de déménager.",
+          "Je suis désolé. On vient de déménager."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A woman at the pool is watching two boys in matching hats.",
+         "cue": "Ce sont mes petits-fils !",
+         "prompt": "Ask how old they are.",
+         "fr": "Ils ont quel âge ?",
+         "cheer": "You've made her day. Get comfortable.",
+         "also": [
+          "Ah ! Ils ont quel âge ?",
+          "Quel âge ils ont ?"
+         ]
+        },
+        {
+         "after": 6,
+         "setup": "A new baby's being passed round the office.",
+         "cue": "Regardez ! Elle est belle, non ?",
+         "prompt": "Yes. She looks like her mother.",
+         "fr": "Oui, elle ressemble à sa mère.",
+         "also": [
+          "Oui ! Elle ressemble à sa mère.",
+          "Elle ressemble à sa mère."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "The woman at the kennels is filling in your details.",
+         "cue": "Vous avez des animaux ?",
+         "prompt": "Yes. We have a dog and two cats.",
+         "fr": "Oui, on a un chien et deux chats.",
+         "also": [
+          "On a un chien et deux chats."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Your friend's visiting your street for the first time.",
+         "cue": "C'est super, ici ! Et les voisins ?",
+         "prompt": "Our neighbours are very kind. We're lucky.",
+         "fr": "Nos voisins sont très gentils. On a de la chance.",
+         "cheer": "And they'll never know you said it.",
+         "also": [
+          "Ils sont très gentils. On a de la chance.",
+          "Nos voisins sont très gentils, on a de la chance."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to the table. Marie-Jo's moved her chair a bit closer, and there's more chicken on the way. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. You've met fourteen people, and you were very tactful about the chicken. Two rules from lunch. One:",
+        {
+         "fr": "son"
+        },
+        {
+         "fr": "sa"
+        },
+        "and",
+        {
+         "fr": "ses"
+        },
+        "look at the thing, not at the owner. And two: for something you've just done, it's",
+        {
+         "fr": "je viens de"
+        }
+       ]
       },
       {
        "en": "Likes and sport",
@@ -17549,6 +18117,108 @@
    ]
   },
   {
+   "id": "his-her",
+   "unit": "A2.1",
+   "title": "His and her are the same word",
+   "text": "Son, sa, ses match the thing, not the person. Son mari is her husband.",
+   "ex": [
+    [
+     "son frère",
+     "his brother, or her brother"
+    ],
+    [
+     "sa sœur",
+     "his sister, or her sister"
+    ],
+    [
+     "ses enfants",
+     "his children, or her children"
+    ]
+   ],
+   "watch": "The French don't mind the muddle. If it matters, they add à lui or à elle.",
+   "quick": [
+    {
+     "q": "her husband",
+     "opts": [
+      "son mari",
+      "sa mari",
+      "ses mari"
+     ],
+     "why": "Mari is masculine, so son. It doesn't matter that she's a woman."
+    },
+    {
+     "q": "his wife",
+     "opts": [
+      "sa femme",
+      "son femme",
+      "ses femme"
+     ],
+     "why": "Femme is feminine, so sa."
+    },
+    {
+     "q": "her parents",
+     "opts": [
+      "ses parents",
+      "sa parents",
+      "leur parents"
+     ],
+     "why": "More than one, so ses."
+    }
+   ]
+  },
+  {
+   "id": "just-done",
+   "unit": "A2.1",
+   "title": "Just: je viens de",
+   "text": "Je viens de manger: I've just eaten. I come from eating.",
+   "ex": [
+    [
+     "je viens de manger",
+     "I've just eaten"
+    ],
+    [
+     "on vient d'arriver",
+     "we've just arrived"
+    ],
+    [
+     "elle vient de partir",
+     "she's just left"
+    ]
+   ],
+   "watch": "Then the whole verb. De joins on to a vowel: je viens d'arriver.",
+   "quick": [
+    {
+     "q": "I've just eaten.",
+     "opts": [
+      "Je viens de manger.",
+      "Je viens manger.",
+      "Je suis juste mangé."
+     ],
+     "why": "Viens de, then the whole verb."
+    },
+    {
+     "q": "On vient ___ arriver.",
+     "en": "We've just arrived.",
+     "opts": [
+      "d'",
+      "de",
+      "à"
+     ],
+     "why": "De joins on to the vowel: d'arriver."
+    },
+    {
+     "q": "Elle ___ de partir.",
+     "en": "She's just left.",
+     "opts": [
+      "vient",
+      "vas",
+      "viens"
+     ],
+     "why": "Elle goes with vient."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -17779,7 +18449,12 @@
    "bar": "bar",
    "stade": "stadium",
    "comptable": "accountant",
-   "architecte": "architect"
+   "architecte": "architect",
+   "mari": "husband",
+   "pompier": "firefighter",
+   "chat": "cat",
+   "beau-frère": "brother-in-law",
+   "cousin": "cousin"
   },
   "f": {
    "baguette": "baguette",
@@ -17893,7 +18568,12 @@
    "télévision": "television",
    "lampe": "lamp",
    "infirmière": "nurse",
-   "écharpe": "scarf"
+   "écharpe": "scarf",
+   "cousine": "cousin",
+   "nièce": "niece",
+   "belle-mère": "mother-in-law",
+   "tante": "aunt",
+   "grand-mère": "grandmother"
   }
  }
 }
