@@ -35,7 +35,8 @@
    "Laure": "Lor",
    "café": "cafe",
    "Ardèche": "Ardesh",
-   "Besançon": "Bezzonson"
+   "Besançon": "Bezzonson",
+   "Arles": "Arl"
   }
  },
  "levels": [
@@ -8199,8 +8200,569 @@
        ]
       },
       {
+       "id": "a14-4",
+       "fr": "Où je vais",
        "en": "Where I'm going",
-       "planned": true
+       "place": "Arles",
+       "scene": "It's breakfast time at a guest house in Arles, and your host, Clara, wants to know everyone's plans for the day.",
+       "story": [
+        "Arles has a Roman arena, two museums, and the place where Van Gogh painted half his pictures. Clara's very proud of all of it. The other guests are off to look at some art. And then she turns to you. Listen to how cultural your day is going to be."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Alors, Luke, vous allez où, aujourd'hui ?",
+         "So, Luke, where are you going today?"
+        ],
+        [
+         "you",
+         "Euh... je vais au marché.",
+         "Er... I'm going to the market."
+        ],
+        [
+         "them",
+         "Très bien ! Et après, au musée ?",
+         "Very good! And then, to the museum?"
+        ],
+        [
+         "you",
+         "Non, après, on va à la plage.",
+         "No, then we're going to the beach."
+        ],
+        [
+         "them",
+         "Ah. Et les arènes ? C'est magnifique !",
+         "Ah. And the arena? It's magnificent!"
+        ],
+        [
+         "you",
+         "Peut-être. On y va à pied ?",
+         "Maybe. Do we go there on foot?"
+        ],
+        [
+         "them",
+         "Oui, c'est tout près. Et le soir ?",
+         "Yes, it's very close. And in the evening?"
+        ],
+        [
+         "you",
+         "Je vais chez un ami. Il y a un match de rugby.",
+         "I'm going to a friend's. There's a rugby match."
+        ],
+        [
+         "them",
+         "Du rugby. À Arles.",
+         "Rugby. In Arles."
+        ],
+        [
+         "you",
+         "Je reviens dans dix minutes. Je vais voir les arènes !",
+         "I'll be back in ten minutes. I'm going to see the arena!"
+        ],
+        [
+         "them",
+         "Dix minutes ? Bon. À tout à l'heure !",
+         "Ten minutes? Right. See you later!"
+        ]
+       ],
+       "opening": [
+        "Two thousand years of history, in ten minutes. She's not impressed. By the end of this lesson, you'll be able to say where you're off to, how you're getting there, and when you'll be back. So, Clara's pouring the coffee, and it's your turn."
+       ],
+       "items": [
+        {
+         "id": "a14-4a",
+         "fr": "Vous allez où ?",
+         "en": "Where are you going?",
+         "build": [
+          "allez où ?"
+         ],
+         "intro": "Here's how she asks. It's short, and she's got her eyebrows up. Where are you going?",
+         "note": [
+          "It's the same",
+          {
+           "fr": "allez"
+          },
+          "as in",
+          {
+           "fr": "vous allez bien"
+          },
+          "That's to go, both times. And",
+          {
+           "fr": "où"
+          },
+          "sits at the end again."
+         ],
+         "ask": "Ask Clara where she's going.",
+         "prompts": [
+          "Turn it round. Ask Clara where she's going.",
+          null,
+          "How do you ask, politely: where are you going?",
+          "The taxi driver's just gone past your hotel. Ask him where he's going."
+         ],
+         "orders": [
+          "où vous allez",
+          "où allez vous"
+         ]
+        },
+        {
+         "id": "a14-4b",
+         "fr": "Je vais au marché.",
+         "en": "I'm going to the market.",
+         "build": [
+          "au marché"
+         ],
+         "intro": "That one always goes down well with a host. I'm going to the market.",
+         "note": [
+          {
+           "fr": "Je vais"
+          },
+          "is I go, or I'm going. You'll use it more than almost any other verb in French."
+         ],
+         "rule": "to-the",
+         "ask": "Tell her you're going to the market.",
+         "prompts": [
+          "Where are you off to? You're going to the market.",
+          null,
+          "How do you say: I'm going to the market?",
+          "Your friend needs some tomatoes. You're in luck, because you're going to the market."
+         ]
+        },
+        {
+         "id": "a14-4c",
+         "fr": "On va à la plage.",
+         "en": "We're going to the beach.",
+         "build": [
+          "à la plage",
+          "va à la plage"
+         ],
+         "intro": "And here's the truth. We're going to the beach.",
+         "note": [
+          {
+           "fr": "On"
+          },
+          "means we, and it takes the same form as he or she.",
+          {
+           "fr": "On va"
+          }
+         ],
+         "rule": "to-the",
+         "ask": "Tell her you're all going to the beach.",
+         "prompts": [
+          "The sun's out. Tell her we're going to the beach.",
+          null,
+          "How do you say: we're going to the beach?",
+          "The museum's shut, and nobody looks sad. We're going to the beach."
+         ]
+        },
+        {
+         "id": "a14-4d",
+         "fr": "Je vais aux toilettes.",
+         "en": "I'm going to the loo.",
+         "build": [
+          "aux toilettes"
+         ],
+         "intro": "Not every trip is an adventure. I'm going to the loo.",
+         "note": [
+          "In French, it's always plural, however small the room is.",
+          {
+           "fr": "Les toilettes"
+          }
+         ],
+         "rule": "to-the",
+         "ask": "Say you're going to the loo.",
+         "prompts": [
+          "Quick, before the bus leaves. You're going to the loo.",
+          null,
+          "How do you say: I'm going to the loo?",
+          "It's half-time, and your friend's asking where you're off to. The loo."
+         ]
+        },
+        {
+         "id": "a14-4e",
+         "fr": "On y va ?",
+         "en": "Shall we go?",
+         "build": [
+          "y va ?"
+         ],
+         "intro": "Everybody's got their hats on. Shall we go?",
+         "note": [
+          "That tiny",
+          {
+           "fr": "y"
+          },
+          "means there. We go there? You'll hear this ten times a day, usually from someone standing at the door."
+         ],
+         "ask": "Suggest that you go.",
+         "prompts": [
+          "Bags packed, hats on. Shall we go?",
+          null,
+          "How do you say: shall we go?",
+          "The film starts in ten minutes, and your friends are still chatting. Shall we go?"
+         ]
+        },
+        {
+         "id": "a14-4f",
+         "fr": "On y va à pied.",
+         "en": "We're going on foot.",
+         "build": [
+          "à pied",
+          "va à pied"
+         ],
+         "intro": "It's only down the road. We're going on foot.",
+         "note": [
+          "You had",
+          {
+           "fr": "à pied"
+          },
+          "back in the F and P rule. On foot. By bike is",
+          {
+           "fr": "à vélo"
+          },
+          "It works the same way."
+         ],
+         "ask": "Say that you're going on foot.",
+         "prompts": [
+          "No need for the car. We're going on foot.",
+          null,
+          "How do you say: we're going on foot?",
+          "Your friend's looking for his car keys. Tell him we're going on foot."
+         ]
+        },
+        {
+         "id": "a14-4g",
+         "fr": "Je vais chez le médecin.",
+         "en": "I'm going to the doctor's.",
+         "build": [
+          "le médecin",
+          "chez le médecin"
+         ],
+         "intro": "Now, one of the guests has eaten a bad oyster. He says: I'm going to the doctor's.",
+         "note": [
+          "Not",
+          {
+           "fr": "au"
+          },
+          "this time. A doctor's a person, and people get their own word.",
+          {
+           "fr": "Chez"
+          }
+         ],
+         "rule": "chez",
+         "ask": "Say you're going to the doctor's.",
+         "prompts": [
+          "That knee isn't getting any better. You're going to the doctor's.",
+          null,
+          "How do you say: I'm going to the doctor's?",
+          "Your boss wants a meeting at three. You can't. You're going to the doctor's."
+         ]
+        },
+        {
+         "id": "a14-4h",
+         "fr": "Je retourne à l'hôtel.",
+         "en": "I'm going back to the hotel.",
+         "build": [
+          "à l'hôtel",
+          "retourne à l'hôtel"
+         ],
+         "intro": "And if it all gets too hot? I'm going back to the hotel.",
+         "note": [
+          "It looks just like return.",
+          {
+           "fr": "Je retourne"
+          },
+          "Before a vowel, or a silent H, it's",
+          {
+           "fr": "à l'"
+          }
+         ],
+         "rule": "to-the",
+         "ask": "Say you're going back to the hotel.",
+         "prompts": [
+          "It's forty degrees. You're going back to the hotel.",
+          null,
+          "How do you say: I'm going back to the hotel?",
+          "Your friends want to visit a fourth church. You're going back to the hotel."
+         ]
+        },
+        {
+         "id": "a14-4i",
+         "fr": "Je reviens dans dix minutes.",
+         "en": "I'll be back in ten minutes.",
+         "build": [
+          "dix minutes",
+          "dans dix minutes"
+         ],
+         "intro": "This one's more of a hope than a promise. I'll be back in ten minutes.",
+         "note": [
+          "French uses the plain present. I come back, in ten minutes.",
+          {
+           "fr": "Dans"
+          },
+          "is in, when you're counting forward."
+         ],
+         "rule": "one-present",
+         "ask": "Tell her you'll be back in ten minutes.",
+         "prompts": [
+          "You're just popping out. You'll be back in ten minutes.",
+          null,
+          "How do you say: I'll be back in ten minutes?",
+          "You've left your wallet in the car. Tell the waiter you'll be back in ten minutes."
+         ]
+        },
+        {
+         "id": "a14-4j",
+         "fr": "À tout à l'heure !",
+         "en": "See you later!",
+         "build": [
+          "à l'heure !",
+          "tout à l'heure !"
+         ],
+         "intro": "And off you go. See you later!",
+         "note": [
+          "This one's for later today. If it's tomorrow, it's",
+          {
+           "fr": "à demain"
+          },
+          "Join it all together:",
+          {
+           "fr": "à tout à l'heure"
+          }
+         ],
+         "ask": "Tell Clara you'll see her later.",
+         "prompts": [
+          "Wave to Clara. You'll see her later.",
+          null,
+          "How do you say: see you later?",
+          "You're having lunch with a colleague at one. It's ten o'clock. See you later!"
+         ],
+         "decoys": [
+          [
+           "la",
+           "Before a vowel or a silent h, la becomes l'."
+          ],
+          [
+           "demain",
+           "À demain is for tomorrow."
+          ]
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "to-the",
+         "before": "a14-4e",
+         "say": [
+          "Listen to these three.",
+          {
+           "fr": "Au marché"
+          },
+          {
+           "fr": "à la plage"
+          },
+          {
+           "fr": "aux toilettes"
+          },
+          "They all mean to the. For feminine things, it's just what you'd expect:",
+          {
+           "fr": "à la"
+          },
+          "But",
+          {
+           "fr": "à"
+          },
+          "and",
+          {
+           "fr": "le"
+          },
+          "squash together into",
+          {
+           "fr": "au"
+          },
+          "And",
+          {
+           "fr": "à"
+          },
+          "with",
+          {
+           "fr": "les"
+          },
+          "becomes",
+          {
+           "fr": "aux"
+          },
+          "It's the same squashing you heard next to the park."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Swimming pool is feminine,",
+            {
+             "fr": "la piscine"
+            },
+            "Say: I'm going to the swimming pool."
+           ],
+           "fr": "Je vais à la piscine."
+          },
+          {
+           "en": [
+            "Restaurant is masculine,",
+            {
+             "fr": "le restaurant"
+            },
+            "Say: we're going to the restaurant."
+           ],
+           "fr": "On va au restaurant."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Cinema is masculine,",
+           {
+            "fr": "le cinéma"
+           },
+           "Say: I'm going to the cinema."
+          ],
+          "fr": "Je vais au cinéma."
+         }
+        },
+        {
+         "id": "chez",
+         "before": "a14-4h",
+         "say": [
+          "Here's a word English hasn't got, and it's a shame.",
+          {
+           "fr": "Chez"
+          },
+          "means at the home of, or at the place of.",
+          {
+           "fr": "Chez moi"
+          },
+          "is my place.",
+          {
+           "fr": "Chez Marie"
+          },
+          "is Marie's place. And you use it for anyone you go and see in their shop or their office: the doctor, the dentist, the hairdresser. So a place takes",
+          {
+           "fr": "à"
+          },
+          "and a person takes",
+          {
+           "fr": "chez"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Hairdresser is",
+            {
+             "fr": "le coiffeur"
+            },
+            "Say: I'm going to the hairdresser's."
+           ],
+           "fr": "Je vais chez le coiffeur."
+          },
+          {
+           "en": [
+            "Now invite everyone back. My place is",
+            {
+             "fr": "chez moi"
+            },
+            "Say: we're going to my place."
+           ],
+           "fr": "On va chez moi."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Place, or person? Say: I'm going to Clara's.",
+          "fr": "Je vais chez Clara."
+         }
+        }
+       ],
+       "bridges": {
+        "a14-4e": [
+         "Everybody back? Good. Right then."
+        ],
+        "a14-4i": [
+         "You've got your hand on the door. She's still looking at you."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your neighbour's watering her plants, and she sees the bags.",
+         "cue": "Oh, vous partez ? Vous allez où ?",
+         "prompt": "We're going to the beach.",
+         "fr": "On va à la plage.",
+         "also": [
+          "On va à la plage !",
+          "Nous allons à la plage."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A friend's looking at her watch.",
+         "cue": "C'est loin, ton restaurant ?",
+         "prompt": "No, it's very close. Shall we go?",
+         "fr": "Non, c'est tout près. On y va ?",
+         "cheer": "Lovely. You'd fool anybody.",
+         "also": [
+          "C'est tout près. On y va ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your colleague's found you putting your coat on at two in the afternoon.",
+         "cue": "Tu rentres chez toi, déjà ?",
+         "prompt": "No. You're going to the doctor's.",
+         "fr": "Non, je vais chez le médecin.",
+         "also": [
+          "Je vais chez le médecin."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Your friends are halfway up a very long hill.",
+         "cue": "Tu viens voir le château ?",
+         "prompt": "No thank you. You're going back to the hotel.",
+         "fr": "Non merci, je retourne à l'hôtel.",
+         "also": [
+          "Non, merci. Je retourne à l'hôtel.",
+          "Non, je retourne à l'hôtel."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Lunch is on the table, and you've just remembered the bread.",
+         "cue": "Mais tu vas où ?",
+         "prompt": "You're going to the bakery. You'll be back in ten minutes.",
+         "fr": "Je vais à la boulangerie. Je reviens dans dix minutes.",
+         "cheer": "And it's only open for five of them. Run.",
+         "also": [
+          "À la boulangerie. Je reviens dans dix minutes.",
+          "Je vais à la boulangerie, je reviens dans dix minutes."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now, sit down again. Clara's got the guidebook open, and she wants an answer. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Good. You've been to the market, the beach and a rugby match, and you've seen the arena from the outside. Two rules for the road. One: to the is",
+        {
+         "fr": "au"
+        },
+        {
+         "fr": "à la"
+        },
+        "or",
+        {
+         "fr": "aux"
+        },
+        "And two: if it's a person, it's",
+        {
+         "fr": "chez"
+        }
+       ]
       },
       {
        "en": "Asking for help",
@@ -11251,6 +11813,111 @@
    ]
   },
   {
+   "id": "to-the",
+   "unit": "A1.4",
+   "title": "To the: au, à la, aux",
+   "text": "À + le becomes au. À + les becomes aux. À + la stays as it is.",
+   "ex": [
+    [
+     "au marché",
+     "to the market"
+    ],
+    [
+     "à la plage",
+     "to the beach"
+    ],
+    [
+     "aux toilettes",
+     "to the toilets"
+    ]
+   ],
+   "watch": "Before a vowel: à l'hôtel. The same words also mean at the.",
+   "quick": [
+    {
+     "q": "Je vais ___ marché.",
+     "en": "I'm going to the market.",
+     "opts": [
+      "au",
+      "à le",
+      "à la"
+     ],
+     "why": "À and le squash together into au."
+    },
+    {
+     "q": "Je vais ___ plage.",
+     "en": "I'm going to the beach.",
+     "opts": [
+      "à la",
+      "au",
+      "aux"
+     ],
+     "why": "Plage is feminine: à la plage."
+    },
+    {
+     "q": "On va ___ hôtel.",
+     "en": "We're going to the hotel.",
+     "opts": [
+      "à l'",
+      "au",
+      "à la"
+     ],
+     "why": "Before a vowel or a silent h: à l'hôtel."
+    }
+   ]
+  },
+  {
+   "id": "chez",
+   "unit": "A1.4",
+   "title": "Chez: at somebody's",
+   "text": "Chez works for people's homes, and for anyone you go to see: the doctor, the hairdresser.",
+   "ex": [
+    [
+     "chez moi",
+     "at my place"
+    ],
+    [
+     "chez le médecin",
+     "at the doctor's"
+    ],
+    [
+     "chez Marie",
+     "at Marie's"
+    ]
+   ],
+   "watch": "Never à le médecin. People take chez.",
+   "quick": [
+    {
+     "q": "Je vais ___ médecin.",
+     "en": "I'm going to the doctor's.",
+     "opts": [
+      "chez le",
+      "au",
+      "à la"
+     ],
+     "why": "A doctor's a person, so chez."
+    },
+    {
+     "q": "At my place?",
+     "opts": [
+      "Chez moi ?",
+      "À moi ?",
+      "Chez je ?"
+     ],
+     "why": "Chez moi is my place. À moi means mine."
+    },
+    {
+     "q": "Je vais ___ boulangerie.",
+     "en": "I'm going to the bakery.",
+     "opts": [
+      "à la",
+      "chez",
+      "au"
+     ],
+     "why": "A bakery's a place, so à la. The baker takes chez."
+    }
+   ]
+  },
+  {
    "id": "must",
    "unit": "A1.5",
    "title": "Must + the whole verb",
@@ -11525,7 +12192,11 @@
    "musée": "museum",
    "château": "castle",
    "hôtel": "hotel",
-   "supermarché": "supermarket"
+   "supermarché": "supermarket",
+   "médecin": "doctor",
+   "coiffeur": "hairdresser",
+   "aéroport": "airport",
+   "bureau": "office"
   },
   "f": {
    "baguette": "baguette",
@@ -11614,7 +12285,10 @@
    "banque": "bank",
    "rue": "street",
    "piscine": "swimming pool",
-   "île": "island"
+   "île": "island",
+   "toilette": "toilets",
+   "exposition": "exhibition",
+   "glace": "ice cream"
   }
  }
 }
