@@ -60,7 +60,10 @@
    "Élodie": "Ellodee",
    "Strasbourg": "Strazz-boorg",
    "Mulhouse": "Muh-looze",
-   "Grenoble": "Gronobel"
+   "Grenoble": "Gronobel",
+   "Sandrine": "Sandreen",
+   "Mâcon": "Mackon",
+   "Nîmes": "Neem"
   }
  },
  "levels": [
@@ -20899,8 +20902,592 @@
        ]
       },
       {
+       "id": "a23-5",
+       "fr": "Les problèmes de voyage",
        "en": "Travel problems",
-       "planned": true
+       "place": "Lyon",
+       "scene": "You're at the information desk in Lyon station, and there's a very long red list on the departures board.",
+       "story": [
+        "There's a strike. There's also a storm, and a cow on the line near Mâcon. The woman behind the desk is called Sandrine, she's been shouted at since six o'clock, and you're about to be the nicest person she's met all day. But you do need a train. And you've got one more problem, which you haven't noticed yet."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour. Mon train est annulé.",
+         "Hello. My train's been cancelled."
+        ],
+        [
+         "them",
+         "Je sais, monsieur. Ils sont tous annulés.",
+         "I know, sir. They've all been cancelled."
+        ],
+        [
+         "you",
+         "Il y a une grève ?",
+         "Is there a strike?"
+        ],
+        [
+         "them",
+         "Oui. Et un orage. Et une vache.",
+         "Yes. And a storm. And a cow."
+        ],
+        [
+         "you",
+         "J'ai raté ma correspondance. Qu'est-ce que je peux faire ?",
+         "I've missed my connection. What can I do?"
+        ],
+        [
+         "them",
+         "Il y a un bus à dix-huit heures.",
+         "There's a bus at six p.m."
+        ],
+        [
+         "you",
+         "Parfait. Et je peux être remboursé ?",
+         "Perfect. And can I get a refund?"
+        ],
+        [
+         "them",
+         "Bien sûr. Votre billet, s'il vous plaît ?",
+         "Of course. Your ticket, please?"
+        ],
+        [
+         "you",
+         "Il est dans mon sac. Mais... où est mon sac ? On m'a volé mon sac !",
+         "It's in my bag. But... where's my bag? Someone's stolen my bag!"
+        ],
+        [
+         "them",
+         "Monsieur... il est sur votre dos.",
+         "Sir... it's on your back."
+        ],
+        [
+         "you",
+         "Ah. Merci. Vous êtes très gentille.",
+         "Ah. Thank you. You're very kind."
+        ]
+       ],
+       "opening": [
+        "On your back. It's been a long day. By the end of this lesson, you'll be able to say what's gone wrong, find out what happens next, and get your money back. Sandrine's just put down the phone. It's your turn, so be gentle."
+       ],
+       "items": [
+        {
+         "id": "a23-5a",
+         "fr": "Mon train est annulé.",
+         "en": "My train's been cancelled.",
+         "build": [
+          "est annulé",
+          "train est annulé"
+         ],
+         "intro": "You look at the board. You look at your ticket. You look at the board again. My train's been cancelled.",
+         "note": [
+          "My train is cancelled.",
+          {
+           "fr": "Annulé"
+          },
+          "is like annulled. It's worth learning, because it's always announced when there's a lot of noise."
+         ],
+         "ask": "Tell her your train's been cancelled.",
+         "prompts": [
+          "Start at the beginning. Your train's been cancelled.",
+          null,
+          "How do you say: my train's been cancelled?",
+          "You won't be home for dinner. Ring your friend. Your train's been cancelled."
+         ]
+        },
+        {
+         "id": "a23-5b",
+         "fr": "Il y a une grève ?",
+         "en": "Is there a strike?",
+         "build": [
+          "une grève ?"
+         ],
+         "intro": "There's one obvious question, on a day like this. Is there a strike?",
+         "note": [
+          {
+           "fr": "Une grève"
+          },
+          "is a strike. It's a national hobby. Even people who can't get home will usually say that they understand."
+         ],
+         "rule": "there-is",
+         "ask": "Ask if there's a strike.",
+         "prompts": [
+          "Everybody's standing still. Ask if there's a strike.",
+          null,
+          "How do you ask: is there a strike?",
+          "It's Tuesday, it's ten o'clock, and the museum's shut. Ask if there's a strike."
+         ]
+        },
+        {
+         "id": "a23-5c",
+         "fr": "J'ai raté ma correspondance.",
+         "en": "I've missed my connection.",
+         "build": [
+          "ma correspondance",
+          "raté ma correspondance"
+         ],
+         "intro": "That was only the first of your trains. I've missed my connection.",
+         "note": [
+          {
+           "fr": "J'ai raté"
+          },
+          "I've missed. You miss a train, you miss a turning, and you can also",
+          {
+           "fr": "rater"
+          },
+          "a cake."
+         ],
+         "ask": "Tell her you've missed your connection.",
+         "prompts": [
+          "And the other train left without you. You've missed your connection.",
+          null,
+          "How do you say: I've missed my connection?",
+          "You're at the airport in Paris, the first plane was late, and the second one's a dot in the sky. You've missed your connection."
+         ]
+        },
+        {
+         "id": "a23-5d",
+         "fr": "Qu'est-ce que je peux faire ?",
+         "en": "What can I do?",
+         "build": [
+          "je peux faire ?",
+          "que je peux faire ?"
+         ],
+         "intro": "Don't shout. Ask her this, and she'll be on your side. What can I do?",
+         "note": [
+          {
+           "fr": "Qu'est-ce que"
+          },
+          "on the front, then",
+          {
+           "fr": "je peux faire"
+          },
+          "I can do. You could have made this one out of parts."
+         ],
+         "rule": "ask-what",
+         "ask": "Ask what you can do.",
+         "prompts": [
+          "She's waiting for you to explode. Don't. Ask what you can do.",
+          null,
+          "How do you ask: what can I do?",
+          "Your friend's crying in the kitchen, and there's soup on the ceiling. Ask what you can do."
+         ]
+        },
+        {
+         "id": "a23-5e",
+         "fr": "Je peux être remboursé ?",
+         "en": "Can I get a refund?",
+         "build": [
+          "remboursé ?",
+          "être remboursé ?"
+         ],
+         "intro": "You've paid forty euros to stand in a station. Can I get a refund?",
+         "note": [
+          "Can I be reimbursed?",
+          {
+           "fr": "Être"
+          },
+          "is the whole verb, to be. You've had bits of it all along, in",
+          {
+           "fr": "je suis"
+          },
+          "and",
+          {
+           "fr": "vous êtes"
+          }
+         ],
+         "rule": "can",
+         "ask": "Ask if you can get a refund.",
+         "prompts": [
+          "Be polite, but ask. Can you get a refund?",
+          null,
+          "How do you ask: can I get a refund?",
+          "They've cancelled the concert, because the singer's got a cold. Ask if you can get a refund."
+         ]
+        },
+        {
+         "id": "a23-5f",
+         "fr": "On m'a volé mon sac.",
+         "en": "Someone's stolen my bag.",
+         "build": [
+          "mon sac",
+          "volé mon sac",
+          "m'a volé mon sac"
+         ],
+         "intro": "Then you reach for your ticket, and your heart stops. Someone's stolen my bag.",
+         "note": [
+          {
+           "fr": "On"
+          },
+          "again, and this time it isn't we. It's somebody, and you don't know who.",
+          {
+           "fr": "Voler"
+          },
+          "is to steal. It's also to fly, so your bag's flown."
+         ],
+         "rule": "on-someone",
+         "ask": "Tell her someone's stolen your bag.",
+         "prompts": [
+          "It isn't there! Someone's stolen your bag.",
+          null,
+          "How do you say: someone's stolen my bag?",
+          "You're at the police station in Nîmes, and an officer's put a form in front of you. Someone's stolen your bag."
+         ]
+        },
+        {
+         "id": "a23-5g",
+         "fr": "Quelqu'un parle anglais ?",
+         "en": "Does anyone speak English?",
+         "build": [
+          "parle anglais ?"
+         ],
+         "intro": "And if it all gets too much for your French? Does anyone speak English?",
+         "note": [
+          {
+           "fr": "Quelqu'un"
+          },
+          "is someone, or anyone. It sounds a bit like a cork coming out of a bottle.",
+          {
+           "fr": "Quelqu'un"
+          }
+         ],
+         "rule": "somebody",
+         "ask": "Ask if anyone speaks English.",
+         "prompts": [
+          "It's getting complicated. Ask the whole queue: does anyone speak English?",
+          null,
+          "How do you ask: does anyone speak English?",
+          "You're in the emergency room, and it isn't your best day for grammar. Ask if anyone speaks English."
+         ],
+         "decoys": [
+          [
+           "parler",
+           "Parler is the whole verb. Someone goes with parle."
+          ],
+          [
+           "quelque",
+           "Quelque is some. Someone is quelqu'un."
+          ]
+         ]
+        },
+        {
+         "id": "a23-5h",
+         "fr": "J'ai un pneu crevé.",
+         "en": "I have a flat tyre.",
+         "build": [
+          "pneu crevé",
+          "un pneu crevé"
+         ],
+         "intro": "It isn't only trains that let you down. I have a flat tyre.",
+         "note": [
+          "You do sound the P.",
+          {
+           "fr": "Pneu"
+          },
+          "And",
+          {
+           "fr": "crevé"
+          },
+          "is burst. After a long run, people say",
+          {
+           "fr": "je suis crevé"
+          },
+          "I'm shattered."
+         ],
+         "ask": "Tell him you have a flat tyre.",
+         "prompts": [
+          "You've rolled into a garage, making a flapping noise. You have a flat tyre.",
+          null,
+          "How do you say: I have a flat tyre?",
+          "You're cycling back from the coast, and you're going to be late for supper. Ring home. You have a flat tyre."
+         ]
+        },
+        {
+         "id": "a23-5i",
+         "fr": "Parlez plus fort, s'il vous plaît.",
+         "en": "Speak up, please.",
+         "build": [
+          "s'il vous plaît",
+          "plus fort, s'il vous plaît"
+         ],
+         "intro": "Sandrine's giving you directions to the bus, and there's an announcement going on. Speak up, please.",
+         "note": [
+          "Speak more strong.",
+          {
+           "fr": "Plus fort"
+          },
+          "is louder. And if it's still no good, you know",
+          {
+           "fr": "plus lentement"
+          }
+         ],
+         "rule": "tell-to",
+         "ask": "Ask her to speak up.",
+         "prompts": [
+          "You can't hear a thing. Ask her to speak up, please.",
+          null,
+          "How do you say, politely: speak up, please?",
+          "There's a very small voice on the intercom. Ask it to speak up, please."
+         ],
+         "decoys": [
+          [
+           "parler",
+           "Parler is the whole verb. When you're asking politely, it's parlez."
+          ],
+          [
+           "force",
+           "Force is strength. Louder is plus fort."
+          ]
+         ]
+        },
+        {
+         "id": "a23-5j",
+         "fr": "Il n'y a personne.",
+         "en": "There's no one there.",
+         "build": [
+          "a personne",
+          "n'y a personne"
+         ],
+         "intro": "You get to the bus stop. You're early. You look round. There's no one there.",
+         "note": [
+          {
+           "fr": "Personne"
+          },
+          "means no one. And",
+          {
+           "fr": "une personne"
+          },
+          "means a person. French does like to keep you on your toes."
+         ],
+         "rule": "somebody",
+         "ask": "Say that there's no one there.",
+         "prompts": [
+          "You've knocked three times. There's no one there.",
+          null,
+          "How do you say: there's no one there?",
+          "It's five past two, and you're at the meeting room. Ring your colleague. There's no one there."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "on-someone",
+         "before": "a23-5g",
+         "say": [
+          "You know",
+          {
+           "fr": "on"
+          },
+          "as we. But it's got a second job, and it does it all day long. It means somebody, people in general, whoever it was. So where English says my bag's been stolen, French says somebody stole it from me:",
+          {
+           "fr": "on m'a volé mon sac"
+          },
+          "And where we say I've been told, it's",
+          {
+           "fr": "on m'a dit"
+          },
+          "somebody told me. It keeps things nice and vague."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Bike is",
+            {
+             "fr": "le vélo"
+            },
+            "Oh no. Say: someone's stolen my bike."
+           ],
+           "fr": "On m'a volé mon vélo."
+          },
+          {
+           "en": [
+            "Told is",
+            {
+             "fr": "dit"
+            },
+            "Say: I've been told that it's closed. That's",
+            {
+             "fr": "que c'est fermé"
+            }
+           ],
+           "fr": "On m'a dit que c'est fermé."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Given is",
+           {
+            "fr": "donné"
+           },
+           "Say: someone's given me your number."
+          ],
+          "fr": "On m'a donné votre numéro."
+         }
+        },
+        {
+         "id": "somebody",
+         "before": "a23-5i",
+         "say": [
+          "Two pairs to learn, and then you've got them for life.",
+          {
+           "fr": "Quelqu'un"
+          },
+          "someone,",
+          {
+           "fr": "quelque chose"
+          },
+          "something. And their opposites:",
+          {
+           "fr": "personne"
+          },
+          "no one,",
+          {
+           "fr": "rien"
+          },
+          "nothing. The last two are fillings for the sandwich, so they go with",
+          {
+           "fr": "ne"
+          },
+          "and they push",
+          {
+           "fr": "pas"
+          },
+          "out.",
+          {
+           "fr": "Il n'y a personne"
+          },
+          {
+           "fr": "je ne vois rien"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "I see is",
+            {
+             "fr": "je vois"
+            },
+            "Say: I can't see anyone. It's I don't see no one."
+           ],
+           "fr": "Je ne vois personne."
+          },
+          {
+           "en": [
+            "Now ask into the dark. There's someone is",
+            {
+             "fr": "il y a quelqu'un"
+            },
+            "Ask: is anyone there?"
+           ],
+           "fr": "Il y a quelqu'un ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. I know is",
+           {
+            "fr": "je connais"
+           },
+           "Say: I don't know anyone here. Here's",
+           {
+            "fr": "ici"
+           }
+          ],
+          "fr": "Je ne connais personne ici."
+         }
+        }
+       ],
+       "bridges": {
+        "a23-5f": [
+         "She's being very helpful. She only needs to see your ticket."
+        ],
+        "a23-5h": [
+         "Right, never mind the trains. There are other ways to get stuck."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your friend's meeting you at the other end. She rings.",
+         "cue": "Alors, tu arrives à quelle heure ?",
+         "prompt": "Oh dear. Your train's been cancelled, and you've missed your connection.",
+         "fr": "Mon train est annulé. J'ai raté ma correspondance.",
+         "also": [
+          "Mon train est annulé et j'ai raté ma correspondance."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Sandrine's got her head in her hands.",
+         "cue": "Je suis désolée, monsieur. Il n'y a plus de trains ce soir.",
+         "prompt": "Tell her it doesn't matter. Ask what you can do.",
+         "fr": "Ce n'est pas grave. Qu'est-ce que je peux faire ?",
+         "cheer": "She looked up. She actually smiled.",
+         "also": [
+          "C'est pas grave. Qu'est-ce que je peux faire ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A policewoman's taking out her notebook.",
+         "cue": "Bonsoir. Qu'est-ce qui se passe ?",
+         "prompt": "Someone's stolen your bag. Ask if anyone speaks English.",
+         "fr": "On m'a volé mon sac. Quelqu'un parle anglais ?",
+         "also": [
+          "Bonsoir. On m'a volé mon sac. Quelqu'un parle anglais ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "It's the breakdown service, on a terrible line.",
+         "cue": "... kilomètre... quelle... voiture... ?",
+         "prompt": "Ask her to speak up, please. You have a flat tyre.",
+         "fr": "Parlez plus fort, s'il vous plaît. J'ai un pneu crevé.",
+         "also": [
+          "Parlez plus fort, s'il vous plaît ! J'ai un pneu crevé."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "You're outside the hire office with your suitcase. Your friend's just caught up.",
+         "cue": "Alors, c'est ouvert ?",
+         "prompt": "No, there's no one there. Then ask if there's a strike.",
+         "fr": "Non, il n'y a personne. Il y a une grève ?",
+         "cheer": "No. It's lunchtime.",
+         "also": [
+          "Non. Il n'y a personne. Il y a une grève ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, take a deep breath, and walk up to that desk. Everyone else has shouted. You're not going to. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well done. You kept calm, you got a refund, and your bag was there all along. That's the end of this unit. Two rules to keep. One: when you don't know who did it, it's",
+        {
+         "fr": "on"
+        },
+        {
+         "fr": "On m'a volé mon sac"
+        },
+        "And two:",
+        {
+         "fr": "personne"
+        },
+        "and",
+        {
+         "fr": "rien"
+        },
+        "go with",
+        {
+         "fr": "ne"
+        },
+        "and they push",
+        {
+         "fr": "pas"
+        },
+        "out of the way."
+       ]
       }
      ]
     },
@@ -25421,6 +26008,108 @@
    ]
   },
   {
+   "id": "on-someone",
+   "unit": "A2.3",
+   "title": "Someone did it: on",
+   "text": "On m'a volé mon sac: someone's stolen my bag. When you don't know who, or don't care, use on.",
+   "ex": [
+    [
+     "on m'a volé mon sac",
+     "my bag's been stolen"
+    ],
+    [
+     "on m'a dit",
+     "I've been told"
+    ],
+    [
+     "ici, on parle anglais",
+     "English spoken here"
+    ]
+   ],
+   "watch": "English says I've been told. French says on m'a dit.",
+   "quick": [
+    {
+     "q": "My bike's been stolen.",
+     "opts": [
+      "On m'a volé mon vélo.",
+      "Je suis volé mon vélo.",
+      "Mon vélo a volé."
+     ],
+     "why": "You don't know who did it: on."
+    },
+    {
+     "q": "I've been told to wait.",
+     "opts": [
+      "On m'a dit d'attendre.",
+      "Je suis dit d'attendre."
+     ],
+     "why": "Somebody told me: on m'a dit."
+    },
+    {
+     "q": "Ici, ___ parle anglais.",
+     "en": "English spoken (on a shop door)",
+     "opts": [
+      "on",
+      "il",
+      "je"
+     ],
+     "why": "Somebody here does: on."
+    }
+   ]
+  },
+  {
+   "id": "somebody",
+   "unit": "A2.3",
+   "title": "Someone, no one: quelqu'un, personne",
+   "text": "Il y a quelqu'un ? Is anyone there? Il n'y a personne: there's no one.",
+   "ex": [
+    [
+     "quelqu'un parle anglais ?",
+     "does anyone speak English?"
+    ],
+    [
+     "il n'y a personne",
+     "there's no one there"
+    ],
+    [
+     "quelque chose",
+     "something"
+    ]
+   ],
+   "watch": "Personne takes ne, but no pas.",
+   "quick": [
+    {
+     "q": "There's no one there.",
+     "opts": [
+      "Il n'y a personne.",
+      "Il n'y a pas personne.",
+      "Il y a pas personne."
+     ],
+     "why": "Personne takes the place of pas."
+    },
+    {
+     "q": "Il y a ___ ?",
+     "en": "Is anyone there?",
+     "opts": [
+      "quelqu'un",
+      "personne",
+      "quelque chose"
+     ],
+     "why": "Anyone, in a question, is quelqu'un."
+    },
+    {
+     "q": "Je cherche ___.",
+     "en": "I need something.",
+     "opts": [
+      "quelque chose",
+      "quelqu'un",
+      "personne"
+     ],
+     "why": "Quelque chose is something."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -25670,7 +26359,10 @@
    "pneu": "tyre",
    "coffre": "boot",
    "volant": "steering wheel",
-   "gazole": "diesel"
+   "gazole": "diesel",
+   "commissariat": "police station",
+   "remboursement": "refund",
+   "passeport": "passport"
   },
   "f": {
    "baguette": "baguette",
@@ -25835,7 +26527,11 @@
    "borne": "charging point",
    "essence": "petrol",
    "marche": "gear",
-   "station-service": "petrol station"
+   "station-service": "petrol station",
+   "grève": "strike",
+   "panne": "breakdown",
+   "assurance": "insurance",
+   "police": "police"
   }
  }
 }

@@ -171,6 +171,10 @@ def main():
                 a *= PEAK / peak
             encode(a, enc)
             samples[cid] = len(a)
+        elif enc.exists() and cid not in samples:             # cached from a line that was dropped and has come back
+            pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(enc), "-f", "s16le", "-ar", str(SR), "-ac", "1", "pipe:1"],
+                                 capture_output=True, check=True).stdout
+            samples[cid] = len(pcm) // 2
 
     # Packs: one file per lesson, plus the shared narrator lines.
     AUDIO.mkdir(exist_ok=True)
