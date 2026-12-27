@@ -9292,8 +9292,530 @@
      "grammar": "Pouvoir, vouloir, devoir; question words; aller + verb",
      "lessons": [
       {
+       "id": "a15-1",
+       "fr": "Je peux, je veux",
        "en": "I can and I want",
-       "planned": true
+       "place": "the Ardèche",
+       "scene": "You've signed up for a canoe trip down the Ardèche, and your instructor, Sandra, is handing out the helmets.",
+       "story": [
+        "There are eight people in the group. Seven of them have done this before. You know that, because they've all got the right shoes. Sandra would like to know what you can do, and what you definitely can't. It all goes well, until she tells you how long the trip is."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! Vous savez nager ?",
+         "Hello! Can you swim?"
+        ],
+        [
+         "you",
+         "Oui, je sais nager. Mais je ne veux pas tomber !",
+         "Yes, I can swim. But I don't want to fall in!"
+        ],
+        [
+         "them",
+         "Pas de problème. Vous voulez essayer ici ?",
+         "No problem. Do you want to try here?"
+        ],
+        [
+         "you",
+         "Oui, je veux bien essayer. Comme ça ?",
+         "Yes, I'd like to try. Like this?"
+        ],
+        [
+         "them",
+         "Non, l'autre côté. Voilà !",
+         "No, the other side. That's it!"
+        ],
+        [
+         "you",
+         "Je peux prendre des photos ?",
+         "Can I take photos?"
+        ],
+        [
+         "them",
+         "Oui, mais tenez le bateau ! On peut commencer ?",
+         "Yes, but hold the boat! Can we start?"
+        ],
+        [
+         "you",
+         "Oui. Vous pouvez m'attendre ? Je suis un peu lent.",
+         "Yes. Can you wait for me? I'm a bit slow."
+        ],
+        [
+         "them",
+         "Bien sûr. On a trente kilomètres à faire.",
+         "Of course. We have thirty kilometres to do."
+        ],
+        [
+         "you",
+         "Trente ? Je ne peux pas !",
+         "Thirty? I can't!"
+        ],
+        [
+         "them",
+         "Mais si. On mange à midi.",
+         "Of course you can. We eat at noon."
+        ]
+       ],
+       "opening": [
+        "Thirty kilometres, and you've only just worked out which way to face. By the end of this lesson, you'll be able to say what you can do, what you want to do, and what you'd really rather not. Your helmet's on. More or less. Let's see what you're made of."
+       ],
+       "items": [
+        {
+         "id": "a15-1a",
+         "fr": "Je sais nager.",
+         "en": "I can swim.",
+         "build": [
+          "sais nager"
+         ],
+         "intro": "Sandra's first question is a good one, with a river that size. I can swim.",
+         "note": [
+          "Not",
+          {
+           "fr": "je peux"
+          },
+          "this time.",
+          {
+           "fr": "Je sais"
+          },
+          "is I know how to. You learned it once, and you've still got it."
+         ],
+         "rule": "know-how",
+         "ask": "Tell Sandra you can swim.",
+         "prompts": [
+          "It's a fair question. Tell her you can swim.",
+          null,
+          "How do you say: I can swim?",
+          "A friend's booked a boat, and it looks rather old. Tell her you can swim."
+         ]
+        },
+        {
+         "id": "a15-1b",
+         "fr": "Je ne veux pas tomber.",
+         "en": "I don't want to fall.",
+         "build": [
+          "pas tomber",
+          "ne veux pas tomber"
+         ],
+         "intro": "Just because you can swim, it doesn't mean you'd like to. I don't want to fall.",
+         "note": [
+          {
+           "fr": "Ne"
+          },
+          "and",
+          {
+           "fr": "pas"
+          },
+          "go round the first verb only. Then comes the whole verb,",
+          {
+           "fr": "tomber"
+          },
+          "to fall."
+         ],
+         "rule": "want",
+         "ask": "Tell her you don't want to fall.",
+         "prompts": [
+          "That water's green. You don't want to fall.",
+          null,
+          "How do you say: I don't want to fall?",
+          "You're on a ladder, and your friend's supposed to be holding it. You don't want to fall."
+         ]
+        },
+        {
+         "id": "a15-1c",
+         "fr": "Je veux essayer.",
+         "en": "I want to try.",
+         "build": [
+          "veux essayer"
+         ],
+         "intro": "But you're not going to stand on the bank all day. I want to try.",
+         "note": [
+          {
+           "fr": "Essayer"
+          },
+          "you've met before, in",
+          {
+           "fr": "j'essaie de parler français"
+          },
+          "The whole verb is what you need after want."
+         ],
+         "rule": "want",
+         "ask": "Tell her you want to try.",
+         "prompts": [
+          "Everyone else has had a go. You want to try.",
+          null,
+          "How do you say: I want to try?",
+          "Someone's making pancakes, and flipping them very high. You want to try."
+         ]
+        },
+        {
+         "id": "a15-1d",
+         "fr": "Vous voulez essayer ?",
+         "en": "Do you want to try?",
+         "build": [
+          "voulez essayer ?"
+         ],
+         "intro": "And the other way round. There's a nervous man behind you. Do you want to try?",
+         "note": [
+          {
+           "fr": "Vous voulez"
+          },
+          "with a V at each end. For a friend, it's",
+          {
+           "fr": "tu veux"
+          }
+         ],
+         "rule": "want",
+         "ask": "Ask him if he wants to try.",
+         "prompts": [
+          "Be kind to the nervous man. Ask if he wants to try.",
+          null,
+          "How do you ask, politely: do you want to try?",
+          "A stranger's admiring your bike. Ask if he wants to try."
+         ]
+        },
+        {
+         "id": "a15-1e",
+         "fr": "Je peux prendre une photo ?",
+         "en": "Can I take a photo?",
+         "build": [
+          "une photo ?",
+          "prendre une photo ?"
+         ],
+         "intro": "Look at those cliffs. Can I take a photo?",
+         "note": [
+          "You're asking permission, so it's",
+          {
+           "fr": "je peux"
+          },
+          "And in French you take a photo, just as we do."
+         ],
+         "rule": "can",
+         "ask": "Ask if you can take a photo.",
+         "prompts": [
+          "You need proof. Ask if you can take a photo.",
+          null,
+          "How do you ask: can I take a photo?",
+          "You're in a small chapel, and there's a beautiful ceiling. Ask if you can take a photo."
+         ]
+        },
+        {
+         "id": "a15-1f",
+         "fr": "On peut commencer ?",
+         "en": "Can we start?",
+         "build": [
+          "peut commencer ?"
+         ],
+         "intro": "Everyone's sitting in a boat, looking at you. Can we start?",
+         "note": [
+          {
+           "fr": "On peut"
+          },
+          "we can. You had it with Sylvie, in",
+          {
+           "fr": "on peut se tutoyer"
+          }
+         ],
+         "rule": "can",
+         "ask": "Ask if you can all start.",
+         "prompts": [
+          "The sun's getting hot. Ask if we can start.",
+          null,
+          "How do you ask: can we start?",
+          "The meeting was at two. It's ten past, and there's still nobody at the front. Ask if we can start."
+         ]
+        },
+        {
+         "id": "a15-1g",
+         "fr": "Vous pouvez m'attendre ?",
+         "en": "Can you wait for me?",
+         "build": [
+          "m'attendre ?",
+          "pouvez m'attendre ?"
+         ],
+         "intro": "And they're off. All of them. In the same direction, too. Can you wait for me?",
+         "note": [
+          {
+           "fr": "Attendre"
+          },
+          "is to wait for. It looks like attend, but don't be fooled. And the me goes in front."
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask Sandra to wait for you.",
+         "prompts": [
+          "They're getting smaller. Ask Sandra if she can wait for you.",
+          null,
+          "How do you ask, politely: can you wait for me?",
+          "You've left your hat on the bus. Ask the driver if he can wait for you."
+         ]
+        },
+        {
+         "id": "a15-1h",
+         "fr": "Je ne peux pas.",
+         "en": "I can't.",
+         "build": [
+          "peux pas",
+          "ne peux pas"
+         ],
+         "intro": "Then she shouts how far it is. I can't.",
+         "note": [
+          "Short, and complete. In everyday French, you'll hear it as",
+          {
+           "fr": "je peux pas"
+          },
+          "or even less than that."
+         ],
+         "rule": "not",
+         "ask": "Tell her you can't.",
+         "prompts": [
+          "Thirty kilometres! You can't.",
+          null,
+          "How do you say: I can't?",
+          "Your friends want you to sing. In public. You can't."
+         ]
+        },
+        {
+         "id": "a15-1i",
+         "fr": "Pas de problème.",
+         "en": "No problem.",
+         "intro": "It turns out you can. Your arms hurt, but you can. No problem.",
+         "note": [
+          "There's the picnic rule once more.",
+          {
+           "fr": "Pas de"
+          },
+          "no, or not any. You'll say this twenty times a day."
+         ],
+         "prompts": [
+          "Someone's borrowing your paddle. No problem.",
+          "Say: no problem.",
+          "How do you say: no problem?",
+          "A man asks if you could move your car. No problem."
+         ]
+        },
+        {
+         "id": "a15-1j",
+         "fr": "Je veux apprendre le français.",
+         "en": "I want to learn French.",
+         "build": [
+          "le français",
+          "apprendre le français"
+         ],
+         "intro": "At lunch, Sandra asks why you don't just speak English. You tell her. I want to learn French.",
+         "note": [
+          {
+           "fr": "Apprendre"
+          },
+          "is to learn. It's",
+          {
+           "fr": "prendre"
+          },
+          "with a bit on the front. You take it in."
+         ],
+         "rule": "want",
+         "ask": "Tell her you want to learn French.",
+         "prompts": [
+          "Why aren't you speaking English? You want to learn French.",
+          null,
+          "How do you say: I want to learn French?",
+          "The waiter's brought you the English menu. Hand it back. You want to learn French."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "know-how",
+         "before": "a15-1c",
+         "say": [
+          "There are two ways to say can, and Sandra's just used the other one.",
+          {
+           "fr": "Je peux"
+          },
+          "is for right now. Am I allowed? Is it possible?",
+          {
+           "fr": "Je sais"
+          },
+          "is for something you've learned, like swimming, cooking, or driving. So",
+          {
+           "fr": "je sais nager"
+          },
+          "means I know how to swim. And",
+          {
+           "fr": "je ne peux pas nager"
+          },
+          "means I can't today. My arm's broken."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To drive is",
+            {
+             "fr": "conduire"
+            },
+            "You passed your test years ago. Say: I can drive."
+           ],
+           "fr": "Je sais conduire."
+          },
+          {
+           "en": "Now ask a friend: can you swim?",
+           "fr": "Tu sais nager ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To ski is",
+           {
+            "fr": "skier"
+           },
+           "You never learned. Say: I can't ski."
+          ],
+          "fr": "Je ne sais pas skier."
+         }
+        },
+        {
+         "id": "want",
+         "before": "a15-1e",
+         "say": [
+          "The rule for want is the same as the rule for can, so you know it already.",
+          {
+           "fr": "Je veux"
+          },
+          {
+           "fr": "tu veux"
+          },
+          {
+           "fr": "vous voulez"
+          },
+          "And then the whole verb.",
+          {
+           "fr": "Je veux essayer"
+          },
+          "Don't worry about being blunt.",
+          {
+           "fr": "Je veux"
+          },
+          "is only rude when you're asking someone to give you something. For a plan, or a wish, it's fine."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To leave is",
+            {
+             "fr": "partir"
+            },
+            "Say: I want to leave."
+           ],
+           "fr": "Je veux partir."
+          },
+          {
+           "en": [
+            "To stay is",
+            {
+             "fr": "rester"
+            },
+            "Ask a friend: do you want to stay?"
+           ],
+           "fr": "Tu veux rester ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To visit is",
+           {
+            "fr": "visiter"
+           },
+           "Ask politely: do you want to visit the castle?",
+           {
+            "fr": "Le château"
+           }
+          ],
+          "fr": "Vous voulez visiter le château ?"
+         }
+        }
+       ],
+       "bridges": {
+        "a15-1g": [
+         "And you're away. Mostly sideways."
+        ],
+        "a15-1i": [
+         "Sandra laughs. She's heard that one before."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "At a climbing wall, a woman's holding out a rope.",
+         "cue": "Alors, on y va ?",
+         "prompt": "You want to try. But you don't want to fall.",
+         "fr": "Je veux essayer, mais je ne veux pas tomber.",
+         "cheer": "Nobody ever does.",
+         "also": [
+          "Je veux essayer. Mais je ne veux pas tomber.",
+          "Oui, je veux essayer, mais je ne veux pas tomber."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "You're on a small boat, and there are dolphins.",
+         "cue": "Regardez ! À gauche !",
+         "prompt": "Ask if you can take a photo. And say that you can swim, just in case.",
+         "fr": "Je peux prendre une photo ? Je sais nager !",
+         "also": [
+          "Je peux prendre une photo ? Je sais nager."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your group's halfway up the hill, and the guide turns round.",
+         "cue": "Tout le monde est là ?",
+         "prompt": "No! Ask her if she can wait for you.",
+         "fr": "Non ! Vous pouvez m'attendre ?",
+         "also": [
+          "Non. Vous pouvez m'attendre, s'il vous plaît ?",
+          "Vous pouvez m'attendre ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Your neighbour's on the phone. She sounds embarrassed.",
+         "cue": "Je suis désolée, je ne peux pas venir ce soir.",
+         "prompt": "Tell her no problem. It doesn't matter.",
+         "fr": "Pas de problème. Ce n'est pas grave.",
+         "also": [
+          "Ce n'est pas grave, pas de problème.",
+          "Pas de problème, ce n'est pas grave."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The language school's rung you back.",
+         "cue": "Bonjour, c'est pour quoi ?",
+         "prompt": "You want to learn French. Ask if we can start on Monday.",
+         "fr": "Je veux apprendre le français. On peut commencer lundi ?",
+         "also": [
+          "Bonjour, je veux apprendre le français. On peut commencer lundi ?"
+         ],
+         "cheer": "That's the spirit."
+        }
+       ],
+       "roleplay": [
+        "Right, back to the river bank. Helmet on, shoes wrong. Here comes Sandra with her list. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. Thirty kilometres, and you only fell in once. Two rules from the river. One: if you learned it, it's",
+        {
+         "fr": "je sais"
+        },
+        "And if you're allowed, or able, it's",
+        {
+         "fr": "je peux"
+        },
+        "Two: want works like can.",
+        {
+         "fr": "Je veux"
+        },
+        "and then the whole verb."
+       ]
       },
       {
        "en": "I have to",
@@ -12571,6 +13093,102 @@
    ]
   },
   {
+   "id": "want",
+   "unit": "A1.5",
+   "title": "Want + the whole verb",
+   "text": "Je veux, tu veux, vous voulez, then the whole verb. Just like can.",
+   "ex": [
+    [
+     "je veux essayer",
+     "I want to try"
+    ],
+    [
+     "tu veux venir ?",
+     "do you want to come?"
+    ],
+    [
+     "vous voulez manger ?",
+     "do you want to eat?"
+    ]
+   ],
+   "watch": "For asking politely, je voudrais. For a wish or a plan, je veux is fine.",
+   "quick": [
+    {
+     "q": "Je veux ___.",
+     "en": "I want to try.",
+     "opts": [
+      "essayer",
+      "essaie",
+      "essayez"
+     ],
+     "why": "After je veux, use the whole verb."
+    },
+    {
+     "q": "Vous ___ venir ?",
+     "en": "Do you want to come?",
+     "opts": [
+      "voulez",
+      "veut",
+      "veux"
+     ],
+     "why": "Vous goes with voulez."
+    },
+    {
+     "q": "Tu veux ___ ?",
+     "en": "Do you want to eat?",
+     "opts": [
+      "manger",
+      "manges",
+      "mangez"
+     ],
+     "why": "After tu veux, use the whole verb."
+    }
+   ]
+  },
+  {
+   "id": "know-how",
+   "unit": "A1.5",
+   "title": "I can swim: je sais nager",
+   "text": "If you learned it, use savoir. If something's stopping you, or allowing you, use pouvoir.",
+   "ex": [
+    [
+     "je sais nager",
+     "I can swim (I've learned)"
+    ],
+    [
+     "je peux entrer ?",
+     "can I come in?"
+    ]
+   ],
+   "watch": "Je sais nager, mais je ne peux pas: I know how, but not today.",
+   "quick": [
+    {
+     "q": "I can swim. (I learned at school.)",
+     "opts": [
+      "Je sais nager.",
+      "Je peux nager."
+     ],
+     "why": "You learned it, so je sais."
+    },
+    {
+     "q": "Can I sit here?",
+     "opts": [
+      "Je peux m'asseoir ici ?",
+      "Je sais m'asseoir ici ?"
+     ],
+     "why": "You're asking permission, so je peux."
+    },
+    {
+     "q": "Can you drive? (Did you ever learn?)",
+     "opts": [
+      "Tu sais conduire ?",
+      "Tu peux conduire ?"
+     ],
+     "why": "It's a skill, so tu sais."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -12762,7 +13380,11 @@
    "bureau": "office",
    "voisin": "neighbour",
    "mot": "word",
-   "nom": "name"
+   "nom": "name",
+   "canoë": "canoe",
+   "casque": "helmet",
+   "gilet": "life jacket",
+   "bateau": "boat"
   },
   "f": {
    "baguette": "baguette",
@@ -12857,7 +13479,9 @@
    "glace": "ice cream",
    "aide": "help",
    "voisine": "neighbour",
-   "lumière": "light"
+   "lumière": "light",
+   "rivière": "river",
+   "leçon": "lesson"
   }
  }
 }
