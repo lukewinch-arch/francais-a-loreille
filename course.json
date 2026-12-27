@@ -43,7 +43,9 @@
    "Morvan": "Morvon",
    "Pau": "Poe",
    "Isabelle": "Izzabel",
-   "Jurançon": "Joorah-son"
+   "Jurançon": "Joorah-son",
+   "Hélène": "Ellen",
+   "Luchon": "Loosh-on"
   }
  },
  "levels": [
@@ -11467,8 +11469,544 @@
        ]
       },
       {
+       "id": "a15-5",
+       "fr": "Tout ensemble",
        "en": "Putting it together",
-       "planned": true
+       "place": "Luchon",
+       "scene": "You're not running today. You're a volunteer at a feed station, high up on a mountain race near Luchon.",
+       "story": [
+        "It's normally you on the other side of the table. But your friend Hélène runs this race, she was short of people, and you can't say no in French yet. So you've got a yellow bib, a table, and four hundred bananas. A cloud of very tired people is coming up the hill. Listen out for what runs out first."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour Hélène ! Qu'est-ce que je dois faire ?",
+         "Hello! What do I have to do?"
+        ],
+        [
+         "them",
+         "Tu vas donner à boire. Les premiers arrivent !",
+         "You're going to give out drinks. The first ones are coming!"
+        ],
+        [
+         "you",
+         "Bonjour ! Je peux vous aider ?",
+         "Hello! Can I help you?"
+        ],
+        [
+         "them",
+         "De l'eau, vite !",
+         "Water, quick!"
+        ],
+        [
+         "you",
+         "Voilà. Vous voulez du café ou du thé ?",
+         "Here you are. Do you want coffee or tea?"
+        ],
+        [
+         "them",
+         "Non... mon genou...",
+         "No... my knee..."
+        ],
+        [
+         "you",
+         "Ça fait mal ? Il faut s'asseoir !",
+         "Does it hurt? You have to sit down!"
+        ],
+        [
+         "them",
+         "Je ne peux pas. Il reste combien de kilomètres ?",
+         "I can't. How many kilometres are left?"
+        ],
+        [
+         "you",
+         "Douze. C'est presque fini ! Bon courage !",
+         "Twelve. It's nearly over! Keep going!"
+        ],
+        [
+         "them",
+         "Luke ! Il n'y a plus d'eau !",
+         "Luke! There's no water left!"
+        ],
+        [
+         "you",
+         "Je vais chercher de l'eau. Prenez une banane !",
+         "I'm going to get some water. Have a banana!"
+        ]
+       ],
+       "opening": [
+        "Twelve kilometres is not nearly over. But it was a kind thing to say. This lesson brings the whole of A one together: can, must, want, going to, and a lot of bananas. By the end of it, you'll be able to run that table on your own. Put your bib on."
+       ],
+       "items": [
+        {
+         "id": "a15-5a",
+         "fr": "Qu'est-ce que je dois faire ?",
+         "en": "What do I have to do?",
+         "build": [
+          "dois faire ?",
+          "je dois faire ?"
+         ],
+         "intro": "You've just arrived, and everyone's running in circles. What do I have to do?",
+         "note": [
+          {
+           "fr": "Qu'est-ce que"
+          },
+          "plus",
+          {
+           "fr": "je dois"
+          },
+          "plus the whole verb. Three rules, in one sentence, and you hardly noticed."
+         ],
+         "rule": "must",
+         "ask": "Ask Hélène what you have to do.",
+         "prompts": [
+          "You're ready to help. Ask Hélène what you have to do.",
+          null,
+          "How do you ask: what do I have to do?",
+          "You're in the kitchen, there are six pans on the go, and the cook's shouting. Ask what you have to do."
+         ]
+        },
+        {
+         "id": "a15-5b",
+         "fr": "Je peux vous aider ?",
+         "en": "Can I help you?",
+         "build": [
+          "vous aider ?",
+          "peux vous aider ?"
+         ],
+         "intro": "Here comes your first customer. He looks like a ghost in Lycra. Can I help you?",
+         "note": [
+          "Last week, somebody helped you:",
+          {
+           "fr": "m'aider"
+          },
+          "Now you're the one helping:",
+          {
+           "fr": "vous aider"
+          },
+          "The little word's still in front."
+         ],
+         "rule": "pronoun-first",
+         "ask": "Ask him if you can help him.",
+         "prompts": [
+          "Your first runner! Ask if you can help.",
+          null,
+          "How do you ask, politely: can I help you?",
+          "There's an old lady looking up at the top shelf in the supermarket. Ask if you can help her."
+         ]
+        },
+        {
+         "id": "a15-5c",
+         "fr": "Vous voulez du café ou du thé ?",
+         "en": "Do you want coffee or tea?",
+         "build": [
+          "ou du thé ?",
+          "du café ou du thé ?"
+         ],
+         "intro": "You're British, so somebody trusted you with the hot drinks. Do you want coffee or tea?",
+         "note": [
+          {
+           "fr": "Ou"
+          },
+          "is or. It sounds the same as",
+          {
+           "fr": "où"
+          },
+          "for where. And both drinks need their",
+          {
+           "fr": "du"
+          }
+         ],
+         "rule": "some",
+         "ask": "Offer him coffee or tea.",
+         "prompts": [
+          "Offer the next one a hot drink. Coffee or tea?",
+          null,
+          "How do you ask, politely: do you want coffee or tea?",
+          "Your guests have finished dessert. Ask if they want coffee or tea."
+         ],
+         "orders": [
+          "vous voulez du thé ou du café",
+          "voulez vous du thé ou du café"
+         ]
+        },
+        {
+         "id": "a15-5d",
+         "fr": "Ça fait mal ?",
+         "en": "Does it hurt?",
+         "build": [
+          "fait mal ?"
+         ],
+         "intro": "The next one's limping. And there's quite a lot of blood. Does it hurt?",
+         "note": [
+          "Word for word: it makes bad? And if it's you who's hurting, just say it back:",
+          {
+           "fr": "ça fait mal !"
+          }
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if it hurts.",
+         "prompts": [
+          "Look at that knee. Ask if it hurts.",
+          null,
+          "How do you ask: does it hurt?",
+          "Your friend's just walked into a glass door. Ask if it hurts."
+         ]
+        },
+        {
+         "id": "a15-5e",
+         "fr": "Il reste combien de kilomètres ?",
+         "en": "How many kilometres are left?",
+         "build": [
+          "de kilomètres ?",
+          "combien de kilomètres ?"
+         ],
+         "intro": "They all want to know the same thing. And they all ask it in the same small voice. How many kilometres are left?",
+         "note": [
+          {
+           "fr": "Il reste"
+          },
+          "means there remains. You heard it at the café:",
+          {
+           "fr": "il reste un pain au chocolat"
+          }
+         ],
+         "rule": "question-words",
+         "ask": "Ask how many kilometres are left.",
+         "prompts": [
+          "One day this'll be you. Ask how many kilometres are left.",
+          null,
+          "How do you ask: how many kilometres are left?",
+          "You're in the back of a very hot car. Ask how many kilometres are left."
+         ],
+         "orders": [
+          "combien de kilomètres il reste"
+         ]
+        },
+        {
+         "id": "a15-5f",
+         "fr": "C'est presque fini.",
+         "en": "It's nearly over.",
+         "build": [
+          "presque fini"
+         ],
+         "intro": "And there's only one thing you're allowed to say to a runner. It's nearly over.",
+         "note": [
+          {
+           "fr": "Presque"
+          },
+          "is nearly. It's never true, but it does help."
+         ],
+         "ask": "Tell her it's nearly over.",
+         "prompts": [
+          "She looks as if she might cry. Tell her it's nearly over.",
+          null,
+          "How do you say: it's nearly over?",
+          "You're at the dentist's with your friend, and he's squeezing your hand. Tell him it's nearly over."
+         ]
+        },
+        {
+         "id": "a15-5g",
+         "fr": "Bon courage !",
+         "en": "Keep going, good luck!",
+         "intro": "As they leave, you shout this. Everybody does. Keep going, good luck!",
+         "note": [
+          "We don't have this one.",
+          {
+           "fr": "Bonne chance"
+          },
+          "is for luck.",
+          {
+           "fr": "Bon courage"
+          },
+          "is for anything hard: a race, an exam, a Monday."
+         ],
+         "prompts": [
+          "Off she goes, up the hill. Shout it after her. Keep going, good luck!",
+          "Shout it: keep going, good luck!",
+          "How do you say: keep going, good luck?",
+          "Your colleague's about to spend a whole day on her tax return. Wish her well."
+         ]
+        },
+        {
+         "id": "a15-5h",
+         "fr": "Il n'y a plus d'eau.",
+         "en": "There's no water left.",
+         "build": [
+          "plus d'eau",
+          "n'y a plus d'eau"
+         ],
+         "intro": "Then you turn the tap on the barrel. One drip. There's no water left.",
+         "note": [
+          "Nearly the picnic sentence.",
+          {
+           "fr": "Pas d'eau"
+          },
+          "no water.",
+          {
+           "fr": "Plus d'eau"
+          },
+          "no water left. Only one word's changed."
+         ],
+         "rule": "no-more",
+         "ask": "Tell Hélène there's no water left.",
+         "prompts": [
+          "Bad news. Tell Hélène there's no water left.",
+          null,
+          "How do you say: there's no water left?",
+          "Eight people have had a shower before you. There's no hot water. In fact, there's no water left at all."
+         ]
+        },
+        {
+         "id": "a15-5i",
+         "fr": "Je vais chercher de l'eau.",
+         "en": "I'm going to get some water.",
+         "build": [
+          "de l'eau",
+          "chercher de l'eau"
+         ],
+         "intro": "Don't stand there. Do something about it. I'm going to get some water.",
+         "note": [
+          {
+           "fr": "Chercher"
+          },
+          "is to look for. Put",
+          {
+           "fr": "je vais"
+          },
+          "in front, and it means to go and fetch."
+         ],
+         "rule": "going-to",
+         "ask": "Tell her you're going to get some water.",
+         "prompts": [
+          "You grab two buckets. You're going to get some water.",
+          null,
+          "How do you say: I'm going to get some water?",
+          "The plants on the balcony are looking very sad. You're going to get some water."
+         ]
+        },
+        {
+         "id": "a15-5j",
+         "fr": "À votre santé !",
+         "en": "Cheers!",
+         "build": [
+          "votre santé !"
+         ],
+         "intro": "And that evening, when the last runner's home, Hélène hands you a glass. Cheers!",
+         "note": [
+          "To your health. With friends, you can say",
+          {
+           "fr": "à la tienne"
+          },
+          "or just",
+          {
+           "fr": "santé"
+          },
+          "And look them in the eye, or it's seven years of bad luck."
+         ],
+         "prompts": [
+          "Lift your glass to all the volunteers. Cheers!",
+          "Say it: cheers!",
+          "How do you say, politely: cheers?",
+          "Your hosts have opened something special. Lift your glass."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "no-more",
+         "before": "a15-5i",
+         "say": [
+          "Here's a very small change that makes a big difference.",
+          {
+           "fr": "Il n'y a pas d'eau"
+          },
+          "there's no water.",
+          {
+           "fr": "Il n'y a plus d'eau"
+          },
+          "there's no water left. You just swap",
+          {
+           "fr": "pas"
+          },
+          "for",
+          {
+           "fr": "plus"
+          },
+          "It means there used to be, and now there isn't. It works with any verb.",
+          {
+           "fr": "Je ne fume plus"
+          },
+          "I don't smoke any more."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Bread is",
+            {
+             "fr": "le pain"
+            },
+            "Say: there's no bread left."
+           ],
+           "fr": "Il n'y a plus de pain."
+          },
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "j'ai faim"
+            },
+            "You've had nine bananas. Say: I'm not hungry any more."
+           ],
+           "fr": "Je n'ai plus faim."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To run is",
+           {
+            "fr": "courir"
+           },
+           "and",
+           {
+            "fr": "je cours"
+           },
+           "is I run. Say: I don't run any more."
+          ],
+          "fr": "Je ne cours plus."
+         }
+        },
+        {
+         "id": "pronoun-first",
+         "before": "a15-5c",
+         "say": [
+          "You've had me in front of the verb, in",
+          {
+           "fr": "m'aider"
+          },
+          "and",
+          {
+           "fr": "m'appeler"
+          },
+          "Well, you does the same.",
+          {
+           "fr": "Vous aider"
+          },
+          "is to help you, politely.",
+          {
+           "fr": "T'aider"
+          },
+          "is to help you, a friend. The little word always goes in front of the verb it belongs to. So:",
+          {
+           "fr": "je peux vous aider"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To call is",
+            {
+             "fr": "appeler"
+            },
+            "You're being polite. Say: I can call you."
+           ],
+           "fr": "Je peux vous appeler."
+          },
+          {
+           "en": "Now to a friend: can I help you? Join it on.",
+           "fr": "Je peux t'aider ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To show is",
+           {
+            "fr": "montrer"
+           },
+           "Be polite. Say: I'm going to show you."
+          ],
+          "fr": "Je vais vous montrer."
+         }
+        }
+       ],
+       "bridges": {
+        "a15-5g": [
+         "She's smiling, just about. Send her on her way."
+        ],
+        "a15-5j": [
+         "It took six trips. But nobody went thirsty."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "You've turned up early at a friend's wedding. Her mother's holding forty chairs.",
+         "cue": "Ah, vous tombez bien !",
+         "prompt": "Ask if you can help her. And ask what you have to do.",
+         "fr": "Je peux vous aider ? Qu'est-ce que je dois faire ?",
+         "also": [
+          "Je peux vous aider ? Et qu'est-ce que je dois faire ?"
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "A cyclist's sitting on the kerb, next to a bent wheel.",
+         "cue": "Aïe, aïe, aïe... ma jambe !",
+         "prompt": "Ask if it hurts. Offer her some coffee or tea.",
+         "fr": "Ça fait mal ? Vous voulez du café ou du thé ?",
+         "cheer": "Very British. A broken leg, and you've put the kettle on.",
+         "also": [
+          "Ça fait mal ? Vous voulez du thé ou du café ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "A runner's lying flat on her back beside your table.",
+         "cue": "Je n'en peux plus. J'arrête !",
+         "prompt": "No! It's nearly over. Keep going!",
+         "fr": "Non ! C'est presque fini. Bon courage !",
+         "also": [
+          "Non, c'est presque fini ! Bon courage !",
+          "C'est presque fini. Bon courage !"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "Your friend's holding an empty jug over the dinner table.",
+         "cue": "Tiens, c'est vide.",
+         "prompt": "There's no water left. Tell her you're going to get some.",
+         "fr": "Il n'y a plus d'eau. Je vais chercher de l'eau.",
+         "also": [
+          "Il n'y a plus d'eau ? Je vais chercher de l'eau."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Your friend's found the good champagne, and she's looking for glasses.",
+         "cue": "Merci, Luke ! Sans toi, c'était impossible !",
+         "prompt": "No problem. And cheers!",
+         "fr": "Pas de problème. À votre santé !",
+         "cheer": "You've earned that. So have your bananas.",
+         "also": [
+          "Pas de problème. À ta santé !",
+          "Pas de problème. Santé !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, bib back on. The first ones are coming round the corner, and you know what you're doing this time. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Congratulations. That's not only the end of a lesson, it's the end of A one. You can meet people, feed yourself, find your way, and run a banana stall. Two rules from today. One: swap",
+        {
+         "fr": "pas"
+        },
+        "for",
+        {
+         "fr": "plus"
+        },
+        "and it's all gone. And two: me, and you, go in front of the verb. On we go, to A two."
+       ]
       }
      ]
     }
@@ -14990,6 +15528,56 @@
    ]
   },
   {
+   "id": "no-more",
+   "unit": "A1.5",
+   "title": "No more: ne... plus",
+   "text": "Swap pas for plus. Il n'y a plus d'eau: there's no water left.",
+   "ex": [
+    [
+     "il n'y a plus de pain",
+     "there's no bread left"
+    ],
+    [
+     "je ne fume plus",
+     "I don't smoke any more"
+    ],
+    [
+     "je n'ai plus faim",
+     "I'm not hungry any more"
+    ]
+   ],
+   "watch": "Don't sound the s: plus without it means no more, plus with it often means more.",
+   "quick": [
+    {
+     "q": "Il n'y a ___ de café.",
+     "en": "There's no coffee left.",
+     "opts": [
+      "plus",
+      "pas",
+      "trop"
+     ],
+     "why": "Plus means there was some, and now it's gone."
+    },
+    {
+     "q": "I don't smoke any more.",
+     "opts": [
+      "Je ne fume plus.",
+      "Je ne fume pas.",
+      "Je fume plus."
+     ],
+     "why": "Ne and plus go round the verb."
+    },
+    {
+     "q": "I'm not hungry any more.",
+     "opts": [
+      "Je n'ai plus faim.",
+      "Je n'ai pas faim."
+     ],
+     "why": "Pas would just be: I'm not hungry."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -15197,7 +15785,14 @@
    "orchestre": "band",
    "projet": "plan",
    "ménage": "housework",
-   "repos": "rest"
+   "repos": "rest",
+   "courage": "courage",
+   "ravitaillement": "feed station",
+   "gobelet": "cup",
+   "sommet": "summit",
+   "genou": "knee",
+   "ventre": "stomach",
+   "bénévole": "volunteer"
   },
   "f": {
    "baguette": "baguette",
@@ -15303,7 +15898,11 @@
    "équipe": "team",
    "danse": "dance",
    "sieste": "nap",
-   "vaisselle": "washing up"
+   "vaisselle": "washing up",
+   "banane": "banana",
+   "soupe": "soup",
+   "médaille": "medal",
+   "ligne": "line"
   }
  }
 }
