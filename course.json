@@ -20333,8 +20333,570 @@
        ]
       },
       {
+       "id": "a23-4",
+       "fr": "Louer une voiture",
        "en": "Car hire and fuel",
-       "planned": true
+       "place": "Nice",
+       "scene": "You've just landed on the Riviera, and you're at the car hire desk. You've booked something small and sensible.",
+       "story": [
+        "They haven't got the small and sensible one. They're terribly sorry. All they've got left is a bright red convertible, at the same price. You're a very responsible person. You care about carbon. You think about it for nearly a whole second. Then you get in, and you can't find reverse."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour. J'ai réservé une voiture.",
+         "Hello. I've booked a car."
+        ],
+        [
+         "them",
+         "Oui. Votre permis, s'il vous plaît ?",
+         "Yes. Your licence, please?"
+        ],
+        [
+         "you",
+         "Voici mon permis de conduire.",
+         "Here's my driving licence."
+        ],
+        [
+         "them",
+         "Merci. Il ne reste que celle-là, la rouge.",
+         "Thank you. There's only that one left, the red one."
+        ],
+        [
+         "you",
+         "Oh. Euh... d'accord ! Elle roule à quoi ?",
+         "Oh. Er... all right! What fuel does it take?"
+        ],
+        [
+         "them",
+         "À l'électricité, monsieur.",
+         "Electricity, sir."
+        ],
+        [
+         "you",
+         "Parfait ! Il y a une borne de recharge près d'ici ?",
+         "Perfect! Is there a charging point near here?"
+        ],
+        [
+         "them",
+         "Oui, à la station-service. Attention, il faut rouler à droite !",
+         "Yes, at the petrol station. Careful, you have to drive on the right!"
+        ],
+        [
+         "you",
+         "Oui, oui. Il y a une rayure sur la portière.",
+         "Yes, yes. There's a scratch on the door."
+        ],
+        [
+         "them",
+         "C'est noté. Bonne route !",
+         "It's noted. Have a good drive!"
+        ],
+        [
+         "you",
+         "Euh... où est la marche arrière ?",
+         "Er... where's reverse?"
+        ]
+       ],
+       "opening": [
+        "Bright red, and electric. You can enjoy it with a clear conscience, as soon as you're out of the car park. By the end of this lesson, you'll be able to hire a car, fill it up, and hand it back without paying for somebody else's scratch. They're holding out the keys."
+       ],
+       "items": [
+        {
+         "id": "a23-4a",
+         "fr": "J'ai réservé une voiture.",
+         "en": "I've booked a car.",
+         "build": [
+          "une voiture",
+          "réservé une voiture"
+         ],
+         "intro": "You're at the desk, and you've got your bit of paper. I've booked a car.",
+         "note": [
+          {
+           "fr": "J'ai réservé"
+          },
+          "I've booked. It's I have, plus booked, just as in English. We'll do a lot more of this in the next unit."
+         ],
+         "ask": "Tell her you've booked a car.",
+         "prompts": [
+          "Bag down, paper out. You've booked a car.",
+          null,
+          "How do you say: I've booked a car?",
+          "You've been sent to the wrong queue, and you're in front of the bus tours. Explain. You've booked a car."
+         ]
+        },
+        {
+         "id": "a23-4b",
+         "fr": "Voici mon permis de conduire.",
+         "en": "Here's my driving licence.",
+         "build": [
+          "de conduire",
+          "mon permis de conduire"
+         ],
+         "intro": "She holds out her hand for something. You know what it is. Here's my driving licence.",
+         "note": [
+          "Permit to drive.",
+          {
+           "fr": "Mon permis"
+          },
+          "for short. You don't hear the S."
+         ],
+         "rule": "my-your",
+         "ask": "Hand over your driving licence.",
+         "prompts": [
+          "It's in the other pocket. No, the other one. Here's your driving licence.",
+          null,
+          "How do you say: here's my driving licence?",
+          "There's a blue light behind you, and a policeman at the window. Here's your driving licence."
+         ]
+        },
+        {
+         "id": "a23-4c",
+         "fr": "Elle roule à quoi ?",
+         "en": "What fuel does it take?",
+         "build": [
+          "à quoi ?"
+         ],
+         "intro": "You need to know this before you leave. Getting it wrong is very, very expensive. What fuel does it take?",
+         "note": [
+          "It rolls on what? The answers are",
+          {
+           "fr": "essence"
+          },
+          "petrol,",
+          {
+           "fr": "gazole"
+          },
+          "diesel, or, if you're lucky,",
+          {
+           "fr": "électricité"
+          }
+         ],
+         "ask": "Ask what fuel it takes.",
+         "prompts": [
+          "Before you go near a pump, ask what fuel it takes.",
+          null,
+          "How do you ask, about a car: what fuel does it take?",
+          "A friend's lent you his ancient van. Ask what fuel it takes."
+         ],
+         "decoys": [
+          [
+           "quel",
+           "Quel needs a thing after it. On its own, what is quoi."
+          ]
+         ]
+        },
+        {
+         "id": "a23-4d",
+         "fr": "Le plein, s'il vous plaît.",
+         "en": "Fill it up, please.",
+         "build": [
+          "s'il vous plaît"
+         ],
+         "intro": "In a few small places, somebody still does it for you. Fill it up, please.",
+         "note": [
+          "The full, please.",
+          {
+           "fr": "Faire le plein"
+          },
+          "is to fill up. Which, in this car, means a coffee and a long wait."
+         ],
+         "prompts": [
+          "There's a man in overalls, and he's coming to your window. Fill it up, please.",
+          "Ask him to fill it up.",
+          "How do you say, at a petrol station: fill it up, please?",
+          "It's a big hire van, it's on empty, and the ferry's in an hour. Fill it up, please."
+         ]
+        },
+        {
+         "id": "a23-4e",
+         "fr": "Il y a une borne de recharge près d'ici ?",
+         "en": "Is there a charging point near here?",
+         "build": [
+          "près d'ici ?",
+          "de recharge près d'ici ?"
+         ],
+         "intro": "And if you've got a plug instead of a pipe: is there a charging point near here?",
+         "note": [
+          {
+           "fr": "Une borne"
+          },
+          "is a post. You'll see",
+          {
+           "fr": "bornes"
+          },
+          "for charging, for tickets, and for information."
+         ],
+         "rule": "there-is",
+         "ask": "Ask if there's a charging point near here.",
+         "prompts": [
+          "Eleven kilometres left on the clock. Ask if there's a charging point near here.",
+          null,
+          "How do you ask: is there a charging point near here?",
+          "You're at a hotel in the hills, and you've got a long way to go tomorrow. Ask if there's a charging point near here."
+         ]
+        },
+        {
+         "id": "a23-4f",
+         "fr": "Il y a une rayure sur la portière.",
+         "en": "There's a scratch on the door.",
+         "build": [
+          "sur la portière",
+          "une rayure sur la portière"
+         ],
+         "intro": "Walk all the way round it. Look at everything. There's a scratch on the door.",
+         "note": [
+          {
+           "fr": "La porte"
+          },
+          "is for a house,",
+          {
+           "fr": "la portière"
+          },
+          "is for a car. And take a photo. Always take a photo."
+         ],
+         "rule": "there-is",
+         "ask": "Tell her there's a scratch on the door.",
+         "prompts": [
+          "Show her. There's a scratch on the door.",
+          null,
+          "How do you say: there's a scratch on the door?",
+          "You've come out of the supermarket, and somebody's parked very badly next to you. There's a scratch on the door."
+         ]
+        },
+        {
+         "id": "a23-4g",
+         "fr": "Où est la marche arrière ?",
+         "en": "Where's reverse?",
+         "build": [
+          "la marche arrière ?",
+          "est la marche arrière ?"
+         ],
+         "intro": "You wave goodbye. You start the car. You're facing a wall. Where's reverse?",
+         "note": [
+          {
+           "fr": "Marche"
+          },
+          "is walking, or working, and",
+          {
+           "fr": "arrière"
+          },
+          "is backwards. So it's the backwards walk. It's never where it was in the last car."
+         ],
+         "ask": "Ask where reverse is.",
+         "prompts": [
+          "Everyone's watching. Ask where reverse is.",
+          null,
+          "How do you ask: where's reverse?",
+          "You're on a tractor. It's a long story. Ask where reverse is."
+         ],
+         "orders": [
+          "la marche arrière est où"
+         ]
+        },
+        {
+         "id": "a23-4h",
+         "fr": "Il faut rouler à droite.",
+         "en": "You have to drive on the right.",
+         "build": [
+          "à droite",
+          "rouler à droite"
+         ],
+         "intro": "Say this one to yourself, at every roundabout. You have to drive on the right.",
+         "note": [
+          {
+           "fr": "Rouler"
+          },
+          "is to roll, or to drive along.",
+          {
+           "fr": "À droite"
+          },
+          "you know from Bordeaux."
+         ],
+         "rule": "must",
+         "ask": "Remind him: you have to drive on the right.",
+         "prompts": [
+          "Your friend's having a turn, and he's from Leeds. Remind him he has to drive on the right.",
+          null,
+          "How do you say: you have to drive on the right?",
+          "You're giving advice to your parents, before they set off with the caravan. You have to drive on the right."
+         ]
+        },
+        {
+         "id": "a23-4i",
+         "fr": "Je peux la rendre à Montpellier ?",
+         "en": "Can I return it in Montpellier?",
+         "build": [
+          "à Montpellier ?",
+          "la rendre à Montpellier ?"
+         ],
+         "intro": "You might like it so much that you just keep going. Can I return it in Montpellier?",
+         "note": [
+          {
+           "fr": "Rendre"
+          },
+          "is to give back. A car's feminine, so it's",
+          {
+           "fr": "la"
+          },
+          "and it's in front."
+         ],
+         "rule": "it-first",
+         "ask": "Ask if you can return it in Montpellier.",
+         "prompts": [
+          "You're flying home from somewhere else. Ask if you can return the car in Montpellier.",
+          null,
+          "How do you ask, about a car: can I return it in Montpellier?",
+          "You've hired a bike, and there's a lovely canal path. Now you're back in the car, and you're thinking the same thing. Can you return it in Montpellier?"
+         ]
+        },
+        {
+         "id": "a23-4j",
+         "fr": "Je suis en panne.",
+         "en": "I've broken down.",
+         "build": [
+          "en panne"
+         ],
+         "intro": "I hope you never need this one. I've broken down.",
+         "note": [
+          "It's",
+          {
+           "fr": "je suis"
+          },
+          "I am, not I have. It's for cars, but people say it about anything.",
+          {
+           "fr": "Je suis en panne de café"
+          },
+          "I'm out of coffee."
+         ],
+         "ask": "Tell them you've broken down.",
+         "prompts": [
+          "There's steam. You're on the hard shoulder. Ring them up. You've broken down.",
+          null,
+          "How do you say: I've broken down?",
+          "Your boss wants to know why you're not at work. You're standing next to a bonnet. You've broken down."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "re-back",
+         "before": "a23-4g",
+         "say": [
+          "Here's a small key that opens a lot of doors. Put R E, or just an R, on the front of a verb, and you've got again, or back.",
+          {
+           "fr": "Appeler"
+          },
+          "to call,",
+          {
+           "fr": "rappeler"
+          },
+          "to call back.",
+          {
+           "fr": "Venir"
+          },
+          "to come,",
+          {
+           "fr": "revenir"
+          },
+          "to come back.",
+          {
+           "fr": "Faire"
+          },
+          "to do,",
+          {
+           "fr": "refaire"
+          },
+          "to do again. So when you meet a verb that starts with R, take it off, and see if you know what's left."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To start is",
+            {
+             "fr": "commencer"
+            },
+            "So to start again is",
+            {
+             "fr": "recommencer"
+            },
+            "Say: can I start again?"
+           ],
+           "fr": "Je peux recommencer ?"
+          },
+          {
+           "en": [
+            "To charge is",
+            {
+             "fr": "charger"
+            },
+            "You're at zero. Make it to recharge, and say: I have to recharge the car."
+           ],
+           "fr": "Je dois recharger la voiture."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To read is",
+           {
+            "fr": "lire"
+           },
+           "Say: I'm going to read it again. The again's in the verb. Say: I'm going to re-read."
+          ],
+          "fr": "Je vais relire."
+         }
+        },
+        {
+         "id": "it-first",
+         "before": "a23-4j",
+         "say": [
+          "You've got it in front of the verb now, in",
+          {
+           "fr": "je la prends"
+          },
+          "and",
+          {
+           "fr": "je peux la rendre"
+          },
+          "Let's make sure it sticks, because you'll want it with a car. A car's",
+          {
+           "fr": "la"
+          },
+          "A key's",
+          {
+           "fr": "la"
+          },
+          "too. But a tyre, a licence, and a car park are all",
+          {
+           "fr": "le"
+          },
+          "The thing decides, not you."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To park is",
+            {
+             "fr": "garer"
+            },
+            "Where do you put a car? Ask: can I park it here?"
+           ],
+           "fr": "Je peux la garer ici ?"
+          },
+          {
+           "en": [
+            "The licence is masculine,",
+            {
+             "fr": "le permis"
+            },
+            "Say: I can't find it. That's",
+            {
+             "fr": "je ne trouve pas"
+            },
+            "with it in the middle."
+           ],
+           "fr": "Je ne le trouve pas."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. The key's feminine,",
+           {
+            "fr": "la clé"
+           },
+           "Say: I'm looking for it."
+          ],
+          "fr": "Je la cherche."
+         }
+        }
+       ],
+       "bridges": {
+        "a23-4d": [
+         "Good to know. Although you won't be needing him today."
+        ],
+        "a23-4g": [
+         "You've checked everything. You're ready. In you get."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "There's a queue of nine people, and a woman with a walkie-talkie.",
+         "cue": "Monsieur ? Votre nom ?",
+         "prompt": "You've booked a car. And here's your driving licence.",
+         "fr": "J'ai réservé une voiture. Voici mon permis de conduire.",
+         "also": [
+          "Luke. J'ai réservé une voiture. Voici mon permis de conduire."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "You're at a café in the hills, and the car's making a sad little noise.",
+         "cue": "Ah, elle est belle ! Mais elle roule à quoi ?",
+         "prompt": "Electricity! Ask if there's a charging point near here.",
+         "fr": "À l'électricité ! Il y a une borne de recharge près d'ici ?",
+         "cheer": "There is. It's behind the goat.",
+         "also": [
+          "À l'électricité. Il y a une borne de recharge près d'ici ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "The woman in the car park gives you the keys to a silver thing.",
+         "cue": "Voilà, tout est bon. Signez ici.",
+         "prompt": "Hang on. There's a scratch on the door.",
+         "fr": "Pardon, il y a une rayure sur la portière.",
+         "also": [
+          "Attendez, il y a une rayure sur la portière.",
+          "Il y a une rayure sur la portière."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "She's typing up your contract.",
+         "cue": "Et vous la gardez combien de temps ?",
+         "prompt": "A week. Then ask if you can return it in Montpellier.",
+         "fr": "Une semaine. Je peux la rendre à Montpellier ?",
+         "also": [
+          "Pour une semaine. Je peux la rendre à Montpellier ?",
+          "Une semaine. Et je peux la rendre à Montpellier ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "A farmer's stopped her tractor, and she's looking at the smoke.",
+         "cue": "Eh ben ! Ça va, monsieur ?",
+         "prompt": "No. You've broken down. Ask if she can help you.",
+         "fr": "Non, je suis en panne. Vous pouvez m'aider ?",
+         "cheer": "She's got a rope. She's got a very long rope.",
+         "also": [
+          "Non. Je suis en panne. Vous pouvez m'aider ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, back to the desk. You're expecting something small and grey. Try not to look too pleased. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. The roof's down, the sun's out, and you've found reverse. Two rules for the road. One: an R on the front of a verb means again, or back.",
+        {
+         "fr": "Rappeler"
+        },
+        {
+         "fr": "revenir"
+        },
+        {
+         "fr": "recharger"
+        },
+        "And two: it goes in front, and the thing decides if it's",
+        {
+         "fr": "le"
+        },
+        "or",
+        {
+         "fr": "la"
+        }
+       ]
       },
       {
        "en": "Travel problems",
@@ -24094,20 +24656,13 @@
    ],
    "quick": [
     {
-     "q": "I want to repair it. (le vélo)",
+     "q": "Can I return it? (la voiture)",
      "opts": [
-      "Je veux le réparer.",
-      "Je veux réparer le."
+      "Je peux la rendre ?",
+      "Je peux rendre la ?",
+      "Je la peux rendre ?"
      ],
-     "why": "Le goes in front of the verb it belongs to."
-    },
-    {
-     "q": "Can I see it? (la chambre)",
-     "opts": [
-      "Je peux la voir ?",
-      "Je peux voir la ?"
-     ],
-     "why": "La goes in front of voir."
+     "why": "La goes in front of the verb it belongs to."
     }
    ]
   },
@@ -24813,6 +25368,59 @@
    ]
   },
   {
+   "id": "re-back",
+   "unit": "A2.3",
+   "title": "Re- on the front: again, or back",
+   "text": "Appeler, rappeler. Venir, revenir. Faire, refaire. The r means again, or back.",
+   "ex": [
+    [
+     "rappeler",
+     "to call back"
+    ],
+    [
+     "revenir",
+     "to come back"
+    ],
+    [
+     "refaire",
+     "to do again"
+    ]
+   ],
+   "watch": "Not every r- word plays: regarder isn't garder again.",
+   "quick": [
+    {
+     "q": "rappeler",
+     "en": "Appeler is to call.",
+     "opts": [
+      "to call back",
+      "to call out",
+      "to call on"
+     ],
+     "why": "R on the front: again, or back."
+    },
+    {
+     "q": "refaire",
+     "en": "Faire is to do.",
+     "opts": [
+      "to do again",
+      "to undo",
+      "to make up"
+     ],
+     "why": "R on the front: do it again."
+    },
+    {
+     "q": "to come back",
+     "en": "Venir is to come.",
+     "opts": [
+      "revenir",
+      "venir",
+      "prévenir"
+     ],
+     "why": "Put re- on the front: revenir."
+    }
+   ]
+  },
+  {
    "id": "two-pronouns",
    "unit": "A2.4",
    "title": "It to you: te goes first",
@@ -25056,7 +25664,13 @@
    "retard": "delay",
    "taxi": "taxi",
    "centre-ville": "town centre",
-   "chauffeur": "driver"
+   "chauffeur": "driver",
+   "permis": "licence",
+   "plein": "full tank",
+   "pneu": "tyre",
+   "coffre": "boot",
+   "volant": "steering wheel",
+   "gazole": "diesel"
   },
   "f": {
    "baguette": "baguette",
@@ -25214,7 +25828,14 @@
    "valise": "suitcase",
    "correspondance": "connection",
    "adresse": "address",
-   "monnaie": "change"
+   "monnaie": "change",
+   "automatique": "automatic",
+   "rayure": "scratch",
+   "portière": "car door",
+   "borne": "charging point",
+   "essence": "petrol",
+   "marche": "gear",
+   "station-service": "petrol station"
   }
  }
 }
