@@ -570,7 +570,10 @@
        "fr": "L'heure et les jours",
        "en": "Time and days",
        "place": "Annecy",
-       "scene": "You're on holiday in Annecy, and a woman from the local running club invites you along.",
+       "scene": "You're on holiday in Annecy, and a woman from the local running club has just caught up with you by the lake.",
+       "story": [
+        "Her name's Christine, and she isn't even out of breath. She'd like you to come running with the club. You'd love to. All you need to know is which day, and what time. It sounds simple. Listen carefully to the time, because there's something about it that you're not going to like."
+       ],
        "dialogue": [
         [
          "them",
@@ -589,45 +592,96 @@
         ],
         [
          "you",
-         "À quelle heure ?",
-         "What time?"
+         "Parfait. À quelle heure ?",
+         "Perfect. What time?"
         ],
         [
          "them",
-         "À sept heures du matin.",
-         "At seven in the morning."
+         "À six heures et demie.",
+         "At half past six."
         ],
         [
          "you",
-         "D'accord. Quelle heure est-il maintenant ?",
-         "OK. What time is it now?"
+         "Du soir ?",
+         "In the evening?"
         ],
         [
          "them",
-         "Il est six heures et demie.",
-         "It's half past six."
+         "Ah non ! Du matin !",
+         "Oh no! In the morning!"
         ],
         [
          "you",
-         "Parfait. À demain !",
-         "Perfect. See you tomorrow!"
+         "Du matin. D'accord... C'est quel jour, aujourd'hui ?",
+         "In the morning. Okay... What day is it today?"
+        ],
+        [
+         "them",
+         "Aujourd'hui, c'est lundi. À demain !",
+         "Today is Monday. See you tomorrow!"
+        ],
+        [
+         "you",
+         "À demain... Quelle heure est-il, maintenant ?",
+         "See you tomorrow... What time is it now?"
+        ],
+        [
+         "them",
+         "Il est dix heures. Allez, au lit !",
+         "It's ten o'clock. Go on, off to bed!"
         ]
+       ],
+       "opening": [
+        "Half past six. In the morning. On your holiday. By the end of this lesson, you'll be able to tell the time, name the days, and never again say yes before you've asked. So, let's start with your watch. It's stopped."
        ],
        "items": [
         {
          "id": "f2a",
          "fr": "Quelle heure est-il ?",
          "en": "What time is it?",
-         "ask": "Ask what time it is.",
          "build": [
           "est-il ?",
           "heure est-il ?"
+         ],
+         "intro": "You're going to need to ask somebody. What time is it?",
+         "note": [
+          {
+           "fr": "Quelle heure"
+          },
+          "what hour.",
+          {
+           "fr": "Est-il"
+          },
+          "is it. Say it as one long word, and it comes out quite nicely."
+         ],
+         "rule": "clock",
+         "ask": "Ask what time it is.",
+         "prompts": [
+          "Your watch has stopped. Ask Christine what time it is.",
+          null,
+          "How do you ask: what time is it?",
+          "You've woken up in the dark, and you've no idea if it's morning. Ask what time it is."
          ]
         },
         {
          "id": "f2b",
          "fr": "Il est sept heures.",
-         "en": "It's seven o'clock."
+         "en": "It's seven o'clock.",
+         "intro": "And here's how she'd answer. It's seven o'clock.",
+         "note": [
+          "It's seven hours. You always say the word",
+          {
+           "fr": "heures"
+          },
+          "even when you're in a rush."
+         ],
+         "rule": "clock",
+         "prompts": [
+          "What time is it? It's seven o'clock.",
+          "Say it's seven o'clock.",
+          "How do you say: it's seven o'clock?",
+          "Someone on the platform asks you the time. It's seven o'clock."
+         ]
         },
         {
          "id": "f2c",
@@ -636,13 +690,42 @@
          "build": [
           "et demie",
           "six heures et demie"
+         ],
+         "intro": "Now for the halves. It's half past six.",
+         "note": [
+          "Six hours and a half.",
+          {
+           "fr": "Et demie"
+          },
+          "You put it on the end of any hour."
+         ],
+         "rule": "clock",
+         "prompts": [
+          "A bit earlier, then. It's half past six.",
+          "Say it's half past six.",
+          "How do you say: it's half past six?",
+          "The alarm's going off, and your friend's asking what time it is. It's half past six. Poor thing."
          ]
         },
         {
          "id": "f2d",
          "fr": "À quelle heure ?",
          "en": "At what time?",
-         "ask": "Ask her what time."
+         "intro": "You've said yes to something. You should probably find out when it is. At what time?",
+         "note": [
+          "Just add",
+          {
+           "fr": "à"
+          },
+          "to the front. In normal English, you'd only say: what time?"
+         ],
+         "ask": "Ask her what time.",
+         "prompts": [
+          "Before you agree to anything, ask Christine at what time.",
+          null,
+          "How do you ask: at what time?",
+          "Your friend says there's a party on Saturday. Ask at what time."
+         ]
         },
         {
          "id": "f2e",
@@ -651,13 +734,46 @@
          "build": [
           "du matin",
           "huit heures du matin"
+         ],
+         "intro": "You try suggesting something kinder. At eight in the morning.",
+         "note": [
+          {
+           "fr": "Du matin"
+          },
+          "is in the morning. In the evening is",
+          {
+           "fr": "du soir"
+          },
+          "It's worth checking which one people mean."
+         ],
+         "rule": "clock",
+         "prompts": [
+          "Suggest it to her. At eight in the morning.",
+          "Say: at eight in the morning.",
+          "How do you say: at eight in the morning?",
+          "When does the train leave? At eight in the morning."
          ]
         },
         {
          "id": "f2f",
          "fr": "C'est quel jour ?",
          "en": "What day is it?",
+         "intro": "On holiday, you lose track. What day is it?",
+         "note": [
+          "It's which day? You had the same shape with",
+          {
+           "fr": "c'est combien ?"
+          },
+          "The question word goes last."
+         ],
+         "rule": "ask-voice",
          "ask": "Ask what day it is.",
+         "prompts": [
+          "You've been here a week. Or is it two? Ask what day it is.",
+          null,
+          "How do you ask: what day is it?",
+          "Someone's told you about a market, but not when it is. Ask what day it is."
+         ],
          "orders": [
           "quel jour c'est"
          ]
@@ -666,9 +782,25 @@
          "id": "f2g",
          "fr": "lundi, mardi, mercredi, jeudi, vendredi",
          "en": "Monday, Tuesday, Wednesday, Thursday, Friday.",
-         "note": [
-          "Days of the week don't take a capital letter in French."
+         "build": [
+          "jeudi, vendredi",
+          "mercredi, jeudi, vendredi"
          ],
+         "intro": "So let's learn them properly. The working week. Monday, Tuesday, Wednesday, Thursday, Friday.",
+         "note": [
+          "They all end in",
+          {
+           "fr": "di"
+          },
+          "which is an old word for day. And they don't get a capital letter."
+         ],
+         "prompts": [
+          "Go through the working week, Monday to Friday.",
+          "Monday to Friday, please.",
+          "How do you say: Monday, Tuesday, Wednesday, Thursday, Friday?",
+          "Your boss wants to know when you're in the office. All five days. Say them."
+         ],
+         "orders": [],
          "decoys": [
           [
            "samedi",
@@ -680,6 +812,26 @@
          "id": "f2h",
          "fr": "samedi et dimanche",
          "en": "Saturday and Sunday.",
+         "build": [
+          "et dimanche"
+         ],
+         "intro": "And now the good ones. Saturday and Sunday.",
+         "note": [
+          {
+           "fr": "Dimanche"
+          },
+          "is the only one with its",
+          {
+           "fr": "di"
+          },
+          "at the front. It's a day of rest. It can do what it likes."
+         ],
+         "prompts": [
+          "What about the weekend? Saturday and Sunday.",
+          "Say Saturday and Sunday.",
+          "How do you say: Saturday and Sunday?",
+          "When's the bakery busiest? Saturday and Sunday."
+         ],
          "orders": [
           "dimanche et samedi"
          ]
@@ -691,6 +843,23 @@
          "build": [
           "c'est lundi"
          ],
+         "intro": "Now put it to work. Today is Monday.",
+         "note": [
+          {
+           "fr": "Aujourd'hui"
+          },
+          "looks dreadful, but it's only three beats.",
+          {
+           "fr": "Aujourd'hui"
+          },
+          "Today, it's Monday."
+         ],
+         "prompts": [
+          "Tell her what day it is. Today is Monday.",
+          "Say: today is Monday.",
+          "How do you say: today is Monday?",
+          "Your friend's still in his pyjamas, at nine o'clock. Break it to him. Today is Monday."
+         ],
          "orders": [
           "c'est lundi aujourd'hui",
           "c'est aujourd'hui lundi"
@@ -699,15 +868,126 @@
         {
          "id": "f2j",
          "fr": "À demain !",
-         "en": "See you tomorrow!"
+         "en": "See you tomorrow!",
+         "intro": "She's off again, up the hill. You wave. See you tomorrow!",
+         "note": [
+          {
+           "fr": "Demain"
+          },
+          "is tomorrow. And",
+          {
+           "fr": "à"
+          },
+          "in front of a day means see you then.",
+          {
+           "fr": "À lundi"
+          },
+          "see you on Monday."
+         ],
+         "prompts": [
+          "Wave goodbye. You'll see her in the morning.",
+          "Say: see you tomorrow!",
+          "How do you say: see you tomorrow?",
+          "You're leaving the office on a Tuesday evening. What do you say to everybody?"
+         ]
         }
        ],
+       "rules": [
+        {
+         "id": "clock",
+         "before": "f2f",
+         "say": [
+          "The time in French is just counting.",
+          {
+           "fr": "Il est"
+          },
+          "it is, then the number, then",
+          {
+           "fr": "heures"
+          },
+          "hours. You can say seven in English, but not in French. It has to be seven hours.",
+          {
+           "fr": "Il est sept heures"
+          },
+          "And if you want at seven, you swap",
+          {
+           "fr": "il est"
+          },
+          "for",
+          {
+           "fr": "à"
+          }
+         ],
+         "tries": [
+          {
+           "en": "So count. Say: it's four o'clock.",
+           "fr": "Il est quatre heures."
+          },
+          {
+           "en": "Now with a half. Say: it's half past nine.",
+           "fr": "Il est neuf heures et demie."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Is it",
+           {
+            "fr": "il est"
+           },
+           "or",
+           {
+            "fr": "à"
+           },
+           "Your friend asks when the film starts. Say: at eight o'clock."
+          ],
+          "fr": "À huit heures."
+         }
+        },
+        {
+         "id": "every-day",
+         "before": "f2j",
+         "say": [
+          "Did you notice what Christine said?",
+          {
+           "fr": "Le mardi et le jeudi"
+          },
+          "When you put",
+          {
+           "fr": "le"
+          },
+          "in front of a day, it means every week. On Tuesdays and Thursdays. But if you only mean the next one, leave it out.",
+          {
+           "fr": "Mardi"
+          },
+          "on Tuesday. And there's no word for on, in either of them."
+         ],
+         "tries": [
+          {
+           "en": "So, the club runs every Saturday. Say: on Saturdays.",
+           "fr": "le samedi"
+          },
+          {
+           "en": "And now just this week. You're meeting a friend. Say: on Friday, at eight o'clock.",
+           "fr": "Vendredi, à huit heures."
+          }
+         ],
+         "check": {
+          "en": "Rule check. The market's there every Sunday. How do you say: on Sundays?",
+          "fr": "le dimanche"
+         }
+        }
+       ],
+       "bridges": {
+        "f2d": [
+         "Right. That's your watch sorted out. Now, this run."
+        ]
+       },
        "combos": [
         {
          "after": 2,
-         "cue": "Quelle heure est-il ?",
-         "setup": "Someone asks you the time.",
-         "prompt": "Say it's seven o'clock.",
+         "setup": "A woman stops you in the park. She's holding a watch to her ear.",
+         "cue": "Excusez-moi, quelle heure est-il ?",
+         "prompt": "Tell her it's seven o'clock.",
          "fr": "Il est sept heures.",
          "also": [
           "Sept heures."
@@ -715,22 +995,26 @@
         },
         {
          "after": 3,
-         "prompt": "Ask what time it is, then say it's half past six.",
+         "prompt": "You're waiting for a friend at the lake. Ask someone what time it is. Then, when your friend turns up and asks, say it's half past six.",
          "fr": "Quelle heure est-il ? Il est six heures et demie."
         },
         {
          "after": 6,
+         "setup": "Christine's back, and she's very excited.",
+         "cue": "On fait une grande course, avec le club !",
          "prompt": "Ask what day it is, and at what time.",
          "fr": "C'est quel jour ? Et à quelle heure ?",
+         "cheer": "Good. You're learning. Questions first.",
          "also": [
-          "C'est quel jour ? À quelle heure ?"
+          "C'est quel jour ? À quelle heure ?",
+          "C'est quel jour, et à quelle heure ?"
          ]
         },
         {
          "after": 9,
-         "cue": "C'est quel jour aujourd'hui ?",
-         "setup": "She asks what day it is today.",
-         "prompt": "Say today is Monday.",
+         "setup": "A woman in the hotel lift is frowning at her diary.",
+         "cue": "Pardon, c'est quel jour aujourd'hui ?",
+         "prompt": "Tell her today is Monday.",
          "fr": "Aujourd'hui, c'est lundi.",
          "also": [
           "C'est lundi."
@@ -738,12 +1022,35 @@
         },
         {
          "after": 10,
-         "prompt": "Say see you tomorrow, at eight in the morning.",
+         "prompt": "Christine's going home. Say see you tomorrow, and remind her: at eight in the morning. It's worth a try.",
          "fr": "À demain, à huit heures du matin !",
+         "cheer": "She didn't fall for it. Half past six.",
          "also": [
           "À demain, à huit heures !"
          ]
         }
+       ],
+       "roleplay": [
+        "Right, back to the lake. Christine's just caught up with you, and you know what's coming. You're Luke. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Nicely done. You know the days, and you can tell the time, which is lucky, because you'll be up before the birds. Two rules to keep. One:",
+        {
+         "fr": "il est"
+        },
+        "a number, and",
+        {
+         "fr": "heures"
+        },
+        "And two:",
+        {
+         "fr": "le mardi"
+        },
+        "is every Tuesday.",
+        {
+         "fr": "Mardi"
+        },
+        "is only this one."
        ]
       },
       {
@@ -14074,6 +14381,110 @@
    ]
   },
   {
+   "id": "every-day",
+   "unit": "A1.1",
+   "title": "Le mardi: every Tuesday",
+   "text": "Le with a day means every week. The day on its own means just this one.",
+   "ex": [
+    [
+     "le mardi",
+     "on Tuesdays, every week"
+    ],
+    [
+     "mardi",
+     "on Tuesday, this week"
+    ],
+    [
+     "le matin",
+     "in the morning, mornings"
+    ]
+   ],
+   "watch": "No word for on: mardi is on Tuesday.",
+   "quick": [
+    {
+     "q": "On court ___.",
+     "en": "We run on Tuesdays.",
+     "opts": [
+      "le mardi",
+      "mardi",
+      "sur mardi"
+     ],
+     "why": "Every week, so le mardi."
+    },
+    {
+     "q": "À ___ !",
+     "en": "See you on Tuesday!",
+     "opts": [
+      "mardi",
+      "le mardi"
+     ],
+     "why": "Just the one, so no le."
+    },
+    {
+     "q": "lundi",
+     "en": "How is it written?",
+     "opts": [
+      "lundi",
+      "Lundi"
+     ],
+     "why": "Days don't take a capital letter in French."
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "unit": "A1.1",
+   "title": "The time: il est... heures",
+   "text": "Il est sept heures. Count the hours, and never leave heures out.",
+   "ex": [
+    [
+     "il est sept heures",
+     "it's seven o'clock"
+    ],
+    [
+     "il est sept heures et demie",
+     "it's half past seven"
+    ],
+    [
+     "à sept heures",
+     "at seven"
+    ]
+   ],
+   "watch": "One o'clock is une heure, without the s. Noon is midi, midnight is minuit.",
+   "quick": [
+    {
+     "q": "Il est sept ___.",
+     "en": "It's seven o'clock.",
+     "opts": [
+      "heures",
+      "heure",
+      "horloge"
+     ],
+     "why": "More than one hour, so heures."
+    },
+    {
+     "q": "___ huit heures",
+     "en": "at eight",
+     "opts": [
+      "à",
+      "il est",
+      "en"
+     ],
+     "why": "À is at. Il est is it is."
+    },
+    {
+     "q": "Il est six heures et ___.",
+     "en": "It's half past six.",
+     "opts": [
+      "demie",
+      "demi",
+      "demain"
+     ],
+     "why": "Half is demie, because heure is feminine."
+    }
+   ]
+  },
+  {
    "id": "my-your",
    "unit": "A1.2",
    "title": "Mon and ton are my and your",
@@ -16171,7 +16582,13 @@
    "sommet": "summit",
    "genou": "knee",
    "ventre": "stomach",
-   "bénévole": "volunteer"
+   "bénévole": "volunteer",
+   "samedi": "Saturday",
+   "dimanche": "Sunday",
+   "mardi": "Tuesday",
+   "jeudi": "Thursday",
+   "club": "club",
+   "lundi": "Monday"
   },
   "f": {
    "baguette": "baguette",
