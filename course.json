@@ -24329,8 +24329,11 @@
        "id": "l6",
        "fr": "Mon travail",
        "en": "Talking about work",
-       "place": "a dinner",
-       "scene": "At a dinner party, the woman next to you asks about your job.",
+       "place": "a dinner in Lyon",
+       "scene": "You're at a dinner in Lyon, there are twelve people at the table, and the woman next to you has just asked what you do.",
+       "story": [
+        "There's always a risk, with your job. You say the word concrete, and people start looking for the salt. So you've learned to keep it short. But the woman next to you, Hélène, puts down her fork, and asks another question. And then another. Listen to how interested she is. And then find out why."
+       ],
        "dialogue": [
         [
          "them",
@@ -24339,13 +24342,13 @@
         ],
         [
          "you",
-         "Je travaille pour une entreprise de construction. On construit des routes et des ponts.",
-         "I work for a construction company. We build roads and bridges."
+         "On construit des routes et des ponts.",
+         "We build roads and bridges."
         ],
         [
          "them",
          "Ah, c'est intéressant ! Et en ce moment ?",
-         "Oh, that's interesting! And at the moment?"
+         "Ah, that's interesting! And at the moment?"
         ],
         [
          "you",
@@ -24354,13 +24357,13 @@
         ],
         [
          "them",
-         "L'empreinte carbone ? Mais pourquoi ?",
-         "The carbon footprint? But why?"
+         "L'empreinte carbone ? D'une autoroute ?",
+         "The carbon footprint? Of a motorway?"
         ],
         [
          "you",
-         "Le béton produit beaucoup de CO₂. Il faut réduire les émissions.",
-         "Concrete produces a lot of CO₂. We need to reduce emissions."
+         "Oui. Le béton produit beaucoup de CO₂. Il faut réduire les émissions.",
+         "Yes. Concrete produces a lot of CO₂. We need to reduce emissions."
         ],
         [
          "them",
@@ -24371,7 +24374,25 @@
          "you",
          "Je fais ça depuis six ans. Ça me plaît beaucoup.",
          "I've been doing this for six years. I really like it."
+        ],
+        [
+         "them",
+         "C'est passionnant.",
+         "It's fascinating."
+        ],
+        [
+         "you",
+         "Merci ! Et vous, qu'est-ce que vous faites ?",
+         "Thank you! And what do you do?"
+        ],
+        [
+         "them",
+         "Je vends du ciment.",
+         "I sell cement."
         ]
+       ],
+       "opening": [
+        "She sells cement. No wonder she'd put her fork down. By the end of this lesson, you'll be able to explain your job to anybody, how long you've done it, and why it matters, even to the competition. The cheese is coming round. She's still looking at you."
        ],
        "items": [
         {
@@ -24382,11 +24403,24 @@
           "de construction",
           "une entreprise de construction"
          ],
+         "intro": "Start with who pays you. I work for a construction company.",
          "note": [
-          "In France, the construction sector is known as",
+          "You had",
           {
-           "fr": "le BTP"
-          }
+           "fr": "je travaille dans la construction"
+          },
+          "at the campsite. This is the grown-up version.",
+          {
+           "fr": "Une entreprise"
+          },
+          "is a company. It's an enterprise."
+         ],
+         "rule": "er-verbs",
+         "prompts": [
+          "What do you do? You work for a construction company.",
+          "Tell her you work for a construction company.",
+          "How do you say: I work for a construction company?",
+          "You're filling in a form at the bank, and the man's got his fingers on the keys. You work for a construction company."
          ]
         },
         {
@@ -24396,6 +24430,14 @@
          "build": [
           "et des ponts",
           "des routes et des ponts"
+         ],
+         "intro": "And what does the company do? We build roads and bridges.",
+         "rule": "on-we",
+         "prompts": [
+          "Tell her what sort of things. We build roads and bridges.",
+          "Tell her: we build roads and bridges.",
+          "How do you say: we build roads and bridges?",
+          "A child in the back of the car wants to know what your company makes. We build roads and bridges."
          ],
          "orders": [
           "on construit des ponts et des routes"
@@ -24409,12 +24451,13 @@
           "sur une autoroute",
           "je travaille sur une autoroute"
          ],
-         "note": [
-          "French has no separate “-ing” form.",
-          {
-           "fr": "Je travaille"
-          },
-          "means both I work and I'm working."
+         "intro": "Then there's the job you've got on now. At the moment, I'm working on a motorway.",
+         "rule": "one-present",
+         "prompts": [
+          "And at the moment? You're working on a motorway.",
+          "Tell her: at the moment, I'm working on a motorway.",
+          "How do you say: at the moment, I'm working on a motorway?",
+          "Why are you never in the office? At the moment, you're working on a motorway."
          ],
          "orders": [
           "je travaille en ce moment sur une autoroute",
@@ -24429,11 +24472,13 @@
           "l'empreinte carbone",
           "de l'empreinte carbone"
          ],
-         "note": [
-          {
-           "fr": "Je m'occupe de"
-          },
-          "means I take care of, or I'm in charge of."
+         "intro": "Here's the part that usually loses people. I look after the carbon footprint.",
+         "rule": "me-verbs",
+         "prompts": [
+          "And your part in it? You look after the carbon footprint.",
+          "Tell her you look after the carbon footprint.",
+          "How do you say: I look after the carbon footprint?",
+          "There are nine engineers in the room, and everyone's saying what they do. You look after the carbon footprint."
          ]
         },
         {
@@ -24443,6 +24488,29 @@
          "build": [
           "beaucoup de CO₂",
           "produit beaucoup de CO₂"
+         ],
+         "intro": "She wants to know why it matters. Concrete produces a lot of CO₂.",
+         "note": [
+          "After",
+          {
+           "fr": "beaucoup"
+          },
+          "it's always",
+          {
+           "fr": "de"
+          },
+          "just like the kilo of tomatoes. And you'll hear",
+          {
+           "fr": "CO₂"
+          },
+          "said letter by letter."
+         ],
+         "rule": "quantities",
+         "prompts": [
+          "Why does it matter? Concrete produces a lot of CO₂.",
+          "Tell her that concrete produces a lot of CO₂.",
+          "How do you say: concrete produces a lot of CO₂?",
+          "Someone's asking what's wrong with a nice big car park. Concrete produces a lot of CO₂."
          ]
         },
         {
@@ -24453,41 +24521,96 @@
           "les émissions",
           "réduire les émissions"
          ],
+         "intro": "And so, the thing you've been saying for years. We need to reduce emissions.",
          "note": [
           {
            "fr": "Il faut"
           },
-          "plus a verb means we have to, or we need to."
+          "doesn't say who. It just has to be done.",
+          {
+           "fr": "Réduire"
+          },
+          "to reduce, and",
+          {
+           "fr": "émissions"
+          },
+          "you got for nothing."
+         ],
+         "rule": "must-do",
+         "prompts": [
+          "So what do we have to do? We need to reduce emissions.",
+          "Tell her: we need to reduce emissions.",
+          "How do you say: we need to reduce emissions?",
+          "You've got ten seconds with the minister, in a lift. We need to reduce emissions."
          ]
         },
         {
          "id": "l6g",
          "fr": "C'est un travail intéressant.",
-         "en": "It's interesting work."
+         "en": "It's interesting work.",
+         "build": [
+          "travail intéressant",
+          "un travail intéressant"
+         ],
+         "intro": "She asks if it isn't all spreadsheets. Well, some of it is. It's interesting work.",
+         "rule": "colour-after",
+         "prompts": [
+          "Isn't it all numbers? No. It's interesting work.",
+          "Tell her it's interesting work.",
+          "How do you say: it's interesting work?",
+          "A student's wondering if she should be an engineer. Tell her it's interesting work."
+         ]
         },
         {
          "id": "l6h",
          "fr": "Ça me plaît beaucoup.",
          "en": "I really like it.",
+         "build": [
+          "me plaît beaucoup"
+         ],
+         "intro": "And say it as if you mean it, because you do. I really like it.",
          "note": [
-          "Literally: it pleases me a lot."
+          "It pleases me a lot. It's the same",
+          {
+           "fr": "plaît"
+          },
+          "as in",
+          {
+           "fr": "s'il vous plaît"
+          },
+          "You can say it about a job, a town, or a pair of shoes."
+         ],
+         "rule": "pronoun-first",
+         "prompts": [
+          "Do you enjoy it? You really like it.",
+          "Tell her you really like it.",
+          "How do you say: I really like it?",
+          "You've moved to a new house, and your aunt wants to know what you think of it. You really like it."
          ]
         },
         {
          "id": "l6i",
          "fr": "Depuis combien de temps vous faites ça ?",
          "en": "How long have you been doing that?",
-         "ask": "Ask her how long she's been doing that.",
          "build": [
           "vous faites ça ?",
           "combien de temps vous faites ça ?"
          ],
+         "intro": "And the question she asked, which is a good one for any dinner. How long have you been doing that?",
          "note": [
-          "French uses",
+          "Since how much time you do that? Listen to the verb. It's the present,",
           {
-           "fr": "depuis"
+           "fr": "vous faites"
           },
-          "with the present tense, where English says “have been doing”."
+          "because you're still at it."
+         ],
+         "rule": "since",
+         "ask": "Ask her how long she's been doing that.",
+         "prompts": [
+          "Send it back to her. How long has she been doing that?",
+          null,
+          "How do you ask, politely: how long have you been doing that?",
+          "There's a man in the park, playing chess against himself. Ask how long he's been doing that."
          ],
          "orders": [
           "vous faites ça depuis combien de temps",
@@ -24501,42 +24624,181 @@
          "build": [
           "depuis six ans"
          ],
+         "intro": "And here's yours. I've been doing this for six years.",
+         "note": [
+          "I do this since six years. In English, it sounds like a mistake. In French, it's the only way to say it."
+         ],
+         "rule": "since",
+         "prompts": [
+          "How long? You've been doing this for six years.",
+          "Tell her you've been doing this for six years.",
+          "How do you say: I've been doing this for six years?",
+          "You're turning a pancake in the air, and somebody's impressed. You've been doing this for six years."
+         ],
          "orders": [
           "depuis six ans je fais ça"
          ]
         }
        ],
+       "rules": [
+        {
+         "id": "must-do",
+         "before": "l6h",
+         "say": [
+          {
+           "fr": "Il faut"
+          },
+          "is a very useful thing to have in a serious conversation. It means it's necessary, and it doesn't point at anyone. After it comes the whole verb:",
+          {
+           "fr": "il faut réduire"
+          },
+          {
+           "fr": "il faut attendre"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "To change is",
+            {
+             "fr": "changer"
+            },
+            "Bang the table, gently. Say: we need to change."
+           ],
+           "fr": "Il faut changer."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To choose is",
+           {
+            "fr": "choisir"
+           },
+           "Say: we have to choose."
+          ],
+          "fr": "Il faut choisir."
+         }
+        },
+        {
+         "id": "since",
+         "before": "l6j",
+         "say": [
+          "Now,",
+          {
+           "fr": "depuis"
+          },
+          "It means since, and it also means for, when you're still doing the thing. And that's why the verb's in the present. In English, I've been working. In French, I work, since six years.",
+          {
+           "fr": "Je travaille ici depuis six ans"
+          },
+          "You're still there. So there's no need for the past at all."
+         ],
+         "tries": [
+          {
+           "en": [
+            "I live here is",
+            {
+             "fr": "j'habite ici"
+            },
+            "Say: I've lived here for ten years."
+           ],
+           "fr": "J'habite ici depuis dix ans."
+          },
+          {
+           "en": [
+            "It works with a day as well. I'm waiting is",
+            {
+             "fr": "j'attends"
+            },
+            "Say: I've been waiting since Monday."
+           ],
+           "fr": "J'attends depuis lundi."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. I run is",
+           {
+            "fr": "je cours"
+           },
+           "You still do. Say: I've been running for five years."
+          ],
+          "fr": "Je cours depuis cinq ans."
+         }
+        }
+       ],
+       "bridges": {
+        "l6e": [
+         "She's leaned forward. That doesn't usually happen."
+        ]
+       },
        "combos": [
         {
          "after": 2,
-         "cue": "Vous travaillez dans quel domaine ?",
-         "setup": "She asks what field you work in.",
-         "prompt": "Say you work for a construction company. We build roads and bridges.",
-         "fr": "Je travaille pour une entreprise de construction. On construit des routes et des ponts."
+         "setup": "Your neighbour's looking at the high-vis jacket on your peg.",
+         "cue": "Mais vous faites quoi, exactement ?",
+         "prompt": "You work for a construction company. We build roads and bridges.",
+         "fr": "Je travaille pour une entreprise de construction. On construit des routes et des ponts.",
+         "also": [
+          "Je travaille pour une entreprise de construction, on construit des routes et des ponts."
+         ]
         },
         {
          "after": 4,
-         "prompt": "Say at the moment you're working on a motorway, and you look after the carbon footprint.",
-         "fr": "En ce moment, je travaille sur une autoroute, et je m'occupe de l'empreinte carbone."
+         "setup": "A woman at the conference is reading your badge, upside down.",
+         "cue": "Et vous, vous êtes sur quel projet ?",
+         "prompt": "At the moment, you're working on a motorway. You look after the carbon footprint.",
+         "fr": "En ce moment, je travaille sur une autoroute. Je m'occupe de l'empreinte carbone.",
+         "also": [
+          "Je travaille sur une autoroute. Je m'occupe de l'empreinte carbone."
+         ]
         },
         {
          "after": 6,
-         "cue": "Pourquoi le carbone ?",
-         "setup": "She asks why carbon matters.",
-         "prompt": "Say concrete produces a lot of CO₂. We need to reduce emissions.",
-         "fr": "Le béton produit beaucoup de CO₂. Il faut réduire les émissions."
+         "setup": "A woman with a very thick steak would like to know what all the fuss is about.",
+         "cue": "Mais enfin, c'est grave, un peu de béton ?",
+         "prompt": "Concrete produces a lot of CO₂. We need to reduce emissions.",
+         "fr": "Le béton produit beaucoup de CO₂. Il faut réduire les émissions.",
+         "also": [
+          "Oui, le béton produit beaucoup de CO₂. Il faut réduire les émissions."
+         ]
         },
         {
-         "after": 8,
-         "prompt": "Say it's interesting work, and you really like it.",
-         "fr": "C'est un travail intéressant, et ça me plaît beaucoup."
+         "after": 9,
+         "setup": "The potter hands you a bowl, and it's perfect.",
+         "cue": "Et voilà. Ce n'est pas difficile !",
+         "prompt": "Ask her how long she's been doing that.",
+         "fr": "Depuis combien de temps vous faites ça ?",
+         "also": [
+          "Vous faites ça depuis combien de temps ?"
+         ]
         },
         {
          "after": 10,
-         "cue": "Depuis combien de temps vous faites ça ?",
-         "setup": "She asks how long you've been doing it.",
-         "prompt": "Say you've been doing this for six years, and you really like it.",
-         "fr": "Je fais ça depuis six ans. Ça me plaît beaucoup."
+         "setup": "Your new boss has your file open.",
+         "cue": "Alors, ça vous plaît, le carbone ?",
+         "prompt": "Yes, you really like it. You've been doing this for six years.",
+         "fr": "Oui, ça me plaît beaucoup. Je fais ça depuis six ans.",
+         "cheer": "Six years. And you still light up when somebody asks.",
+         "also": [
+          "Ça me plaît beaucoup. Je fais ça depuis six ans."
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, back to the table. There are eleven other people talking, and one who's listening. Tell her everything. She'll use it in a meeting. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Excellent. You've explained your whole job, and nobody reached for the salt. Two rules to keep. One:",
+        {
+         "fr": "il faut"
+        },
+        "and the whole verb, for anything that needs doing. And two: if you're still doing it, it's the present, and",
+        {
+         "fr": "depuis"
+        },
+        {
+         "fr": "Je fais ça depuis six ans"
         }
        ]
       },
@@ -28951,6 +29213,107 @@
      "why": "Politely: ça vous va ?"
     }
    ]
+  },
+  {
+   "id": "since",
+   "unit": "A2.5",
+   "title": "How long you've been doing it: depuis",
+   "text": "Je travaille ici depuis six ans. French uses the present, because you're still doing it.",
+   "ex": [
+    [
+     "je travaille ici depuis six ans",
+     "I've worked here for six years"
+    ],
+    [
+     "depuis combien de temps ?",
+     "how long? since when?"
+    ],
+    [
+     "depuis lundi",
+     "since Monday"
+    ]
+   ],
+   "watch": "If it's finished, use pendant: j'ai habité à Lyon pendant deux ans.",
+   "quick": [
+    {
+     "q": "I've been working here for six years.",
+     "opts": [
+      "Je travaille ici depuis six ans.",
+      "J'ai travaillé ici depuis six ans.",
+      "Je travaille ici pour six ans."
+     ],
+     "why": "You still do it, so use the present, with depuis."
+    },
+    {
+     "q": "J'attends ___ midi.",
+     "en": "I've been waiting since noon.",
+     "opts": [
+      "depuis",
+      "pendant",
+      "pour"
+     ],
+     "why": "Still waiting, so depuis."
+    },
+    {
+     "q": "I've been running for ten years.",
+     "opts": [
+      "Je cours depuis dix ans.",
+      "J'ai couru depuis dix ans."
+     ],
+     "why": "You still run: present, plus depuis."
+    }
+   ]
+  },
+  {
+   "id": "must-do",
+   "unit": "A2.5",
+   "title": "It has to be done: il faut",
+   "text": "Il faut, then the whole verb. It never changes, whoever has to do it.",
+   "ex": [
+    [
+     "il faut réduire les émissions",
+     "we need to reduce emissions"
+    ],
+    [
+     "il faut attendre",
+     "you have to wait"
+    ],
+    [
+     "il faut du temps",
+     "it takes time"
+    ]
+   ],
+   "watch": "Il faut can also take a thing: il faut du temps, it takes time.",
+   "quick": [
+    {
+     "q": "Il faut ___ les émissions.",
+     "en": "We need to reduce emissions.",
+     "opts": [
+      "réduire",
+      "réduit",
+      "réduisez"
+     ],
+     "why": "After il faut, the whole verb."
+    },
+    {
+     "q": "Il ___ du temps.",
+     "en": "It takes time.",
+     "opts": [
+      "faut",
+      "fait",
+      "prend"
+     ],
+     "why": "Il faut can take a thing as well."
+    },
+    {
+     "q": "You mustn't wait.",
+     "opts": [
+      "Il ne faut pas attendre.",
+      "Il faut ne pas attendre."
+     ],
+     "why": "Ne and pas go round faut."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -29090,7 +29453,7 @@
    "journal": "newspaper",
    "film": "film",
    "orchestre": "band",
-   "projet": "plan",
+   "projet": "project",
    "ménage": "housework",
    "repos": "rest",
    "courage": "courage",
@@ -29184,7 +29547,9 @@
    "plateau": "board",
    "agenda": "diary",
    "rendez-vous": "appointment",
-   "lieu": "place"
+   "lieu": "place",
+   "ciment": "cement",
+   "métier": "trade"
   },
   "f": {
    "baguette": "baguette",
@@ -29366,7 +29731,10 @@
    "éclaircie": "sunny spell",
    "averse": "shower",
    "sortie": "exit",
-   "réponse": "answer"
+   "réponse": "answer",
+   "usine": "factory",
+   "solution": "solution",
+   "question": "question"
   }
  }
 }
