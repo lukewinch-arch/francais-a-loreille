@@ -73,7 +73,10 @@
        "fr": "Les nombres et les prix",
        "en": "Numbers and prices",
        "place": "Lille",
-       "scene": "You're in a bakery in Lille on a Saturday morning.",
+       "scene": "You're in a bakery in Lille on a Saturday morning, and there's a long queue behind you.",
+       "story": [
+        "It's your first morning in France, and your job is breakfast. Two croissants, and one baguette. You've practised it all the way down the street. The smell's wonderful, the woman behind the counter's in a hurry, and your numbers are about to let you down. Don't worry if you only catch a word here and there. Just listen for how many croissants you end up with."
+       ],
        "dialogue": [
         [
          "them",
@@ -82,18 +85,38 @@
         ],
         [
          "you",
-         "Bonjour madame. Deux croissants, s'il vous plaît.",
-         "Hello. Two croissants, please."
+         "Bonjour madame. Douze croissants, s'il vous plaît.",
+         "Hello. Twelve croissants, please."
         ],
         [
          "them",
-         "Et avec ceci ?",
-         "Anything else?"
+         "Douze ?",
+         "Twelve?"
         ],
         [
          "you",
-         "Une baguette. C'est combien ?",
-         "A baguette. How much is it?"
+         "Euh... oui ?",
+         "Er... yes?"
+        ],
+        [
+         "them",
+         "Dix, onze, douze. Voilà. Et avec ceci ?",
+         "Ten, eleven, twelve. Here we are. Anything else?"
+        ],
+        [
+         "you",
+         "Oh, pardon ! Deux ! Deux croissants, s'il vous plaît.",
+         "Oh, sorry! Two! Two croissants, please."
+        ],
+        [
+         "them",
+         "Ah, deux !",
+         "Ah, two!"
+        ],
+        [
+         "you",
+         "Et une baguette. C'est combien ?",
+         "And a baguette. How much is it?"
         ],
         [
          "them",
@@ -107,29 +130,35 @@
         ],
         [
          "them",
-         "Oui, bien sûr.",
-         "Yes, of course."
-        ],
-        [
-         "you",
-         "Merci, bonne journée !",
-         "Thanks, have a good day!"
+         "Oui, bien sûr. Merci, bonne journée !",
+         "Yes, of course. Thanks, have a good day!"
         ]
+       ],
+       "opening": [
+        "Twelve croissants. You were one nod away from carrying them home. By the end of this lesson, you'll be able to ask for exactly what you want, count to ten, and understand what it costs. So take a deep breath. It's your turn at the counter."
        ],
        "items": [
         {
          "id": "f1a",
          "fr": "Bonjour madame.",
          "en": "Hello.",
+         "intro": "Whatever you want in France, it starts with this. If you leave it out, nothing else will go well. Hello.",
          "note": [
           "To a woman, add",
           {
            "fr": "madame"
           },
-          "to a man,",
+          "and to a man,",
           {
            "fr": "monsieur"
-          }
+          },
+          "In a shop, a bus, or a lift, say it to everyone."
+         ],
+         "prompts": [
+          "It's your turn. Say hello to her.",
+          "You walk into a shop, and the woman looks up. What do you say?",
+          "How do you say hello, to a woman?",
+          "There's a lady in the lift already. Say hello."
          ],
          "orders": [
           "madame bonjour"
@@ -146,17 +175,50 @@
          "id": "f1b",
          "fr": "Deux croissants, s'il vous plaît.",
          "en": "Two croissants, please.",
-         "ask": "Ask for two croissants.",
          "build": [
           "s'il vous plaît",
           "croissants, s'il vous plaît"
+         ],
+         "intro": "Now, the most important order you'll ever place. And watch that number. Two croissants, please.",
+         "note": [
+          {
+           "fr": "S'il vous plaît"
+          },
+          "is please. Word for word, it's: if it pleases you.",
+          {
+           "fr": "Deux"
+          },
+          "is short and sharp.",
+          {
+           "fr": "Douze"
+          },
+          "has a buzz at the end, and that's twelve."
+         ],
+         "rule": "silent-end",
+         "ask": "Ask for two croissants.",
+         "prompts": [
+          "What was it you wanted? Two croissants, please.",
+          null,
+          "How do you say: two croissants, please?",
+          "It's Sunday morning, and there are two of you. Ask for two croissants."
          ]
         },
         {
          "id": "f1c",
          "fr": "C'est combien ?",
          "en": "How much is it?",
+         "intro": "Before you hand over any money, ask this. How much is it?",
+         "note": [
+          "It's how much? Just let your voice go up at the end."
+         ],
+         "rule": "ask-voice",
          "ask": "Ask how much it is.",
+         "prompts": [
+          "They're in the bag. Ask how much it is.",
+          null,
+          "How do you ask: how much is it?",
+          "You've found an old map on a market stall, with no price on it. Ask how much it is."
+         ],
          "orders": [
           "combien c'est"
          ]
@@ -165,17 +227,38 @@
          "id": "f1d",
          "fr": "Ça fait trois euros.",
          "en": "That's three euros.",
+         "intro": "And here's the answer you'll be listening for. That's three euros.",
          "note": [
           "Shops give the total with",
           {
            "fr": "ça fait"
-          }
+          },
+          "that makes. So listen for those two little words, and get ready for a number."
+         ],
+         "rule": "silent-end",
+         "prompts": [
+          "Be the baker for a moment. Tell the customer: that's three euros.",
+          "Say: that's three euros.",
+          "How do you say: that's three euros?",
+          "You're helping at a cake sale, and someone's got a big slice. Tell her that's three euros."
          ]
         },
         {
          "id": "f1e",
          "fr": "un, deux, trois, quatre, cinq",
          "en": "One, two, three, four, five.",
+         "build": [
+          "quatre, cinq",
+          "trois, quatre, cinq"
+         ],
+         "intro": "So let's get those numbers sorted out, before you buy any more. One, two, three, four, five.",
+         "prompts": [
+          "Count from one to five.",
+          "One to five, please.",
+          "How do you say: one, two, three, four, five?",
+          "You're laying the table for five. Count the forks."
+         ],
+         "orders": [],
          "decoys": [
           [
            "cent",
@@ -187,6 +270,28 @@
          "id": "f1f",
          "fr": "six, sept, huit, neuf, dix",
          "en": "Six, seven, eight, nine, ten.",
+         "build": [
+          "neuf, dix",
+          "huit, neuf, dix"
+         ],
+         "intro": "And the second half. Six, seven, eight, nine, ten.",
+         "note": [
+          {
+           "fr": "Six"
+          },
+          "and",
+          {
+           "fr": "dix"
+          },
+          "rhyme, and they both end with an S sound. They're the rebels."
+         ],
+         "prompts": [
+          "Carry on, from six to ten.",
+          "Six to ten, please.",
+          "How do you say: six, seven, eight, nine, ten?",
+          "You've counted five suitcases. There are five more. Carry on."
+         ],
+         "orders": [],
          "decoys": [
           [
            "seize",
@@ -201,8 +306,15 @@
          "build": [
           "euros cinquante"
          ],
+         "intro": "Prices are never round numbers, though. Three euros fifty.",
          "note": [
-          "In a price, the word euros goes between the two numbers."
+          "The word euros goes in the middle, between the two numbers. Three euros fifty. Nobody bothers to say cents."
+         ],
+         "prompts": [
+          "What was the total? Three euros fifty.",
+          "Say the price: three euros fifty.",
+          "How do you say: three euros fifty?",
+          "Your friend asks how much the coffee was. Three euros fifty."
          ]
         },
         {
@@ -212,20 +324,48 @@
          "build": [
           "un café"
          ],
+         "intro": "There's a little machine in the corner, and it smells good. I'd like a coffee.",
          "note": [
           {
            "fr": "Je voudrais"
           },
-          "is the polite way to ask for something."
+          "is I'd like. It's the polite way to ask for anything, and you'll use it every day."
+         ],
+         "rule": "two-kinds",
+         "ask": "Tell her you'd like a coffee.",
+         "prompts": [
+          "It's early, and you've earned it. You'd like a coffee.",
+          null,
+          "How do you say: I'd like a coffee?",
+          "The waiter's standing at your table, with his pencil ready. You'd like a coffee."
          ]
         },
         {
          "id": "f1i",
          "fr": "Vous acceptez la carte ?",
          "en": "Do you take card?",
-         "ask": "Ask if she takes card.",
          "build": [
-          "la carte ?"
+          "la carte ?",
+          "acceptez la carte ?"
+         ],
+         "intro": "You've got no coins. Better check. Do you take card?",
+         "note": [
+          {
+           "fr": "Vous acceptez"
+          },
+          "looks like you accept, and that's just what it is.",
+          {
+           "fr": "La carte"
+          },
+          "is the card."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if she takes card.",
+         "prompts": [
+          "You've only got your phone and a bank card. Ask if she takes card.",
+          null,
+          "How do you ask, politely: do you take card?",
+          "You're at a small market stall, and your pockets are empty. Ask if they take card."
          ]
         },
         {
@@ -235,18 +375,141 @@
          "build": [
           "bonne journée !"
          ],
+         "intro": "And you finish the way you started, by being nice. Thanks, have a good day!",
+         "note": [
+          {
+           "fr": "Bonne journée"
+          },
+          "is good day. Say it as you leave, not when you arrive. In the evening, it's",
+          {
+           "fr": "bonne soirée"
+          }
+         ],
+         "prompts": [
+          "You've got the bag, and there's a queue. Thank her, and wish her a good day.",
+          "Say: thanks, have a good day!",
+          "How do you say: thanks, have a good day?",
+          "You're getting off the bus. Thank the driver, and wish him a good day."
+         ],
          "orders": [
           "bonne journée merci"
          ]
         }
        ],
+       "rules": [
+        {
+         "id": "silent-end",
+         "before": "f1e",
+         "say": [
+          "Here's a rule that'll make you sound better straight away. In French, the last letter of a word is usually just there for show.",
+          {
+           "fr": "Croissants"
+          },
+          "ends in a T and an S, and you don't hear either of them.",
+          {
+           "fr": "Trois"
+          },
+          "has an S, and it's silent. So if you're reading a menu, and a word ends in a consonant, leave it off."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Paris ends in S, but listen to how they say it:",
+            {
+             "fr": "Paris"
+            },
+            "So say this: Paris, please."
+           ],
+           "fr": "Paris, s'il vous plaît."
+          },
+          {
+           "en": [
+            "Chocolate is",
+            {
+             "fr": "chocolat"
+            },
+            "with a silent T. Two chocolates, please. Think about that S as well."
+           ],
+           "fr": "Deux chocolats, s'il vous plaît."
+          }
+         ],
+         "check": {
+          "en": "Rule check. Three coffees is spelled with an S at each end. Do you hear them? Say: three coffees, please.",
+          "fr": "Trois cafés, s'il vous plaît."
+         }
+        },
+        {
+         "id": "two-kinds",
+         "before": "f1i",
+         "say": [
+          "There are two words for a in French,",
+          {
+           "fr": "un"
+          },
+          "and",
+          {
+           "fr": "une"
+          },
+          "It's",
+          {
+           "fr": "un café"
+          },
+          "but it's",
+          {
+           "fr": "une baguette"
+          },
+          "You don't get to choose. Every single thing is one or the other. They call it masculine and feminine, but don't look for a reason. There's nothing manly about a croissant. Just learn the little word along with the thing."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Croissant takes",
+            {
+             "fr": "un"
+            },
+            "So say: I'd like a croissant."
+           ],
+           "fr": "Je voudrais un croissant."
+          },
+          {
+           "en": [
+            "Baguette takes",
+            {
+             "fr": "une"
+            },
+            "Say: I'd like a baguette."
+           ],
+           "fr": "Je voudrais une baguette."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Tart is",
+           {
+            "fr": "tarte"
+           },
+           "and it's the same kind as baguette. Say: I'd like a tart."
+          ],
+          "fr": "Je voudrais une tarte."
+         }
+        }
+       ],
+       "bridges": {
+        "f1g": [
+         "Good. You could count to ten in front of anybody now. Back to the till."
+        ],
+        "f1j": [
+         "You've paid. You've got breakfast. One last thing before you go."
+        ]
+       },
        "combos": [
         {
          "after": 3,
+         "setup": "The baker's got her tongs ready, and she looks at you.",
          "cue": "Bonjour monsieur, vous désirez ?",
-         "setup": "The baker asks what you'd like.",
          "prompt": "Say hello, and ask for two croissants.",
          "fr": "Bonjour madame. Deux croissants, s'il vous plaît.",
+         "cheer": "Two. Not twelve. Well done.",
          "also": [
           "Bonjour, deux croissants, s'il vous plaît.",
           "Bonjour, je voudrais deux croissants, s'il vous plaît.",
@@ -255,7 +518,7 @@
         },
         {
          "after": 4,
-         "prompt": "Ask for two croissants, and ask how much it is.",
+         "prompt": "You're at a different bakery, on a different morning. Ask for two croissants, and ask how much it is.",
          "fr": "Deux croissants, s'il vous plaît. C'est combien ?",
          "also": [
           "Je voudrais deux croissants, s'il vous plaît. C'est combien ?",
@@ -264,13 +527,13 @@
         },
         {
          "after": 6,
-         "prompt": "Count from one to ten.",
+         "prompt": "Someone's just told you your croissant count can't be trusted. Prove them wrong. Count from one to ten.",
          "fr": "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix"
         },
         {
          "after": 9,
+         "setup": "She's put everything in a bag, and she tells you the total.",
          "cue": "Ça fait trois euros cinquante.",
-         "setup": "She tells you the total.",
          "prompt": "Ask if she takes card.",
          "fr": "Vous acceptez la carte ?",
          "also": [
@@ -279,12 +542,27 @@
         },
         {
          "after": 10,
-         "prompt": "Say you'd like a coffee, and ask how much it is.",
+         "prompt": "You're standing at the counter of a small bar. Say you'd like a coffee, and ask how much it is.",
          "fr": "Je voudrais un café. C'est combien ?",
+         "cheer": "That's you sorted, in any town in France.",
          "also": [
           "Je voudrais un café, s'il vous plaît. C'est combien ?"
          ]
         }
+       ],
+       "roleplay": [
+        "Now for the real thing. You're back in that queue, and this time you're Luke. You'll still get your numbers wrong the first time, I'm afraid. That's how the story goes. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Well done. You've ordered breakfast, you've counted to ten, and you've left with the right number of croissants. Two rules to take home. One: the last letter's usually silent. And two: everything's either",
+        {
+         "fr": "un"
+        },
+        "or",
+        {
+         "fr": "une"
+        },
+        "They're written down in the app, under this unit, if you'd like to look them over."
        ]
       },
       {
@@ -13691,6 +13969,107 @@
       "Est-ce que"
      ],
      "why": "Qu'est-ce que asks what. Est-ce que is for yes or no questions."
+    }
+   ]
+  },
+  {
+   "id": "silent-end",
+   "unit": "A1.1",
+   "title": "Don't sound the last letter",
+   "text": "Most consonants at the end of a French word are silent: croissants, trois, plaît.",
+   "ex": [
+    [
+     "deux croissants",
+     "the x, the t and the s are silent"
+    ],
+    [
+     "trois",
+     "the s is silent"
+    ],
+    [
+     "avec",
+     "the c is sounded"
+    ]
+   ],
+   "watch": "C, R, F and L are often sounded: avec, neuf, hôtel. Think of the word careful.",
+   "quick": [
+    {
+     "q": "croissants",
+     "en": "How does it end, out loud?",
+     "opts": [
+      "with the an sound",
+      "with a t",
+      "with an s"
+     ],
+     "why": "The t and the s are both silent."
+    },
+    {
+     "q": "avec",
+     "en": "Do you hear the last letter?",
+     "opts": [
+      "yes",
+      "no"
+     ],
+     "why": "C is one of the few you usually hear."
+    },
+    {
+     "q": "petit",
+     "en": "Do you hear the last letter?",
+     "opts": [
+      "no",
+      "yes"
+     ],
+     "why": "Petit loses its t. Petite wakes it up."
+    }
+   ]
+  },
+  {
+   "id": "two-kinds",
+   "unit": "A1.1",
+   "title": "Every thing is un or une",
+   "text": "Un croissant, une baguette. The thing decides, not you. The matching words for the are le and la.",
+   "ex": [
+    [
+     "un café",
+     "a coffee"
+    ],
+    [
+     "une baguette",
+     "a baguette"
+    ],
+    [
+     "la carte",
+     "the card"
+    ]
+   ],
+   "watch": "Learn the little word with the thing, as if it were one word.",
+   "quick": [
+    {
+     "q": "Je voudrais ___ café.",
+     "en": "I'd like a coffee.",
+     "opts": [
+      "un",
+      "une"
+     ],
+     "why": "Café is masculine: un café."
+    },
+    {
+     "q": "___ baguette, s'il vous plaît.",
+     "en": "A baguette, please.",
+     "opts": [
+      "Une",
+      "Un"
+     ],
+     "why": "Baguette is feminine: une baguette."
+    },
+    {
+     "q": "Vous acceptez ___ carte ?",
+     "en": "Do you take card?",
+     "opts": [
+      "la",
+      "le"
+     ],
+     "why": "Carte is feminine: la carte."
     }
    ]
   },
