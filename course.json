@@ -1419,8 +1419,498 @@
      "grammar": "Regular -er verbs, mon / ma / mes, adjective agreement, numbers to 100",
      "lessons": [
       {
+       "id": "a12-1",
+       "fr": "Qui je suis",
        "en": "Who I am",
-       "planned": true
+       "place": "the Jura",
+       "scene": "It's breakfast time at a campsite in the Jura, and the woman from the next tent has come over to say hello.",
+       "story": [
+        "Her name's Nadine, and she's already decided who you are. You're tall, you've got a bike, and you've brought your own cheese. So she's fairly sure you're Dutch. Listen out for the moment you put her right."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Bonjour ! Moi, c'est Nadine.",
+         "Hello! I'm Nadine."
+        ],
+        [
+         "you",
+         "Bonjour ! Moi, c'est Luke.",
+         "Hello! I'm Luke."
+        ],
+        [
+         "them",
+         "Vous êtes hollandais ?",
+         "Are you Dutch?"
+        ],
+        [
+         "you",
+         "Non, pas du tout. Je viens d'Angleterre.",
+         "No, not at all. I come from England."
+        ],
+        [
+         "them",
+         "Ah bon ! Et vous habitez où ?",
+         "Oh really! And where do you live?"
+        ],
+        [
+         "you",
+         "J'habite près de Nottingham. Et vous, vous êtes d'où ?",
+         "I live near Nottingham. And you, where are you from?"
+        ],
+        [
+         "them",
+         "De Dijon. Vous parlez très bien français !",
+         "From Dijon. You speak very good French!"
+        ],
+        [
+         "you",
+         "Merci. Je parle un peu français.",
+         "Thanks. I speak a little French."
+        ],
+        [
+         "them",
+         "Et vous restez longtemps ici ?",
+         "And are you staying here long?"
+        ],
+        [
+         "you",
+         "Je reste une semaine. J'aime courir en montagne.",
+         "I'm staying for a week. I like running in the mountains."
+        ]
+       ],
+       "opening": [
+        "Poor Nadine. She was so sure about the cheese. By the end of this lesson, you'll be able to tell anyone on any campsite exactly who you are. So, she's holding out her hand. Let's start with your name."
+       ],
+       "items": [
+        {
+         "id": "a12-1a",
+         "fr": "Moi, c'est Luke.",
+         "en": "I'm Luke.",
+         "build": [
+          "c'est Luke"
+         ],
+         "intro": "She's said her name, so now it's your turn. There's a formal way to do this, and there's the way people really do it. I'm Luke.",
+         "note": [
+          "Word for word, that's: me, it's Luke. You already know",
+          {
+           "fr": "c'est"
+          },
+          "so all you're adding is",
+          {
+           "fr": "moi"
+          },
+          "at the front."
+         ],
+         "ask": "Tell her you're Luke.",
+         "prompts": [
+          "Nadine's told you her name. Tell her yours.",
+          null,
+          "How do you say, in the relaxed way: I'm Luke?",
+          "You join a running group, and everyone's giving their first name. Give yours."
+         ],
+         "orders": [
+          "c'est Luke moi"
+         ]
+        },
+        {
+         "id": "a12-1b",
+         "fr": "Non, pas du tout.",
+         "en": "No, not at all.",
+         "build": [
+          "pas du tout"
+         ],
+         "intro": "She thinks you're Dutch. Let's put a stop to that, but nicely. No, not at all.",
+         "note": [
+          "Learn",
+          {
+           "fr": "pas du tout"
+          },
+          "as one lump. It works for almost anything you want to deny."
+         ],
+         "prompts": [
+          "Are you Dutch? Tell her no, not at all.",
+          "Someone asks if you're tired. You're not. Say: no, not at all.",
+          "How do you say: no, not at all?",
+          "Your friend thinks you're lost. Tell him: no, not at all."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "tous",
+           "Tous means all of them. Not at all is always pas du tout."
+          ]
+         ]
+        },
+        {
+         "id": "a12-1c",
+         "fr": "Je viens d'Angleterre.",
+         "en": "I come from England.",
+         "build": [
+          "d'Angleterre",
+          "viens d'Angleterre"
+         ],
+         "intro": "So if you're not Dutch, where are you from? I come from England.",
+         "note": [
+          {
+           "fr": "Je viens"
+          },
+          "is I come. And there's that little word joining on to a vowel:",
+          {
+           "fr": "d'Angleterre"
+          }
+         ],
+         "rule": "contraction",
+         "ask": "Tell her you come from England.",
+         "prompts": [
+          "Put her out of her misery. Tell her you come from England.",
+          null,
+          "How do you say: I come from England?",
+          "The man at the bike shop can't place your accent. Tell him where you come from."
+         ]
+        },
+        {
+         "id": "a12-1d",
+         "fr": "Vous êtes d'où ?",
+         "en": "Where are you from?",
+         "build": [
+          "d'où ?",
+          "êtes d'où ?"
+         ],
+         "intro": "Now bounce it back. You're allowed to be nosy too. Where are you from?",
+         "note": [
+          {
+           "fr": "Où"
+          },
+          "is where, and it sits happily at the end of the question. You are from where?"
+         ],
+         "ask": "Ask her where she's from.",
+         "prompts": [
+          "Your turn to ask. Where is she from?",
+          null,
+          "How do you ask, politely: where are you from?",
+          "You're chatting to someone in a queue. Ask where they're from."
+         ],
+         "orders": [
+          "d'où êtes vous",
+          "d'où vous êtes"
+         ]
+        },
+        {
+         "id": "a12-1e",
+         "fr": "J'habite près de Nottingham.",
+         "en": "I live near Nottingham.",
+         "build": [
+          "près de Nottingham",
+          "habite près de Nottingham"
+         ],
+         "intro": "People like a bit more detail than a whole country. I live near Nottingham.",
+         "note": [
+          {
+           "fr": "Près de"
+          },
+          "means near. Expect a blank look, then the words Robin Hood."
+         ],
+         "ask": "Tell her you live near Nottingham.",
+         "prompts": [
+          "She wants to know where you live. You live near Nottingham.",
+          null,
+          "How do you say: I live near Nottingham?",
+          "A taxi driver asks which part of England you live in. Say you live near Nottingham."
+         ]
+        },
+        {
+         "id": "a12-1f",
+         "fr": "Je parle un peu français.",
+         "en": "I speak a little French.",
+         "build": [
+          "un peu français",
+          "parle un peu français"
+         ],
+         "intro": "She's just told you your French is very good. You're British, so you can't possibly accept that. I speak a little French.",
+         "note": [
+          {
+           "fr": "Un peu"
+          },
+          "is a little. Say this early on, and people will be kind to you."
+         ],
+         "rule": "er-verbs",
+         "ask": "Say that you speak a little French.",
+         "prompts": [
+          "Be modest. Tell her you speak a little French.",
+          null,
+          "How do you say: I speak a little French?",
+          "The hotel phones your room. Warn them that you speak a little French."
+         ]
+        },
+        {
+         "id": "a12-1g",
+         "fr": "Vous parlez anglais ?",
+         "en": "Do you speak English?",
+         "build": [
+          "parlez anglais ?"
+         ],
+         "intro": "And here's your emergency exit. Do you speak English?",
+         "note": [
+          "It's there if you need it, but try the French first. That's rather the point of all this."
+         ],
+         "rule": "one-present",
+         "ask": "Ask her if she speaks English.",
+         "prompts": [
+          "Out of interest, ask Nadine if she speaks English.",
+          null,
+          "How do you ask, politely: do you speak English?",
+          "You've got a flat tyre and no French left. Ask the mechanic if he speaks English."
+         ]
+        },
+        {
+         "id": "a12-1h",
+         "fr": "Je travaille dans la construction.",
+         "en": "I work in construction.",
+         "build": [
+          "dans la construction",
+          "travaille dans la construction"
+         ],
+         "intro": "Then she asks what you do. You could explain low-carbon concrete, but it's half past eight in the morning. Keep it short. I work in construction.",
+         "note": [
+          {
+           "fr": "Je travaille"
+          },
+          "covers I work and I'm working. The rest you can nearly read off the English."
+         ],
+         "rule": "er-verbs",
+         "prompts": [
+          "She's asked about your job. Tell her you work in construction.",
+          "Say what you do: you work in construction.",
+          "How do you say: I work in construction?",
+          "A new neighbour asks about your work. Tell her you work in construction."
+         ]
+        },
+        {
+         "id": "a12-1i",
+         "fr": "J'aime courir en montagne.",
+         "en": "I like running in the mountains.",
+         "build": [
+          "en montagne",
+          "courir en montagne"
+         ],
+         "intro": "She's looking at your shoes. They're in quite a state. So explain yourself. I like running in the mountains.",
+         "note": [
+          "After",
+          {
+           "fr": "j'aime"
+          },
+          "you use the whole verb, just as you do after can.",
+          {
+           "fr": "Courir"
+          },
+          "is to run."
+         ],
+         "ask": "Tell her you like running in the mountains.",
+         "prompts": [
+          "Explain the shoes. You like running in the mountains.",
+          null,
+          "How do you say: I like running in the mountains?",
+          "Someone asks what you do for fun. Tell them you like running in the mountains."
+         ]
+        },
+        {
+         "id": "a12-1j",
+         "fr": "Je reste une semaine.",
+         "en": "I'm staying for a week.",
+         "build": [
+          "une semaine"
+         ],
+         "intro": "Last one. She'd like to know how long she's got you as a neighbour. I'm staying for a week.",
+         "note": [
+          "No word for am, and no word for for. Just: I stay a week."
+         ],
+         "rule": "one-present",
+         "prompts": [
+          "Tell her how long you're here. You're staying for a week.",
+          "Say: I'm staying for a week.",
+          "How do you say: I'm staying for a week?",
+          "You're checking in at a hotel. Tell them you're staying for a week."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "er-verbs",
+         "before": "a12-1g",
+         "say": [
+          "Time for a rule, and it's the biggest bargain in French. Most verbs end in E R, like",
+          {
+           "fr": "parler"
+          },
+          "to speak. Chop off that ending, and add a new one. For I, it's",
+          {
+           "fr": "je parle"
+          },
+          "For you, with a friend, it's",
+          {
+           "fr": "tu parles"
+          },
+          "and it sounds exactly the same. Only the polite one sounds different:",
+          {
+           "fr": "vous parlez"
+          },
+          "So once you know one of these verbs, you know hundreds."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To look for is",
+            {
+             "fr": "chercher"
+            },
+            "Tell someone: I'm looking for the campsite. That's",
+            {
+             "fr": "le camping"
+            }
+           ],
+           "fr": "Je cherche le camping."
+          },
+          {
+           "en": [
+            "To like or love is",
+            {
+             "fr": "aimer"
+            },
+            "Ask Nadine, politely: do you like cheese?"
+           ],
+           "fr": "Vous aimez le fromage ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To visit a place is",
+           {
+            "fr": "visiter"
+           },
+           "Ask Nadine, politely: are you visiting the Jura?"
+          ],
+          "fr": "Vous visitez le Jura ?"
+         }
+        },
+        {
+         "id": "one-present",
+         "before": "a12-1j",
+         "say": [
+          "Here's another rule, and this one saves you work. English has I work, I'm working, and I do work. French has one:",
+          {
+           "fr": "je travaille"
+          },
+          "There's no word for am, and no word for do. So don't go looking for them. If you ever feel the urge to say I am before a verb, leave it out."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To eat is",
+            {
+             "fr": "manger"
+            },
+            "Say: I'm eating."
+           ],
+           "fr": "Je mange."
+          },
+          {
+           "en": [
+            "To listen is",
+            {
+             "fr": "écouter"
+            },
+            "So ask a friend: are you listening?"
+           ],
+           "fr": "Tu écoutes ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To start is",
+           {
+            "fr": "commencer"
+           },
+           "Don't translate the am. Say: I'm starting."
+          ],
+          "fr": "Je commence."
+         }
+        }
+       ],
+       "bridges": {
+        "a12-1d": [
+         "Right, now it's your turn to ask the questions."
+        ],
+        "a12-1h": [
+         "Back to Nadine, who's still curious."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "You're in the queue for the showers. A man turns round and says:",
+         "cue": "Vous êtes hollandais ?",
+         "prompt": "Say no, not at all, and tell him you come from England.",
+         "fr": "Non, pas du tout. Je viens d'Angleterre.",
+         "cheer": "Perfect. That's a whole nation's honour restored.",
+         "also": [
+          "Pas du tout, je viens d'Angleterre.",
+          "Non, je viens d'Angleterre."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "At the campsite bar, a woman introduces herself.",
+         "cue": "Bonsoir ! Moi, c'est Camille. Vous habitez où ?",
+         "prompt": "Tell her you're Luke, and that you live near Nottingham.",
+         "fr": "Moi, c'est Luke. J'habite près de Nottingham.",
+         "also": [
+          "Bonsoir, moi, c'est Luke. J'habite près de Nottingham."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Someone knocks into your table and talks at top speed.",
+         "cue": "Oh là là, pardon, je ne vous avais pas vu, vous n'avez rien au moins ?",
+         "prompt": "You got none of that. Say sorry, you speak a little French, and ask if she speaks English.",
+         "fr": "Pardon, je parle un peu français. Vous parlez anglais ?",
+         "cheer": "That one will get you out of trouble anywhere.",
+         "also": [
+          "Je suis désolé, je parle un peu français. Vous parlez anglais ?"
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "A cyclist sits down next to you.",
+         "cue": "Et vous, qu'est-ce que vous faites ?",
+         "prompt": "Tell him you work in construction, and you like running in the mountains.",
+         "fr": "Je travaille dans la construction. J'aime courir en montagne.",
+         "also": [
+          "Je travaille dans la construction et j'aime courir en montagne."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "The owner of the campsite looks up from her book.",
+         "cue": "Bonjour ! Vous restez combien de temps ?",
+         "prompt": "Tell her you're staying for a week. Then ask where she's from.",
+         "fr": "Je reste une semaine. Vous êtes d'où ?",
+         "cheer": "Look at that. She asked one question, and you turned it into a chat.",
+         "also": [
+          "Je reste une semaine. Et vous, vous êtes d'où ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, back to the tent. Nadine's walking over with her coffee, and she still thinks you're Dutch. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Lovely. Nadine now knows who you are, and she's gone off to tell the rest of the campsite. Today's two rules, once more. One: chop off the E R, and change the ending. Only",
+        {
+         "fr": "vous parlez"
+        },
+        "sounds different. And two: one present does everything, so there's no word for am, and no word for do."
+       ]
       },
       {
        "en": "My family",
@@ -3394,6 +3884,112 @@
    "watch": "It helps you remember words. Don't use it to invent them."
   },
   {
+   "id": "er-verbs",
+   "unit": "A1.2",
+   "title": "Most verbs: change the ending",
+   "text": "Drop the -er. Je takes -e, tu takes -es, vous takes -ez. Je and tu sound the same.",
+   "ex": [
+    [
+     "je parle",
+     "I speak"
+    ],
+    [
+     "tu parles",
+     "you speak"
+    ],
+    [
+     "vous parlez",
+     "you speak"
+    ]
+   ],
+   "watch": "Only vous sounds different, so speaking is easier than spelling.",
+   "quick": [
+    {
+     "q": "Je ___ français.",
+     "en": "I speak French.",
+     "opts": [
+      "parle",
+      "parles",
+      "parlez"
+     ],
+     "why": "Je takes -e: je parle."
+    },
+    {
+     "q": "Vous ___ à Lyon ?",
+     "en": "Do you live in Lyon?",
+     "opts": [
+      "habitez",
+      "habite",
+      "habiter"
+     ],
+     "why": "Vous takes -ez: vous habitez."
+    },
+    {
+     "q": "Tu ___ où ?",
+     "en": "Where do you work?",
+     "opts": [
+      "travailles",
+      "travaille",
+      "travaillez"
+     ],
+     "why": "Tu takes -es, though it sounds just like je travaille."
+    },
+    {
+     "q": "Je ___ une table.",
+     "en": "I'm looking for a table.",
+     "opts": [
+      "cherche",
+      "cherches",
+      "cherchez"
+     ],
+     "why": "Je takes -e: je cherche."
+    }
+   ]
+  },
+  {
+   "id": "one-present",
+   "unit": "A1.2",
+   "title": "One present does it all",
+   "text": "Je parle is both I speak and I'm speaking. There's no word for am, and no word for do.",
+   "ex": [
+    [
+     "Je reste ici.",
+     "I'm staying here."
+    ],
+    [
+     "Vous parlez anglais ?",
+     "Do you speak English?"
+    ]
+   ],
+   "watch": "Don't translate am, are or do. Just use the verb.",
+   "quick": [
+    {
+     "q": "I'm working.",
+     "opts": [
+      "Je travaille.",
+      "Je suis travaille."
+     ],
+     "why": "There's no separate word for am here."
+    },
+    {
+     "q": "Do you live here?",
+     "opts": [
+      "Vous habitez ici ?",
+      "Faites vous habitez ici ?"
+     ],
+     "why": "There's no word for do. Just let your voice rise."
+    },
+    {
+     "q": "I'm looking for the station.",
+     "opts": [
+      "Je cherche la gare.",
+      "Je suis chercher la gare."
+     ],
+     "why": "Je cherche covers both I look for and I'm looking for."
+    }
+   ]
+  },
+  {
    "id": "able-er",
    "unit": "A1.3",
    "title": "From -able to a verb",
@@ -3747,7 +4343,8 @@
    "côté": "side",
    "fromage": "cheese",
    "voyage": "journey",
-   "hôpital": "hospital"
+   "hôpital": "hospital",
+   "camping": "campsite"
   },
   "f": {
    "baguette": "baguette",
@@ -3790,7 +4387,9 @@
    "fête": "party",
    "côte": "coast",
    "école": "school",
-   "librairie": "bookshop"
+   "librairie": "bookshop",
+   "montagne": "mountain",
+   "ville": "town"
   }
  }
 }

@@ -56,20 +56,25 @@ export function genderWhy(n) {
 
 /* ---------- wrong words that test something real ---------- */
 const NUMBER = /^(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze)$/;
-const PASS = new Set(["très", "bon", "bonne", "petit", "petite", "grand", "grande", "beau", "belle"]);   // may sit between article and noun
+const PASS = new Set(["très", "bon", "bonne", "petit", "petite", "grand", "grande", "beau", "belle", "même", "premier", "première", "prochain", "prochaine", "dernier", "dernière", "gros", "grosse", "vieux", "vieille", "nouveau", "nouvelle", "autre", "jeune"]);   // may sit between article and noun
 const PERSON = { je: 0, tu: 1, il: 2, elle: 2, on: 2, "s'il": 2, ça: 2, nous: 3, vous: 4, ils: 5, elles: 5 };
 const VERBS = [
   ["suis", "es", "est", "sommes", "êtes", "sont"], ["ai", "as", "a", "avons", "avez", "ont"], ["vais", "vas", "va", "allons", "allez", "vont"],
   ["peux", "peux", "peut", "pouvons", "pouvez", "peuvent"], ["veux", "veux", "veut", "voulons", "voulez", "veulent"],
   ["fais", "fais", "fait", "faisons", "faites", "font"], ["dois", "dois", "doit", "devons", "devez", "doivent"],
   ["construis", "construis", "construit", "construisons", "construisez", "construisent"], ["comprends", "comprends", "comprend", "comprenons", "comprenez", "comprennent"]];
+VERBS.push(...[["prend", "prenons", "prenez", "prennent"], ["comprend", "", "", ""], ["finit", "finissons", "finissez", "finissent"], ["part", "partons", "partez", "partent"], ["sort", "sortons", "sortez", "sortent"],
+  ["dort", "dormons", "dormez", "dorment"], ["vient", "venons", "venez", "viennent"], ["revient", "revenons", "revenez", "reviennent"], ["court", "courons", "courez", "courent"], ["sait", "savons", "savez", "savent"],
+  ["boit", "buvons", "buvez", "boivent"], ["voit", "voyons", "voyez", "voient"], ["attend", "attendons", "attendez", "attendent"], ["entend", "entendons", "entendez", "entendent"], ["descend", "descendons", "descendez", "descendent"],
+  ["met", "mettons", "mettez", "mettent"], ["perd", "perdons", "perdez", "perdent"], ["dit", "disons", "dites", "disent"], ["lit", "lisons", "lisez", "lisent"]]
+  .filter(v => v[1]).map(v => { const me = v[0] === "met" ? "mets" : /d$/.test(v[0]) ? v[0] + "s" : v[0].slice(0, -1) + "s"; return [me, me, ...v]; }));
 const NEAR = [[2, 4], [2, 0], [0, 1], [4, 5], [2, 3], [2, 4]];            // the forms most easily confused, by person
-const OBJ = new Set(["me", "te", "se", "le", "la", "ne"]);
+const OBJ = new Set(["me", "te", "se", "le", "la", "ne", "y"]);
 const BEFORE_INF = /^(peux|peut|pouvez|pouvons|vais|vas|va|allons|allez|veux|veut|voulez|dois|doit|devez|faut|voudrais|de|aller|allé)$/;
-const INF = { faire: "fais", venir: "viens", prendre: "prends", courir: "cours", réduire: "réduis", voir: "vois", partir: "pars" };
+const INF = { attendre: "attends", entendre: "entends", descendre: "descends", mettre: "mets", dire: "dis", boire: "bois", savoir: "sais", finir: "finis", sortir: "sors", dormir: "dors", conduire: "conduis", apprendre: "apprends", comprendre: "comprends", rendre: "rends", choisir: "choisis", refaire: "refais", revenir: "reviens", faire: "fais", venir: "viens", prendre: "prends", courir: "cours", réduire: "réduis", voir: "vois", partir: "pars" };
 const AUX = /^(j'ai|ai|as|a|avons|avez|ont|suis|es|est|êtes)$/;
 const OTHER_EZ = /(ven|pren|cour|part|voy|ten|sav|construis|réduis|dev|buv|mett|dorm|sort|fin|choisiss)ez$/;   // vous forms of verbs that don't end in -er
-const SHIFTS = /(é[^aeiouy]+|[^aeiou]e[lt])ez$/;           // répétez, appelez: the stem changes elsewhere, so don't guess
+const SHIFTS = /(é[^aeiouy]+|[^aeiou]e[ltvmn])ez$/;           // répétez, appelez: the stem changes elsewhere, so don't guess
 const YOU = { vous: /(ez|êtes|faites)$/, tu: /(peux|veux|es|as|vas|fais|dois)$/ };
 
 // Every wrong word that could stand in for one word of the sentence:
@@ -86,9 +91,13 @@ export function swaps(ix, toks) {
   w.forEach((x, i) => {
     const next = i + 1 < w.length && !toks[i].end ? w[i + 1] : "", prev = i > 0 && !toks[i - 1].end ? w[i - 1] : "";
     // le / la and friends
-    const flip = { le: "la", la: "le", un: "une", une: "un", mon: "ma", ma: "mon", ton: "ta", ta: "ton", quel: "quelle", quelle: "quel", ce: "cette", cette: "ce", bon: "bonne", bonne: "bon" }[x];
+    const flip = { le: "la", la: "le", un: "une", une: "un", mon: "ma", ma: "mon", ton: "ta", ta: "ton", quel: "quelle", quelle: "quel", ce: "cette", cette: "ce", son: "sa", sa: "son", bon: "bonne", bonne: "bon" }[x];
     if (flip) { const n = nounAfter(i); if (n && !n.plural) add(i, flip, genderWhy(n), "gender"); }
     if (x === "les" || x === "des") { const n = nounAfter(i); if (n && n.plural && n.shown !== n.w) add(i, x === "les" ? (n.g === "f" ? "la" : "le") : n.g === "f" ? "une" : "un", `${n.shown.charAt(0).toUpperCase() + n.shown.slice(1)} is plural, so ${x} ${n.shown}.`, "gender"); }
+    const one = { votre: "vos", notre: "nos" }[x], many = { vos: ["votre"], nos: ["notre"], mes: ["mon", "ma"], tes: ["ton", "ta"], ses: ["son", "sa"] }[x];
+    if (one) { const n = nounAfter(i); if (n && !n.plural) add(i, one, `One ${n.en}, so ${x}. ${one.charAt(0).toUpperCase() + one.slice(1)} is for more than one.`, "gender"); }
+    if (many) { const n = nounAfter(i); if (n && n.plural && n.shown !== n.w) add(i, many[n.g === "f" ? many.length - 1 : 0], `More than one, so ${x}.`, "gender"); }
+    if (x === "au" || x === "du") { const n = nounAfter(i); if (n && n.g === "m" && !n.plural && !VOWEL.test(n.shown)) add(i, x === "au" ? "à la" : "de la", `${n.w.charAt(0).toUpperCase() + n.w.slice(1)} is masculine, so ${x} ${n.shown}.`, "gender"); }
     // verb endings
     const s = subject(i);
     if (s) {
@@ -97,8 +106,8 @@ export function swaps(ix, toks) {
       if (row) NEAR[s.p].forEach(p => { if (row[p] !== x) add(i, row[p], `${cap} goes with ${x}.`, "person"); });
       else if (s.p === 4 && /ez$/.test(x) && OTHER_EZ.test(x)) add(i, x.slice(0, -2) + "ons", `Vous goes with ${x}. The -ons ending belongs to nous.`, "person");
       else if (s.p === 4 && /ez$/.test(x)) { add(i, x.slice(0, -2) + "er", `Vous goes with ${x}, ending in -ez. ${x.charAt(0).toUpperCase() + x.slice(1, -2)}er is the whole verb.`, "person"); if (!SHIFTS.test(x)) add(i, x.slice(0, -1), `Vous goes with ${x}, ending in -ez.`, "person"); }
-      else if (s.p === 0 && /e$/.test(x) && !OBJ.has(x)) { if (!/ll?e$/.test(x) || /aille$|eille$/.test(x)) add(i, x + "z", `Je goes with ${x}. The -ez ending belongs to vous.`, "person"); add(i, x + "s", `Je goes with ${x}. The -es ending belongs to tu.`, "person"); }
-      else if (s.p === 2 && /e$/.test(x) && !OBJ.has(x)) add(i, x + "z", `${cap} goes with ${x}. The -ez ending belongs to vous.`, "person");
+      else if (s.p === 0 && /e$/.test(x) && !OBJ.has(x)) { if (!/ll?e$|è.e$/.test(x) || /aille$|eille$/.test(x)) add(i, x + "z", `Je goes with ${x}. The -ez ending belongs to vous.`, "person"); add(i, x + "s", `Je goes with ${x}. The -es ending belongs to tu.`, "person"); }
+      else if (s.p === 2 && /e$/.test(x) && !OBJ.has(x) && (!/ll?e$|è.e$/.test(x) || /aille$|eille$/.test(x))) add(i, x + "z", `${cap} goes with ${x}. The -ez ending belongs to vous.`, "person");
     } else if (x === "est" && prev && !(prev in PERSON)) add(i, "es", "Es only goes with tu.", "person");
     // tu / vous
     if (x === "vous" && YOU.vous.test(next)) add(i, "tu", `${next.charAt(0).toUpperCase() + next.slice(1)} is the vous form.`, "person");
@@ -138,7 +147,7 @@ export function swaps(ix, toks) {
     if (x === "demie" && has("heures")) add(i, "demi", "Heure is feminine, so demie.", "gender");
     if (x === "très") add(i, "beaucoup", `Très goes with words like bon and gentil. Beaucoup goes with verbs.`, "very");
     if (x === "beaucoup" && !next && prev !== "merci") add(i, "très", "With a verb, a lot is beaucoup. Très goes with words like bon.", "very");
-    if (x === "de" && /^(beaucoup|combien)$/.test(prev)) add(i, "des", `After ${prev} it's always de.`, "of");
+    if (x === "de" && /^(beaucoup|combien|pas|peu|assez|trop)$/.test(prev)) add(i, "des", `After ${prev} it's always de.`, "of");
     if (x === "me" && next) add(i, "moi", "Before the verb, me is me. Moi comes after words like avec.", "me");
     if (x === "à" && ix.names.has(next)) add(i, "en", "À for a town. En is for most countries.", "place");
     if (x === "en" && next === "vacances") add(i, "sur", "On holiday is a set phrase: en vacances.", "place");
@@ -168,7 +177,7 @@ export function accepted(it, tiles) {
       todo.push([a[at], ...rest], [...rest, a[at]]);
       const m = rest.findIndex(t => MODAL.test(t)); if (m >= 0) { const k = /^(vous|on)$/i.test(rest[m + 1] || "") ? m + 2 : m + 1; todo.push([...rest.slice(0, k), a[at], ...rest.slice(k)]); }
     }
-    if (/\?\s*$/.test(it.fr)) {
+    if (/\?\s*$/.test(it.fr) && !a.slice(2).some(t => /^(d')?(où|quel|quelle|quels|quelles|combien|comment|quand|pourquoi|qui|quoi|qu'est-ce)$/i.test(t))) {   // Vous habitez où ? can't start with its verb
       const p = a[0].toLowerCase(), v = a[1] || "";
       if ((p === "vous" && /(ez|êtes|faites)$/.test(v)) || (p === "tu" && /[sx]$/.test(v)) || (p === "on" && v === "peut")) todo.push([v, a[0], ...a.slice(2)]);
     }

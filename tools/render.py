@@ -73,6 +73,13 @@ def synth(voice, say):
     return trim(audio)
 
 
+def save(path, a):
+    """Writes a take in one move, so a second render never reads half a file."""
+    tmp = path.with_suffix(f".{os.getpid()}.tmp")
+    sf.write(tmp, a, SR, subtype="FLOAT", format="WAV")
+    os.replace(tmp, path)
+
+
 def trim(a, lead=0.04, tail=0.09):
     """Cuts silence to a short margin at each end, with brief fades so nothing clicks."""
     peak = float(np.abs(a).max()) or 1.0
@@ -135,8 +142,10 @@ def main():
     print(f"{len(lines)} lines, {len(todo)} to synthesise", flush=True)
     t0 = time.time()
     for i, l in enumerate(sorted(todo, key=lambda l: l["voice"])):
-        a = synth(l["voice"], l["say"])
-        sf.write(CACHE / "raw" / f"{clip_id(l['voice'], l['say'])}.wav", a, SR, subtype="FLOAT")
+        raw = CACHE / "raw" / f"{clip_id(l['voice'], l['say'])}.wav"
+        if raw.exists():                                   # another render is sharing the work
+            continue
+        save(raw, synth(l["voice"], l["say"]))
         if i % 20 == 0:
             print(f"  synth {i + 1}/{len(todo)}  {time.time() - t0:.0f}s  [{l['voice']}] {l['say'][:50]}", flush=True)
 

@@ -19,8 +19,16 @@ sys.path.insert(0, str(Path(__file__).parent))
 from render import ROOT, CACHE, clip_id, SR
 
 W = Path(os.environ.get("WHISPER", ROOT / "tools" / "models" / "sherpa-onnx-whisper-small"))
-NUM = dict(enumerate("zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()))
-NUM = {str(k): v for k, v in NUM.items()} | {"20": "vingt", "30": "trente", "50": "cinquante"}
+UNITS = "zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()
+TENS = {2: "vingt", 3: "trente", 4: "quarante", 5: "cinquante", 6: "soixante"}
+def words(n):                                          # French number words, 0 to 9999
+    if n < 17: return UNITS[n]
+    if n < 20: return "dix " + UNITS[n - 10]
+    if n < 70: return TENS[n // 10] + ("" if n % 10 == 0 else " et un" if n % 10 == 1 else " " + UNITS[n % 10])
+    if n < 80: return "soixante " + ("et onze" if n == 71 else words(n - 60))
+    if n < 100: return "quatre vingts" if n == 80 else "quatre vingt " + words(n - 80)
+    if n < 1000: h, r = divmod(n, 100); return ("" if h == 1 else UNITS[h] + " ") + "cent" + ("s" if h > 1 and not r else "") + (" " + words(r) if r else "")
+    k, r = divmod(n, 1000); return ("" if k == 1 else words(k) + " ") + "mille" + (" " + words(r) if r else "")
 NUM_EN = {"1": "one", "2": "two", "3": "three", "5": "five", "6": "six"}
 
 def norm(s, lang):
@@ -28,8 +36,9 @@ def norm(s, lang):
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     s = s.replace("₂", "2")
     s = re.sub(r"(\d+),(\d+)\s*(€|euros?)", r"\1 euros \2", s)
+    s = re.sub(r"(\d+)\s*h\s*30\b", r"\1 heures et demie", s)
     s = re.sub(r"(\d+)\s*h\b", r"\1 heures", s)
-    s = re.sub(r"\d+", lambda m: (NUM if lang == "fr" else NUM_EN).get(m.group(), m.group()), s)
+    s = re.sub(r"\d+", lambda m: (words(int(m.group())) if int(m.group()) < 10000 else m.group()) if lang == "fr" else NUM_EN.get(m.group(), m.group()), s)
     return re.sub(r"[^a-z0-9]+", " ", s.replace("œ", "oe")).strip()
 
 def lev(a, b):
