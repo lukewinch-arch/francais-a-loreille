@@ -32,7 +32,8 @@
    "andouillette": "ondoo-yet",
    "Auvergne": "Ohvairn",
    "Monique": "Moneek",
-   "Laure": "Lor"
+   "Laure": "Lor",
+   "café": "cafe"
   }
  },
  "levels": [
@@ -6581,8 +6582,538 @@
      "grammar": "Aller, au / à la / aux, je voudrais, du / de la / des",
      "lessons": [
       {
+       "id": "a14-1",
+       "fr": "Au café",
        "en": "At the café",
-       "planned": true
+       "place": "Paris",
+       "scene": "You've got an hour before your train, and you've found a cafe near the station in Paris.",
+       "story": [
+        "All you want is a big cup of coffee. A proper one, with milk, the size of a bucket. But the last time you asked for a coffee in France, you got something the size of a thimble. This time, you've done your homework. The waitress is quick, and she's busy. See if you get your bucket."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour. Cette place est libre ?",
+         "Hello. Is this seat free?"
+        ],
+        [
+         "them",
+         "Oui, allez-y. Vous désirez ?",
+         "Yes, go ahead. What would you like?"
+        ],
+        [
+         "you",
+         "Je voudrais un grand crème, s'il vous plaît.",
+         "I'd like a large white coffee, please."
+        ],
+        [
+         "them",
+         "Et pour manger ?",
+         "And to eat?"
+        ],
+        [
+         "you",
+         "Vous avez des croissants ?",
+         "Do you have any croissants?"
+        ],
+        [
+         "them",
+         "Il reste un pain au chocolat.",
+         "There's one chocolate pastry left."
+        ],
+        [
+         "you",
+         "Parfait. Et je voudrais de l'eau.",
+         "Perfect. And I'd like some water."
+        ],
+        [
+         "them",
+         "Voilà ! Un café, un pain au chocolat, de l'eau.",
+         "Here we are! A coffee, a chocolate pastry, some water."
+        ],
+        [
+         "you",
+         "Pardon, le grand crème, c'est pour moi.",
+         "Sorry, the large white coffee is for me."
+        ],
+        [
+         "them",
+         "Oh ! Alors, le petit café, c'est pour votre voisine.",
+         "Oh! Then the small coffee is for the lady next to you."
+        ],
+        [
+         "you",
+         "Ce n'est pas grave. C'est moi qui paie !",
+         "It doesn't matter. I'm paying!"
+        ]
+       ],
+       "opening": [
+        "You got the bucket in the end. And you've bought a coffee for the woman at the next table, which was nice of you. By the end of this lesson, you'll be able to walk into any cafe and come out with exactly what you wanted. First, though, you need somewhere to sit."
+       ],
+       "items": [
+        {
+         "id": "a14-1a",
+         "fr": "Cette place est libre ?",
+         "en": "Is this seat free?",
+         "build": [
+          "est libre ?",
+          "place est libre ?"
+         ],
+         "intro": "It's a small cafe, and there's one chair left. Is this seat free?",
+         "note": [
+          {
+           "fr": "Place"
+          },
+          "is a seat here, not a place. And",
+          {
+           "fr": "libre"
+          },
+          "is free as in available. It never means free of charge."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if this seat is free.",
+         "prompts": [
+          "There's one chair left. Ask if it's free.",
+          null,
+          "How do you ask: is this seat free?",
+          "You're on a busy train, and there's a bag on the seat. Ask if it's free."
+         ]
+        },
+        {
+         "id": "a14-1b",
+         "fr": "On peut s'asseoir ici ?",
+         "en": "Can we sit here?",
+         "build": [
+          "s'asseoir ici ?",
+          "peut s'asseoir ici ?"
+         ],
+         "intro": "And if there are two of you, you'd say this. Can we sit here?",
+         "note": [
+          "After can, use the whole verb. This one's a me-and-myself verb as well:",
+          {
+           "fr": "s'asseoir"
+          },
+          "to sit oneself down."
+         ],
+         "rule": "can",
+         "ask": "Ask if you can sit here.",
+         "prompts": [
+          "A friend's turned up. Ask the waitress if you can sit here.",
+          null,
+          "How do you ask: can we sit here?",
+          "There's a lovely table in the sun, and it has a sign on it. Ask if you can sit there."
+         ]
+        },
+        {
+         "id": "a14-1c",
+         "fr": "Je voudrais un grand crème.",
+         "en": "I'd like a large white coffee.",
+         "build": [
+          "un grand crème"
+         ],
+         "intro": "Right, this is the important one. If you just ask for a coffee, you'll get a thimble. So say this instead. I'd like a large white coffee.",
+         "note": [
+          "It's",
+          {
+           "fr": "un crème"
+          },
+          "because it's short for",
+          {
+           "fr": "un café crème"
+          },
+          "and",
+          {
+           "fr": "café"
+          },
+          "is masculine."
+         ],
+         "rule": "would-like",
+         "prompts": [
+          "The waitress is ready. You'd like a large white coffee.",
+          "Order it. You'd like a large white coffee.",
+          "How do you say: I'd like a large white coffee?",
+          "It's seven in the morning at a motorway services. Order the big one: a large white coffee."
+         ]
+        },
+        {
+         "id": "a14-1d",
+         "fr": "Un thé au lait, s'il vous plaît.",
+         "en": "A tea with milk, please.",
+         "build": [
+          "s'il vous plaît",
+          "au lait, s'il vous plaît"
+         ],
+         "intro": "Your mother would never forgive you if we left this out. A tea with milk, please.",
+         "note": [
+          {
+           "fr": "Au lait"
+          },
+          "is with milk. If you don't say it, you'll get a slice of lemon and a pitying look."
+         ],
+         "ask": "Order a tea with milk.",
+         "prompts": [
+          "For the British guest: a tea with milk, please.",
+          null,
+          "How do you say: a tea with milk, please?",
+          "You've had enough coffee for one day. Order a tea with milk."
+         ]
+        },
+        {
+         "id": "a14-1e",
+         "fr": "Vous avez des croissants ?",
+         "en": "Do you have any croissants?",
+         "build": [
+          "des croissants ?",
+          "avez des croissants ?"
+         ],
+         "intro": "Now for breakfast. Don't assume. By ten o'clock, they've often gone. Do you have any croissants?",
+         "note": [
+          "There's that little word again,",
+          {
+           "fr": "des"
+          },
+          "In English, any. In French, you can't leave it out."
+         ],
+         "rule": "some",
+         "ask": "Ask if they have any croissants.",
+         "prompts": [
+          "You're hungry. Ask if they have any croissants.",
+          null,
+          "How do you ask: do you have any croissants?",
+          "You've reached the bakery at five to one. Ask, hopefully, if they have any croissants."
+         ]
+        },
+        {
+         "id": "a14-1f",
+         "fr": "Je voudrais de l'eau.",
+         "en": "I'd like some water.",
+         "build": [
+          "de l'eau"
+         ],
+         "intro": "It's a warm day, and you ran for the last train. I'd like some water.",
+         "note": [
+          "Not just water. Some water,",
+          {
+           "fr": "de l'eau"
+          },
+          "You'll be asked if you want it from a bottle. Say",
+          {
+           "fr": "une carafe"
+          },
+          "and it's free."
+         ],
+         "rule": "some",
+         "ask": "Ask for some water.",
+         "prompts": [
+          "You're thirsty. You'd like some water.",
+          null,
+          "How do you say: I'd like some water?",
+          "The pepper sauce was hotter than it looked. Quick, you'd like some water."
+         ]
+        },
+        {
+         "id": "a14-1g",
+         "fr": "C'est pour moi.",
+         "en": "That's for me.",
+         "build": [
+          "pour moi"
+         ],
+         "intro": "Now a tray arrives, with six things on it, and the waitress can't remember who's who. That's for me.",
+         "note": [
+          "Short and very useful. Put your hand up slightly as you say it."
+         ],
+         "ask": "Claim it. That's for me.",
+         "prompts": [
+          "The bucket of coffee's going to the wrong table! That's for me.",
+          null,
+          "How do you say: that's for me?",
+          "There's a parcel at the hotel desk, with your name on it. That's for me."
+         ]
+        },
+        {
+         "id": "a14-1h",
+         "fr": "Sans sucre, merci.",
+         "en": "Without sugar, thanks.",
+         "build": [
+          "sucre, merci"
+         ],
+         "intro": "She's holding out the sugar. No, you're sweet enough. Without sugar, thanks.",
+         "note": [
+          {
+           "fr": "Sans"
+          },
+          "is without. It sounds exactly the same as",
+          {
+           "fr": "cent"
+          },
+          "a hundred. Nobody's ever confused the two."
+         ],
+         "prompts": [
+          "Sugar? Without, thanks. Say the whole thing.",
+          "She's got the sugar in her hand. Without sugar, thanks.",
+          "How do you say: without sugar, thanks?",
+          "Someone's making you a tea, and reaching for the big spoon. Without sugar, thanks."
+         ],
+         "orders": [
+          "merci sans sucre"
+         ],
+         "decoys": [
+          [
+           "cent",
+           "Cent is a hundred. Without is sans."
+          ]
+         ]
+        },
+        {
+         "id": "a14-1i",
+         "fr": "La même chose, s'il vous plaît.",
+         "en": "The same again, please.",
+         "build": [
+          "s'il vous plaît",
+          "même chose, s'il vous plaît"
+         ],
+         "intro": "The train's running late. There's time for another. The same again, please.",
+         "note": [
+          {
+           "fr": "La même chose"
+          },
+          "is the same thing. You can also use it to copy whoever ordered before you."
+         ],
+         "ask": "Ask for the same again.",
+         "prompts": [
+          "Your cup's empty. The same again, please.",
+          null,
+          "How do you say: the same again, please?",
+          "Your friend's just ordered in perfect French, and it sounded delicious. You'll have the same, please."
+         ]
+        },
+        {
+         "id": "a14-1j",
+         "fr": "C'est moi qui paie.",
+         "en": "I'm paying.",
+         "build": [
+          "qui paie",
+          "moi qui paie"
+         ],
+         "intro": "Last one. Do this properly and you'll be loved. I'm paying.",
+         "note": [
+          "Word for word: it's me who pays. The French do this a lot, to say that it's me and nobody else."
+         ],
+         "ask": "Tell them you're paying.",
+         "prompts": [
+          "Here comes the bill. Get in first. You're paying.",
+          null,
+          "How do you say: I'm paying?",
+          "Your French colleague's reaching for his wallet. Stop him. You're paying."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "would-like",
+         "before": "a14-1d",
+         "say": [
+          "A quick word about manners. There's",
+          {
+           "fr": "je veux"
+          },
+          "I want, and there's",
+          {
+           "fr": "je voudrais"
+          },
+          "I'd like. If you say",
+          {
+           "fr": "je veux un café"
+          },
+          "it sounds as if you're three years old, and about to lie down on the floor. So whenever you're asking for something, in a shop, a cafe or a hotel, go for",
+          {
+           "fr": "je voudrais"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Beer is",
+            {
+             "fr": "une bière"
+            },
+            "Ask for one nicely."
+           ],
+           "fr": "Je voudrais une bière."
+          },
+          {
+           "en": [
+            "It works with verbs as well. To pay is",
+            {
+             "fr": "payer"
+            },
+            "Say: I'd like to pay."
+           ],
+           "fr": "Je voudrais payer."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. I want, or I'd like? Sandwich is",
+           {
+            "fr": "un sandwich"
+           },
+           "Order one, politely."
+          ],
+          "fr": "Je voudrais un sandwich."
+         }
+        },
+        {
+         "id": "some",
+         "before": "a14-1g",
+         "say": [
+          "Let's look at that little word, some. In English, you can say I'd like water. In French, you can't. You need some water, some bread, some croissants. For masculine things, it's",
+          {
+           "fr": "du"
+          },
+          "as in",
+          {
+           "fr": "du pain"
+          },
+          "For feminine, it's",
+          {
+           "fr": "de la"
+          },
+          "For more than one, it's",
+          {
+           "fr": "des"
+          },
+          "And in front of a vowel, it's",
+          {
+           "fr": "de l'"
+          },
+          "as in",
+          {
+           "fr": "de l'eau"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Jam is feminine,",
+            {
+             "fr": "la confiture"
+            },
+            "Say: I'd like some jam."
+           ],
+           "fr": "Je voudrais de la confiture."
+          },
+          {
+           "en": [
+            "Butter is masculine,",
+            {
+             "fr": "le beurre"
+            },
+            "Say: I'd like some butter."
+           ],
+           "fr": "Je voudrais du beurre."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Milk is masculine,",
+           {
+            "fr": "le lait"
+           },
+           "Ask: do you have any milk?"
+          ],
+          "fr": "Vous avez du lait ?"
+         }
+        }
+       ],
+       "bridges": {
+        "a14-1e": [
+         "She hasn't even blinked. Keep going, you're doing well."
+        ],
+        "a14-1g": [
+         "Here she comes with the tray. Look sharp."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "You've found a terrace in the sun, and a waitress appears from nowhere.",
+         "cue": "Bonjour ! Pour vous, ce sera ?",
+         "prompt": "Order a large white coffee. And ask if they have any croissants.",
+         "fr": "Je voudrais un grand crème. Vous avez des croissants ?",
+         "cheer": "No thimbles today.",
+         "also": [
+          "Bonjour. Je voudrais un grand crème. Vous avez des croissants ?",
+          "Un grand crème, s'il vous plaît. Vous avez des croissants ?"
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "Your aunt's been walking round the Louvre for four hours.",
+         "cue": "Et pour madame ?",
+         "prompt": "A tea with milk, please. And you'd like some water.",
+         "fr": "Un thé au lait, s'il vous plaît. Et je voudrais de l'eau.",
+         "also": [
+          "Un thé au lait, s'il vous plaît, et je voudrais de l'eau.",
+          "Un thé au lait, s'il vous plaît. Je voudrais de l'eau."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "The waitress is standing over you with a tray.",
+         "cue": "Alors, le thé, le café, la limonade... Le café, c'est pour qui ?",
+         "prompt": "It's for you. Without sugar, thanks.",
+         "fr": "C'est pour moi. Sans sucre, merci.",
+         "also": [
+          "Pour moi. Sans sucre, merci."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "It's a warm evening, and nobody wants to go home.",
+         "cue": "Je vous apporte autre chose ?",
+         "prompt": "The same again, please. And you're paying.",
+         "fr": "La même chose, s'il vous plaît. C'est moi qui paie.",
+         "cheer": "You've just made four friends.",
+         "also": [
+          "La même chose, s'il vous plaît. Et c'est moi qui paie."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "There are two chairs next to an old woman with a newspaper.",
+         "cue": "Vous cherchez quelque chose ?",
+         "prompt": "There's you and a friend. Ask if you can sit here.",
+         "fr": "On peut s'asseoir ici ?",
+         "also": [
+          "Oui. On peut s'asseoir ici ?",
+          "Pardon, on peut s'asseoir ici ?",
+          "Ces places sont libres ?"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Back to Paris, then. You've got an hour, there's one free chair, and that waitress doesn't hang about. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very nice. You can now order anything, in any size. Two rules from the cafe. One:",
+        {
+         "fr": "je voudrais"
+        },
+        "when you're asking for something. And two: French always wants its some.",
+        {
+         "fr": "Du pain"
+        },
+        {
+         "fr": "de la confiture"
+        },
+        {
+         "fr": "des croissants"
+        },
+        {
+         "fr": "de l'eau"
+        }
+       ]
       },
       {
        "en": "Simple shopping",
@@ -9408,13 +9939,22 @@
    ],
    "quick": [
     {
-     "q": "The polite way to order",
-     "en": "I'd like a coffee.",
+     "q": "In a shop",
+     "en": "I'd like a baguette.",
      "opts": [
-      "Je voudrais un café.",
-      "Je veux un café."
+      "Je voudrais une baguette.",
+      "Je veux une baguette."
      ],
-     "why": "Je veux is blunt when you're asking for something."
+     "why": "Je veux sounds like a demand."
+    },
+    {
+     "q": "At the station",
+     "en": "We'd like two tickets.",
+     "opts": [
+      "On voudrait deux billets.",
+      "On veut deux billets."
+     ],
+     "why": "On voudrait is the polite one."
     }
    ]
   },
@@ -9442,6 +9982,63 @@
     ]
    ],
    "watch": "Without the hat, the s can still have gone: étudiant (student), école (school)."
+  },
+  {
+   "id": "some",
+   "unit": "A1.4",
+   "title": "Some: du, de la, des",
+   "text": "Du pain, de la confiture, des croissants. French won't leave the word out, even when English does.",
+   "ex": [
+    [
+     "du pain",
+     "some bread"
+    ],
+    [
+     "de la confiture",
+     "some jam"
+    ],
+    [
+     "de l'eau",
+     "some water"
+    ],
+    [
+     "des croissants",
+     "some croissants"
+    ]
+   ],
+   "watch": "Before a vowel, de l': de l'eau. After pas, just de.",
+   "quick": [
+    {
+     "q": "Je voudrais ___ confiture.",
+     "en": "I'd like some jam.",
+     "opts": [
+      "de la",
+      "du",
+      "des"
+     ],
+     "why": "Confiture is feminine: de la."
+    },
+    {
+     "q": "Je voudrais ___ pain.",
+     "en": "I'd like some bread.",
+     "opts": [
+      "du",
+      "de la",
+      "de"
+     ],
+     "why": "Pain is masculine: du."
+    },
+    {
+     "q": "Je voudrais ___ eau.",
+     "en": "I'd like some water.",
+     "opts": [
+      "de l'",
+      "du",
+      "de la"
+     ],
+     "why": "Before a vowel: de l'eau."
+    }
+   ]
   },
   {
    "id": "must",
@@ -9697,7 +10294,13 @@
    "nuage": "cloud",
    "ciel": "sky",
    "brouillard": "fog",
-   "refuge": "mountain hut"
+   "refuge": "mountain hut",
+   "thé": "tea",
+   "lait": "milk",
+   "sucre": "sugar",
+   "crème": "white coffee",
+   "beurre": "butter",
+   "serveur": "waiter"
   },
   "f": {
    "baguette": "baguette",
@@ -9770,7 +10373,12 @@
    "date": "date",
    "veste": "jacket",
    "pluie": "rain",
-   "neige": "snow"
+   "neige": "snow",
+   "confiture": "jam",
+   "place": "seat",
+   "chaise": "chair",
+   "chose": "thing",
+   "terrasse": "terrace"
   }
  }
 }

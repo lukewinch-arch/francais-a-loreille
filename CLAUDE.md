@@ -10,7 +10,7 @@ Do the first unticked row, one unit per chat unless Luke says otherwise. Tick it
 
 - [x] App features: Voice Coach by level, then Silent practice. Design in `FEATURES.md`; no lessons in this one
 - [x] A1.2 Me and my family: 5 new lessons
-- [ ] A1.3 Daily life: 5 new
+- [x] A1.3 Daily life: 5 new
 - [ ] A1.4 Out and about: 5 new
 - [ ] A1.5 Getting things done: 5 new
 - [ ] A1.1 The basics: rewrite `f1`–`f4` in the story format
