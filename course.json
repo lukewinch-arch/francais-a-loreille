@@ -23759,8 +23759,559 @@
        ]
       },
       {
+       "id": "a24-5",
+       "fr": "Se donner rendez-vous",
        "en": "Arranging to meet",
-       "planned": true
+       "place": "Paris",
+       "scene": "You're in Paris for three days, and you're trying to meet up with Hugo's sister, Clara, by phone. She's a busy woman.",
+       "story": [
+        "You only want a coffee. Half an hour, that's all. But Clara's got a diary like an airport. Wednesday's full, Thursday's worse, and Friday has a small gap between a dentist and a tango class. You'll get there in the end. And then, on the day, there's one more little problem. It turns out that the place has two doors."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Allô Clara ? On se voit quand ?",
+         "Hello Clara? When shall we meet?"
+        ],
+        [
+         "them",
+         "Jeudi, ça te va ?",
+         "Does Thursday suit you?"
+        ],
+        [
+         "you",
+         "Ça ne m'arrange pas. Plutôt vendredi ?",
+         "That doesn't suit me. Friday, rather?"
+        ],
+        [
+         "them",
+         "Vendredi, à dix-sept heures. Au café du musée !",
+         "Friday, at five p.m. At the museum café!"
+        ],
+        [
+         "you",
+         "Parfait, ça marche. Tu as l'adresse ?",
+         "Perfect, that works. Do you have the address?"
+        ],
+        [
+         "them",
+         "Oui, je te l'envoie ce soir. À vendredi !",
+         "Yes, I'll send it to you this evening. See you on Friday!"
+        ],
+        [
+         "you",
+         "Allô, Clara ? Je suis un peu en retard. Je suis là dans cinq minutes.",
+         "Hello, Clara? I'm a bit late. I'll be there in five minutes."
+        ],
+        [
+         "them",
+         "Pas de problème. Je t'attends devant l'entrée.",
+         "No problem. I'm waiting for you in front of the entrance."
+        ],
+        [
+         "you",
+         "Moi aussi, je suis devant l'entrée !",
+         "I'm in front of the entrance too!"
+        ],
+        [
+         "them",
+         "Tu es devant quelle entrée ?",
+         "Which entrance are you in front of?"
+        ],
+        [
+         "you",
+         "Ah.",
+         "Ah."
+        ]
+       ],
+       "opening": [
+        "Two doors. You could have waved at each other through the gift shop. By the end of this lesson, you'll be able to pick a day, turn one down, fix a place, and find each other. Clara's phone's ringing, and she's between two meetings. You've got about a minute."
+       ],
+       "items": [
+        {
+         "id": "a24-5a",
+         "fr": "On se voit quand ?",
+         "en": "When shall we meet?",
+         "build": [
+          "voit quand ?",
+          "se voit quand ?"
+         ],
+         "intro": "Don't waste time on the weather. She hasn't got any. When shall we meet?",
+         "note": [
+          "We see each other when?",
+          {
+           "fr": "On se voit"
+          },
+          "And there's the question, waiting at the end of the line."
+         ],
+         "rule": "question-words",
+         "ask": "Ask when we shall meet.",
+         "prompts": [
+          "She's picked up. Ask when we shall meet.",
+          null,
+          "How do you ask: when shall we meet?",
+          "You've run into an old friend on the escalator, and you're going in opposite directions. Shout it. When shall we meet?"
+         ],
+         "orders": [
+          "quand on se voit"
+         ]
+        },
+        {
+         "id": "a24-5b",
+         "fr": "Jeudi, ça te va ?",
+         "en": "Does Thursday suit you?",
+         "build": [
+          "ça te va ?"
+         ],
+         "intro": "She's flicking through pages. Does Thursday suit you?",
+         "note": [
+          "Thursday, does it go to you? It's the same",
+          {
+           "fr": "ça me va"
+          },
+          "as in the shoe shop. This time, you're trying on a day."
+         ],
+         "rule": "suits",
+         "ask": "Ask her if Thursday suits her.",
+         "prompts": [
+          "Offer her a day. Ask Clara if Thursday suits her.",
+          null,
+          "How do you ask a friend: does Thursday suit you?",
+          "Your brother needs a hand with his shed, and you need an excuse to miss the gym. Ask him if Thursday suits him."
+         ],
+         "orders": [
+          "ça te va jeudi"
+         ]
+        },
+        {
+         "id": "a24-5c",
+         "fr": "Ça ne m'arrange pas.",
+         "en": "That doesn't suit me.",
+         "build": [
+          "m'arrange pas",
+          "ne m'arrange pas"
+         ],
+         "intro": "Then you check your own ticket. Ah. That doesn't suit me.",
+         "note": [
+          "Hear how much is packed in there.",
+          {
+           "fr": "Ne"
+          },
+          "then",
+          {
+           "fr": "m'"
+          },
+          "then the verb, then",
+          {
+           "fr": "pas"
+          },
+          "It's the sandwich, with somebody already in it."
+         ],
+         "rule": "suits",
+         "ask": "Tell her that doesn't suit you.",
+         "prompts": [
+          "Thursday? You're in Lille on Thursday. That doesn't suit you.",
+          null,
+          "How do you say: that doesn't suit me?",
+          "The boiler man can come on Sunday, at six in the morning. That doesn't suit you."
+         ]
+        },
+        {
+         "id": "a24-5d",
+         "fr": "Plutôt vendredi ?",
+         "en": "Friday, rather?",
+         "intro": "Don't leave it there. Offer her something else. Friday, rather?",
+         "note": [
+          {
+           "fr": "Plutôt"
+          },
+          "is rather, or instead. Put it in front of whatever you'd like better.",
+          {
+           "fr": "Plutôt vendredi"
+          },
+          {
+           "fr": "plutôt du thé"
+          }
+         ],
+         "prompts": [
+          "Try another one. Friday, rather?",
+          "Suggest Friday, instead.",
+          "How do you say: Friday, rather?",
+          "They're offering you a table on Monday, and the chef's off on Mondays. Friday, rather?"
+         ],
+         "orders": [
+          "vendredi plutôt"
+         ],
+         "decoys": [
+          [
+           "aussitôt",
+           "Aussitôt is straight away. Rather is plutôt."
+          ]
+         ]
+        },
+        {
+         "id": "a24-5e",
+         "fr": "Je t'envoie l'adresse.",
+         "en": "I'll send you the address.",
+         "build": [
+          "l'adresse",
+          "t'envoie l'adresse"
+         ],
+         "intro": "You've found a good place, down a little street. I'll send you the address.",
+         "note": [
+          {
+           "fr": "Envoyer"
+          },
+          "is to send. It's the plain present, because you'll do it in a minute. And",
+          {
+           "fr": "t'"
+          },
+          "goes in front."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell her you'll send her the address.",
+         "prompts": [
+          "She doesn't know the street. You'll send her the address.",
+          null,
+          "How do you say, to a friend: I'll send you the address?",
+          "Your friend wants to come to the party, and she's in a taxi already. You'll send her the address."
+         ]
+        },
+        {
+         "id": "a24-5f",
+         "fr": "Je te l'envoie ce soir.",
+         "en": "I'll send it to you this evening.",
+         "build": [
+          "ce soir",
+          "l'envoie ce soir",
+          "te l'envoie ce soir"
+         ],
+         "intro": "You haven't got it on you. I'll send it to you this evening.",
+         "note": [
+          "Two little words now, one after the other.",
+          {
+           "fr": "Te"
+          },
+          "to you,",
+          {
+           "fr": "l'"
+          },
+          "it. We'll take that apart in a moment."
+         ],
+         "rule": "two-pronouns",
+         "ask": "Tell her you'll send it to her this evening.",
+         "prompts": [
+          "The address? You'll send it to her this evening.",
+          null,
+          "How do you say, to a friend: I'll send it to you this evening?",
+          "Your colleague's waiting for your report. You nearly said tomorrow. You'll send it this evening."
+         ],
+         "orders": [
+          "ce soir je te l'envoie"
+         ]
+        },
+        {
+         "id": "a24-5g",
+         "fr": "Je suis un peu en retard.",
+         "en": "I'm a bit late.",
+         "build": [
+          "en retard",
+          "un peu en retard"
+         ],
+         "intro": "It's Friday, it's five to five, and you're still on the metro. I'm a bit late.",
+         "note": [
+          "You learned",
+          {
+           "fr": "ils sont un peu en retard"
+          },
+          "on the platform in Lyon, about somebody else. Now it's your turn."
+         ],
+         "rule": "be-have",
+         "ask": "Tell her you're a bit late.",
+         "prompts": [
+          "You're four stops away. You're a bit late.",
+          null,
+          "How do you say: I'm a bit late?",
+          "They've all sat down, and somebody's eating your bread roll. Ring them. You're a bit late."
+         ]
+        },
+        {
+         "id": "a24-5h",
+         "fr": "Je suis là dans cinq minutes.",
+         "en": "I'll be there in five minutes.",
+         "build": [
+          "cinq minutes",
+          "dans cinq minutes"
+         ],
+         "intro": "And then, the most popular lie in the world. I'll be there in five minutes.",
+         "note": [
+          "I am there in five minutes.",
+          {
+           "fr": "Là"
+          },
+          "is there, and it's also here.",
+          {
+           "fr": "Dans"
+          },
+          "is in, when you're looking ahead."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell her you'll be there in five minutes.",
+         "prompts": [
+          "Be brave. Tell her you'll be there in five minutes.",
+          null,
+          "How do you say: I'll be there in five minutes?",
+          "You haven't left the house yet. You're looking for a shoe. You'll be there in five minutes."
+         ],
+         "orders": [
+          "dans cinq minutes je suis là"
+         ]
+        },
+        {
+         "id": "a24-5i",
+         "fr": "Je t'attends devant l'entrée.",
+         "en": "I'm waiting for you in front of the entrance.",
+         "build": [
+          "devant l'entrée",
+          "t'attends devant l'entrée"
+         ],
+         "intro": "She's already there, of course. She says: I'm waiting for you in front of the entrance.",
+         "note": [
+          {
+           "fr": "J'attends"
+          },
+          "I'm waiting for.",
+          {
+           "fr": "Je t'attends"
+          },
+          "I'm waiting for you. The for's inside the verb, so don't add one."
+         ],
+         "rule": "you-first",
+         "ask": "Tell her you're waiting for her in front of the entrance.",
+         "prompts": [
+          "For once, you're early. You're waiting for her in front of the entrance.",
+          null,
+          "How do you say, to a friend: I'm waiting for you in front of the entrance?",
+          "It's a big stadium, and there are sixty thousand people in it. You're waiting for him in front of the entrance."
+         ]
+        },
+        {
+         "id": "a24-5j",
+         "fr": "Ça marche.",
+         "en": "That works, okay.",
+         "intro": "And to seal it, two words. That works, okay.",
+         "note": [
+          "It was for the door, in the Creuse.",
+          {
+           "fr": "Ça marche !"
+          },
+          "It works! It's also how you say deal. Waiters shout it at the kitchen."
+         ],
+         "prompts": [
+          "Friday, five o'clock, the museum café. That works, okay.",
+          "Say: that works, okay.",
+          "How do you say: that works, okay?",
+          "Your friend's offered to drive, if you'll bring the sandwiches. That works, okay."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "two-pronouns",
+         "before": "a24-5g",
+         "say": [
+          "Right, let's take that apart.",
+          {
+           "fr": "Je te l'envoie"
+          },
+          "I you it send. When you've got two little words, they both go in front, and for me and you, the person comes first.",
+          {
+           "fr": "Te"
+          },
+          "then",
+          {
+           "fr": "le"
+          },
+          "So:",
+          {
+           "fr": "je te le donne"
+          },
+          "I'll give it to you.",
+          {
+           "fr": "Je te la montre"
+          },
+          "I'll show it to you. It feels like walking in someone else's shoes at first, so just learn one, and copy it."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To give is",
+            {
+             "fr": "donner"
+            },
+            "It's a book,",
+            {
+             "fr": "le livre"
+            },
+            "Tell a friend: I'll give it to you."
+           ],
+           "fr": "Je te le donne."
+          },
+          {
+           "en": [
+            "To show is",
+            {
+             "fr": "montrer"
+            },
+            "It's the photo,",
+            {
+             "fr": "la photo"
+            },
+            "Tell a friend: I'll show it to you."
+           ],
+           "fr": "Je te la montre."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To explain is",
+           {
+            "fr": "expliquer"
+           },
+           "It's the plan, and it's masculine. Mind the vowel. Tell a friend: I'll explain it to you."
+          ],
+          "fr": "Je te l'explique."
+         }
+        },
+        {
+         "id": "suits",
+         "before": "a24-5d",
+         "say": [
+          "Two ways to say that something suits you, and both of them are about the day, not about you.",
+          {
+           "fr": "Ça me va"
+          },
+          "it goes, for me. That's fine.",
+          {
+           "fr": "Ça m'arrange"
+          },
+          "it arranges me. That's actually rather handy. To ask somebody else, you swap the person:",
+          {
+           "fr": "ça te va ?"
+          },
+          "to a friend, or",
+          {
+           "fr": "ça vous va ?"
+          },
+          "politely."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Tuesday's",
+            {
+             "fr": "mardi"
+            },
+            "You're talking to a client. Ask her: does Tuesday suit you?"
+           ],
+           "fr": "Mardi, ça vous va ?"
+          },
+          {
+           "en": "Now, she's offered to come to you. Say: that suits me. The handy one.",
+           "fr": "Ça m'arrange."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To a friend. Tomorrow's",
+           {
+            "fr": "demain"
+           },
+           "Ask: does tomorrow suit you?"
+          ],
+          "fr": "Demain, ça te va ?"
+         }
+        }
+       ],
+       "bridges": {
+        "a24-5e": [
+         "Friday. She's written it down. She's underlined it."
+        ],
+        "a24-5g": [
+         "So that's the plan. And now it's Friday."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "A woman from the garage is reading from a very greasy diary.",
+         "cue": "Je peux faire votre voiture lundi, à sept heures du matin.",
+         "prompt": "Ouch. That doesn't suit you. Friday, rather?",
+         "fr": "Ça ne m'arrange pas. Plutôt vendredi ?",
+         "cheer": "Firm, and you gave her a way out.",
+         "also": [
+          "Désolé, ça ne m'arrange pas. Plutôt vendredi ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Clara's calling from the back of a motorbike, by the sound of it.",
+         "cue": "Mais c'est où, ce café ?",
+         "prompt": "It's next to the museum. You'll send her the address.",
+         "fr": "C'est à côté du musée. Je t'envoie l'adresse.",
+         "also": [
+          "C'est à côté du musée, je t'envoie l'adresse."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your friend's cooking, and she's at the stage with the flames.",
+         "cue": "Tu me donnes la recette ? Je l'ai perdue !",
+         "prompt": "Of course. You'll send it to her this evening.",
+         "fr": "Bien sûr. Je te l'envoie ce soir.",
+         "also": [
+          "Oui, je te l'envoie ce soir.",
+          "Pas de problème, je te l'envoie ce soir."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "You can hear plates, and laughing, and somebody saying your name.",
+         "cue": "Luke ! Mais tu es où ? On a faim, nous !",
+         "prompt": "You're a bit late. You'll be there in five minutes.",
+         "fr": "Je suis un peu en retard. Je suis là dans cinq minutes.",
+         "also": [
+          "Désolé, je suis un peu en retard. Je suis là dans cinq minutes."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Clara's found another free half hour. It's a miracle.",
+         "cue": "Demain, à midi, devant la fontaine. Ça te va ?",
+         "prompt": "That works, okay! You'll wait for her in front of the fountain. Then say see you tomorrow.",
+         "fr": "Ça marche ! Je t'attends devant la fontaine. À demain !",
+         "cheer": "One fountain. No doors. You've learned something.",
+         "also": [
+          "Oui, ça marche. Je t'attends devant la fontaine. À demain !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, dial the number. She'll answer in one ring, and she'll be walking. Keep up. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very good. You've had your coffee, and it only took a week. That's the end of this unit. You can talk about yesterday, tomorrow, and the weather in between. Two rules from today. One: when there are two little words, the person comes first.",
+        {
+         "fr": "Je te l'envoie"
+        },
+        "And two: a day can suit you.",
+        {
+         "fr": "Ça me va"
+        },
+        {
+         "fr": "ça m'arrange"
+        }
+       ]
       }
      ]
     },
@@ -27970,20 +28521,13 @@
    ],
    "quick": [
     {
-     "q": "I can show it to you.",
+     "q": "I'll send it to you. (l'adresse, to a friend)",
      "opts": [
-      "Je peux te le montrer.",
-      "Je peux le te montrer."
+      "Je te l'envoie.",
+      "Je l'envoie te.",
+      "Je l'te envoie."
      ],
-     "why": "Te comes before le."
-    },
-    {
-     "q": "I can't send it to you.",
-     "opts": [
-      "Je ne peux pas te l'envoyer.",
-      "Je ne peux pas l'envoyer te."
-     ],
-     "why": "Both little words go before envoyer, te first."
+     "why": "Te comes first, then l'."
     }
    ]
   },
@@ -28355,6 +28899,58 @@
      "why": "It goes with a verb: mieux."
     }
    ]
+  },
+  {
+   "id": "suits",
+   "unit": "A2.4",
+   "title": "It suits me: ça me va, ça m'arrange",
+   "text": "Ça te va ? Is that all right for you? Ça m'arrange: that works well for me.",
+   "ex": [
+    [
+     "ça te va ?",
+     "does that suit you?"
+    ],
+    [
+     "ça m'arrange",
+     "that suits me"
+    ],
+    [
+     "ça ne m'arrange pas",
+     "that doesn't suit me"
+    ]
+   ],
+   "watch": "The person goes in front of the verb, as always.",
+   "quick": [
+    {
+     "q": "Jeudi, ça ___ va ?",
+     "en": "Does Thursday suit you? (to a friend)",
+     "opts": [
+      "te",
+      "tu",
+      "toi"
+     ],
+     "why": "The person goes in front of the verb: te."
+    },
+    {
+     "q": "That doesn't suit me.",
+     "opts": [
+      "Ça ne m'arrange pas.",
+      "Ça m'arrange ne pas.",
+      "Ça n'arrange pas moi."
+     ],
+     "why": "Ne and pas go round the me as well."
+    },
+    {
+     "q": "Ça ___ va ?",
+     "en": "Does that suit you? (politely)",
+     "opts": [
+      "vous",
+      "votre",
+      "tu"
+     ],
+     "why": "Politely: ça vous va ?"
+    }
+   ]
   }
  ],
  "nouns": {
@@ -28585,7 +29181,10 @@
    "programme": "plan",
    "parapluie": "umbrella",
    "jeu": "game",
-   "plateau": "board"
+   "plateau": "board",
+   "agenda": "diary",
+   "rendez-vous": "appointment",
+   "lieu": "place"
   },
   "f": {
    "baguette": "baguette",
@@ -28715,7 +29314,7 @@
    "fleur": "flower",
    "fuite": "leak",
    "lettre": "letter",
-   "entrée": "starter",
+   "entrée": "entrance",
    "salade": "salad",
    "mousse": "mousse",
    "tartelette": "tartlet",
@@ -28765,7 +29364,9 @@
    "Écosse": "Scotland",
    "partie": "game",
    "éclaircie": "sunny spell",
-   "averse": "shower"
+   "averse": "shower",
+   "sortie": "exit",
+   "réponse": "answer"
   }
  }
 }
