@@ -22618,8 +22618,590 @@
        "bridges": {}
       },
       {
+       "id": "a24-3",
+       "fr": "Les dernières vacances",
        "en": "Last holiday",
-       "planned": true
+       "place": "Nottingham",
+       "scene": "You're at Julie's flat in Nottingham, she's made a gratin, and everyone's telling holiday stories.",
+       "story": [
+        "You went to Corsica last year, and it was the best holiday you've ever had. You've got the photos ready. There's just one part that you usually leave out, and it happened at the port, at six in the morning. But Julie's a good listener, and she asks all the right questions. So it's going to come out."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Et vous, vous êtes partis où, l'année dernière ?",
+         "And you, where did you go last year?"
+        ],
+        [
+         "you",
+         "L'année dernière, on est allés en Corse.",
+         "Last year, we went to Corsica."
+        ],
+        [
+         "them",
+         "Oh ! C'était comment ?",
+         "Oh! What was it like?"
+        ],
+        [
+         "you",
+         "C'était magnifique. Il faisait très chaud.",
+         "It was beautiful. It was very hot."
+        ],
+        [
+         "them",
+         "Vous êtes partis en voiture ?",
+         "Did you go by car?"
+        ],
+        [
+         "you",
+         "Oui. Le voyage a duré deux jours.",
+         "Yes. The journey took two days."
+        ],
+        [
+         "them",
+         "Deux jours ? Pourquoi ?",
+         "Two days? Why?"
+        ],
+        [
+         "you",
+         "J'ai oublié mon passeport.",
+         "I forgot my passport."
+        ],
+        [
+         "them",
+         "Ah non ! Il était où ?",
+         "Oh no! Where was it?"
+        ],
+        [
+         "you",
+         "À Nottingham. Sur la table.",
+         "In Nottingham. On the table."
+        ],
+        [
+         "them",
+         "Et vous êtes déjà allés en Bretagne ? On n'a pas besoin de passeport, entre Bretons !",
+         "And have you ever been to Brittany? We don't need passports, among Bretons!"
+        ]
+       ],
+       "opening": [
+        "On the table. You could see it, in your mind, all the way back up the motorway. By the end of this lesson, you'll be able to tell a whole holiday, from packing the car to coming home, with or without the embarrassing bit. The gratin's hot, so talk while it cools down."
+       ],
+       "items": [
+        {
+         "id": "a24-3a",
+         "fr": "L'année dernière, on est allés en Corse.",
+         "en": "Last year, we went to Corsica.",
+         "build": [
+          "en Corse",
+          "on est allés en Corse"
+         ],
+         "intro": "Begin at the beginning. Last year, we went to Corsica.",
+         "note": [
+          "Going somewhere, so it's",
+          {
+           "fr": "on est"
+          },
+          "not",
+          {
+           "fr": "on a"
+          },
+          "And counting back from today, so",
+          {
+           "fr": "dernière"
+          },
+          "comes after.",
+          {
+           "fr": "L'année dernière"
+          }
+         ],
+         "rule": "past-etre",
+         "ask": "Tell her that last year, we went to Corsica.",
+         "prompts": [
+          "Where did we go? Last year, we went to Corsica.",
+          null,
+          "How do you say: last year, we went to Corsica?",
+          "Someone's planning a holiday, and she wants sun and mountains. Tell her: last year, we went to Corsica."
+         ],
+         "orders": [
+          "on est allés en Corse l'année dernière"
+         ]
+        },
+        {
+         "id": "a24-3b",
+         "fr": "On est partis en voiture.",
+         "en": "We went by car.",
+         "build": [
+          "en voiture",
+          "partis en voiture"
+         ],
+         "intro": "And how did you get there? We went by car.",
+         "note": [
+          {
+           "fr": "Partir"
+          },
+          "is to leave, or to set off.",
+          {
+           "fr": "On est partis"
+          },
+          "we set off. It's in the gang."
+         ],
+         "rule": "past-etre",
+         "ask": "Tell her we went by car.",
+         "prompts": [
+          "Plane? No. We went by car.",
+          null,
+          "How do you say: we went by car?",
+          "You've come back from a wedding in Scotland, and you can't stand up straight. We went by car."
+         ]
+        },
+        {
+         "id": "a24-3c",
+         "fr": "Le voyage a duré deux jours.",
+         "en": "The journey took two days.",
+         "build": [
+          "deux jours",
+          "a duré deux jours"
+         ],
+         "intro": "It should have been one. You could stop there. But you don't. The journey took two days.",
+         "note": [
+          {
+           "fr": "Durer"
+          },
+          "is to last. The journey lasted two days. The journey didn't go anywhere, you did. So it's",
+          {
+           "fr": "a"
+          },
+          "not",
+          {
+           "fr": "est"
+          }
+         ],
+         "rule": "past-avoir",
+         "ask": "Tell her the journey took two days.",
+         "prompts": [
+          "And was it a long way? The journey took two days.",
+          null,
+          "How do you say: the journey took two days?",
+          "The sofa you ordered has come from Italy, by lorry, and by donkey, from the look of it. The journey took two days."
+         ]
+        },
+        {
+         "id": "a24-3d",
+         "fr": "J'ai oublié mon passeport.",
+         "en": "I forgot my passport.",
+         "build": [
+          "mon passeport",
+          "oublié mon passeport"
+         ],
+         "intro": "They're all looking at you. All right. All right. I forgot my passport.",
+         "note": [
+          {
+           "fr": "Oublier"
+          },
+          "is to forget.",
+          {
+           "fr": "J'ai oublié"
+          },
+          "covers I forgot, and I've forgotten. It's worth knowing before you need it."
+         ],
+         "rule": "past-avoir",
+         "ask": "Admit that you forgot your passport.",
+         "prompts": [
+          "Own up. You forgot your passport.",
+          null,
+          "How do you say: I forgot my passport?",
+          "You're at the check-in desk, you're patting your pockets, and you've gone cold. Say it. You forgot your passport."
+         ]
+        },
+        {
+         "id": "a24-3e",
+         "fr": "On a loué un gîte.",
+         "en": "We rented a holiday cottage.",
+         "build": [
+          "un gîte",
+          "loué un gîte"
+         ],
+         "intro": "Move on, quickly. We rented a holiday cottage.",
+         "note": [
+          {
+           "fr": "Louer"
+          },
+          "is to rent, and it works for cars, bikes and canoes.",
+          {
+           "fr": "Un gîte"
+          },
+          "is a holiday cottage, usually with a donkey next door."
+         ],
+         "rule": "past-avoir",
+         "ask": "Tell her we rented a holiday cottage.",
+         "prompts": [
+          "Hotel? No. We rented a holiday cottage.",
+          null,
+          "How do you say: we rented a holiday cottage?",
+          "Friends are asking where all six of you slept. We rented a holiday cottage."
+         ]
+        },
+        {
+         "id": "a24-3f",
+         "fr": "Il faisait très chaud.",
+         "en": "It was very hot.",
+         "build": [
+          "très chaud"
+         ],
+         "intro": "Now the weather. Of course we're going to do the weather. It was very hot.",
+         "note": [
+          {
+           "fr": "Il fait chaud"
+          },
+          "it's hot.",
+          {
+           "fr": "Il faisait chaud"
+          },
+          "it was hot. It's the same thing, in the past."
+         ],
+         "rule": "was",
+         "ask": "Say that it was very hot.",
+         "prompts": [
+          "What was it like in August? It was very hot.",
+          null,
+          "How do you say, about the weather: it was very hot?",
+          "Why did you run so slowly? It was very hot."
+         ]
+        },
+        {
+         "id": "a24-3g",
+         "fr": "C'était magnifique.",
+         "en": "It was beautiful.",
+         "intro": "And the view from the terrace? It was beautiful.",
+         "note": [
+          "For a view, or a beach, or a mountain,",
+          {
+           "fr": "magnifique"
+          },
+          "is your word. Say it slowly, and look into the distance."
+         ],
+         "rule": "was",
+         "ask": "Say that it was beautiful.",
+         "prompts": [
+          "Show her the photo of the bay. It was beautiful.",
+          null,
+          "How do you say, about a view: it was beautiful?",
+          "You've been to a concert in a cathedral. It was beautiful."
+         ]
+        },
+        {
+         "id": "a24-3h",
+         "fr": "On est rentrés hier.",
+         "en": "We got back yesterday.",
+         "build": [
+          "rentrés hier"
+         ],
+         "intro": "For a different trip, a more recent one, you might say this. We got back yesterday.",
+         "note": [
+          {
+           "fr": "Rentrer"
+          },
+          "is to go home, and it's in the gang as well.",
+          {
+           "fr": "Hier"
+          },
+          "is yesterday. You do hear the R at the end."
+         ],
+         "rule": "past-etre",
+         "ask": "Tell them we got back yesterday.",
+         "prompts": [
+          "There's sand all over the hall. We got back yesterday.",
+          null,
+          "How do you say: we got back yesterday?",
+          "The neighbours are handing you a pile of post. We got back yesterday."
+         ],
+         "orders": [
+          "hier on est rentrés"
+         ]
+        },
+        {
+         "id": "a24-3i",
+         "fr": "Vous êtes déjà allé en Écosse ?",
+         "en": "Have you ever been to Scotland?",
+         "build": [
+          "en Écosse ?",
+          "allé en Écosse ?",
+          "déjà allé en Écosse ?"
+         ],
+         "intro": "Now give somebody else a turn. Have you ever been to Scotland?",
+         "note": [
+          {
+           "fr": "Déjà"
+          },
+          "was already, in",
+          {
+           "fr": "j'ai déjà quelque chose"
+          },
+          "In a question like this, it means ever."
+         ],
+         "rule": "ever-never",
+         "ask": "Ask a man if he's ever been to Scotland.",
+         "prompts": [
+          "Turn to Julie's friend. Ask him if he's ever been to Scotland.",
+          null,
+          "How do you ask a man, politely: have you ever been to Scotland?",
+          "The new man at work says he likes rain, whisky, and walking uphill. Ask him if he's ever been to Scotland."
+         ]
+        },
+        {
+         "id": "a24-3j",
+         "fr": "Je ne suis jamais allé en Bretagne.",
+         "en": "I've never been to Brittany.",
+         "build": [
+          "en Bretagne",
+          "jamais allé en Bretagne",
+          "ne suis jamais allé en Bretagne"
+         ],
+         "intro": "And Julie's grandmother's from the coast, so she asks about that. I've never been to Brittany.",
+         "note": [
+          {
+           "fr": "Ne"
+          },
+          {
+           "fr": "suis"
+          },
+          {
+           "fr": "jamais"
+          },
+          "and then",
+          {
+           "fr": "allé"
+          },
+          "The sandwich goes round the first piece, and leaves the second one out."
+         ],
+         "rule": "ever-never",
+         "ask": "Tell her you've never been to Brittany.",
+         "prompts": [
+          "Honestly? You've never been to Brittany.",
+          null,
+          "How do you say: I've never been to Brittany?",
+          "Someone's offering you a cottage near Quimper, for next to nothing. Take it. You've never been to Brittany."
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "was",
+         "before": "a24-3h",
+         "say": [
+          "So you've got two ways of talking about the past now, and they do different jobs. If something happened, bang, it's done, use",
+          {
+           "fr": "j'ai"
+          },
+          "or",
+          {
+           "fr": "je suis"
+          },
+          {
+           "fr": "On est arrivés"
+          },
+          "we arrived. But if you're painting the picture, what it was like, use these three:",
+          {
+           "fr": "c'était"
+          },
+          "it was,",
+          {
+           "fr": "il faisait"
+          },
+          "for the weather, and",
+          {
+           "fr": "il y avait"
+          },
+          "there was."
+         ],
+         "tries": [
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "il y a du vent"
+            },
+            "it's windy. Now paint the picture. Say: it was windy."
+           ],
+           "fr": "Il y avait du vent."
+          },
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "il fait beau"
+            },
+            "Say: the weather was nice."
+           ],
+           "fr": "Il faisait beau."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. A pool is",
+           {
+            "fr": "une piscine"
+           },
+           "Say: there was a pool."
+          ],
+          "fr": "Il y avait une piscine."
+         }
+        },
+        {
+         "id": "ever-never",
+         "before": "a24-3j",
+         "say": [
+          "Two small words that go right in the middle.",
+          {
+           "fr": "Déjà"
+          },
+          "is already, or ever.",
+          {
+           "fr": "Jamais"
+          },
+          "is never. They sit between the two halves of the past:",
+          {
+           "fr": "vous avez déjà mangé ?"
+          },
+          "have you already eaten?",
+          {
+           "fr": "Je n'ai jamais mangé ça"
+          },
+          "I've never eaten that. If you put them at the end, people will understand. But in the middle, you'll sound French."
+         ],
+         "tries": [
+          {
+           "en": [
+            "To try is",
+            {
+             "fr": "essayer"
+            },
+            "Tell her: I've already tried."
+           ],
+           "fr": "J'ai déjà essayé."
+          },
+          {
+           "en": [
+            "Seen is",
+            {
+             "fr": "vu"
+            },
+            "You're looking at the size of that gratin. Say: I've never seen that. That's",
+            {
+             "fr": "ça"
+            }
+           ],
+           "fr": "Je n'ai jamais vu ça."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Played is",
+           {
+            "fr": "joué"
+           },
+           "Say: I've never played rugby."
+          ],
+          "fr": "Je n'ai jamais joué au rugby."
+         }
+        }
+       ],
+       "bridges": {
+        "a24-3e": [
+         "That's over with. Well done. Now for the good parts."
+        ],
+        "a24-3i": [
+         "You've been talking for ten minutes. It's time to share."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "There's a woman at the ferry terminal, with a clipboard and a survey.",
+         "cue": "Vous êtes partis où, l'année dernière ?",
+         "prompt": "Last year, we went to Corsica. We went by car.",
+         "fr": "L'année dernière, on est allés en Corse. On est partis en voiture.",
+         "also": [
+          "On est allés en Corse. On est partis en voiture.",
+          "L'année dernière, on est allés en Corse, en voiture."
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "You're at the border. An officer's holding out her hand.",
+         "cue": "Passeport, s'il vous plaît.",
+         "prompt": "Oh no. Tell her you're sorry. You forgot your passport.",
+         "fr": "Je suis désolé, j'ai oublié mon passeport.",
+         "cheer": "Two days. It's a long way back to Nottingham.",
+         "also": [
+          "Je suis désolé. J'ai oublié mon passeport.",
+          "Désolé, j'ai oublié mon passeport."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your colleague's looking at your photos, one by one.",
+         "cue": "Oh là là, cette plage ! C'était comment ?",
+         "prompt": "It was beautiful. And it was very hot.",
+         "fr": "C'était magnifique. Il faisait très chaud.",
+         "also": [
+          "C'était magnifique, et il faisait très chaud."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "A woman on the train's got a map of the Highlands on her knees.",
+         "cue": "Je pars en Écosse demain ! Et vous ?",
+         "prompt": "We got back yesterday. It was great!",
+         "fr": "On est rentrés hier. C'était super !",
+         "also": [
+          "Nous, on est rentrés hier. C'était super !"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Julie's grandmother's on the video call, and she's waving a frying pan.",
+         "cue": "Alors, vous êtes déjà allé en Bretagne ?",
+         "prompt": "No, you've never been to Brittany. But it really interests you.",
+         "fr": "Non, je ne suis jamais allé en Bretagne. Mais ça m'intéresse beaucoup.",
+         "cheer": "You've just been invited. For a fortnight.",
+         "also": [
+          "Je ne suis jamais allé en Bretagne, mais ça m'intéresse beaucoup."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right. Your plate's full, and they've all turned to look at you. Try to skip the part about the passport. You won't manage it. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well told. Corsica, the heat, the cottage, and the table in Nottingham. Two rules for storytelling. One: use",
+        {
+         "fr": "j'ai"
+        },
+        "and",
+        {
+         "fr": "je suis"
+        },
+        "for what happened, and",
+        {
+         "fr": "c'était"
+        },
+        {
+         "fr": "il faisait"
+        },
+        {
+         "fr": "il y avait"
+        },
+        "for how it was. And two:",
+        {
+         "fr": "déjà"
+        },
+        "and",
+        {
+         "fr": "jamais"
+        },
+        "go right in the middle."
+       ]
       },
       {
        "en": "Weather and plans",
@@ -27030,6 +27612,106 @@
      "why": "Plain present, and no shortening."
     }
    ]
+  },
+  {
+   "id": "was",
+   "unit": "A2.4",
+   "title": "How it was: c'était, il faisait, il y avait",
+   "text": "What happened takes j'ai or je suis. What it was like takes these three.",
+   "ex": [
+    [
+     "c'était magnifique",
+     "it was beautiful"
+    ],
+    [
+     "il faisait chaud",
+     "it was hot"
+    ],
+    [
+     "il y avait du monde",
+     "there were a lot of people"
+    ]
+   ],
+   "watch": "Il fait chaud becomes il faisait chaud. Il y a becomes il y avait.",
+   "quick": [
+    {
+     "q": "It was hot. (the weather)",
+     "opts": [
+      "Il faisait chaud.",
+      "Il fait chaud.",
+      "C'est chaud."
+     ],
+     "why": "Il fait becomes il faisait."
+    },
+    {
+     "q": "Il y ___ une piscine.",
+     "en": "There was a pool.",
+     "opts": [
+      "avait",
+      "a",
+      "était"
+     ],
+     "why": "Il y a becomes il y avait."
+    },
+    {
+     "q": "C'___ un peu long.",
+     "en": "It was a bit long.",
+     "opts": [
+      "était",
+      "est",
+      "avait"
+     ],
+     "why": "C'est becomes c'était."
+    }
+   ]
+  },
+  {
+   "id": "ever-never",
+   "unit": "A2.4",
+   "title": "Ever, already, never: déjà, jamais",
+   "text": "Vous êtes déjà allé... ? Have you ever been? Je ne suis jamais allé... I've never been.",
+   "ex": [
+    [
+     "vous avez déjà mangé ?",
+     "have you already eaten?"
+    ],
+    [
+     "je n'ai jamais vu ça",
+     "I've never seen that"
+    ]
+   ],
+   "watch": "They sit between the two halves of the past.",
+   "quick": [
+    {
+     "q": "Vous êtes ___ allé en Écosse ?",
+     "en": "Have you ever been to Scotland?",
+     "opts": [
+      "déjà",
+      "jamais",
+      "encore"
+     ],
+     "why": "Ever, in a question, is déjà."
+    },
+    {
+     "q": "Je ne suis ___ allé à Nice.",
+     "en": "I've never been to Nice.",
+     "opts": [
+      "jamais",
+      "pas déjà",
+      "rien"
+     ],
+     "why": "Never is jamais, between the two halves."
+    },
+    {
+     "q": "I've already eaten.",
+     "opts": [
+      "J'ai déjà mangé.",
+      "J'ai jamais mangé.",
+      "Je déjà mangé."
+     ],
+     "why": "Déjà goes in the middle."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -27252,7 +27934,11 @@
    "remboursement": "refund",
    "passeport": "passport",
    "collègue": "colleague",
-   "canal": "canal"
+   "canal": "canal",
+   "ferry": "ferry",
+   "gîte": "holiday cottage",
+   "souvenir": "memory",
+   "pays": "country"
   },
   "f": {
    "baguette": "baguette",
@@ -27425,7 +28111,11 @@
    "réunion": "meeting",
    "victoire": "win",
    "balade": "walk",
-   "promenade": "walk"
+   "promenade": "walk",
+   "Corse": "Corsica",
+   "frontière": "border",
+   "Bretagne": "Brittany",
+   "Écosse": "Scotland"
   }
  }
 }
