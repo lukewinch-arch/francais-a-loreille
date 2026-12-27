@@ -33,7 +33,8 @@
    "Auvergne": "Ohvairn",
    "Monique": "Moneek",
    "Laure": "Lor",
-   "café": "cafe"
+   "café": "cafe",
+   "Ardèche": "Ardesh"
   }
  },
  "levels": [
@@ -7116,8 +7117,559 @@
        ]
       },
       {
+       "id": "a14-2",
+       "fr": "Faire les magasins",
        "en": "Simple shopping",
-       "planned": true
+       "place": "the Ardèche",
+       "scene": "You're in a tiny village shop in the Ardèche. You've got a blister, and you need a present for your mother.",
+       "story": [
+        "It's the sort of shop that sells everything: cheese, rope, garden gnomes, and postcards from nineteen eighty-five. You only want two things, plasters and a present. But the owner's lonely, you're her first customer today, and she's not going to let you go that easily. Listen out for the price of the gnome."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Bonjour monsieur ! Je peux vous aider ?",
+         "Hello! Can I help you?"
+        ],
+        [
+         "you",
+         "Bonjour. Je regarde, merci. Vous avez des pansements ?",
+         "Hello. I'm just looking, thanks. Do you have any plasters?"
+        ],
+        [
+         "them",
+         "Oui, voilà. Et avec ça ?",
+         "Yes, here you are. Anything else?"
+        ],
+        [
+         "you",
+         "Je cherche un cadeau. C'est pour ma mère.",
+         "I'm looking for a present. It's for my mother."
+        ],
+        [
+         "them",
+         "Ah ! J'ai un très beau nain de jardin.",
+         "Ah! I have a very handsome garden gnome."
+        ],
+        [
+         "you",
+         "Euh... C'est combien ?",
+         "Er... How much is it?"
+        ],
+        [
+         "them",
+         "Quatre-vingt-dix euros.",
+         "Ninety euros."
+        ],
+        [
+         "you",
+         "C'est trop cher. Vous avez plus petit ?",
+         "It's too expensive. Do you have anything smaller?"
+        ],
+        [
+         "them",
+         "Il y a du miel. Il est très bon.",
+         "There's honey. It's very good."
+        ],
+        [
+         "you",
+         "Parfait, je prends ça. C'est tout, merci.",
+         "Perfect, I'll take that. That's all, thanks."
+        ],
+        [
+         "them",
+         "Vous êtes sûr, pour le nain ?",
+         "Are you sure about the gnome?"
+        ]
+       ],
+       "opening": [
+        "Ninety euros. He'll still be there next year. By the end of this lesson, you'll be able to browse, ask, haggle a bit, and leave with what you came for. So, the bell's just rung over the door, and she's looked up."
+       ],
+       "items": [
+        {
+         "id": "a14-2a",
+         "fr": "Je regarde, merci.",
+         "en": "I'm just looking, thanks.",
+         "build": [
+          "regarde, merci"
+         ],
+         "intro": "You're one step inside, and she's already asked if she can help. You need some time. I'm just looking, thanks.",
+         "note": [
+          "No word for just, and no word for am. Just",
+          {
+           "fr": "je regarde"
+          },
+          "I look."
+         ],
+         "rule": "one-present",
+         "ask": "Tell her you're just looking.",
+         "prompts": [
+          "She's coming over. You're just looking, thanks.",
+          null,
+          "How do you say: I'm just looking, thanks?",
+          "You're in a very smart shop, and a very smart man's walking towards you. You're just looking."
+         ],
+         "orders": [
+          "merci je regarde"
+         ]
+        },
+        {
+         "id": "a14-2b",
+         "fr": "Vous avez des pansements ?",
+         "en": "Do you have any plasters?",
+         "build": [
+          "des pansements ?",
+          "avez des pansements ?"
+         ],
+         "intro": "Now, that blister. Do you have any plasters?",
+         "note": [
+          "It ends in M E N T, so it's masculine. Like",
+          {
+           "fr": "l'appartement"
+          },
+          "It'll be with the soap, or behind the gnomes."
+         ],
+         "rule": "masc-endings",
+         "ask": "Ask if she has any plasters.",
+         "prompts": [
+          "Your heel's killing you. Ask if she has any plasters.",
+          null,
+          "How do you ask: do you have any plasters?",
+          "You've cut your finger chopping onions at the campsite. Ask at the desk for plasters."
+         ]
+        },
+        {
+         "id": "a14-2c",
+         "fr": "Je cherche un cadeau.",
+         "en": "I'm looking for a present.",
+         "build": [
+          "un cadeau"
+         ],
+         "intro": "That's one problem solved. Now for the other one. I'm looking for a present.",
+         "note": [
+          "There's no for. In French, you look a present.",
+          {
+           "fr": "Je cherche"
+          },
+          "does it all."
+         ],
+         "rule": "er-verbs",
+         "ask": "Tell her you're looking for a present.",
+         "prompts": [
+          "Now your mother. You're looking for a present.",
+          null,
+          "How do you say: I'm looking for a present?",
+          "It's the twenty-fourth of December, and the shops shut at five. You're looking for a present."
+         ]
+        },
+        {
+         "id": "a14-2d",
+         "fr": "C'est trop cher.",
+         "en": "It's too expensive.",
+         "build": [
+          "trop cher"
+         ],
+         "intro": "She shows you the gnome. He's got a little fishing rod. Then she tells you the price. It's too expensive.",
+         "note": [
+          "Say it with a sad face, rather than an angry one.",
+          {
+           "fr": "Cher"
+          },
+          "is expensive, and it's also dear, as in dear Mother."
+         ],
+         "rule": "too-very",
+         "ask": "Tell her it's too expensive.",
+         "prompts": [
+          "Ninety euros, for a gnome? It's too expensive.",
+          null,
+          "How do you say: it's too expensive?",
+          "The taxi driver wants eighty euros to cross the town. It's too expensive."
+         ]
+        },
+        {
+         "id": "a14-2e",
+         "fr": "Vous avez plus petit ?",
+         "en": "Do you have anything smaller?",
+         "build": [
+          "plus petit ?"
+         ],
+         "intro": "You don't want to hurt her feelings. Or his. Do you have anything smaller?",
+         "note": [
+          "Look at that: do you have more small?",
+          {
+           "fr": "Plus"
+          },
+          "is more, and you don't hear the S. No need for anything."
+         ],
+         "rule": "too-very",
+         "ask": "Ask if she has anything smaller.",
+         "prompts": [
+          "He won't fit in your bag. Ask for something smaller.",
+          null,
+          "How do you ask: do you have anything smaller?",
+          "The jumper comes down to your knees. Ask if they have anything smaller."
+         ]
+        },
+        {
+         "id": "a14-2f",
+         "fr": "Je prends ça.",
+         "en": "I'll take that.",
+         "build": [
+          "prends ça"
+         ],
+         "intro": "Then you see the honey. It's local, it's small, and it hasn't got a fishing rod. I'll take that.",
+         "note": [
+          "The same verb you use for a shower and a coffee.",
+          {
+           "fr": "Je prends"
+          },
+          "And",
+          {
+           "fr": "ça"
+          },
+          "is that, whatever that is. Point."
+         ],
+         "rule": "take",
+         "ask": "Tell her you'll take that.",
+         "prompts": [
+          "The honey's perfect. You'll take that.",
+          null,
+          "How do you say: I'll take that?",
+          "You don't know what the cheese is called, but you want it. Point, and say you'll take that."
+         ]
+        },
+        {
+         "id": "a14-2g",
+         "fr": "C'est tout, merci.",
+         "en": "That's all, thanks.",
+         "build": [
+          "tout, merci"
+         ],
+         "intro": "She's got her hand on the gnome again. Be strong. That's all, thanks.",
+         "note": [
+          {
+           "fr": "Tout"
+          },
+          "is all, or everything. You don't hear the last T. It's how you end every bit of shopping in France."
+         ],
+         "ask": "Tell her that's all, thanks.",
+         "prompts": [
+          "Anything else? No. That's all, thanks.",
+          null,
+          "How do you say: that's all, thanks?",
+          "The market man's filling a second bag with peaches. Stop him. That's all, thanks."
+         ],
+         "orders": [
+          "merci c'est tout"
+         ]
+        },
+        {
+         "id": "a14-2h",
+         "fr": "Vous avez un sac ?",
+         "en": "Do you have a bag?",
+         "build": [
+          "un sac ?"
+         ],
+         "intro": "Plasters in one hand, honey in the other. Do you have a bag?",
+         "note": [
+          "They'll probably charge you a few cents for it. Or give you a box that used to have a gnome in it."
+         ],
+         "rule": "ask-voice",
+         "ask": "Ask if she has a bag.",
+         "prompts": [
+          "Your hands are full. Ask if she has a bag.",
+          null,
+          "How do you ask: do you have a bag?",
+          "You popped in for one lemon, and you've bought eleven things. Ask for a bag."
+         ]
+        },
+        {
+         "id": "a14-2i",
+         "fr": "Je peux payer en espèces ?",
+         "en": "Can I pay in cash?",
+         "build": [
+          "en espèces ?",
+          "payer en espèces ?"
+         ],
+         "intro": "There isn't a card machine. There's a tin. Can I pay in cash?",
+         "note": [
+          {
+           "fr": "En espèces"
+          },
+          "is in cash. In normal talk, people say",
+          {
+           "fr": "en liquide"
+          },
+          "which is in liquid. Either's fine."
+         ],
+         "rule": "can",
+         "ask": "Ask if you can pay in cash.",
+         "prompts": [
+          "Look at that tin. Ask if you can pay in cash.",
+          null,
+          "How do you ask: can I pay in cash?",
+          "Your card isn't working, but you've got a twenty in your shoe. Ask if you can pay in cash."
+         ]
+        },
+        {
+         "id": "a14-2j",
+         "fr": "Vous fermez à quelle heure ?",
+         "en": "What time do you close?",
+         "build": [
+          "à quelle heure ?",
+          "fermez à quelle heure ?"
+         ],
+         "intro": "One last question, in case you change your mind about him. What time do you close?",
+         "note": [
+          "It's an ordinary E R verb,",
+          {
+           "fr": "fermer"
+          },
+          "You met its cousin,",
+          {
+           "fr": "fermé"
+          },
+          "on the phone to Monique."
+         ],
+         "rule": "er-verbs",
+         "ask": "Ask what time she closes.",
+         "prompts": [
+          "You might come back. Ask what time she closes.",
+          null,
+          "How do you ask: what time do you close?",
+          "It's nearly seven, and you're still fifteen minutes from the supermarket. Ring them, and ask what time they close."
+         ],
+         "orders": [
+          "à quelle heure vous fermez"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "too-very",
+         "before": "a14-2f",
+         "say": [
+          "Here are some small words that do a big job when you're shopping.",
+          {
+           "fr": "Très"
+          },
+          "is very.",
+          {
+           "fr": "Trop"
+          },
+          "is too.",
+          {
+           "fr": "Assez"
+          },
+          "is enough. And",
+          {
+           "fr": "plus"
+          },
+          "is more. They all go in front of the describing word, and they never change.",
+          {
+           "fr": "Trop cher"
+          },
+          {
+           "fr": "très petit"
+          },
+          "So how do you say smaller? You just say more small:",
+          {
+           "fr": "plus petit"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Big is",
+            {
+             "fr": "grand"
+            },
+            "Ask: do you have anything bigger?"
+           ],
+           "fr": "Vous avez plus grand ?"
+          },
+          {
+           "en": "Now, honestly. Tell her it's too big.",
+           "fr": "C'est trop grand."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Enough goes in front. Long is",
+           {
+            "fr": "long"
+           },
+           "Say: it's long enough."
+          ],
+          "fr": "C'est assez long."
+         }
+        },
+        {
+         "id": "some",
+         "before": "a14-2h",
+         "say": [
+          "Remember those little words for some? You'll need them all day in a shop. It's",
+          {
+           "fr": "du"
+          },
+          "for masculine,",
+          {
+           "fr": "de la"
+          },
+          "for feminine, and",
+          {
+           "fr": "des"
+          },
+          "for more than one. So she has",
+          {
+           "fr": "du miel"
+          },
+          {
+           "fr": "de la confiture"
+          },
+          "and",
+          {
+           "fr": "des pansements"
+          },
+          "If you can remember whether it's",
+          {
+           "fr": "le"
+          },
+          "or",
+          {
+           "fr": "la"
+          },
+          "you're nearly there."
+         ],
+         "tries": [
+          {
+           "en": [
+            "Soap is",
+            {
+             "fr": "le savon"
+            },
+            "Ask her: do you have any soap?"
+           ],
+           "fr": "Vous avez du savon ?"
+          },
+          {
+           "en": [
+            "Postcards are",
+            {
+             "fr": "les cartes postales"
+            },
+            "Ask: do you have any postcards?"
+           ],
+           "fr": "Vous avez des cartes postales ?"
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Suntan cream is feminine,",
+           {
+            "fr": "la crème solaire"
+           },
+           "Ask if she has any."
+          ],
+          "fr": "Vous avez de la crème solaire ?"
+         }
+        }
+       ],
+       "bridges": {
+        "a14-2g": [
+         "You'd think that would be the end of it."
+        ],
+        "a14-2i": [
+         "Now, how do you actually pay for this?"
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "A pharmacist looks at you over her glasses.",
+         "cue": "Monsieur ? C'est à vous.",
+         "prompt": "Say hello, and ask if she has any plasters.",
+         "fr": "Bonjour. Vous avez des pansements ?",
+         "also": [
+          "Bonjour madame. Vous avez des pansements ?"
+         ]
+        },
+        {
+         "after": 4,
+         "setup": "You're in a gallery. The woman's showing you a very large painting of a horse.",
+         "cue": "Celui-ci est à deux mille euros, monsieur.",
+         "prompt": "It's too expensive. You're looking for a present.",
+         "fr": "C'est trop cher. Je cherche un cadeau.",
+         "cheer": "Your mother didn't want a horse anyway.",
+         "also": [
+          "Ah, c'est trop cher. Je cherche un cadeau."
+         ]
+        },
+        {
+         "after": 6,
+         "setup": "A woman on the market holds up two pots of jam, a big one and a small one.",
+         "cue": "Alors, laquelle ?",
+         "prompt": "Point at the small one. You'll take that. And that's all, thanks.",
+         "fr": "Je prends ça. C'est tout, merci.",
+         "also": [
+          "Je prends ça, et c'est tout, merci.",
+          "Je prends ça, merci. C'est tout."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "The till's gone dark, and the shop assistant's hitting it with her hand.",
+         "cue": "Je suis désolée, la carte, ça ne marche pas !",
+         "prompt": "It doesn't matter. Ask if you can pay in cash.",
+         "fr": "Ce n'est pas grave. Je peux payer en espèces ?",
+         "also": [
+          "C'est pas grave. Je peux payer en espèces ?",
+          "Pas de problème. Je peux payer en espèces ?"
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "It's getting dark, and a woman's pulling the shutters down.",
+         "cue": "On ferme, monsieur !",
+         "prompt": "Oh no. Ask her what time they close. And say you're looking for a present.",
+         "fr": "Vous fermez à quelle heure ? Je cherche un cadeau.",
+         "cheer": "Two more minutes. Go, go, go.",
+         "also": [
+          "À quelle heure vous fermez ? Je cherche un cadeau."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Right, back through that little door. The bell rings, she looks up, and so does the gnome. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Nicely done. Plasters, honey, and not a gnome in sight. Two rules for your next shopping trip. One:",
+        {
+         "fr": "trop"
+        },
+        {
+         "fr": "très"
+        },
+        {
+         "fr": "assez"
+        },
+        "and",
+        {
+         "fr": "plus"
+        },
+        "go in front, and never change. And two:",
+        {
+         "fr": "du"
+        },
+        {
+         "fr": "de la"
+        },
+        "and",
+        {
+         "fr": "des"
+        },
+        "whenever you want some of something."
+       ]
       },
       {
        "en": "Places in town",
@@ -10041,6 +10593,59 @@
    ]
   },
   {
+   "id": "too-very",
+   "unit": "A1.4",
+   "title": "Too, very, enough, more",
+   "text": "Trop, très, assez and plus go in front, and they never change.",
+   "ex": [
+    [
+     "trop cher",
+     "too expensive"
+    ],
+    [
+     "très petit",
+     "very small"
+    ],
+    [
+     "assez grand",
+     "big enough"
+    ],
+    [
+     "plus petit",
+     "smaller"
+    ]
+   ],
+   "watch": "Trop isn't praise in a shop. C'est trop cher means you're not buying it.",
+   "quick": [
+    {
+     "q": "It's too expensive.",
+     "opts": [
+      "C'est trop cher.",
+      "C'est très cher.",
+      "C'est cher trop."
+     ],
+     "why": "Trop is too, and it goes in front."
+    },
+    {
+     "q": "Do you have anything bigger?",
+     "opts": [
+      "Vous avez plus grand ?",
+      "Vous avez grand plus ?",
+      "Vous avez trop grand ?"
+     ],
+     "why": "Plus in front makes it bigger, smaller, cheaper."
+    },
+    {
+     "q": "It's big enough.",
+     "opts": [
+      "C'est assez grand.",
+      "C'est grand assez."
+     ],
+     "why": "Assez goes in front, unlike enough."
+    }
+   ]
+  },
+  {
    "id": "must",
    "unit": "A1.5",
    "title": "Must + the whole verb",
@@ -10300,7 +10905,15 @@
    "sucre": "sugar",
    "crème": "white coffee",
    "beurre": "butter",
-   "serveur": "waiter"
+   "serveur": "waiter",
+   "cadeau": "present",
+   "pansement": "plaster",
+   "magasin": "shop",
+   "prix": "price",
+   "billet": "note",
+   "savon": "soap",
+   "miel": "honey",
+   "stylo": "pen"
   },
   "f": {
    "baguette": "baguette",
@@ -10378,7 +10991,10 @@
    "place": "seat",
    "chaise": "chair",
    "chose": "thing",
-   "terrasse": "terrace"
+   "terrasse": "terrace",
+   "espèce": "cash",
+   "boutique": "shop",
+   "poste": "post office"
   }
  }
 }
