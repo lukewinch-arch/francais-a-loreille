@@ -25938,8 +25938,574 @@
        ]
       },
       {
+       "id": "a25-4",
+       "fr": "Faire la cuisine",
        "en": "Food and cooking",
-       "planned": true
+       "place": "Nottingham",
+       "scene": "You're in your own kitchen in Nottingham. Lucie's mother, Martine, is staying for the weekend, and she's going to teach you her beef bourguignon.",
+       "story": [
+        "You'd like it noted that you can cook. You've got a good knife, and you own a cast-iron pan. But Martine learned this from her grandmother, who learned it from hers, and there are rules. There's an order to things. There's a way of cutting an onion that nobody's ever told you about. Lucie's in charge of the oven. That was a mistake."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Ça sent bon ! Qu'est-ce que tu prépares ?",
+         "It smells good! What are you making?"
+        ],
+        [
+         "them",
+         "Un bœuf bourguignon. C'est une recette de ma grand-mère.",
+         "A beef bourguignon. It's my grandmother's recipe."
+        ],
+        [
+         "you",
+         "Super. Tu as besoin d'aide ?",
+         "Great. Do you need any help?"
+        ],
+        [
+         "them",
+         "Oui. Il faut couper les oignons. Non, pas comme ça !",
+         "Yes. We have to chop the onions. No, not like that!"
+        ],
+        [
+         "you",
+         "Pardon. Et maintenant ?",
+         "Sorry. And now?"
+        ],
+        [
+         "them",
+         "Ajoute un peu de sel. Un peu !",
+         "Add a bit of salt. A bit!"
+        ],
+        [
+         "you",
+         "Voilà. C'est prêt dans combien de temps ?",
+         "There. How long until it's ready?"
+        ],
+        [
+         "them",
+         "Laisse cuire trois heures.",
+         "Leave it to cook for three hours."
+        ],
+        [
+         "you",
+         "Trois heures ? Euh... ça sent bizarre, non ?",
+         "Three hours? Er... it smells odd, doesn't it?"
+        ],
+        [
+         "them",
+         "Lucie ! Le dessert ! Ça a brûlé !",
+         "Lucie! The dessert! It's burnt!"
+        ],
+        [
+         "you",
+         "Ce n'est pas grave. Il y a du fromage. À table !",
+         "It doesn't matter. There's cheese. Dinner's ready!"
+        ]
+       ],
+       "opening": [
+        "Poor Lucie. She only had one job. By the end of this lesson, you'll be able to help out in a French kitchen, follow orders, and say the right things about what's in the pan. Martine's put her apron on, and she's looking for yours."
+       ],
+       "items": [
+        {
+         "id": "a25-4a",
+         "fr": "Qu'est-ce que tu prépares ?",
+         "en": "What are you making?",
+         "build": [
+          "tu prépares ?"
+         ],
+         "intro": "Never walk into a kitchen in silence. What are you making?",
+         "note": [
+          {
+           "fr": "Préparer"
+          },
+          "is to prepare. Martine said",
+          {
+           "fr": "tu"
+          },
+          "to you on Friday night. After that, there's no going back."
+         ],
+         "rule": "ask-what",
+         "ask": "Ask her what she's making.",
+         "prompts": [
+          "You've just come in, and there's a pan on. Ask Martine what she's making.",
+          null,
+          "How do you ask a friend: what are you making?",
+          "Your flatmate's got flour in his hair. Ask him what he's making."
+         ]
+        },
+        {
+         "id": "a25-4b",
+         "fr": "Ça sent bon.",
+         "en": "It smells good.",
+         "build": [
+          "sent bon"
+         ],
+         "intro": "And straight after that, before you even look. It smells good.",
+         "note": [
+          {
+           "fr": "Sentir"
+          },
+          "is to smell. It feels good? It smells good? It's the same verb, and here it's the second one."
+         ],
+         "prompts": [
+          "Lift the lid. It smells good.",
+          "Tell her it smells good.",
+          "How do you say: it smells good?",
+          "You're walking past a bakery at six in the morning. It smells good."
+         ],
+         "decoys": [
+          [
+           "cent",
+           "Cent is a hundred. It smells is ça sent."
+          ]
+         ]
+        },
+        {
+         "id": "a25-4c",
+         "fr": "Tu as besoin d'aide ?",
+         "en": "Do you need any help?",
+         "build": [
+          "d'aide ?",
+          "besoin d'aide ?"
+         ],
+         "intro": "Now offer. She'll say no, and then she'll hand you a knife. Do you need any help?",
+         "note": [
+          "You have need of help?",
+          {
+           "fr": "Besoin"
+          },
+          "is need. And you know",
+          {
+           "fr": "aide"
+          },
+          "from the locked door in the Creuse."
+         ],
+         "rule": "need",
+         "ask": "Ask her if she needs any help.",
+         "prompts": [
+          "Roll up your sleeves. Ask Martine if she needs any help.",
+          null,
+          "How do you ask a friend: do you need any help?",
+          "Your brother's under the sink, and there's a lot of banging. Ask if he needs any help."
+         ]
+        },
+        {
+         "id": "a25-4d",
+         "fr": "Il faut couper les oignons.",
+         "en": "We have to chop the onions.",
+         "build": [
+          "les oignons",
+          "couper les oignons"
+         ],
+         "intro": "There are six of them in a bowl. You can feel your eyes going already. We have to chop the onions.",
+         "note": [
+          {
+           "fr": "Couper"
+          },
+          "is to cut. And you don't hear the I in",
+          {
+           "fr": "oignons"
+          },
+          "It's one of those words where the spelling just gave up."
+         ],
+         "rule": "must-do",
+         "ask": "Say that we have to chop the onions.",
+         "prompts": [
+          "What's first? We have to chop the onions.",
+          null,
+          "How do you say: we have to chop the onions?",
+          "Your friend's standing about, with a glass of wine. Give him something to do. We have to chop the onions."
+         ]
+        },
+        {
+         "id": "a25-4e",
+         "fr": "Ajoute un peu de sel.",
+         "en": "Add a bit of salt.",
+         "build": [
+          "un peu de sel"
+         ],
+         "intro": "She's tasting it, with her eyes shut. Add a bit of salt.",
+         "note": [
+          {
+           "fr": "Ajouter"
+          },
+          "is to add. She's talking to a friend, so it's",
+          {
+           "fr": "ajoute"
+          },
+          "with no",
+          {
+           "fr": "ez"
+          },
+          "and no S."
+         ],
+         "rule": "tell-friend",
+         "ask": "Tell a friend to add a bit of salt.",
+         "prompts": [
+          "Now you're the cook. Tell Lucie to add a bit of salt.",
+          null,
+          "How do you say, to a friend: add a bit of salt?",
+          "Your friend's made a soup, and it tastes of warm water. Be kind. Add a bit of salt."
+         ]
+        },
+        {
+         "id": "a25-4f",
+         "fr": "Laisse cuire une heure.",
+         "en": "Leave it to cook for an hour.",
+         "build": [
+          "cuire une heure"
+         ],
+         "intro": "And then, the hard part. Do nothing. Leave it to cook for an hour.",
+         "note": [
+          {
+           "fr": "Laisse"
+          },
+          "leave, or let.",
+          {
+           "fr": "Cuire"
+          },
+          "is to cook, when it's the food that's doing it. If you're doing it, it's",
+          {
+           "fr": "cuisiner"
+          }
+         ],
+         "rule": "tell-friend",
+         "ask": "Tell a friend to leave it to cook for an hour.",
+         "prompts": [
+          "Lucie keeps lifting the lid. Tell her to leave it to cook for an hour.",
+          null,
+          "How do you say, to a friend: leave it to cook for an hour?",
+          "Your friend's rung you about a leg of lamb. He wants to know what to do next. Leave it to cook for an hour."
+         ]
+        },
+        {
+         "id": "a25-4g",
+         "fr": "C'est une recette de ma grand-mère.",
+         "en": "It's my grandmother's recipe.",
+         "build": [
+          "de ma grand-mère",
+          "une recette de ma grand-mère"
+         ],
+         "intro": "You ask her where she learned it. It's my grandmother's recipe.",
+         "note": [
+          "A recipe of my grandmother. You've had that shape before, with your parents' dog.",
+          {
+           "fr": "Recette"
+          },
+          "looks like receipt, but that's",
+          {
+           "fr": "le ticket"
+          }
+         ],
+         "rule": "my-your",
+         "ask": "Tell them it's your grandmother's recipe.",
+         "prompts": [
+          "Everyone wants to know your secret. It's your grandmother's recipe.",
+          null,
+          "How do you say: it's my grandmother's recipe?",
+          "You bought that cake at the supermarket. They don't need to know. It's your grandmother's recipe."
+         ]
+        },
+        {
+         "id": "a25-4h",
+         "fr": "Ça a brûlé.",
+         "en": "It's burnt.",
+         "build": [
+          "a brûlé"
+         ],
+         "intro": "There's a smell. It isn't the beef. Everyone turns round. It's burnt.",
+         "note": [
+          {
+           "fr": "Brûler"
+          },
+          "is to burn, and there's the hat, for the missing S. Think of",
+          {
+           "fr": "crème brûlée"
+          },
+          "That one's on purpose."
+         ],
+         "rule": "past-avoir",
+         "ask": "Say that it's burnt.",
+         "prompts": [
+          "Open the oven door. Oh. It's burnt.",
+          null,
+          "How do you say: it's burnt?",
+          "The toast's black, and the alarm's going off. It's burnt."
+         ]
+        },
+        {
+         "id": "a25-4i",
+         "fr": "C'est prêt dans dix minutes.",
+         "en": "It'll be ready in ten minutes.",
+         "build": [
+          "dix minutes",
+          "dans dix minutes"
+         ],
+         "intro": "Everybody's hanging round the door. Send them away. It'll be ready in ten minutes.",
+         "note": [
+          {
+           "fr": "Prêt"
+          },
+          "ready. It's got a hat as well, but don't go looking for an S this time. It's just showing off."
+         ],
+         "rule": "soon-present",
+         "ask": "Tell them it'll be ready in ten minutes.",
+         "prompts": [
+          "They're hungry. It'll be ready in ten minutes.",
+          null,
+          "How do you say: it'll be ready in ten minutes?",
+          "Your guests have arrived early, and you're still in a towel. Shout down the stairs. It'll be ready in ten minutes."
+         ]
+        },
+        {
+         "id": "a25-4j",
+         "fr": "À table !",
+         "en": "Dinner's ready!",
+         "intro": "And then the best two words in any French house. Dinner's ready!",
+         "note": [
+          "To table! You shout it up the stairs, and people come running. It works on children, on husbands, and on dogs."
+         ],
+         "prompts": [
+          "Shout it up the stairs. Dinner's ready!",
+          "Call everyone. Dinner's ready!",
+          "How do you call: dinner's ready?",
+          "The barbecue's done, and they're all at the far end of the garden. Dinner's ready!"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "need",
+         "before": "a25-4e",
+         "say": [
+          "In French, you don't need something, you have need of it.",
+          {
+           "fr": "J'ai besoin de"
+          },
+          "It's another for the list, with being hungry and being lucky. After",
+          {
+           "fr": "de"
+          },
+          "you can put a thing:",
+          {
+           "fr": "j'ai besoin de sel"
+          },
+          "I need salt. Or you can put a verb:",
+          {
+           "fr": "j'ai besoin de dormir"
+          },
+          "I need to sleep. No",
+          {
+           "fr": "du"
+          },
+          "and no",
+          {
+           "fr": "des"
+          },
+          "Just",
+          {
+           "fr": "de"
+          }
+         ],
+         "tries": [
+          {
+           "en": [
+            "Butter is",
+            {
+             "fr": "le beurre"
+            },
+            "Say: I need butter."
+           ],
+           "fr": "J'ai besoin de beurre."
+          },
+          {
+           "en": [
+            "To sit down is",
+            {
+             "fr": "m'asseoir"
+            },
+            "for me. It's been a long day. Say: I need to sit down."
+           ],
+           "fr": "J'ai besoin de m'asseoir."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. A knife is",
+           {
+            "fr": "un couteau"
+           },
+           "Ask Martine: do you need a knife?"
+          ],
+          "fr": "Tu as besoin d'un couteau ?"
+         }
+        },
+        {
+         "id": "tell-friend",
+         "before": "a25-4g",
+         "say": [
+          "You know how to give orders politely:",
+          {
+           "fr": "coupez"
+          },
+          {
+           "fr": "ajoutez"
+          },
+          "With a friend, you take the",
+          {
+           "fr": "tu"
+          },
+          "form, and drop the",
+          {
+           "fr": "tu"
+          },
+          "And verbs in E R lose the S, although you'd never hear it anyway.",
+          {
+           "fr": "Tu coupes"
+          },
+          {
+           "fr": "coupe !"
+          },
+          {
+           "fr": "Tu ajoutes"
+          },
+          {
+           "fr": "ajoute !"
+          },
+          "The others just stay as they are:",
+          {
+           "fr": "viens !"
+          },
+          "come!",
+          {
+           "fr": "attends !"
+          },
+          "wait!"
+         ],
+         "tries": [
+          {
+           "en": [
+            "To taste is",
+            {
+             "fr": "goûter"
+            },
+            "Hold out the spoon to Lucie. Say: taste!"
+           ],
+           "fr": "Goûte !"
+          },
+          {
+           "en": [
+            "To cut is",
+            {
+             "fr": "couper"
+            },
+            "Tell her: cut the bread."
+           ],
+           "fr": "Coupe le pain."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To touch is",
+           {
+            "fr": "toucher"
+           },
+           "There's a hand near the cheese. Tell your friend: don't touch!"
+          ],
+          "fr": "Ne touche pas !"
+         }
+        }
+       ],
+       "bridges": {
+        "a25-4d": [
+         "She's looking at you, and then she looks at the chopping board."
+        ],
+        "a25-4h": [
+         "Three hours later. The beef's perfect. But what's that?"
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "Your friend's got her sleeves rolled up, and something on her nose.",
+         "cue": "Ah, te voilà ! Entre !",
+         "prompt": "It smells good! Ask what she's making.",
+         "fr": "Ça sent bon ! Qu'est-ce que tu prépares ?",
+         "also": [
+          "Ça sent bon. Qu'est-ce que tu prépares ?"
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "Lucie's looking into the pan. She's got a wooden spoon, and no plan.",
+         "cue": "Ce n'est pas très bon, hein ?",
+         "prompt": "Add a bit of salt. And ask if she needs any help.",
+         "fr": "Ajoute un peu de sel. Tu as besoin d'aide ?",
+         "cheer": "Tactful. And just in time.",
+         "also": [
+          "Ajoute un peu de sel. Et tu as besoin d'aide ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Your guests are scraping their plates.",
+         "cue": "Oh là là, c'était délicieux ! C'est quoi, ton secret ?",
+         "prompt": "It's your grandmother's recipe. Leave it to cook for an hour.",
+         "fr": "C'est une recette de ma grand-mère. Laisse cuire une heure.",
+         "also": [
+          "C'est une recette de ma grand-mère. Il faut laisser cuire une heure."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "There's smoke in the hall, and someone's knocking.",
+         "cue": "Tout va bien, là-dedans ?",
+         "prompt": "Yes! It's burnt. But it doesn't matter.",
+         "fr": "Oui ! Ça a brûlé, mais ce n'est pas grave.",
+         "also": [
+          "Oui. Ça a brûlé. Mais ce n'est pas grave."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Five hungry people are leaning on the kitchen door.",
+         "cue": "C'est prêt ? C'est prêt ?",
+         "prompt": "In ten minutes. Then wait... it's ready now! Call them to the table.",
+         "fr": "C'est prêt dans dix minutes. Non... à table !",
+         "cheer": "They've already sat down.",
+         "also": [
+          "C'est prêt dans dix minutes. À table !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "So, back into the kitchen. It's your kitchen, but you wouldn't know it. Martine's got the good knife. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very well done. You cried over the onions, and you learned a family secret. Two rules from the kitchen. One: you have need of things.",
+        {
+         "fr": "J'ai besoin de"
+        },
+        "And two: to give a friend an order, use the",
+        {
+         "fr": "tu"
+        },
+        "form, drop the",
+        {
+         "fr": "tu"
+        },
+        "and drop the S.",
+        {
+         "fr": "Ajoute"
+        },
+        {
+         "fr": "coupe"
+        },
+        {
+         "fr": "goûte"
+        }
+       ]
       },
       {
        "en": "A day on site",
@@ -30640,6 +31206,111 @@
      "why": "Montée is feminine: la plus longue."
     }
    ]
+  },
+  {
+   "id": "tell-friend",
+   "unit": "A2.5",
+   "title": "Orders to a friend: regarde, ajoute, viens",
+   "text": "The tu form without the tu. -er verbs lose their s: tu coupes, coupe !",
+   "ex": [
+    [
+     "coupe les oignons",
+     "chop the onions"
+    ],
+    [
+     "attends",
+     "wait"
+    ],
+    [
+     "ne touche pas !",
+     "don't touch!"
+    ]
+   ],
+   "watch": "Don't do it: ne touche pas !",
+   "quick": [
+    {
+     "q": "___ du sel.",
+     "en": "Add some salt. (to a friend)",
+     "opts": [
+      "Ajoute",
+      "Ajoutes",
+      "Ajoutez"
+     ],
+     "why": "To a friend, no s: ajoute."
+    },
+    {
+     "q": "___ ici !",
+     "en": "Come here! (to a friend)",
+     "opts": [
+      "Viens",
+      "Venez",
+      "Venir"
+     ],
+     "why": "The tu form: viens."
+    },
+    {
+     "q": "Don't touch! (to a friend)",
+     "opts": [
+      "Ne touche pas !",
+      "Touche ne pas !",
+      "Ne pas touches !"
+     ],
+     "why": "The sandwich goes round the verb."
+    }
+   ]
+  },
+  {
+   "id": "need",
+   "unit": "A2.5",
+   "title": "I need: j'ai besoin de",
+   "text": "You have need of it: j'ai besoin d'aide. Works with things and with verbs.",
+   "ex": [
+    [
+     "j'ai besoin d'aide",
+     "I need help"
+    ],
+    [
+     "tu as besoin de sel ?",
+     "do you need salt?"
+    ],
+    [
+     "j'ai besoin de dormir",
+     "I need to sleep"
+    ]
+   ],
+   "watch": "After it, du, de la and des all shrink to de.",
+   "quick": [
+    {
+     "q": "J'ai besoin ___ aide.",
+     "en": "I need help.",
+     "opts": [
+      "d'",
+      "de",
+      "une"
+     ],
+     "why": "De joins on to the vowel: d'aide."
+    },
+    {
+     "q": "J'ai besoin de ___.",
+     "en": "I need to sleep.",
+     "opts": [
+      "dormir",
+      "dors",
+      "dormi"
+     ],
+     "why": "After de, the whole verb."
+    },
+    {
+     "q": "Tu as besoin ___ sel ?",
+     "en": "Do you need some salt?",
+     "opts": [
+      "de",
+      "du",
+      "un"
+     ],
+     "why": "After besoin, just de."
+    }
+   ]
   }
  ],
  "nouns": {
@@ -30884,7 +31555,10 @@
    "dénivelé": "climb",
    "dos": "back",
    "bâton": "pole",
-   "chemin": "path"
+   "chemin": "path",
+   "oignon": "onion",
+   "ail": "garlic",
+   "poivre": "pepper"
   },
   "f": {
    "baguette": "baguette",
@@ -31079,7 +31753,13 @@
    "pause": "break",
    "tête": "head",
    "boue": "mud",
-   "cheville": "ankle"
+   "cheville": "ankle",
+   "recette": "recipe",
+   "casserole": "saucepan",
+   "cuillère": "spoon",
+   "sauce": "sauce",
+   "carotte": "carrot",
+   "farine": "flour"
   }
  }
 }
