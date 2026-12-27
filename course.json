@@ -31,7 +31,8 @@
    "Troyes": "Trwah",
    "andouillette": "ondoo-yet",
    "Auvergne": "Ohvairn",
-   "Monique": "Moneek"
+   "Monique": "Moneek",
+   "Laure": "Lor"
   }
  },
  "levels": [
@@ -6035,8 +6036,536 @@
        ]
       },
       {
+       "id": "a13-5",
+       "fr": "Le temps qu'il fait",
        "en": "The weather",
-       "planned": true
+       "place": "the Pyrenees",
+       "scene": "You've spent the night in a mountain hut in the Pyrenees, and you're about to set off for a run.",
+       "story": [
+        "The forecast on your phone says sunshine. All day. The woman who runs the hut is called Laure, and she's lived up here for twenty years. She looks out of the window, and then she looks at your shorts. Listen, and decide which of them you'd believe."
+       ],
+       "dialogue": [
+        [
+         "you",
+         "Bonjour ! Quel temps fait-il ?",
+         "Good morning! What's the weather like?"
+        ],
+        [
+         "them",
+         "Bonjour. Il fait froid ce matin.",
+         "Good morning. It's cold this morning."
+        ],
+        [
+         "you",
+         "Mais il va faire beau ! C'est sur mon téléphone.",
+         "But it's going to be nice! It's on my phone."
+        ],
+        [
+         "them",
+         "Votre téléphone... Il y a du vent.",
+         "Your phone... It's windy."
+        ],
+        [
+         "you",
+         "Un peu. Il va neiger ?",
+         "A bit. Is it going to snow?"
+        ],
+        [
+         "them",
+         "Non. Il va pleuvoir. Vous avez une veste ?",
+         "No. It's going to rain. Do you have a jacket?"
+        ],
+        [
+         "you",
+         "Je n'ai pas de veste. Il fait beau !",
+         "I don't have a jacket. The weather's nice!"
+        ],
+        [
+         "them",
+         "Écoutez.",
+         "Listen."
+        ],
+        [
+         "you",
+         "Ah. Il y a un orage.",
+         "Ah. There's a storm."
+        ],
+        [
+         "them",
+         "Eh oui. Vous voulez un café ?",
+         "Yes, indeed. Do you want a coffee?"
+        ],
+        [
+         "you",
+         "Oui, merci. C'est comme en Angleterre !",
+         "Yes, thanks. It's just like England!"
+        ]
+       ],
+       "opening": [
+        "Never argue about the weather with someone who lives on a mountain. By the end of this lesson, you'll be able to ask about it, complain about it, and feel completely at home in it. You're British. This is your subject. So, coffee in one hand, you wander over to Laure."
+       ],
+       "items": [
+        {
+         "id": "a13-5a",
+         "fr": "Quel temps fait-il ?",
+         "en": "What's the weather like?",
+         "build": [
+          "fait-il ?",
+          "temps fait-il ?"
+         ],
+         "intro": "You start with the question that starts every conversation in Britain. What's the weather like?",
+         "note": [
+          "Word for word: what weather does it make? In French, the weather's always making something."
+         ],
+         "rule": "weather",
+         "ask": "Ask what the weather's like.",
+         "prompts": [
+          "Before you find your shoes, ask Laure. What's the weather like?",
+          null,
+          "How do you ask: what's the weather like?",
+          "You're on the phone to a friend in Marseille. Ask what the weather's like."
+         ]
+        },
+        {
+         "id": "a13-5b",
+         "fr": "Il fait beau.",
+         "en": "The weather's nice.",
+         "build": [
+          "fait beau"
+         ],
+         "intro": "Your phone's quite sure of itself. The weather's nice.",
+         "note": [
+          "It makes beautiful. You can say this about any day when you don't need a coat."
+         ],
+         "rule": "weather",
+         "ask": "Say that the weather's nice.",
+         "prompts": [
+          "What does your phone say? The weather's nice.",
+          null,
+          "How do you say: the weather's nice?",
+          "Someone wants to eat indoors. Point out that the weather's nice."
+         ],
+         "decoys": [
+          [
+           "belle",
+           "Belle is for something feminine. The weather's always beau."
+          ],
+          [
+           "est",
+           "It's always il fait for the weather."
+          ]
+         ]
+        },
+        {
+         "id": "a13-5c",
+         "fr": "Il fait froid ce matin.",
+         "en": "It's cold this morning.",
+         "build": [
+          "ce matin",
+          "froid ce matin"
+         ],
+         "intro": "Laure isn't convinced. She's got her hands round a mug. It's cold this morning.",
+         "note": [
+          {
+           "fr": "Ce matin"
+          },
+          "is this morning. And",
+          {
+           "fr": "froid"
+          },
+          "you know already, from the start line in the Vercors."
+         ],
+         "rule": "weather",
+         "ask": "Say that it's cold this morning.",
+         "prompts": [
+          "Open the door. Oh. It's cold this morning.",
+          null,
+          "How do you say: it's cold this morning?",
+          "You're scraping ice off the car, and a neighbour walks past. Tell her it's cold this morning."
+         ],
+         "orders": [
+          "ce matin il fait froid"
+         ]
+        },
+        {
+         "id": "a13-5d",
+         "fr": "Il y a du vent.",
+         "en": "It's windy.",
+         "build": [
+          "du vent"
+         ],
+         "intro": "Something outside has just fallen over. It's windy.",
+         "note": [
+          "For things you can feel or point at, you say there's some of it. There's some wind.",
+          {
+           "fr": "Il y a du vent"
+          }
+         ],
+         "rule": "weather",
+         "ask": "Say that it's windy.",
+         "prompts": [
+          "What was that noise? It's windy.",
+          null,
+          "How do you say: it's windy?",
+          "Friends are putting up a tent, and it isn't going well. It's windy."
+         ]
+        },
+        {
+         "id": "a13-5e",
+         "fr": "Il va neiger ?",
+         "en": "Is it going to snow?",
+         "build": [
+          "va neiger ?"
+         ],
+         "intro": "You're looking at those clouds. Is it going to snow?",
+         "note": [
+          {
+           "fr": "Il va"
+          },
+          "means it's going to.",
+          {
+           "fr": "Neiger"
+          },
+          "is to snow. There's a whole lesson on that trick coming later."
+         ],
+         "ask": "Ask if it's going to snow.",
+         "prompts": [
+          "Those clouds don't look good. Ask Laure if it's going to snow.",
+          null,
+          "How do you ask: is it going to snow?",
+          "You're planning a drive over a high pass in April. Ask if it's going to snow."
+         ]
+        },
+        {
+         "id": "a13-5f",
+         "fr": "Il pleut encore.",
+         "en": "It's raining again.",
+         "build": [
+          "pleut encore"
+         ],
+         "intro": "It isn't snow, though. It's something much more familiar. It's raining again.",
+         "note": [
+          {
+           "fr": "Il pleut"
+          },
+          "it's raining. And there's",
+          {
+           "fr": "encore"
+          },
+          "from the picnic. It can mean again, or still. With rain, does it matter?"
+         ],
+         "rule": "one-present",
+         "ask": "Say that it's raining again.",
+         "prompts": [
+          "Look out of the window. It's raining again.",
+          null,
+          "How do you say: it's raining again?",
+          "Your sister rings from Manchester. How's the weather there? She says it's raining again."
+         ],
+         "decoys": [
+          [
+           "pleure",
+           "Il pleure is he's crying. It's raining is il pleut."
+          ]
+         ]
+        },
+        {
+         "id": "a13-5g",
+         "fr": "Je n'ai pas de veste.",
+         "en": "I don't have a jacket.",
+         "build": [
+          "de veste",
+          "pas de veste"
+         ],
+         "intro": "And now you have to admit it. I don't have a jacket.",
+         "note": [
+          "That's the picnic rule. Not any:",
+          {
+           "fr": "pas de"
+          },
+          "So",
+          {
+           "fr": "une veste"
+          },
+          "becomes",
+          {
+           "fr": "pas de veste"
+          }
+         ],
+         "rule": "no-any",
+         "ask": "Tell her you don't have a jacket.",
+         "prompts": [
+          "Laure's looking at your shorts. Tell her you don't have a jacket.",
+          null,
+          "How do you say: I don't have a jacket?",
+          "It's cold on the boat, and everyone's putting on layers. Admit that you don't have a jacket."
+         ]
+        },
+        {
+         "id": "a13-5h",
+         "fr": "Il ne fait pas chaud.",
+         "en": "It's not warm.",
+         "build": [
+          "pas chaud",
+          "ne fait pas chaud"
+         ],
+         "intro": "Then there's the French way of saying it's freezing. You say it's not warm.",
+         "note": [
+          "The French love saying things backwards like this.",
+          {
+           "fr": "Pas mal"
+          },
+          "not bad, means very good.",
+          {
+           "fr": "Il ne fait pas chaud"
+          },
+          "means go and find a jumper."
+         ],
+         "rule": "not",
+         "ask": "Say that it's not warm.",
+         "prompts": [
+          "You've been outside for one minute. It's not warm.",
+          null,
+          "How do you say: it's not warm?",
+          "The heating's off in the hotel. You're being polite. It's not warm."
+         ]
+        },
+        {
+         "id": "a13-5i",
+         "fr": "Il y a un orage.",
+         "en": "There's a storm.",
+         "build": [
+          "un orage"
+         ],
+         "intro": "And then the whole sky lights up, just as Laure said it would. There's a storm.",
+         "note": [
+          {
+           "fr": "Un orage"
+          },
+          "is a thunderstorm. It ends in A G E, so it's masculine, like",
+          {
+           "fr": "le garage"
+          }
+         ],
+         "rule": "masc-endings",
+         "ask": "Tell her there's a storm.",
+         "prompts": [
+          "That was thunder. There's a storm.",
+          null,
+          "How do you say: there's a storm?",
+          "The pool's just closed, and people are asking why. There's a storm."
+         ]
+        },
+        {
+         "id": "a13-5j",
+         "fr": "C'est comme en Angleterre !",
+         "en": "It's just like England!",
+         "build": [
+          "en Angleterre !",
+          "comme en Angleterre !"
+         ],
+         "intro": "So you sit down, you look at the rain, and you feel strangely happy. It's just like England!",
+         "note": [
+          {
+           "fr": "Comme"
+          },
+          "means like, or as. You had it in",
+          {
+           "fr": "faites comme chez vous"
+          },
+          "It's the same word."
+         ],
+         "ask": "Tell her it's just like England.",
+         "prompts": [
+          "Grey, wet and windy. It's just like England!",
+          null,
+          "How do you say: it's just like England?",
+          "You've found a cafe in Paris that does a proper cup of tea. It's just like England!"
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "weather",
+         "before": "a13-5d",
+         "say": [
+          "Here's how French weather works, and it only takes two patterns. If it's what the air feels like, you say",
+          {
+           "fr": "il fait"
+          },
+          "it makes.",
+          {
+           "fr": "Il fait beau"
+          },
+          {
+           "fr": "il fait froid"
+          },
+          {
+           "fr": "il fait chaud"
+          },
+          "If it's a thing, like wind or fog, you say",
+          {
+           "fr": "il y a"
+          },
+          "there is. And if it falls out of the sky, it's got its own verb:",
+          {
+           "fr": "il pleut"
+          }
+         ],
+         "tries": [
+          {
+           "en": "So, a hot one. Say: it's hot this morning.",
+           "fr": "Il fait chaud ce matin."
+          },
+          {
+           "en": [
+            "Fog is",
+            {
+             "fr": "du brouillard"
+            },
+            "Say: it's foggy. There's some fog."
+           ],
+           "fr": "Il y a du brouillard."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Sun is",
+           {
+            "fr": "du soleil"
+           },
+           "It's a thing, so there is some. Say: it's sunny."
+          ],
+          "fr": "Il y a du soleil."
+         }
+        },
+        {
+         "id": "not",
+         "before": "a13-5i",
+         "say": [
+          "You've just used a rule you met over that sausage in Troyes. Not goes round the verb.",
+          {
+           "fr": "Il fait chaud"
+          },
+          {
+           "fr": "il ne fait pas chaud"
+          },
+          "It works for the weather as well, and it's a very British way to talk. So let's cheer Laure up with some good news."
+         ],
+         "tries": [
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "il pleut"
+            },
+            "So tell her: it isn't raining."
+           ],
+           "fr": "Il ne pleut pas."
+          },
+          {
+           "en": [
+            "To snow is",
+            {
+             "fr": "neiger"
+            },
+            "and it's snowing is",
+            {
+             "fr": "il neige"
+            },
+            "Say: it isn't snowing."
+           ],
+           "fr": "Il ne neige pas."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Put not round the verb.",
+           {
+            "fr": "C'est loin"
+           },
+           "it's far. Say: it isn't far."
+          ],
+          "fr": "Ce n'est pas loin."
+         }
+        }
+       ],
+       "bridges": {
+        "a13-5g": [
+         "She's asking about your equipment. This might be awkward."
+        ]
+       },
+       "combos": [
+        {
+         "after": 3,
+         "setup": "A friend's still in her sleeping bag.",
+         "cue": "Alors, il fait beau dehors ?",
+         "prompt": "Tell her no. It's cold this morning.",
+         "fr": "Non, il fait froid ce matin.",
+         "also": [
+          "Non, il fait froid.",
+          "Il fait froid ce matin."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "You're at the ski lift, and the woman in the cabin's shaking her head.",
+         "cue": "C'est fermé, monsieur. Il y a trop de vent.",
+         "prompt": "Say okay. Then ask if it's going to snow.",
+         "fr": "D'accord. Il va neiger ?",
+         "also": [
+          "D'accord, il va neiger ?",
+          "Ah, d'accord. Il va neiger ?"
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "Laure's holding out a very large yellow coat.",
+         "cue": "Vous n'avez rien pour la pluie ?",
+         "prompt": "You don't have a jacket. Tell her that's very kind.",
+         "fr": "Je n'ai pas de veste. C'est très gentil.",
+         "cheer": "It nearly reaches your ankles. But you're dry.",
+         "also": [
+          "Non, je n'ai pas de veste. C'est très gentil.",
+          "Je n'ai pas de veste. C'est gentil."
+         ]
+        },
+        {
+         "after": 8,
+         "setup": "Your friend's calling from a beach in Corsica, and she sounds very smug.",
+         "cue": "Ici, il fait trente degrés ! Et chez vous ?",
+         "prompt": "It's raining again. And it's not warm.",
+         "fr": "Il pleut encore. Et il ne fait pas chaud.",
+         "also": [
+          "Il pleut encore, et il ne fait pas chaud."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "You're watching the hail bounce off a picnic table.",
+         "cue": "Ça ne vous dérange pas, ce temps ?",
+         "prompt": "Tell her no, not at all. It's just like England!",
+         "fr": "Non, pas du tout. C'est comme en Angleterre !",
+         "cheer": "And that's why nobody asks the British about the weather twice.",
+         "also": [
+          "Pas du tout, c'est comme en Angleterre !"
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now, back to the window. Laure's got the coffee on, and you've still got your shorts on. This time, you do the talking. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Very good. That's the weather, and that's the end of this unit as well. You can talk about your day, your food, the date, and the rain. Two rules from today. One:",
+        {
+         "fr": "il fait"
+        },
+        "for how it feels, and",
+        {
+         "fr": "il y a"
+        },
+        "for things like wind. And two: not goes round the verb, even when the news is good."
+       ]
       }
      ]
     },
@@ -8812,6 +9341,57 @@
    ]
   },
   {
+   "id": "weather",
+   "unit": "A1.3",
+   "title": "Weather: il fait",
+   "text": "Il fait beau, il fait froid: it makes nice, it makes cold. Things you can point at take il y a: il y a du vent.",
+   "ex": [
+    [
+     "il fait beau",
+     "the weather's nice"
+    ],
+    [
+     "il fait froid",
+     "it's cold"
+    ],
+    [
+     "il y a du vent",
+     "it's windy"
+    ]
+   ],
+   "watch": "Il fait froid is the weather. J'ai froid is you.",
+   "quick": [
+    {
+     "q": "It's hot today.",
+     "opts": [
+      "Il fait chaud aujourd'hui.",
+      "Il est chaud aujourd'hui.",
+      "J'ai chaud aujourd'hui."
+     ],
+     "why": "Weather uses il fait."
+    },
+    {
+     "q": "Il y a ___ vent.",
+     "en": "It's windy.",
+     "opts": [
+      "du",
+      "de",
+      "un"
+     ],
+     "why": "There is some wind: il y a du vent."
+    },
+    {
+     "q": "I'm cold.",
+     "opts": [
+      "J'ai froid.",
+      "Il fait froid.",
+      "Je fais froid."
+     ],
+     "why": "You have cold: j'ai froid. The weather makes cold."
+    }
+   ]
+  },
+  {
    "id": "would-like",
    "unit": "A1.4",
    "title": "I want, I'd like",
@@ -9109,7 +9689,15 @@
    "été": "summer",
    "mois": "month",
    "juillet": "July",
-   "août": "August"
+   "août": "August",
+   "temps": "weather",
+   "vent": "wind",
+   "orage": "storm",
+   "soleil": "sun",
+   "nuage": "cloud",
+   "ciel": "sky",
+   "brouillard": "fog",
+   "refuge": "mountain hut"
   },
   "f": {
    "baguette": "baguette",
@@ -9179,7 +9767,10 @@
    "moutarde": "mustard",
    "frite": "chip",
    "réservation": "booking",
-   "date": "date"
+   "date": "date",
+   "veste": "jacket",
+   "pluie": "rain",
+   "neige": "snow"
   }
  }
 }
