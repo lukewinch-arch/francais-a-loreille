@@ -48,7 +48,10 @@
    "Luchon": "Loosh-on",
    "Jeanne": "Jhan",
    "Valérie": "Valaree",
-   "Marie-Jo": "Marie Joe"
+   "Marie-Jo": "Marie Joe",
+   "pelota": "pell-ota",
+   "Biarritz": "Beeritz",
+   "Maïté": "My-tay"
   }
  },
  "levels": [
@@ -14346,8 +14349,607 @@
        ]
       },
       {
+       "id": "a21-3",
+       "fr": "Les goûts et le sport",
        "en": "Likes and sport",
-       "planned": true
+       "place": "Biarritz",
+       "scene": "You're in Biarritz, watching two men hit a very hard ball against a very tall wall. The woman next to you is on her feet.",
+       "story": [
+        "It's Basque pelota, and it's the fastest thing you've ever seen. You're not sure who's winning. You're not even sure who's playing whom. But the woman next to you, Maïté, has been coming here every Thursday since she was six, and she's very happy to explain. The explaining doesn't help."
+       ],
+       "dialogue": [
+        [
+         "them",
+         "Oh, quel point ! Vous avez vu ?",
+         "Oh, what a point! Did you see that?"
+        ],
+        [
+         "you",
+         "Euh, oui. Qui gagne ?",
+         "Er, yes. Who's winning?"
+        ],
+        [
+         "them",
+         "Les bleus ! Vous faites du sport ?",
+         "The blues! Do you do any sport?"
+        ],
+        [
+         "you",
+         "Oui, je cours trois fois par semaine.",
+         "Yes, I run three times a week."
+        ],
+        [
+         "them",
+         "Et vous jouez au foot, comme tous les Anglais ?",
+         "And do you play football, like all the English?"
+        ],
+        [
+         "you",
+         "Non, je ne joue jamais au foot. Je joue au tennis, mais mal !",
+         "No, I never play football. I play tennis, but badly!"
+        ],
+        [
+         "them",
+         "Moi, c'est la pelote. C'est mon sport préféré.",
+         "For me, it's pelota. It's my favourite sport."
+        ],
+        [
+         "you",
+         "Ça m'intéresse beaucoup, mais je n'y comprends rien.",
+         "It really interests me, but I don't understand any of it."
+        ],
+        [
+         "them",
+         "C'est simple. La balle, le mur, et voilà !",
+         "It's simple. The ball, the wall, and that's it!"
+        ],
+        [
+         "you",
+         "Et là, pourquoi ils arrêtent ?",
+         "And now, why are they stopping?"
+        ],
+        [
+         "them",
+         "C'est fini. Les rouges ont gagné !",
+         "It's over. The reds won!"
+        ]
+       ],
+       "opening": [
+        "So the reds won. You were clapping for the blues. By the end of this lesson, you'll be able to talk about what you play, how often, and how badly, and you'll be able to admit when you've no idea what's going on. Maïté's patting the seat next to her. Sit down, and watch your head."
+       ],
+       "items": [
+        {
+         "id": "a21-3a",
+         "fr": "Vous faites du sport ?",
+         "en": "Do you do any sport?",
+         "build": [
+          "du sport ?",
+          "faites du sport ?"
+         ],
+         "intro": "She looks you up and down. She's not sure. Do you do any sport?",
+         "note": [
+          {
+           "fr": "Vous faites"
+          },
+          "is from",
+          {
+           "fr": "faire"
+          },
+          "and French does a lot of its sport with",
+          {
+           "fr": "faire"
+          }
+         ],
+         "rule": "play-do",
+         "ask": "Ask Maïté if she does any sport.",
+         "prompts": [
+          "Ask her the same. Does she do any sport?",
+          null,
+          "How do you ask, politely: do you do any sport?",
+          "Your new colleague's just run up six flights of stairs. Ask if he does any sport."
+         ]
+        },
+        {
+         "id": "a21-3b",
+         "fr": "Je cours trois fois par semaine.",
+         "en": "I run three times a week.",
+         "build": [
+          "par semaine",
+          "trois fois par semaine"
+         ],
+         "intro": "Easy. This is what you're good at. I run three times a week.",
+         "note": [
+          {
+           "fr": "Une fois"
+          },
+          "once,",
+          {
+           "fr": "deux fois"
+          },
+          "twice,",
+          {
+           "fr": "trois fois"
+          },
+          "three times. And",
+          {
+           "fr": "par semaine"
+          },
+          "is per week."
+         ],
+         "ask": "Tell her you run three times a week.",
+         "prompts": [
+          "Do you do any sport? You run three times a week.",
+          null,
+          "How do you say: I run three times a week?",
+          "The doctor's listening to your heart, and looking surprised. You run three times a week."
+         ],
+         "orders": [
+          "trois fois par semaine je cours"
+         ]
+        },
+        {
+         "id": "a21-3c",
+         "fr": "Je fais du vélo le dimanche.",
+         "en": "I go cycling on Sundays.",
+         "build": [
+          "le dimanche",
+          "du vélo le dimanche"
+         ],
+         "intro": "And at the weekend? I go cycling on Sundays.",
+         "note": [
+          "I do some bike.",
+          {
+           "fr": "Du vélo"
+          },
+          "And there's",
+          {
+           "fr": "le dimanche"
+          },
+          "every Sunday, just like the running club."
+         ],
+         "rule": "play-do",
+         "ask": "Tell her you go cycling on Sundays.",
+         "prompts": [
+          "What about weekends? You go cycling on Sundays.",
+          null,
+          "How do you say: I go cycling on Sundays?",
+          "Your friend wants to have brunch on Sunday. Sorry. You go cycling on Sundays."
+         ],
+         "orders": [
+          "le dimanche je fais du vélo"
+         ]
+        },
+        {
+         "id": "a21-3d",
+         "fr": "Je joue au tennis, mais mal.",
+         "en": "I play tennis, but badly.",
+         "build": [
+          "mais mal",
+          "au tennis, mais mal"
+         ],
+         "intro": "You might as well be honest. I play tennis, but badly.",
+         "note": [
+          "For games, it's",
+          {
+           "fr": "jouer"
+          },
+          "And",
+          {
+           "fr": "mal"
+          },
+          "is badly. It's the same",
+          {
+           "fr": "mal"
+          },
+          "as in",
+          {
+           "fr": "ça fait mal"
+          },
+          "which is what happens when you play."
+         ],
+         "rule": "play-do",
+         "ask": "Tell her you play tennis, but badly.",
+         "prompts": [
+          "Anything with a racket? You play tennis, but badly.",
+          null,
+          "How do you say: I play tennis, but badly?",
+          "Someone's invited you for a game, and she's brought her own towel. Warn her. You play tennis, but badly."
+         ],
+         "orders": []
+        },
+        {
+         "id": "a21-3e",
+         "fr": "Je ne joue jamais au foot.",
+         "en": "I never play football.",
+         "build": [
+          "au foot",
+          "jamais au foot",
+          "ne joue jamais au foot"
+         ],
+         "intro": "And football? You need to be quite clear about this. I never play football.",
+         "note": [
+          "Listen for",
+          {
+           "fr": "jamais"
+          },
+          "It's never, and it sits right where",
+          {
+           "fr": "pas"
+          },
+          "would go."
+         ],
+         "rule": "never",
+         "ask": "Tell her you never play football.",
+         "prompts": [
+          "You're English, so she's assuming. No. You never play football.",
+          null,
+          "How do you say: I never play football?",
+          "The office team's one player short, and they're all looking at you. You never play football."
+         ]
+        },
+        {
+         "id": "a21-3f",
+         "fr": "C'est mon sport préféré.",
+         "en": "It's my favourite sport.",
+         "build": [
+          "sport préféré",
+          "mon sport préféré"
+         ],
+         "intro": "She wants to know about rugby. Well, now. It's my favourite sport.",
+         "note": [
+          {
+           "fr": "Préféré"
+          },
+          "is favourite. You heard it from Sophie, at the fair. It goes after the thing."
+         ],
+         "rule": "my-your",
+         "ask": "Tell her it's your favourite sport.",
+         "prompts": [
+          "Rugby? It's your favourite sport.",
+          null,
+          "How do you say: it's my favourite sport?",
+          "Someone asks why you're watching cricket on your phone, at a christening. It's your favourite sport."
+         ]
+        },
+        {
+         "id": "a21-3g",
+         "fr": "Ça m'intéresse beaucoup.",
+         "en": "It really interests me.",
+         "build": [
+          "beaucoup",
+          "m'intéresse beaucoup"
+         ],
+         "intro": "She's explaining the scoring. You nod. It really interests me.",
+         "note": [
+          "The me jumps in front again.",
+          {
+           "fr": "Ça m'intéresse"
+          },
+          "That me's got very springy legs."
+         ],
+         "rule": "pronoun-first",
+         "ask": "Tell her it really interests you.",
+         "prompts": [
+          "Keep nodding. It really interests you.",
+          null,
+          "How do you say: it really interests me?",
+          "A man's telling you about the history of the French canal system. And do you know, it really interests you."
+         ]
+        },
+        {
+         "id": "a21-3h",
+         "fr": "Je n'y comprends rien.",
+         "en": "I don't understand any of it.",
+         "build": [
+          "comprends rien",
+          "n'y comprends rien"
+         ],
+         "intro": "But there comes a point where you have to give in. I don't understand any of it.",
+         "note": [
+          {
+           "fr": "Rien"
+          },
+          "is nothing. And that tiny",
+          {
+           "fr": "y"
+          },
+          "is what turns it into: any of it."
+         ],
+         "rule": "never",
+         "ask": "Tell her you don't understand any of it.",
+         "prompts": [
+          "Honestly? You don't understand any of it.",
+          null,
+          "How do you say: I don't understand any of it?",
+          "You're looking at the instructions for a flat-pack wardrobe. You don't understand any of it."
+         ]
+        },
+        {
+         "id": "a21-3i",
+         "fr": "Qui gagne ?",
+         "en": "Who's winning?",
+         "intro": "And here's the question that covers up almost anything. Who's winning?",
+         "note": [
+          "Two words. You can walk into any bar, look at any screen, and ask this. You'll have a friend in ten seconds."
+         ],
+         "rule": "question-words",
+         "ask": "Ask who's winning.",
+         "prompts": [
+          "Everyone's just stood up. Ask who's winning.",
+          null,
+          "How do you ask: who's winning?",
+          "You've just got back from the bar with the drinks, and you missed the last five minutes. Ask who's winning."
+         ],
+         "decoys": [
+          [
+           "que",
+           "Que is what. Who is qui."
+          ],
+          [
+           "gagner",
+           "Gagner is the whole verb. Who goes with gagne."
+          ]
+         ]
+        },
+        {
+         "id": "a21-3j",
+         "fr": "Moi non plus.",
+         "en": "Me neither.",
+         "build": [
+          "non plus"
+         ],
+         "intro": "Then the man behind you says that he doesn't understand it, either. Me neither.",
+         "note": [
+          {
+           "fr": "Moi aussi"
+          },
+          "is me too, and",
+          {
+           "fr": "moi non plus"
+          },
+          "is me neither. You use it to agree with a not."
+         ],
+         "prompts": [
+          "He doesn't play football. And you? Me neither.",
+          "Say: me neither.",
+          "How do you say: me neither?",
+          "Your friend says he doesn't like mushrooms. You're with him on that. Me neither."
+         ],
+         "orders": [],
+         "decoys": [
+          [
+           "aussi",
+           "Aussi is for agreeing with a yes. For a no, it's non plus."
+          ]
+         ]
+        }
+       ],
+       "rules": [
+        {
+         "id": "play-do",
+         "before": "a21-3d",
+         "say": [
+          "French splits sport into two teams. If it's a game, with a ball and a winner, you play it:",
+          {
+           "fr": "je joue au rugby"
+          },
+          {
+           "fr": "je joue au tennis"
+          },
+          "If it's more of an activity, you do some of it:",
+          {
+           "fr": "je fais du vélo"
+          },
+          {
+           "fr": "je fais du ski"
+          },
+          "So playing takes",
+          {
+           "fr": "au"
+          },
+          "and doing takes",
+          {
+           "fr": "du"
+          },
+          "And if it's a feminine word, it's",
+          {
+           "fr": "de la"
+          },
+          "as in",
+          {
+           "fr": "la natation"
+          },
+          "swimming."
+         ],
+         "tries": [
+          {
+           "en": "It's got a ball and a winner. Say: I play rugby.",
+           "fr": "Je joue au rugby."
+          },
+          {
+           "en": [
+            "It's an activity. Swimming is",
+            {
+             "fr": "la natation"
+            },
+            "Say: I go swimming."
+           ],
+           "fr": "Je fais de la natation."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. Game, or activity? Sailing is",
+           {
+            "fr": "la voile"
+           },
+           "Say: I go sailing."
+          ],
+          "fr": "Je fais de la voile."
+         }
+        },
+        {
+         "id": "never",
+         "before": "a21-3f",
+         "say": [
+          "You know the sandwich:",
+          {
+           "fr": "ne"
+          },
+          "verb,",
+          {
+           "fr": "pas"
+          },
+          "Well, you can change the filling. Swap",
+          {
+           "fr": "pas"
+          },
+          "for",
+          {
+           "fr": "jamais"
+          },
+          "and you've got never.",
+          {
+           "fr": "Je ne joue jamais"
+          },
+          "Swap it for",
+          {
+           "fr": "rien"
+          },
+          "and you've got nothing, or not anything.",
+          {
+           "fr": "Je ne comprends rien"
+          },
+          "And you've met",
+          {
+           "fr": "plus"
+          },
+          "at the feed station. It's all one sandwich. Just don't put",
+          {
+           "fr": "pas"
+          },
+          "in as well."
+         ],
+         "tries": [
+          {
+           "en": [
+            "You know",
+            {
+             "fr": "je ne fume pas"
+            },
+            "So say: I never smoke."
+           ],
+           "fr": "Je ne fume jamais."
+          },
+          {
+           "en": [
+            "I see is",
+            {
+             "fr": "je vois"
+            },
+            "There's a very tall man in front of you. Say: I can't see anything."
+           ],
+           "fr": "Je ne vois rien."
+          }
+         ],
+         "check": {
+          "en": [
+           "Rule check. To watch is",
+           {
+            "fr": "regarder"
+           },
+           "Say: I never watch football."
+          ],
+          "fr": "Je ne regarde jamais le foot."
+         }
+        }
+       ],
+       "bridges": {
+        "a21-3g": [
+         "She's pleased with that. So now you're going to hear all the rules of pelota."
+        ]
+       },
+       "combos": [
+        {
+         "after": 2,
+         "setup": "You're joining a gym. A very muscular woman has a clipboard.",
+         "cue": "Alors, vous faites du sport, en ce moment ?",
+         "prompt": "Yes. You run three times a week.",
+         "fr": "Oui, je cours trois fois par semaine.",
+         "also": [
+          "Je cours trois fois par semaine."
+         ]
+        },
+        {
+         "after": 5,
+         "setup": "A ball lands at your feet. There are five boys, and they need a sixth.",
+         "cue": "Monsieur ! Vous voulez jouer ?",
+         "prompt": "Say you're sorry. You never play football.",
+         "fr": "Je suis désolé, je ne joue jamais au foot.",
+         "cheer": "Good try. They're putting you in goal.",
+         "also": [
+          "Désolé, je ne joue jamais au foot.",
+          "Je suis désolé. Je ne joue jamais au foot."
+         ]
+        },
+        {
+         "after": 7,
+         "setup": "You've been invited to an evening about the history of cheese labels.",
+         "cue": "Vous connaissez un peu le sujet ?",
+         "prompt": "No. But it really interests you.",
+         "fr": "Non, mais ça m'intéresse beaucoup.",
+         "also": [
+          "Non. Mais ça m'intéresse beaucoup."
+         ]
+        },
+        {
+         "after": 9,
+         "setup": "There's a cycling race on in the bar. Nobody's breathing.",
+         "cue": "Oh là là, regarde, regarde, regarde !",
+         "prompt": "Ask who's winning. And admit that you don't understand any of it.",
+         "fr": "Qui gagne ? Je n'y comprends rien.",
+         "also": [
+          "Qui gagne ? Moi, je n'y comprends rien."
+         ]
+        },
+        {
+         "after": 10,
+         "setup": "Your colleague's staring at the new coffee machine.",
+         "cue": "Je ne comprends pas comment ça marche.",
+         "prompt": "Me neither. You don't understand any of it.",
+         "fr": "Moi non plus. Je n'y comprends rien.",
+         "cheer": "There's comfort in company.",
+         "also": [
+          "Moi non plus, je n'y comprends rien."
+         ]
+        }
+       ],
+       "roleplay": [
+        "Now, back to your seat. Maïté's on her feet, the ball's going at two hundred miles an hour, and you're supposed to be enjoying yourself. I'll give you a hint in English before each of your lines."
+       ],
+       "outro": [
+        "Good work. You've talked about running, cycling, and very bad tennis. Two rules from the match. One: you play a game with",
+        {
+         "fr": "jouer au"
+        },
+        "and you do an activity with",
+        {
+         "fr": "faire du"
+        },
+        "And two: one sandwich, four fillings.",
+        {
+         "fr": "Pas"
+        },
+        {
+         "fr": "plus"
+        },
+        {
+         "fr": "jamais"
+        },
+        {
+         "fr": "rien"
+        }
+       ]
       },
       {
        "en": "Invitations",
@@ -18219,6 +18821,110 @@
    ]
   },
   {
+   "id": "play-do",
+   "unit": "A2.1",
+   "title": "Sport: jouer au, faire du",
+   "text": "Games with a ball: jouer au rugby. Things you just do: faire du vélo, faire de la natation.",
+   "ex": [
+    [
+     "je joue au tennis",
+     "I play tennis"
+    ],
+    [
+     "je fais du vélo",
+     "I go cycling"
+    ],
+    [
+     "je fais de la natation",
+     "I go swimming"
+    ]
+   ],
+   "watch": "With a verb you don't need either: je cours, je nage.",
+   "quick": [
+    {
+     "q": "Je joue ___ rugby.",
+     "en": "I play rugby.",
+     "opts": [
+      "au",
+      "du",
+      "le"
+     ],
+     "why": "Games take jouer à, so au rugby."
+    },
+    {
+     "q": "Je fais ___ vélo.",
+     "en": "I go cycling.",
+     "opts": [
+      "du",
+      "au",
+      "le"
+     ],
+     "why": "Activities take faire de, so du vélo."
+    },
+    {
+     "q": "Je fais ___ natation.",
+     "en": "I go swimming.",
+     "opts": [
+      "de la",
+      "à la",
+      "du"
+     ],
+     "why": "Natation is feminine: de la natation."
+    }
+   ]
+  },
+  {
+   "id": "never",
+   "unit": "A2.1",
+   "title": "Never, nothing: ne... jamais, ne... rien",
+   "text": "Same sandwich, different filling: pas, plus, jamais, rien.",
+   "ex": [
+    [
+     "je ne joue jamais",
+     "I never play"
+    ],
+    [
+     "je ne comprends rien",
+     "I don't understand anything"
+    ],
+    [
+     "je ne fume plus",
+     "I don't smoke any more"
+    ]
+   ],
+   "watch": "On their own they work as answers. Jamais ! Rien !",
+   "quick": [
+    {
+     "q": "I never play football.",
+     "opts": [
+      "Je ne joue jamais au foot.",
+      "Je ne joue pas jamais au foot.",
+      "Jamais je joue au foot."
+     ],
+     "why": "Jamais takes the place of pas."
+    },
+    {
+     "q": "I can't see anything.",
+     "opts": [
+      "Je ne vois rien.",
+      "Je ne vois pas rien.",
+      "Je vois pas rien."
+     ],
+     "why": "Rien takes the place of pas."
+    },
+    {
+     "q": "Il ne vient ___.",
+     "en": "He never comes.",
+     "opts": [
+      "jamais",
+      "rien",
+      "plus"
+     ],
+     "why": "Never is jamais. Plus would be any more."
+    }
+   ]
+  },
+  {
    "id": "it-first",
    "unit": "A2.2",
    "title": "It goes before the verb too",
@@ -18454,7 +19160,13 @@
    "pompier": "firefighter",
    "chat": "cat",
    "beau-frère": "brother-in-law",
-   "cousin": "cousin"
+   "cousin": "cousin",
+   "tennis": "tennis",
+   "foot": "football",
+   "sport": "sport",
+   "ballon": "ball",
+   "score": "score",
+   "mur": "wall"
   },
   "f": {
    "baguette": "baguette",
@@ -18573,7 +19285,10 @@
    "nièce": "niece",
    "belle-mère": "mother-in-law",
    "tante": "aunt",
-   "grand-mère": "grandmother"
+   "grand-mère": "grandmother",
+   "natation": "swimming",
+   "fois": "time",
+   "balle": "ball"
   }
  }
 }
